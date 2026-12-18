@@ -12,10 +12,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Unzip project if uploaded as ZIP
+      - name: Unzip project archive
         run: |
-          if [ -f "DeutschMeister_Pro_A1_B2_Android.zip" ]; then
-            unzip -o DeutschMeister_Pro_A1_B2_Android.zip
+          ZIP_FILE=$(find . -maxdepth 2 -name "*.zip" | head -n 1)
+          if [ -n "$ZIP_FILE" ]; then
+            unzip -o "$ZIP_FILE"
           fi
 
       - name: Setup Java 17
@@ -34,7 +35,26 @@ jobs:
         run: flutter create . --platforms=android --org com.deutschmeister --project-name deutschmeister
 
       - name: Configure Android permissions
-        run: python3 scripts/patch_android_manifest.py
+        run: |
+          python3 - << 'EOF'
+          import re
+          p = "android/app/src/main/AndroidManifest.xml"
+          xml = open(p, encoding="utf-8").read()
+          xml = re.sub(r'android:label="[^"]*"', 'android:label="DeutschMeister Pro"', xml, count=1)
+          for perm in ["INTERNET", "RECORD_AUDIO"]:
+              tag = f'    <uses-permission android:name="android.permission.{perm}"/>'
+              if perm not in xml:
+                  xml = xml.replace("<application", tag + "\n    <application", 1)
+          for act in ["android.intent.action.TTS_SERVICE", "android.speech.RecognitionService"]:
+              if act not in xml:
+                  q = f'        <intent><action android:name="{act}" /></intent>\n'
+                  if "<queries>" in xml:
+                      xml = xml.replace("<queries>", "<queries>\n" + q, 1)
+                  else:
+                      xml = xml.replace("</manifest>", "    <queries>\n" + q + "    </queries>\n</manifest>", 1)
+          open(p, "w", encoding="utf-8").write(xml)
+          print("AndroidManifest.xml patched successfully!")
+          EOF
 
       - name: Install dependencies
         run: flutter pub get
