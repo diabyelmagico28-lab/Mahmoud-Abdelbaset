@@ -18,6 +18,7 @@ jobs:
           if [ -n "$ZIP_FILE" ]; then
             unzip -o "$ZIP_FILE"
           fi
+          sed -i 's/IconButton\.tonal(/IconButton.filledTonal(/g' lib/screens/gemini_tutor_screen.dart
 
       - name: Setup Java 17
         uses: actions/setup-java@v4
@@ -53,7 +54,6 @@ jobs:
                   else:
                       xml = xml.replace("</manifest>", "    <queries>\n" + q + "    </queries>\n</manifest>", 1)
           open(p, "w", encoding="utf-8").write(xml)
-          print("AndroidManifest.xml patched successfully!")
           EOF
 
       - name: Install dependencies
