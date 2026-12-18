@@ -1,0 +1,49 @@
+name: Build DeutschMeister Android APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unzip project if uploaded as ZIP
+        run: |
+          if [ -f "DeutschMeister_Pro_A1_B2_Android.zip" ]; then
+            unzip -o DeutschMeister_Pro_A1_B2_Android.zip
+          fi
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Generate Android scaffold
+        run: flutter create . --platforms=android --org com.deutschmeister --project-name deutschmeister
+
+      - name: Configure Android permissions
+        run: python3 scripts/patch_android_manifest.py
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build Release APK
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeutschMeister-A1-B2-APK
+          path: build/app/outputs/flutter-apk/app-release.apk
