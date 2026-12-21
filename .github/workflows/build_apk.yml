@@ -42,7 +42,9 @@ jobs:
           cache: true
 
       - name: Generate Android scaffold
-        run: flutter create . --platforms=android --org com.deutschmeister --project-name deutschmeister
+        run: |
+          flutter create . --platforms=android --org com.deutschmeister --project-name deutschmeister
+          rm -f test/widget_test.dart
 
       - name: Apply DeutschMeister App Icon
         run: |
