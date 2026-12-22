@@ -24,5 +24,5 @@
 - GitHub Repository & Releases: https://github.com/diabyelmagico28-lab/Mahmoud-Abdelbaset
 - Privacy Policy: https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/privacy_policy.html
 - Support Email: deutschmeistersupport@gmail.com
-- Package ID: com.deutschmeister.deutschmeister
+- Package ID: com.mahmoudabdelbaset.deutschmeister
 - Developer: Mahmoud Habib

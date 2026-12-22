@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-android:
     runs-on: ubuntu-latest
@@ -43,7 +46,7 @@ jobs:
 
       - name: Generate Android scaffold
         run: |
-          flutter create . --platforms=android --org com.deutschmeister --project-name deutschmeister
+          flutter create . --platforms=android --org com.mahmoudabdelbaset --project-name deutschmeister
           rm -f test/widget_test.dart
 
       - name: Apply DeutschMeister App Icon
@@ -118,3 +121,21 @@ jobs:
           name: DeutschMeister-Ultimate-APK
           path: build/app/outputs/flutter-apk/app-release.apk
           retention-days: 30
+
+      - name: Publish GitHub Release automatically
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(grep '^version:' pubspec.yaml | head -n 1 | awk '{print $2}' | cut -d'+' -f1)
+          TAG="v${VER}"
+          APK_NAME="DeutschMeister-${TAG}-release.apk"
+          cp build/app/outputs/flutter-apk/app-release.apk "$APK_NAME"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_NAME" --clobber
+          else
+            gh release create "$TAG" "$APK_NAME" \
+              --target "${{ github.ref_name }}" \
+              --latest \
+              --title "DeutschMeister Ultimate ${TAG}" \
+              --notes "Automated signed release build ${TAG} (Package ID: com.mahmoudabdelbaset.deutschmeister)."
+          fi
