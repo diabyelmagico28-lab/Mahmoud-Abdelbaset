@@ -21,7 +21,7 @@
 
 ## Overview
 
-**DeutschMeister Ultimate** (`com.deutschmeister.deutschmeister`) is a free, local-first Android application built with Flutter for learning German from scratch (**CEFR A1 to B2**). Unlike subscription-locked language apps, it works completely offline with **no account registration required** and **no daily heart limits**.
+**DeutschMeister Ultimate** (`com.mahmoudabdelbaset.deutschmeister`) is a free, local-first Android application built with Flutter for learning German from scratch (**CEFR A1 to B2**). Unlike subscription-locked language apps, it works completely offline with **no account registration required** and **no daily heart limits**.
 
 ### Key Features
 - **Complete CEFR Curriculum (A1–B2):** Structured lessons, vocabulary, grammar, interactive stories, extra academic modules, picture scenes, and an offline FAQ.
