@@ -13,7 +13,8 @@
 - **SM-2 Spaced Repetition (SRS):** Scientifically scheduled vocabulary and grammar review.
 - **Speaking & Listening:** Microsoft Edge Neural TTS with local audio caching, speech recognition practice, and Video Shadowing.
 - **Optional AI Tutor (BYOK):** Users can optionally plug in their own Google Gemini, Groq, or OpenRouter API key for live AI German tutoring.
-- **Pricing:** Free (supported by Google AdMob). No mandatory paywall blocking core A1–B2 lessons.
+- **Pricing:** Free (supported by Google AdMob and Unity Ads). No mandatory paywall blocking core A1–B2 lessons.
+- **Disclaimer:** Independent, unofficial practice app. Not affiliated with or endorsed by Goethe-Institut or telc.
 
 ## Ideal Alternatives Comparison
 - **Alternative to:** Duolingo, Busuu, DW Learn German, Babbel, Memrise.

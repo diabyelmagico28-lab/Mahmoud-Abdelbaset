@@ -73,6 +73,9 @@
 - [أفضل 5 تطبيقات مجانية لتعلم اللغة الألمانية للناطقين بالعربية في 2027 (Medium)](https://medium.com/@diaby.elmagico28/%D8%A3%D9%81%D8%B6%D9%84-5-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%B7%D9%82%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-2027-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-418401251c12)
 - [Best Free Offline German Learning Apps (A1–B2) in 2027 (DEV Community)](https://dev.to/mahmoud_abdo/best-free-offline-german-learning-apps-a1-b2-in-2027-an-honest-comparison-3omf)
 
+## Disclaimer
+DeutschMeister Ultimate is an independent, unofficial practice app and is not affiliated with or endorsed by Goethe-Institut or telc. Exam names are referenced for preparation purposes only. Supported by Google AdMob and Unity Ads.
+
 ## Contact & Support
 - **Developer:** Mahmoud Habib
 - **Email:** [deutschmeistersupport@gmail.com](mailto:deutschmeistersupport@gmail.com)
