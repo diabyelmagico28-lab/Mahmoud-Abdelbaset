@@ -3,6 +3,9 @@ name: Build DeutschMeister Ultimate APK
 on:
   push:
     branches: [ main, master ]
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
   workflow_dispatch:
 
 permissions:
