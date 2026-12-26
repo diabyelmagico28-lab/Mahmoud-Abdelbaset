@@ -51,7 +51,7 @@ jobs:
           flutter create . --platforms=android --org com.mahmoudabdelbaset --project-name deutschmeister
           rm -f test/widget_test.dart
 
-      - name: Apply DeutschMeister App Icon
+      - name: Apply DeutschMeister Adaptive App Icon
         run: |
           if [ -f ".github/assets/app_icon_512.png" ]; then
             python3 -m pip install --quiet pillow
@@ -59,17 +59,56 @@ jobs:
           import os
           from PIL import Image
           im = Image.open(".github/assets/app_icon_512.png").convert("RGBA")
-          sizes = {
+          # Legacy square launcher icons
+          legacy_sizes = {
               "mipmap-mdpi": 48,
               "mipmap-hdpi": 72,
               "mipmap-xhdpi": 96,
               "mipmap-xxhdpi": 144,
               "mipmap-xxxhdpi": 192,
           }
-          for folder, sz in sizes.items():
+          for folder, sz in legacy_sizes.items():
               out = os.path.join("android/app/src/main/res", folder, "ic_launcher.png")
+              os.makedirs(os.path.dirname(out), exist_ok=True)
               im.resize((sz, sz), Image.Resampling.LANCZOS).save(out, format="PNG", optimize=True)
-          print("Applied DeutschMeister app icon to all Android mipmap densities.")
+
+          # Adaptive icon foreground (108dp canvas with ~18% padding inside safe zone)
+          fg_sizes = {
+              "mipmap-mdpi": 108,
+              "mipmap-hdpi": 162,
+              "mipmap-xhdpi": 216,
+              "mipmap-xxhdpi": 324,
+              "mipmap-xxxhdpi": 432,
+          }
+          for folder, sz in fg_sizes.items():
+              canvas = Image.new("RGBA", (sz, sz), (0, 0, 0, 0))
+              inner = int(round(sz * 0.64))
+              resized = im.resize((inner, inner), Image.Resampling.LANCZOS)
+              offset = (sz - inner) // 2
+              canvas.paste(resized, (offset, offset), resized)
+              out = os.path.join("android/app/src/main/res", folder, "ic_launcher_foreground.png")
+              canvas.save(out, format="PNG", optimize=True)
+
+          # Sample corner color for adaptive icon background
+          r, g, b, _ = im.getpixel((4, 4))
+          hex_bg = f"#{r:02X}{g:02X}{b:02X}"
+          values_dir = "android/app/src/main/res/values"
+          os.makedirs(values_dir, exist_ok=True)
+          with open(os.path.join(values_dir, "ic_launcher_background.xml"), "w", encoding="utf-8") as f:
+              f.write(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">{hex_bg}</color>\n</resources>\n')
+
+          anydpi_dir = "android/app/src/main/res/mipmap-anydpi-v26"
+          os.makedirs(anydpi_dir, exist_ok=True)
+          adaptive_xml = '''<?xml version="1.0" encoding="utf-8"?>
+          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+              <background android:drawable="@color/ic_launcher_background"/>
+              <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+          </adaptive-icon>
+          '''
+          for name in ("ic_launcher.xml", "ic_launcher_round.xml"):
+              with open(os.path.join(anydpi_dir, name), "w", encoding="utf-8") as f:
+                  f.write(adaptive_xml)
+          print(f"Applied DeutschMeister legacy + adaptive app icons (bg={hex_bg}).")
           EOF
           fi
 
@@ -94,11 +133,11 @@ jobs:
             exit 1
           fi
 
-      - name: Configure Android permissions, ProGuard & signing
-        run: python3 scripts/patch_android_manifest.py
-
       - name: Install dependencies
         run: flutter pub get
+
+      - name: Configure Android permissions, ProGuard & signing
+        run: python3 scripts/patch_android_manifest.py
 
       - name: Static analysis (Dart Analyzer)
         run: flutter analyze --no-fatal-infos
@@ -151,6 +190,13 @@ jobs:
           name: DeutschMeister-Ultimate-AAB
           path: build/app/outputs/bundle/release/app-release.aab
           retention-days: 30
+
+      - name: Upload Debug Symbols (for Google Play Android Vitals)
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeutschMeister-Ultimate-Symbols
+          path: build/symbols/
+          retention-days: 90
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
