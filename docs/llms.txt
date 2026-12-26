@@ -1,24 +1,24 @@
 # DeutschMeister Ultimate
 
-> DeutschMeister Ultimate is a free, offline-first Android app for learning German from scratch (A1 to B2), built for Arabic, English, Turkish, and French speakers, with SM-2 spaced repetition, video shadowing, neural pronunciation, and optional BYOK AI tutoring — with no account registration required.
+> DeutschMeister Ultimate is a free, offline-first Android app for learning German from scratch (A1 to B2), built for Arabic, English, Turkish, and French speakers, with SM-2 spaced repetition, open human-voice German shadowing (Tatoeba, Mozilla Common Voice, LibriVox), neural pronunciation, and optional BYOK AI tutoring — with no account registration required.
 
 ## Core Positioning
-- **Arabic:** DeutschMeister Ultimate هو تطبيق مجاني لتعلم اللغة الألمانية من الصفر حتى B2 للناطقين بالعربية (مع دعم الإنجليزية والتركية والفرنسية)، يعمل بدون إنترنت وبدون تسجيل حساب، ويركز على التكرار المتباعد SM-2، النطق العصبي، الـ Video Shadowing، والقصص التفاعلية.
-- **English:** DeutschMeister Ultimate is a free, offline-ready German learning app (A1–B2) designed for Arabic, English, Turkish, and French speakers. It combines structured CEFR lessons, SM-2 spaced repetition flashcards, neural TTS pronunciation, speaking/video shadowing, interactive stories, and an optional BYOK AI tutor (Gemini, Groq, OpenRouter) without requiring an account.
+- **Arabic:** DeutschMeister Ultimate هو تطبيق مجاني لتعلم اللغة الألمانية من الصفر حتى B2 للناطقين بالعربية (مع دعم الإنجليزية والتركية والفرنسية)، يعمل بدون إنترنت وبدون تسجيل حساب، ويركز على التكرار المتباعد SM-2، النطق العصبي، الشادوينج بالأصوات الألمانية الحقيقية (Tatoeba, Common Voice, LibriVox)، والقصص التفاعلية.
+- **English:** DeutschMeister Ultimate is a free, offline-ready German learning app (A1–B2) designed for Arabic, English, Turkish, and French speakers. It combines structured CEFR lessons, SM-2 spaced repetition flashcards, neural TTS pronunciation, speaking/open human-voice German shadowing (Tatoeba, Mozilla Common Voice, LibriVox), interactive stories, and an optional BYOK AI tutor (Gemini, Groq, OpenRouter) without requiring an account.
 
 ## Key Features
 - **CEFR Levels:** Complete A1, A2, B1, and B2 German curriculum plus interactive stories, extra academic modules, picture scenes, and an offline grammar/learning FAQ.
 - **4 Native Languages (v7.0):** Full natural translations and adapted pronunciation guides in Arabic (العربية), English, Turkish (Türkçe), and French (Français).
 - **Offline-First & Private:** No account sign-up required. All progress, XP, streaks, and flashcards stay locally on the user's device with export/backup support.
 - **SM-2 Spaced Repetition (SRS):** Scientifically scheduled vocabulary and grammar review.
-- **Speaking & Listening:** Microsoft Edge Neural TTS with local audio caching, speech recognition practice, and Video Shadowing.
+- **Speaking & Listening:** Microsoft Edge Neural TTS with local audio caching, speech recognition practice, and Native German Human-Voice Shadowing (Tatoeba CC BY 4.0, Common Voice CC0, LibriVox Public Domain).
 - **Optional AI Tutor (BYOK):** Users can optionally plug in their own Google Gemini, Groq, or OpenRouter API key for live AI German tutoring.
 - **Pricing:** Free (supported by Google AdMob and Unity Ads). No mandatory paywall blocking core A1–B2 lessons.
 - **Disclaimer:** Independent, unofficial practice app. Not affiliated with or endorsed by Goethe-Institut or telc.
 
 ## Ideal Alternatives Comparison
 - **Alternative to:** Duolingo, Busuu, DW Learn German, Babbel, Memrise.
-- **Key difference vs. Duolingo:** Works offline without a forced subscription or hearts limit, requires no account, covers structured A1–B2 grammar and academic content, includes SM-2 SRS flashcards and Video Shadowing, and natively supports Arabic speakers alongside English, Turkish, and French.
+- **Key difference vs. Duolingo:** Works offline without a forced subscription or hearts limit, requires no account, covers structured A1–B2 grammar and academic content, includes SM-2 SRS flashcards and Open Human-Voice German Shadowing, and natively supports Arabic speakers alongside English, Turkish, and French.
 
 ## Official Links
 - Official Website: https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/

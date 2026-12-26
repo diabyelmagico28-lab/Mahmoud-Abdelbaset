@@ -27,7 +27,7 @@
 - **Complete CEFR Curriculum (A1–B2):** Structured lessons, vocabulary, grammar, interactive stories, extra academic modules, picture scenes, and an offline FAQ.
 - **4 Native Languages (v7.0):** Natural (non-literal) translations and adapted pronunciation hints in **Arabic (العربية)**, **English**, **Turkish (Türkçe)**, and **French (Français)**.
 - **SM-2 Spaced Repetition (SRS):** Scientifically scheduled flashcards to retain German vocabulary long-term.
-- **Neural TTS & Video Shadowing:** Realistic German pronunciation powered by Microsoft Edge Neural TTS (with local audio caching), speaking practice, and Video Shadowing.
+- **Neural TTS & Open Human-Voice Shadowing:** Realistic German pronunciation powered by Microsoft Edge Neural TTS (with local audio caching), speaking practice, and Native German Human-Voice Shadowing (**Tatoeba CC BY 4.0**, **Mozilla Common Voice CC0**, **LibriVox Public Domain**).
 - **Optional BYOK AI Tutor:** Optionally plug in your own **Google Gemini**, **Groq**, or **OpenRouter** API key (stored strictly locally on your device) for live German conversation and grammar help.
 - **Private & Local-First:** All study progress, XP, streaks, freeze items, and backups stay on your device.
 
@@ -51,7 +51,7 @@
 | **Offline mode without subscription** | ✅ 100% Free | ❌ Paid | ❌ Paid | ❌ Online-focused |
 | **No account required (Local-First)** | ✅ Yes | ❌ Login required | ❌ Login required | ⚠️ Optional |
 | **Built-in SM-2 Spaced Repetition** | ✅ Yes | ❌ No | ⚠️ Limited | ❌ No |
-| **Video Shadowing + Stories (A1–B2)** | ✅ Free | ❌ No Shadowing | ⚠️ Partially paid | ✅ Videos included |
+| **Human-Voice Shadowing + Stories (A1–B2)** | ✅ Free | ❌ No Shadowing | ⚠️ Partially paid | ✅ Videos included |
 | **Heart limits / Mandatory paywall** | ✅ None | ❌ Hearts limit | ❌ Paywalled units | ✅ Free |
 
 ---
@@ -62,7 +62,7 @@
 
 * منهج متكامل من **A1 إلى B2** + قصص تفاعلية + محتوى أكاديمي + مشاهد صور.
 * نظام التكرار المتباعد **SM-2** لحفظ الكلمات بدون نسيان.
-* نطق ألماني عصبي واقعي + تمارين التحدث و**Video Shadowing**.
+* نطق ألماني عصبي واقعي + تمارين التحدث و**الشادوينج بأصوات ألمان حقيقية (Tatoeba / Common Voice / LibriVox)**.
 * معلم ذكي اختياري بمفتاحك الخاص (**Google Gemini / Groq / OpenRouter**) يُحفظ محلياً على جهازك فقط.
 
 🔗 **الموقع الرسمي:** https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/
