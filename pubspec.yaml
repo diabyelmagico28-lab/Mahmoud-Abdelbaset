@@ -1,0 +1,48 @@
+name: deutschmeister
+description: "DeutschMeister Ultimate — Comprehensive A1–B2 German learning app (AR/EN/TR/FR → DE) with 48 units, 32 stories, 60 picture scenes, 5,000-question bank, Open Native Audio Shadowing Studio, independent practice exams, and AI voice tutor."
+publish_to: 'none'
+version: 7.6.0+54
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  flutter_tts: ^4.2.0
+  audioplayers: ^6.1.0
+  speech_to_text: ^7.0.0
+  url_launcher: ^6.3.1
+  video_player: ^2.9.2
+  file_picker: ^8.1.4
+  path_provider: ^2.1.4
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  share_plus: ^10.1.4
+  google_mobile_ads: ^9.3.0
+  unity_ads_plugin: ^0.7.0
+  record: ^6.1.1
+  flutter_secure_storage: ^10.3.4
+  flutter_mailer: ^3.0.3
+  connectivity_plus: ^7.3.1
+  disk_space_2: ^1.0.13
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/exams/papers4.json
+    - assets/data/
+    - assets/data/en/
+    - assets/data/tr/
+    - assets/data/fr/
+    - assets/images/
+    - assets/images/scenes/
+    - assets/audio/

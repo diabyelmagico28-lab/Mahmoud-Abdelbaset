@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "vb_A1_1",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "يكون",
+    "sent": "Ich ___ heute sehr glücklich.",
+    "opts": [
+      "schreibe",
+      "warten",
+      "bin",
+      "macht"
+    ],
+    "ans": "bin",
+    "ar": "أنا سعيد جداً اليوم."
+  },
+  {
+    "id": "vb_A1_2",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "يملك",
+    "sent": "Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "helfen",
+      "geben",
+      "haben",
+      "geht"
+    ],
+    "ans": "haben",
+    "ar": "لدينا شقة صغيرة في برلين."
+  },
+  {
+    "id": "vb_A1_3",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "يذهب",
+    "sent": "Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "kommst",
+      "warten",
+      "geht",
+      "finde"
+    ],
+    "ans": "geht",
+    "ar": "يذهب كل صباح الساعة 8 إلى العمل."
+  },
+  {
+    "id": "vb_A1_4",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "يأتي",
+    "sent": "Woher ___ du ursprünglich?",
+    "opts": [
+      "geht",
+      "antworten",
+      "liest",
+      "kommst"
+    ],
+    "ans": "kommst",
+    "ar": "من أين تأتي في الأصل؟"
+  },
+  {
+    "id": "vb_A1_5",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "يسكن",
+    "sent": "Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "suchen",
+      "schreibe",
+      "wohnt",
+      "kommst"
+    ],
+    "ans": "wohnt",
+    "ar": "تسكن أختي منذ عام في ميونخ."
+  },
+  {
+    "id": "vb_A1_6",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "يتعلم",
+    "sent": "Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "brauche",
+      "lerne",
+      "Sprechen",
+      "finde"
+    ],
+    "ans": "lerne",
+    "ar": "أتعلم الألمانية عشرين دقيقة كل يوم."
+  },
+  {
+    "id": "vb_A1_7",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "يتحدث",
+    "sent": "___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "geben",
+      "kostet",
+      "höre"
+    ],
+    "ans": "Sprechen",
+    "ar": "هل تتحدث الإنجليزية أيضاً أم الألمانية فقط؟"
+  },
+  {
+    "id": "vb_A1_8",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "يعمل",
+    "sent": "Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "liest",
+      "antworten",
+      "wohnt"
+    ],
+    "ans": "arbeitet",
+    "ar": "يعمل والدي في مستشفى كبير."
+  },
+  {
+    "id": "vb_A1_9",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "يشرب",
+    "sent": "Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "bezahlen",
+      "verstehe",
+      "trinke",
+      "kaufe"
+    ],
+    "ans": "trinke",
+    "ar": "على الإفطار أحب شرب فنجان قهوة."
+  },
+  {
+    "id": "vb_A1_10",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "يأكل",
+    "sent": "Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "brauche",
+      "essen",
+      "öffnet",
+      "geht"
+    ],
+    "ans": "essen",
+    "ar": "في المساء نأكل معاً شوربة ساخنة."
+  },
+  {
+    "id": "vb_A1_11",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "يشتري",
+    "sent": "Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "fährt",
+      "schreibe",
+      "kaufe",
+      "trinke"
+    ],
+    "ans": "kaufe",
+    "ar": "أشتري تفاحاً طازجاً وخبزاً من السوق."
+  },
+  {
+    "id": "vb_A1_12",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "يفعل",
+    "sent": "Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "fragt",
+      "geben",
+      "macht",
+      "Sprechen"
+    ],
+    "ans": "macht",
+    "ar": "ماذا تفعلون في عطلة نهاية الأسبوع القادمة؟"
+  },
+  {
+    "id": "vb_A1_13",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "يقرأ",
+    "sent": "Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "arbeitet",
+      "warten",
+      "kommst",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "في المساء تحب قراءة رواية مشوقة."
+  },
+  {
+    "id": "vb_A1_14",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "يكتب",
+    "sent": "Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "höre",
+      "Sprechen",
+      "sehen",
+      "schreibe"
+    ],
+    "ans": "schreibe",
+    "ar": "أكتب لصديقتي إيميلاً قصيراً."
+  },
+  {
+    "id": "vb_A1_15",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "يسمع",
+    "sent": "Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "schließt",
+      "höre",
+      "arbeitet",
+      "Sprechen"
+    ],
+    "ans": "höre",
+    "ar": "في الحافلة أستمع دائماً لبودكاست ألماني."
+  },
+  {
+    "id": "vb_A1_16",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "يرى",
+    "sent": "Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "bin",
+      "sehen",
+      "haben",
+      "kostet"
+    ],
+    "ans": "sehen",
+    "ar": "من البلكونة نرى الحديقة الجميلة."
+  },
+  {
+    "id": "vb_A1_17",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "يسافر/يقود",
+    "sent": "Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "fährt",
+      "bezahlen",
+      "schließt",
+      "lerne"
+    ],
+    "ans": "fährt",
+    "ar": "ينطلق القطار إلى فرانكفورت الساعة 10."
+  },
+  {
+    "id": "vb_A1_18",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "ينام",
+    "sent": "Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "verstehe",
+      "suchen",
+      "schlafe",
+      "lerne"
+    ],
+    "ans": "schlafe",
+    "ar": "يوم الأحد أحب النوم لفترة أطول قليلاً."
+  },
+  {
+    "id": "vb_A1_19",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "يطبخ",
+    "sent": "Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "spielen",
+      "kocht",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "kocht",
+    "ar": "يطبخ أخي اليوم مساءً مكرونة بالطماطم."
+  },
+  {
+    "id": "vb_A1_20",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "يلعب",
+    "sent": "Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "finde",
+      "Sprechen",
+      "fährt",
+      "spielen"
+    ],
+    "ans": "spielen",
+    "ar": "يلعب الأطفال بفرح في الحديقة."
+  },
+  {
+    "id": "vb_A1_21",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "يسأل",
+    "sent": "Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "fragt",
+      "arbeitet",
+      "schlafe",
+      "wohnt"
+    ],
+    "ans": "fragt",
+    "ar": "يسأل السائح عن الطريق إلى المحطة."
+  },
+  {
+    "id": "vb_A1_22",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "يجيب",
+    "sent": "Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "kaufe",
+      "arbeitet",
+      "geben"
+    ],
+    "ans": "antworten",
+    "ar": "من فضلك رد باختصار على رسالتي."
+  },
+  {
+    "id": "vb_A1_23",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "يحتاج",
+    "sent": "Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "arbeitet",
+      "öffnet",
+      "brauche",
+      "Sprechen"
+    ],
+    "ans": "brauche",
+    "ar": "للكورس أحتاج دفتراً جديداً."
+  },
+  {
+    "id": "vb_A1_24",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "يبحث",
+    "sent": "Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "suchen",
+      "wohnt",
+      "bin",
+      "trinke"
+    ],
+    "ans": "suchen",
+    "ar": "نبحث عن شقة مضيئة ببلكونة."
+  },
+  {
+    "id": "vb_A1_25",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "يجد",
+    "sent": "Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "Sprechen",
+      "kostet",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "finde",
+    "ar": "أجد القواعد الألمانية منطقية جداً."
+  },
+  {
+    "id": "vb_A1_26",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "يعطي",
+    "sent": "Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "geben",
+      "fährt",
+      "macht",
+      "essen"
+    ],
+    "ans": "geben",
+    "ar": "هل يمكنك إعطائي الملح من فضلك؟"
+  },
+  {
+    "id": "vb_A1_27",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "يأخذ",
+    "sent": "Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "wohnt",
+      "nehme",
+      "essen",
+      "macht"
+    ],
+    "ans": "nehme",
+    "ar": "سآخذ شاياً بالليمون من فضلك."
+  },
+  {
+    "id": "vb_A1_28",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "يساعد",
+    "sent": "Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "verstehe",
+      "helfen",
+      "essen",
+      "bezahlen"
+    ],
+    "ans": "helfen",
+    "ar": "هل يمكنك مساعدتي قليلاً في الواجب؟"
+  },
+  {
+    "id": "vb_A1_29",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "يدفع",
+    "sent": "Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "kommst",
+      "liest",
+      "bezahlen",
+      "macht"
+    ],
+    "ans": "bezahlen",
+    "ar": "هل تود الدفع نقداً أم بالبطاقة؟"
+  },
+  {
+    "id": "vb_A1_30",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "يكلف",
+    "sent": "Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kommst",
+      "finde",
+      "kostet",
+      "kocht"
+    ],
+    "ans": "kostet",
+    "ar": "كم سعر كيلو الفراولة اليوم؟"
+  },
+  {
+    "id": "vb_A1_31",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "يفتح",
+    "sent": "Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "geben",
+      "öffnet",
+      "kostet",
+      "höre"
+    ],
+    "ans": "öffnet",
+    "ar": "يفتح المخبز صباحاً منذ الساعة السادسة."
+  },
+  {
+    "id": "vb_A1_32",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "يغلق",
+    "sent": "Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "macht",
+      "kocht",
+      "lerne"
+    ],
+    "ans": "schließt",
+    "ar": "يغلق المتحف اليوم للأسف الساعة 5 مساءً."
+  },
+  {
+    "id": "vb_A1_33",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "ينتظر",
+    "sent": "Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "höre",
+      "helfen",
+      "fragt"
+    ],
+    "ans": "warten",
+    "ar": "ننتظر المترو منذ عشر دقائق."
+  },
+  {
+    "id": "vb_A1_34",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "يبقى",
+    "sent": "Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "kaufe",
+      "bleibe",
+      "schlafe",
+      "arbeitet"
+    ],
+    "ans": "bleibe",
+    "ar": "اليوم أبقى في المنزل بسبب المطر."
+  },
+  {
+    "id": "vb_A1_35",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "يفهم",
+    "sent": "Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "antworten",
+      "haben",
+      "verstehe",
+      "höre"
+    ],
+    "ans": "verstehe",
+    "ar": "عذراً، لا أفهم هذه الكلمة."
+  },
+  {
+    "id": "vb_A1_36",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "يكون",
+    "sent": "أي فعل ألماني يعني «يكون»؟  ___",
+    "opts": [
+      "sein",
+      "haben",
+      "kochen",
+      "verstehen"
+    ],
+    "ans": "sein",
+    "ar": "يكون"
+  },
+  {
+    "id": "vb_A1_37",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "يملك",
+    "sent": "أي فعل ألماني يعني «يملك»؟  ___",
+    "opts": [
+      "schlafen",
+      "nehmen",
+      "haben",
+      "sprechen"
+    ],
+    "ans": "haben",
+    "ar": "يملك"
+  },
+  {
+    "id": "vb_A1_38",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "يذهب",
+    "sent": "أي فعل ألماني يعني «يذهب»؟  ___",
+    "opts": [
+      "machen",
+      "gehen",
+      "essen",
+      "sein"
+    ],
+    "ans": "gehen",
+    "ar": "يذهب"
+  },
+  {
+    "id": "vb_A1_39",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "يأتي",
+    "sent": "أي فعل ألماني يعني «يأتي»؟  ___",
+    "opts": [
+      "kommen",
+      "sprechen",
+      "kochen",
+      "kosten"
+    ],
+    "ans": "kommen",
+    "ar": "يأتي"
+  },
+  {
+    "id": "vb_A1_40",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "يسكن",
+    "sent": "أي فعل ألماني يعني «يسكن»؟  ___",
+    "opts": [
+      "wohnen",
+      "schreiben",
+      "spielen",
+      "kaufen"
+    ],
+    "ans": "wohnen",
+    "ar": "يسكن"
+  },
+  {
+    "id": "vb_A1_41",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "يتعلم",
+    "sent": "أي فعل ألماني يعني «يتعلم»؟  ___",
+    "opts": [
+      "sein",
+      "kosten",
+      "lernen",
+      "hören"
+    ],
+    "ans": "lernen",
+    "ar": "يتعلم"
+  },
+  {
+    "id": "vb_A1_42",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "يتحدث",
+    "sent": "أي فعل ألماني يعني «يتحدث»؟  ___",
+    "opts": [
+      "sprechen",
+      "kochen",
+      "warten",
+      "schreiben"
+    ],
+    "ans": "sprechen",
+    "ar": "يتحدث"
+  },
+  {
+    "id": "vb_A1_43",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "يعمل",
+    "sent": "أي فعل ألماني يعني «يعمل»؟  ___",
+    "opts": [
+      "nehmen",
+      "arbeiten",
+      "schließen",
+      "finden"
+    ],
+    "ans": "arbeiten",
+    "ar": "يعمل"
+  },
+  {
+    "id": "vb_A1_44",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "يشرب",
+    "sent": "أي فعل ألماني يعني «يشرب»؟  ___",
+    "opts": [
+      "schreiben",
+      "trinken",
+      "sprechen",
+      "finden"
+    ],
+    "ans": "trinken",
+    "ar": "يشرب"
+  },
+  {
+    "id": "vb_A1_45",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "يأكل",
+    "sent": "أي فعل ألماني يعني «يأكل»؟  ___",
+    "opts": [
+      "antworten",
+      "warten",
+      "schließen",
+      "essen"
+    ],
+    "ans": "essen",
+    "ar": "يأكل"
+  },
+  {
+    "id": "vb_A1_46",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "يشتري",
+    "sent": "أي فعل ألماني يعني «يشتري»؟  ___",
+    "opts": [
+      "antworten",
+      "helfen",
+      "kaufen",
+      "bleiben"
+    ],
+    "ans": "kaufen",
+    "ar": "يشتري"
+  },
+  {
+    "id": "vb_A1_47",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "يفعل",
+    "sent": "أي فعل ألماني يعني «يفعل»؟  ___",
+    "opts": [
+      "lernen",
+      "machen",
+      "kochen",
+      "spielen"
+    ],
+    "ans": "machen",
+    "ar": "يفعل"
+  },
+  {
+    "id": "vb_A1_48",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "يقرأ",
+    "sent": "أي فعل ألماني يعني «يقرأ»؟  ___",
+    "opts": [
+      "kochen",
+      "lesen",
+      "hören",
+      "machen"
+    ],
+    "ans": "lesen",
+    "ar": "يقرأ"
+  },
+  {
+    "id": "vb_A1_49",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "يكتب",
+    "sent": "أي فعل ألماني يعني «يكتب»؟  ___",
+    "opts": [
+      "schlafen",
+      "kochen",
+      "bezahlen",
+      "schreiben"
+    ],
+    "ans": "schreiben",
+    "ar": "يكتب"
+  },
+  {
+    "id": "vb_A1_50",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "يسمع",
+    "sent": "أي فعل ألماني يعني «يسمع»؟  ___",
+    "opts": [
+      "nehmen",
+      "suchen",
+      "kommen",
+      "hören"
+    ],
+    "ans": "hören",
+    "ar": "يسمع"
+  },
+  {
+    "id": "vb_A1_51",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "يرى",
+    "sent": "أي فعل ألماني يعني «يرى»؟  ___",
+    "opts": [
+      "verstehen",
+      "finden",
+      "sehen",
+      "kochen"
+    ],
+    "ans": "sehen",
+    "ar": "يرى"
+  },
+  {
+    "id": "vb_A1_52",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "يسافر/يقود",
+    "sent": "أي فعل ألماني يعني «يسافر/يقود»؟  ___",
+    "opts": [
+      "antworten",
+      "fahren",
+      "öffnen",
+      "finden"
+    ],
+    "ans": "fahren",
+    "ar": "يسافر/يقود"
+  },
+  {
+    "id": "vb_A1_53",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "ينام",
+    "sent": "أي فعل ألماني يعني «ينام»؟  ___",
+    "opts": [
+      "schlafen",
+      "sein",
+      "geben",
+      "schließen"
+    ],
+    "ans": "schlafen",
+    "ar": "ينام"
+  },
+  {
+    "id": "vb_A1_54",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "يطبخ",
+    "sent": "أي فعل ألماني يعني «يطبخ»؟  ___",
+    "opts": [
+      "finden",
+      "machen",
+      "helfen",
+      "kochen"
+    ],
+    "ans": "kochen",
+    "ar": "يطبخ"
+  },
+  {
+    "id": "vb_A1_55",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "يلعب",
+    "sent": "أي فعل ألماني يعني «يلعب»؟  ___",
+    "opts": [
+      "geben",
+      "spielen",
+      "fragen",
+      "bleiben"
+    ],
+    "ans": "spielen",
+    "ar": "يلعب"
+  },
+  {
+    "id": "vb_A1_56",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "يسأل",
+    "sent": "أي فعل ألماني يعني «يسأل»؟  ___",
+    "opts": [
+      "machen",
+      "trinken",
+      "kosten",
+      "fragen"
+    ],
+    "ans": "fragen",
+    "ar": "يسأل"
+  },
+  {
+    "id": "vb_A1_57",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "يجيب",
+    "sent": "أي فعل ألماني يعني «يجيب»؟  ___",
+    "opts": [
+      "bleiben",
+      "antworten",
+      "trinken",
+      "bezahlen"
+    ],
+    "ans": "antworten",
+    "ar": "يجيب"
+  },
+  {
+    "id": "vb_A1_58",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "يحتاج",
+    "sent": "أي فعل ألماني يعني «يحتاج»؟  ___",
+    "opts": [
+      "trinken",
+      "brauchen",
+      "haben",
+      "spielen"
+    ],
+    "ans": "brauchen",
+    "ar": "يحتاج"
+  },
+  {
+    "id": "vb_A1_59",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "يبحث",
+    "sent": "أي فعل ألماني يعني «يبحث»؟  ___",
+    "opts": [
+      "öffnen",
+      "suchen",
+      "kaufen",
+      "finden"
+    ],
+    "ans": "suchen",
+    "ar": "يبحث"
+  },
+  {
+    "id": "vb_A1_60",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "يجد",
+    "sent": "أي فعل ألماني يعني «يجد»؟  ___",
+    "opts": [
+      "helfen",
+      "öffnen",
+      "finden",
+      "bleiben"
+    ],
+    "ans": "finden",
+    "ar": "يجد"
+  },
+  {
+    "id": "vb_A1_61",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "يعطي",
+    "sent": "أي فعل ألماني يعني «يعطي»؟  ___",
+    "opts": [
+      "öffnen",
+      "geben",
+      "lesen",
+      "hören"
+    ],
+    "ans": "geben",
+    "ar": "يعطي"
+  },
+  {
+    "id": "vb_A1_62",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "يأخذ",
+    "sent": "أي فعل ألماني يعني «يأخذ»؟  ___",
+    "opts": [
+      "essen",
+      "arbeiten",
+      "brauchen",
+      "nehmen"
+    ],
+    "ans": "nehmen",
+    "ar": "يأخذ"
+  },
+  {
+    "id": "vb_A1_63",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "يساعد",
+    "sent": "أي فعل ألماني يعني «يساعد»؟  ___",
+    "opts": [
+      "schließen",
+      "bleiben",
+      "sehen",
+      "helfen"
+    ],
+    "ans": "helfen",
+    "ar": "يساعد"
+  },
+  {
+    "id": "vb_A1_64",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "يدفع",
+    "sent": "أي فعل ألماني يعني «يدفع»؟  ___",
+    "opts": [
+      "kaufen",
+      "antworten",
+      "bezahlen",
+      "sein"
+    ],
+    "ans": "bezahlen",
+    "ar": "يدفع"
+  },
+  {
+    "id": "vb_A1_65",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "يكلف",
+    "sent": "أي فعل ألماني يعني «يكلف»؟  ___",
+    "opts": [
+      "kosten",
+      "sehen",
+      "antworten",
+      "schlafen"
+    ],
+    "ans": "kosten",
+    "ar": "يكلف"
+  },
+  {
+    "id": "vb_A1_66",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "يفتح",
+    "sent": "أي فعل ألماني يعني «يفتح»؟  ___",
+    "opts": [
+      "kaufen",
+      "kommen",
+      "öffnen",
+      "nehmen"
+    ],
+    "ans": "öffnen",
+    "ar": "يفتح"
+  },
+  {
+    "id": "vb_A1_67",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "يغلق",
+    "sent": "أي فعل ألماني يعني «يغلق»؟  ___",
+    "opts": [
+      "machen",
+      "schließen",
+      "geben",
+      "fahren"
+    ],
+    "ans": "schließen",
+    "ar": "يغلق"
+  },
+  {
+    "id": "vb_A1_68",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "ينتظر",
+    "sent": "أي فعل ألماني يعني «ينتظر»؟  ___",
+    "opts": [
+      "warten",
+      "kochen",
+      "kommen",
+      "sprechen"
+    ],
+    "ans": "warten",
+    "ar": "ينتظر"
+  },
+  {
+    "id": "vb_A1_69",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "يبقى",
+    "sent": "أي فعل ألماني يعني «يبقى»؟  ___",
+    "opts": [
+      "bleiben",
+      "sein",
+      "lernen",
+      "machen"
+    ],
+    "ans": "bleiben",
+    "ar": "يبقى"
+  },
+  {
+    "id": "vb_A1_70",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "يفهم",
+    "sent": "أي فعل ألماني يعني «يفهم»؟  ___",
+    "opts": [
+      "helfen",
+      "verstehen",
+      "warten",
+      "sehen"
+    ],
+    "ans": "verstehen",
+    "ar": "يفهم"
+  },
+  {
+    "id": "vb_A1_71",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "يكون",
+    "sent": "أكمل الفعل المناسب: Ich ___ heute sehr glücklich.",
+    "opts": [
+      "verstehe",
+      "brauche",
+      "Sprechen",
+      "bin"
+    ],
+    "ans": "bin",
+    "ar": "أنا سعيد جداً اليوم."
+  },
+  {
+    "id": "vb_A1_72",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "يملك",
+    "sent": "أكمل الفعل المناسب: Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "öffnet",
+      "kaufe",
+      "kocht",
+      "haben"
+    ],
+    "ans": "haben",
+    "ar": "لدينا شقة صغيرة في برلين."
+  },
+  {
+    "id": "vb_A1_73",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "يذهب",
+    "sent": "أكمل الفعل المناسب: Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "wohnt",
+      "geben",
+      "geht",
+      "macht"
+    ],
+    "ans": "geht",
+    "ar": "يذهب كل صباح الساعة 8 إلى العمل."
+  },
+  {
+    "id": "vb_A1_74",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "يأتي",
+    "sent": "أكمل الفعل المناسب: Woher ___ du ursprünglich?",
+    "opts": [
+      "kommst",
+      "schließt",
+      "schreibe",
+      "fährt"
+    ],
+    "ans": "kommst",
+    "ar": "من أين تأتي في الأصل؟"
+  },
+  {
+    "id": "vb_A1_75",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "يسكن",
+    "sent": "أكمل الفعل المناسب: Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "höre",
+      "wohnt",
+      "helfen",
+      "bezahlen"
+    ],
+    "ans": "wohnt",
+    "ar": "تسكن أختي منذ عام في ميونخ."
+  },
+  {
+    "id": "vb_A1_76",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "يتعلم",
+    "sent": "أكمل الفعل المناسب: Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "lerne",
+      "nehme",
+      "schließt",
+      "liest"
+    ],
+    "ans": "lerne",
+    "ar": "أتعلم الألمانية عشرين دقيقة كل يوم."
+  },
+  {
+    "id": "vb_A1_77",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "يتحدث",
+    "sent": "أكمل الفعل المناسب: ___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "lerne",
+      "schreibe",
+      "liest"
+    ],
+    "ans": "Sprechen",
+    "ar": "هل تتحدث الإنجليزية أيضاً أم الألمانية فقط؟"
+  },
+  {
+    "id": "vb_A1_78",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "يعمل",
+    "sent": "أكمل الفعل المناسب: Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "spielen",
+      "helfen",
+      "lerne"
+    ],
+    "ans": "arbeitet",
+    "ar": "يعمل والدي في مستشفى كبير."
+  },
+  {
+    "id": "vb_A1_79",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "يشرب",
+    "sent": "أكمل الفعل المناسب: Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "kommst",
+      "brauche",
+      "trinke",
+      "nehme"
+    ],
+    "ans": "trinke",
+    "ar": "على الإفطار أحب شرب فنجان قهوة."
+  },
+  {
+    "id": "vb_A1_80",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "يأكل",
+    "sent": "أكمل الفعل المناسب: Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "essen",
+      "verstehe",
+      "lerne",
+      "helfen"
+    ],
+    "ans": "essen",
+    "ar": "في المساء نأكل معاً شوربة ساخنة."
+  },
+  {
+    "id": "vb_A1_81",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "يشتري",
+    "sent": "أكمل الفعل المناسب: Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "kaufe",
+      "nehme",
+      "bin",
+      "antworten"
+    ],
+    "ans": "kaufe",
+    "ar": "أشتري تفاحاً طازجاً وخبزاً من السوق."
+  },
+  {
+    "id": "vb_A1_82",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "يفعل",
+    "sent": "أكمل الفعل المناسب: Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "macht",
+      "schließt",
+      "trinke",
+      "antworten"
+    ],
+    "ans": "macht",
+    "ar": "ماذا تفعلون في عطلة نهاية الأسبوع القادمة؟"
+  },
+  {
+    "id": "vb_A1_83",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "يقرأ",
+    "sent": "أكمل الفعل المناسب: Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "liest",
+      "fragt",
+      "trinke",
+      "fährt"
+    ],
+    "ans": "liest",
+    "ar": "في المساء تحب قراءة رواية مشوقة."
+  },
+  {
+    "id": "vb_A1_84",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "يكتب",
+    "sent": "أكمل الفعل المناسب: Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "kommst",
+      "schreibe",
+      "bin",
+      "schließt"
+    ],
+    "ans": "schreibe",
+    "ar": "أكتب لصديقتي إيميلاً قصيراً."
+  },
+  {
+    "id": "vb_A1_85",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "يسمع",
+    "sent": "أكمل الفعل المناسب: Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "höre",
+      "sehen",
+      "warten",
+      "helfen"
+    ],
+    "ans": "höre",
+    "ar": "في الحافلة أستمع دائماً لبودكاست ألماني."
+  },
+  {
+    "id": "vb_A1_86",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "يرى",
+    "sent": "أكمل الفعل المناسب: Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "helfen",
+      "kaufe",
+      "sehen",
+      "essen"
+    ],
+    "ans": "sehen",
+    "ar": "من البلكونة نرى الحديقة الجميلة."
+  },
+  {
+    "id": "vb_A1_87",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "يسافر/يقود",
+    "sent": "أكمل الفعل المناسب: Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "liest",
+      "fährt",
+      "bin",
+      "sehen"
+    ],
+    "ans": "fährt",
+    "ar": "ينطلق القطار إلى فرانكفورت الساعة 10."
+  },
+  {
+    "id": "vb_A1_88",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "ينام",
+    "sent": "أكمل الفعل المناسب: Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "helfen",
+      "kocht",
+      "fährt",
+      "schlafe"
+    ],
+    "ans": "schlafe",
+    "ar": "يوم الأحد أحب النوم لفترة أطول قليلاً."
+  },
+  {
+    "id": "vb_A1_89",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "يطبخ",
+    "sent": "أكمل الفعل المناسب: Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "geht",
+      "kocht",
+      "antworten",
+      "schließt"
+    ],
+    "ans": "kocht",
+    "ar": "يطبخ أخي اليوم مساءً مكرونة بالطماطم."
+  },
+  {
+    "id": "vb_A1_90",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "يلعب",
+    "sent": "أكمل الفعل المناسب: Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "fragt",
+      "spielen",
+      "bezahlen",
+      "geben"
+    ],
+    "ans": "spielen",
+    "ar": "يلعب الأطفال بفرح في الحديقة."
+  },
+  {
+    "id": "vb_A1_91",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "يسأل",
+    "sent": "أكمل الفعل المناسب: Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "geht",
+      "öffnet",
+      "verstehe",
+      "fragt"
+    ],
+    "ans": "fragt",
+    "ar": "يسأل السائح عن الطريق إلى المحطة."
+  },
+  {
+    "id": "vb_A1_92",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "يجيب",
+    "sent": "أكمل الفعل المناسب: Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "liest",
+      "fährt",
+      "schlafe"
+    ],
+    "ans": "antworten",
+    "ar": "من فضلك رد باختصار على رسالتي."
+  },
+  {
+    "id": "vb_A1_93",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "يحتاج",
+    "sent": "أكمل الفعل المناسب: Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "brauche",
+      "essen",
+      "lerne",
+      "höre"
+    ],
+    "ans": "brauche",
+    "ar": "للكورس أحتاج دفتراً جديداً."
+  },
+  {
+    "id": "vb_A1_94",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "يبحث",
+    "sent": "أكمل الفعل المناسب: Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "bleibe",
+      "liest",
+      "suchen",
+      "verstehe"
+    ],
+    "ans": "suchen",
+    "ar": "نبحث عن شقة مضيئة ببلكونة."
+  },
+  {
+    "id": "vb_A1_95",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "يجد",
+    "sent": "أكمل الفعل المناسب: Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "essen",
+      "finde",
+      "suchen",
+      "haben"
+    ],
+    "ans": "finde",
+    "ar": "أجد القواعد الألمانية منطقية جداً."
+  },
+  {
+    "id": "vb_A1_96",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "يعطي",
+    "sent": "أكمل الفعل المناسب: Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "sehen",
+      "bezahlen",
+      "schließt",
+      "geben"
+    ],
+    "ans": "geben",
+    "ar": "هل يمكنك إعطائي الملح من فضلك؟"
+  },
+  {
+    "id": "vb_A1_97",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "يأخذ",
+    "sent": "أكمل الفعل المناسب: Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "geben",
+      "nehme",
+      "finde",
+      "schreibe"
+    ],
+    "ans": "nehme",
+    "ar": "سآخذ شاياً بالليمون من فضلك."
+  },
+  {
+    "id": "vb_A1_98",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "يساعد",
+    "sent": "أكمل الفعل المناسب: Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "fährt",
+      "helfen",
+      "sehen",
+      "trinke"
+    ],
+    "ans": "helfen",
+    "ar": "هل يمكنك مساعدتي قليلاً في الواجب؟"
+  },
+  {
+    "id": "vb_A1_99",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "يدفع",
+    "sent": "أكمل الفعل المناسب: Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "lerne",
+      "arbeitet",
+      "schreibe",
+      "bezahlen"
+    ],
+    "ans": "bezahlen",
+    "ar": "هل تود الدفع نقداً أم بالبطاقة؟"
+  },
+  {
+    "id": "vb_A1_100",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "يكلف",
+    "sent": "أكمل الفعل المناسب: Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kostet",
+      "suchen",
+      "verstehe",
+      "spielen"
+    ],
+    "ans": "kostet",
+    "ar": "كم سعر كيلو الفراولة اليوم؟"
+  },
+  {
+    "id": "vb_A1_101",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "يفتح",
+    "sent": "أكمل الفعل المناسب: Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "fährt",
+      "öffnet",
+      "haben",
+      "verstehe"
+    ],
+    "ans": "öffnet",
+    "ar": "يفتح المخبز صباحاً منذ الساعة السادسة."
+  },
+  {
+    "id": "vb_A1_102",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "يغلق",
+    "sent": "أكمل الفعل المناسب: Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "wohnt",
+      "warten",
+      "schließt",
+      "suchen"
+    ],
+    "ans": "schließt",
+    "ar": "يغلق المتحف اليوم للأسف الساعة 5 مساءً."
+  },
+  {
+    "id": "vb_A1_103",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "ينتظر",
+    "sent": "أكمل الفعل المناسب: Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "antworten",
+      "bin",
+      "öffnet"
+    ],
+    "ans": "warten",
+    "ar": "ننتظر المترو منذ عشر دقائق."
+  },
+  {
+    "id": "vb_A1_104",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "يبقى",
+    "sent": "أكمل الفعل المناسب: Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "sehen",
+      "macht",
+      "liest",
+      "bleibe"
+    ],
+    "ans": "bleibe",
+    "ar": "اليوم أبقى في المنزل بسبب المطر."
+  },
+  {
+    "id": "vb_A1_105",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "يفهم",
+    "sent": "أكمل الفعل المناسب: Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "lerne",
+      "liest",
+      "schließt",
+      "verstehe"
+    ],
+    "ans": "verstehe",
+    "ar": "عذراً، لا أفهم هذه الكلمة."
+  },
+  {
+    "id": "vb_A2_106",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "يبدأ",
+    "sent": "Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "passt",
+      "fängt",
+      "vergiss",
+      "empfehlen"
+    ],
+    "ans": "fängt",
+    "ar": "متى يبدأ كورس A2 الجديد الأسبوع القادم؟"
+  },
+  {
+    "id": "vb_A2_107",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "يتوقف",
+    "sent": "Es ___ endlich auf zu regnen.",
+    "opts": [
+      "absagen",
+      "danke",
+      "entschuldige",
+      "hört"
+    ],
+    "ans": "hört",
+    "ar": "توقف المطر أخيراً."
+  },
+  {
+    "id": "vb_A2_108",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "يدعو",
+    "sent": "Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "schenke",
+      "lade",
+      "passt",
+      "vereinbaren"
+    ],
+    "ans": "lade",
+    "ar": "أدعوك بحرارة لحفلتي."
+  },
+  {
+    "id": "vb_A2_109",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "يتسوق",
+    "sent": "Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "freuen",
+      "kaufen",
+      "ärgert",
+      "hört"
+    ],
+    "ans": "kaufen",
+    "ar": "يوم السبت نتسوق للأسبوع كله."
+  },
+  {
+    "id": "vb_A2_110",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "يستيقظ",
+    "sent": "Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "repariert",
+      "entschuldige",
+      "gehört",
+      "stehe"
+    ],
+    "ans": "stehe",
+    "ar": "أثناء الأسبوع أستيقظ الساعة 6."
+  },
+  {
+    "id": "vb_A2_111",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "يحضر معه",
+    "sent": "Was soll ich zum Picknick ___?",
+    "opts": [
+      "anprobieren",
+      "mitbringen",
+      "vergiss",
+      "wandern"
+    ],
+    "ans": "mitbringen",
+    "ar": "ماذا يجب أن أحضر معي للنزهة؟"
+  },
+  {
+    "id": "vb_A2_112",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "يتصل",
+    "sent": "Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "repariert",
+      "rufe",
+      "träumen",
+      "hört"
+    ],
+    "ans": "rufe",
+    "ar": "سأتصل بك اليوم مساءً بعد العمل."
+  },
+  {
+    "id": "vb_A2_113",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "ينتقل لسكن",
+    "sent": "Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "verschieben",
+      "ziehen",
+      "bestellen",
+      "mieten"
+    ],
+    "ans": "ziehen",
+    "ar": "الشهر القادم ننتقل لشقة أكبر."
+  },
+  {
+    "id": "vb_A2_114",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "يستقبل/يحضر",
+    "sent": "Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "verloren",
+      "holt",
+      "empfehlen",
+      "mitbringen"
+    ],
+    "ans": "holt",
+    "ar": "يستقبلني صديقي في المطار."
+  },
+  {
+    "id": "vb_A2_115",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "ينسى",
+    "sent": "Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "verschieben",
+      "interessiert",
+      "ziehen",
+      "vergiss"
+    ],
+    "ans": "vergiss",
+    "ar": "من فضلك لا تنس جواز سفرك!"
+  },
+  {
+    "id": "vb_A2_116",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "يفقد",
+    "sent": "Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "wandern",
+      "vergiss",
+      "verloren",
+      "freuen"
+    ],
+    "ans": "verloren",
+    "ar": "أضعت مفتاحي بالأمس."
+  },
+  {
+    "id": "vb_A2_117",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "يفوز",
+    "sent": "Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "gewonnen",
+      "vereinbaren",
+      "fängt",
+      "vergiss"
+    ],
+    "ans": "gewonnen",
+    "ar": "فاز فريقنا بالمباراة."
+  },
+  {
+    "id": "vb_A2_118",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "يشرح",
+    "sent": "Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "erklärt",
+      "verschieben",
+      "vereinbaren",
+      "erzählt"
+    ],
+    "ans": "erklärt",
+    "ar": "تشرح المعلمة القاعدة بوضوح كبير."
+  },
+  {
+    "id": "vb_A2_119",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "يحكي",
+    "sent": "Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "vergiss",
+      "besuchen",
+      "erklärt",
+      "erzählt"
+    ],
+    "ans": "erzählt",
+    "ar": "يحكي الجد كثيراً قصصاً شيقة من شبابه."
+  },
+  {
+    "id": "vb_A2_120",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "يزور",
+    "sent": "Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "ärgert",
+      "stehe",
+      "reservieren",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "يوم الأحد نزور أجدادنا."
+  },
+  {
+    "id": "vb_A2_121",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "يحجز",
+    "sent": "Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "wandern",
+      "reservieren",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "reservieren",
+    "ar": "أود حجز طاولة لأربعة أشخاص."
+  },
+  {
+    "id": "vb_A2_122",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "يصلح",
+    "sent": "Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "liefert",
+      "passt",
+      "repariert",
+      "schenke"
+    ],
+    "ans": "repariert",
+    "ar": "يصلّح الميكانيكي دراجتي المعطلة."
+  },
+  {
+    "id": "vb_A2_123",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "يوصي",
+    "sent": "Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "ärgert",
+      "wandern",
+      "empfehlen",
+      "besuchen"
+    ],
+    "ans": "empfehlen",
+    "ar": "بأي مطعم يمكنك أن تنصحني؟"
+  },
+  {
+    "id": "vb_A2_124",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "يعتذر",
+    "sent": "Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "gehört",
+      "entschuldige",
+      "passt",
+      "reservieren"
+    ],
+    "ans": "entschuldige",
+    "ar": "أعتذر عن التأخير البسيط."
+  },
+  {
+    "id": "vb_A2_125",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "يفرح",
+    "sent": "Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "danke",
+      "wandern",
+      "empfehlen",
+      "freuen"
+    ],
+    "ans": "freuen",
+    "ar": "نحن متشوقون جداً لإجازة الصيف."
+  },
+  {
+    "id": "vb_A2_126",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "ينزعج",
+    "sent": "Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "lade",
+      "interessiert",
+      "stehe",
+      "ärgert"
+    ],
+    "ans": "ärgert",
+    "ar": "ينزعج كثيراً من الزحام صباحاً."
+  },
+  {
+    "id": "vb_A2_127",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "يهتم",
+    "sent": "Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "mitbringen",
+      "erzählt",
+      "liefert",
+      "interessiert"
+    ],
+    "ans": "interessiert",
+    "ar": "هي مهتمة جداً بالتاريخ الألماني."
+  },
+  {
+    "id": "vb_A2_128",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "يحلم",
+    "sent": "Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "träumen",
+      "mitbringen",
+      "rufe",
+      "liefert"
+    ],
+    "ans": "träumen",
+    "ar": "كثير من الناس يحلمون ببيت على البحر."
+  },
+  {
+    "id": "vb_A2_129",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "يحدد موعداً",
+    "sent": "Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "empfehlen",
+      "stehe",
+      "vereinbaren",
+      "besuchen"
+    ],
+    "ans": "vereinbaren",
+    "ar": "أريد حجز موعد عند طبيب الأسرة."
+  },
+  {
+    "id": "vb_A2_130",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "يلغي",
+    "sent": "Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "absagen",
+      "holt",
+      "hört",
+      "ärgert"
+    ],
+    "ans": "absagen",
+    "ar": "للأسف يجب أن ألغي لقاءنا غداً."
+  },
+  {
+    "id": "vb_A2_131",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "يؤجل",
+    "sent": "Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "erzählt",
+      "verschieben",
+      "wandern",
+      "liefert"
+    ],
+    "ans": "verschieben",
+    "ar": "هل يمكننا تأجيل الاجتماع ليوم الخميس؟"
+  },
+  {
+    "id": "vb_A2_132",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "يطلب",
+    "sent": "Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "interessiert",
+      "kaufen"
+    ],
+    "ans": "bestellen",
+    "ar": "نطلب بيتزتين وزجاجتي مياه معدنية."
+  },
+  {
+    "id": "vb_A2_133",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "يوصل",
+    "sent": "Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "anprobieren",
+      "liefert",
+      "erzählt",
+      "absagen"
+    ],
+    "ans": "liefert",
+    "ar": "يوصل المتجر الطرد خلال يومين."
+  },
+  {
+    "id": "vb_A2_134",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "يقيس ملابس",
+    "sent": "Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "gehört",
+      "anprobieren",
+      "freuen",
+      "fängt"
+    ],
+    "ans": "anprobieren",
+    "ar": "هل يمكنني قياس هذا الجاكيت الشتوي سريعاً؟"
+  },
+  {
+    "id": "vb_A2_135",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "يناسب",
+    "sent": "Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "besuchen",
+      "mitbringen",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "passt",
+    "ar": "البنطلون الجديد يناسبني تماماً."
+  },
+  {
+    "id": "vb_A2_136",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "يخص",
+    "sent": "Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "gehört",
+      "besuchen",
+      "schenke",
+      "vereinbaren"
+    ],
+    "ans": "gehört",
+    "ar": "لمن تخص هذه الحقيبة السوداء هنا؟"
+  },
+  {
+    "id": "vb_A2_137",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "يشكر",
+    "sent": "Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "danke",
+      "mitbringen",
+      "bestellen",
+      "gehört"
+    ],
+    "ans": "danke",
+    "ar": "أشكرك من قلبي على مساعدتك السريعة."
+  },
+  {
+    "id": "vb_A2_138",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "يهدي",
+    "sent": "Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "wandern",
+      "schenke",
+      "ärgert",
+      "mitbringen"
+    ],
+    "ans": "schenke",
+    "ar": "في عيد الميلاد أهدي أمي زهوراً."
+  },
+  {
+    "id": "vb_A2_139",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "يستأجر",
+    "sent": "Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mitbringen",
+      "lade",
+      "mieten",
+      "vereinbaren"
+    ],
+    "ans": "mieten",
+    "ar": "نستأجر سيارة صغيرة في العطلة."
+  },
+  {
+    "id": "vb_A2_140",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "يتنزه مشياً",
+    "sent": "Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "gewonnen",
+      "wandern",
+      "erklärt",
+      "mieten"
+    ],
+    "ans": "wandern",
+    "ar": "في الويك إند نحب المشي في الجبال."
+  },
+  {
+    "id": "vb_A2_141",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "يبدأ",
+    "sent": "أي فعل ألماني يعني «يبدأ»؟  ___",
+    "opts": [
+      "schenken",
+      "verschieben",
+      "besuchen",
+      "anfangen"
+    ],
+    "ans": "anfangen",
+    "ar": "يبدأ"
+  },
+  {
+    "id": "vb_A2_142",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "يتوقف",
+    "sent": "أي فعل ألماني يعني «يتوقف»؟  ___",
+    "opts": [
+      "aufhören",
+      "mieten",
+      "abholen",
+      "einladen"
+    ],
+    "ans": "aufhören",
+    "ar": "يتوقف"
+  },
+  {
+    "id": "vb_A2_143",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "يدعو",
+    "sent": "أي فعل ألماني يعني «يدعو»؟  ___",
+    "opts": [
+      "freuen",
+      "interessieren",
+      "vereinbaren",
+      "einladen"
+    ],
+    "ans": "einladen",
+    "ar": "يدعو"
+  },
+  {
+    "id": "vb_A2_144",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "يتسوق",
+    "sent": "أي فعل ألماني يعني «يتسوق»؟  ___",
+    "opts": [
+      "entschuldigen",
+      "umziehen",
+      "einkaufen",
+      "bestellen"
+    ],
+    "ans": "einkaufen",
+    "ar": "يتسوق"
+  },
+  {
+    "id": "vb_A2_145",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "يستيقظ",
+    "sent": "أي فعل ألماني يعني «يستيقظ»؟  ___",
+    "opts": [
+      "aufstehen",
+      "bestellen",
+      "verschieben",
+      "reservieren"
+    ],
+    "ans": "aufstehen",
+    "ar": "يستيقظ"
+  },
+  {
+    "id": "vb_A2_146",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "يحضر معه",
+    "sent": "أي فعل ألماني يعني «يحضر معه»؟  ___",
+    "opts": [
+      "interessieren",
+      "schenken",
+      "mieten",
+      "mitbringen"
+    ],
+    "ans": "mitbringen",
+    "ar": "يحضر معه"
+  },
+  {
+    "id": "vb_A2_147",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "يتصل",
+    "sent": "أي فعل ألماني يعني «يتصل»؟  ___",
+    "opts": [
+      "reservieren",
+      "anrufen",
+      "anfangen",
+      "schenken"
+    ],
+    "ans": "anrufen",
+    "ar": "يتصل"
+  },
+  {
+    "id": "vb_A2_148",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "ينتقل لسكن",
+    "sent": "أي فعل ألماني يعني «ينتقل لسكن»؟  ___",
+    "opts": [
+      "umziehen",
+      "danken",
+      "gehören",
+      "absagen"
+    ],
+    "ans": "umziehen",
+    "ar": "ينتقل لسكن"
+  },
+  {
+    "id": "vb_A2_149",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "يستقبل/يحضر",
+    "sent": "أي فعل ألماني يعني «يستقبل/يحضر»؟  ___",
+    "opts": [
+      "abholen",
+      "mitbringen",
+      "anrufen",
+      "träumen"
+    ],
+    "ans": "abholen",
+    "ar": "يستقبل/يحضر"
+  },
+  {
+    "id": "vb_A2_150",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "ينسى",
+    "sent": "أي فعل ألماني يعني «ينسى»؟  ___",
+    "opts": [
+      "freuen",
+      "vergessen",
+      "verlieren",
+      "liefern"
+    ],
+    "ans": "vergessen",
+    "ar": "ينسى"
+  },
+  {
+    "id": "vb_A2_151",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "يفقد",
+    "sent": "أي فعل ألماني يعني «يفقد»؟  ___",
+    "opts": [
+      "gewinnen",
+      "verlieren",
+      "träumen",
+      "einkaufen"
+    ],
+    "ans": "verlieren",
+    "ar": "يفقد"
+  },
+  {
+    "id": "vb_A2_152",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "يفوز",
+    "sent": "أي فعل ألماني يعني «يفوز»؟  ___",
+    "opts": [
+      "vergessen",
+      "erzählen",
+      "freuen",
+      "gewinnen"
+    ],
+    "ans": "gewinnen",
+    "ar": "يفوز"
+  },
+  {
+    "id": "vb_A2_153",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "يشرح",
+    "sent": "أي فعل ألماني يعني «يشرح»؟  ___",
+    "opts": [
+      "verschieben",
+      "mieten",
+      "bestellen",
+      "erklären"
+    ],
+    "ans": "erklären",
+    "ar": "يشرح"
+  },
+  {
+    "id": "vb_A2_154",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "يحكي",
+    "sent": "أي فعل ألماني يعني «يحكي»؟  ___",
+    "opts": [
+      "umziehen",
+      "erzählen",
+      "aufstehen",
+      "erklären"
+    ],
+    "ans": "erzählen",
+    "ar": "يحكي"
+  },
+  {
+    "id": "vb_A2_155",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "يزور",
+    "sent": "أي فعل ألماني يعني «يزور»؟  ___",
+    "opts": [
+      "schenken",
+      "reservieren",
+      "absagen",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "يزور"
+  },
+  {
+    "id": "vb_A2_156",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "يحجز",
+    "sent": "أي فعل ألماني يعني «يحجز»؟  ___",
+    "opts": [
+      "reservieren",
+      "vergessen",
+      "schenken",
+      "einkaufen"
+    ],
+    "ans": "reservieren",
+    "ar": "يحجز"
+  },
+  {
+    "id": "vb_A2_157",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "يصلح",
+    "sent": "أي فعل ألماني يعني «يصلح»؟  ___",
+    "opts": [
+      "absagen",
+      "anprobieren",
+      "gewinnen",
+      "reparieren"
+    ],
+    "ans": "reparieren",
+    "ar": "يصلح"
+  },
+  {
+    "id": "vb_A2_158",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "يوصي",
+    "sent": "أي فعل ألماني يعني «يوصي»؟  ___",
+    "opts": [
+      "erklären",
+      "abholen",
+      "empfehlen",
+      "aufstehen"
+    ],
+    "ans": "empfehlen",
+    "ar": "يوصي"
+  },
+  {
+    "id": "vb_A2_159",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "يعتذر",
+    "sent": "أي فعل ألماني يعني «يعتذر»؟  ___",
+    "opts": [
+      "freuen",
+      "passen",
+      "entschuldigen",
+      "anprobieren"
+    ],
+    "ans": "entschuldigen",
+    "ar": "يعتذر"
+  },
+  {
+    "id": "vb_A2_160",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "يفرح",
+    "sent": "أي فعل ألماني يعني «يفرح»؟  ___",
+    "opts": [
+      "schenken",
+      "freuen",
+      "umziehen",
+      "liefern"
+    ],
+    "ans": "freuen",
+    "ar": "يفرح"
+  },
+  {
+    "id": "vb_A2_161",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "ينزعج",
+    "sent": "أي فعل ألماني يعني «ينزعج»؟  ___",
+    "opts": [
+      "einkaufen",
+      "ärgern",
+      "gehören",
+      "verschieben"
+    ],
+    "ans": "ärgern",
+    "ar": "ينزعج"
+  },
+  {
+    "id": "vb_A2_162",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "يهتم",
+    "sent": "أي فعل ألماني يعني «يهتم»؟  ___",
+    "opts": [
+      "mitbringen",
+      "anprobieren",
+      "interessieren",
+      "passen"
+    ],
+    "ans": "interessieren",
+    "ar": "يهتم"
+  },
+  {
+    "id": "vb_A2_163",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "يحلم",
+    "sent": "أي فعل ألماني يعني «يحلم»؟  ___",
+    "opts": [
+      "vereinbaren",
+      "gehören",
+      "träumen",
+      "interessieren"
+    ],
+    "ans": "träumen",
+    "ar": "يحلم"
+  },
+  {
+    "id": "vb_A2_164",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "يحدد موعداً",
+    "sent": "أي فعل ألماني يعني «يحدد موعداً»؟  ___",
+    "opts": [
+      "passen",
+      "freuen",
+      "einkaufen",
+      "vereinbaren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "يحدد موعداً"
+  },
+  {
+    "id": "vb_A2_165",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "يلغي",
+    "sent": "أي فعل ألماني يعني «يلغي»؟  ___",
+    "opts": [
+      "erzählen",
+      "besuchen",
+      "wandern",
+      "absagen"
+    ],
+    "ans": "absagen",
+    "ar": "يلغي"
+  },
+  {
+    "id": "vb_A2_166",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "يؤجل",
+    "sent": "أي فعل ألماني يعني «يؤجل»؟  ___",
+    "opts": [
+      "einkaufen",
+      "danken",
+      "interessieren",
+      "verschieben"
+    ],
+    "ans": "verschieben",
+    "ar": "يؤجل"
+  },
+  {
+    "id": "vb_A2_167",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "يطلب",
+    "sent": "أي فعل ألماني يعني «يطلب»؟  ___",
+    "opts": [
+      "vergessen",
+      "danken",
+      "bestellen",
+      "empfehlen"
+    ],
+    "ans": "bestellen",
+    "ar": "يطلب"
+  },
+  {
+    "id": "vb_A2_168",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "يوصل",
+    "sent": "أي فعل ألماني يعني «يوصل»؟  ___",
+    "opts": [
+      "anfangen",
+      "liefern",
+      "einladen",
+      "anprobieren"
+    ],
+    "ans": "liefern",
+    "ar": "يوصل"
+  },
+  {
+    "id": "vb_A2_169",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "يقيس ملابس",
+    "sent": "أي فعل ألماني يعني «يقيس ملابس»؟  ___",
+    "opts": [
+      "anprobieren",
+      "einladen",
+      "freuen",
+      "entschuldigen"
+    ],
+    "ans": "anprobieren",
+    "ar": "يقيس ملابس"
+  },
+  {
+    "id": "vb_A2_170",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "يناسب",
+    "sent": "أي فعل ألماني يعني «يناسب»؟  ___",
+    "opts": [
+      "verlieren",
+      "passen",
+      "anprobieren",
+      "einladen"
+    ],
+    "ans": "passen",
+    "ar": "يناسب"
+  },
+  {
+    "id": "vb_A2_171",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "يخص",
+    "sent": "أي فعل ألماني يعني «يخص»؟  ___",
+    "opts": [
+      "verschieben",
+      "gehören",
+      "freuen",
+      "verlieren"
+    ],
+    "ans": "gehören",
+    "ar": "يخص"
+  },
+  {
+    "id": "vb_A2_172",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "يشكر",
+    "sent": "أي فعل ألماني يعني «يشكر»؟  ___",
+    "opts": [
+      "vereinbaren",
+      "danken",
+      "anfangen",
+      "interessieren"
+    ],
+    "ans": "danken",
+    "ar": "يشكر"
+  },
+  {
+    "id": "vb_A2_173",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "يهدي",
+    "sent": "أي فعل ألماني يعني «يهدي»؟  ___",
+    "opts": [
+      "träumen",
+      "ärgern",
+      "reparieren",
+      "schenken"
+    ],
+    "ans": "schenken",
+    "ar": "يهدي"
+  },
+  {
+    "id": "vb_A2_174",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "يستأجر",
+    "sent": "أي فعل ألماني يعني «يستأجر»؟  ___",
+    "opts": [
+      "erzählen",
+      "erklären",
+      "träumen",
+      "mieten"
+    ],
+    "ans": "mieten",
+    "ar": "يستأجر"
+  },
+  {
+    "id": "vb_A2_175",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "يتنزه مشياً",
+    "sent": "أي فعل ألماني يعني «يتنزه مشياً»؟  ___",
+    "opts": [
+      "vereinbaren",
+      "besuchen",
+      "wandern",
+      "träumen"
+    ],
+    "ans": "wandern",
+    "ar": "يتنزه مشياً"
+  },
+  {
+    "id": "vb_A2_176",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "يبدأ",
+    "sent": "أكمل الفعل المناسب: Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "fängt",
+      "bestellen",
+      "wandern",
+      "ärgert"
+    ],
+    "ans": "fängt",
+    "ar": "متى يبدأ كورس A2 الجديد الأسبوع القادم؟"
+  },
+  {
+    "id": "vb_A2_177",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "يتوقف",
+    "sent": "أكمل الفعل المناسب: Es ___ endlich auf zu regnen.",
+    "opts": [
+      "hört",
+      "ärgert",
+      "mieten",
+      "vergiss"
+    ],
+    "ans": "hört",
+    "ar": "توقف المطر أخيراً."
+  },
+  {
+    "id": "vb_A2_178",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "يدعو",
+    "sent": "أكمل الفعل المناسب: Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "mitbringen",
+      "erklärt",
+      "reservieren",
+      "lade"
+    ],
+    "ans": "lade",
+    "ar": "أدعوك بحرارة لحفلتي."
+  },
+  {
+    "id": "vb_A2_179",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "يتسوق",
+    "sent": "أكمل الفعل المناسب: Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "holt",
+      "kaufen",
+      "verschieben",
+      "passt"
+    ],
+    "ans": "kaufen",
+    "ar": "يوم السبت نتسوق للأسبوع كله."
+  },
+  {
+    "id": "vb_A2_180",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "يستيقظ",
+    "sent": "أكمل الفعل المناسب: Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "vergiss",
+      "vereinbaren",
+      "stehe",
+      "lade"
+    ],
+    "ans": "stehe",
+    "ar": "أثناء الأسبوع أستيقظ الساعة 6."
+  },
+  {
+    "id": "vb_A2_181",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "يحضر معه",
+    "sent": "أكمل الفعل المناسب: Was soll ich zum Picknick ___?",
+    "opts": [
+      "empfehlen",
+      "interessiert",
+      "mitbringen",
+      "verschieben"
+    ],
+    "ans": "mitbringen",
+    "ar": "ماذا يجب أن أحضر معي للنزهة؟"
+  },
+  {
+    "id": "vb_A2_182",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "يتصل",
+    "sent": "أكمل الفعل المناسب: Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "passt",
+      "rufe",
+      "ärgert",
+      "fängt"
+    ],
+    "ans": "rufe",
+    "ar": "سأتصل بك اليوم مساءً بعد العمل."
+  },
+  {
+    "id": "vb_A2_183",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "ينتقل لسكن",
+    "sent": "أكمل الفعل المناسب: Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "erzählt",
+      "gewonnen",
+      "vergiss",
+      "ziehen"
+    ],
+    "ans": "ziehen",
+    "ar": "الشهر القادم ننتقل لشقة أكبر."
+  },
+  {
+    "id": "vb_A2_184",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "يستقبل/يحضر",
+    "sent": "أكمل الفعل المناسب: Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "erzählt",
+      "reservieren",
+      "gehört",
+      "holt"
+    ],
+    "ans": "holt",
+    "ar": "يستقبلني صديقي في المطار."
+  },
+  {
+    "id": "vb_A2_185",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "ينسى",
+    "sent": "أكمل الفعل المناسب: Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "reservieren",
+      "absagen",
+      "erklärt",
+      "vergiss"
+    ],
+    "ans": "vergiss",
+    "ar": "من فضلك لا تنس جواز سفرك!"
+  },
+  {
+    "id": "vb_A2_186",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "يفقد",
+    "sent": "أكمل الفعل المناسب: Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "holt",
+      "bestellen",
+      "verloren",
+      "reservieren"
+    ],
+    "ans": "verloren",
+    "ar": "أضعت مفتاحي بالأمس."
+  },
+  {
+    "id": "vb_A2_187",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "يفوز",
+    "sent": "أكمل الفعل المناسب: Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "anprobieren",
+      "liefert",
+      "gewonnen",
+      "stehe"
+    ],
+    "ans": "gewonnen",
+    "ar": "فاز فريقنا بالمباراة."
+  },
+  {
+    "id": "vb_A2_188",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "يشرح",
+    "sent": "أكمل الفعل المناسب: Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "danke",
+      "wandern",
+      "absagen",
+      "erklärt"
+    ],
+    "ans": "erklärt",
+    "ar": "تشرح المعلمة القاعدة بوضوح كبير."
+  },
+  {
+    "id": "vb_A2_189",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "يحكي",
+    "sent": "أكمل الفعل المناسب: Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "kaufen",
+      "erzählt",
+      "schenke",
+      "mitbringen"
+    ],
+    "ans": "erzählt",
+    "ar": "يحكي الجد كثيراً قصصاً شيقة من شبابه."
+  },
+  {
+    "id": "vb_A2_190",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "يزور",
+    "sent": "أكمل الفعل المناسب: Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "kaufen",
+      "vereinbaren"
+    ],
+    "ans": "besuchen",
+    "ar": "يوم الأحد نزور أجدادنا."
+  },
+  {
+    "id": "vb_A2_191",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "يحجز",
+    "sent": "أكمل الفعل المناسب: Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "mitbringen",
+      "rufe",
+      "erzählt",
+      "reservieren"
+    ],
+    "ans": "reservieren",
+    "ar": "أود حجز طاولة لأربعة أشخاص."
+  },
+  {
+    "id": "vb_A2_192",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "يصلح",
+    "sent": "أكمل الفعل المناسب: Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "repariert",
+      "träumen",
+      "reservieren",
+      "interessiert"
+    ],
+    "ans": "repariert",
+    "ar": "يصلّح الميكانيكي دراجتي المعطلة."
+  },
+  {
+    "id": "vb_A2_193",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "يوصي",
+    "sent": "أكمل الفعل المناسب: Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "verschieben",
+      "vereinbaren",
+      "empfehlen",
+      "holt"
+    ],
+    "ans": "empfehlen",
+    "ar": "بأي مطعم يمكنك أن تنصحني؟"
+  },
+  {
+    "id": "vb_A2_194",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "يعتذر",
+    "sent": "أكمل الفعل المناسب: Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "vergiss",
+      "gewonnen",
+      "ärgert",
+      "entschuldige"
+    ],
+    "ans": "entschuldige",
+    "ar": "أعتذر عن التأخير البسيط."
+  },
+  {
+    "id": "vb_A2_195",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "يفرح",
+    "sent": "أكمل الفعل المناسب: Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "freuen",
+      "interessiert",
+      "hört",
+      "passt"
+    ],
+    "ans": "freuen",
+    "ar": "نحن متشوقون جداً لإجازة الصيف."
+  },
+  {
+    "id": "vb_A2_196",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "ينزعج",
+    "sent": "أكمل الفعل المناسب: Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "rufe",
+      "danke",
+      "ärgert",
+      "passt"
+    ],
+    "ans": "ärgert",
+    "ar": "ينزعج كثيراً من الزحام صباحاً."
+  },
+  {
+    "id": "vb_A2_197",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "يهتم",
+    "sent": "أكمل الفعل المناسب: Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "schenke",
+      "interessiert",
+      "entschuldige",
+      "kaufen"
+    ],
+    "ans": "interessiert",
+    "ar": "هي مهتمة جداً بالتاريخ الألماني."
+  },
+  {
+    "id": "vb_A2_198",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "يحلم",
+    "sent": "أكمل الفعل المناسب: Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "stehe",
+      "träumen",
+      "entschuldige",
+      "ziehen"
+    ],
+    "ans": "träumen",
+    "ar": "كثير من الناس يحلمون ببيت على البحر."
+  },
+  {
+    "id": "vb_A2_199",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "يحدد موعداً",
+    "sent": "أكمل الفعل المناسب: Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "vergiss",
+      "erklärt",
+      "vereinbaren",
+      "reservieren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "أريد حجز موعد عند طبيب الأسرة."
+  },
+  {
+    "id": "vb_A2_200",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "يلغي",
+    "sent": "أكمل الفعل المناسب: Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "rufe",
+      "bestellen",
+      "absagen",
+      "erklärt"
+    ],
+    "ans": "absagen",
+    "ar": "للأسف يجب أن ألغي لقاءنا غداً."
+  },
+  {
+    "id": "vb_A2_201",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "يؤجل",
+    "sent": "أكمل الفعل المناسب: Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "vereinbaren",
+      "schenke",
+      "lade",
+      "verschieben"
+    ],
+    "ans": "verschieben",
+    "ar": "هل يمكننا تأجيل الاجتماع ليوم الخميس؟"
+  },
+  {
+    "id": "vb_A2_202",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "يطلب",
+    "sent": "أكمل الفعل المناسب: Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "vereinbaren",
+      "mitbringen",
+      "verloren",
+      "bestellen"
+    ],
+    "ans": "bestellen",
+    "ar": "نطلب بيتزتين وزجاجتي مياه معدنية."
+  },
+  {
+    "id": "vb_A2_203",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "يوصل",
+    "sent": "أكمل الفعل المناسب: Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "mitbringen",
+      "ziehen",
+      "gehört",
+      "liefert"
+    ],
+    "ans": "liefert",
+    "ar": "يوصل المتجر الطرد خلال يومين."
+  },
+  {
+    "id": "vb_A2_204",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "يقيس ملابس",
+    "sent": "أكمل الفعل المناسب: Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "besuchen",
+      "anprobieren",
+      "träumen",
+      "passt"
+    ],
+    "ans": "anprobieren",
+    "ar": "هل يمكنني قياس هذا الجاكيت الشتوي سريعاً؟"
+  },
+  {
+    "id": "vb_A2_205",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "يناسب",
+    "sent": "أكمل الفعل المناسب: Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "empfehlen",
+      "danke",
+      "fängt",
+      "passt"
+    ],
+    "ans": "passt",
+    "ar": "البنطلون الجديد يناسبني تماماً."
+  },
+  {
+    "id": "vb_A2_206",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "يخص",
+    "sent": "أكمل الفعل المناسب: Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "absagen",
+      "freuen",
+      "erzählt",
+      "gehört"
+    ],
+    "ans": "gehört",
+    "ar": "لمن تخص هذه الحقيبة السوداء هنا؟"
+  },
+  {
+    "id": "vb_A2_207",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "يشكر",
+    "sent": "أكمل الفعل المناسب: Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "fängt",
+      "danke",
+      "kaufen",
+      "mieten"
+    ],
+    "ans": "danke",
+    "ar": "أشكرك من قلبي على مساعدتك السريعة."
+  },
+  {
+    "id": "vb_A2_208",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "يهدي",
+    "sent": "أكمل الفعل المناسب: Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "danke",
+      "besuchen",
+      "schenke",
+      "ziehen"
+    ],
+    "ans": "schenke",
+    "ar": "في عيد الميلاد أهدي أمي زهوراً."
+  },
+  {
+    "id": "vb_A2_209",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "يستأجر",
+    "sent": "أكمل الفعل المناسب: Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "entschuldige",
+      "besuchen",
+      "bestellen",
+      "mieten"
+    ],
+    "ans": "mieten",
+    "ar": "نستأجر سيارة صغيرة في العطلة."
+  },
+  {
+    "id": "vb_A2_210",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "يتنزه مشياً",
+    "sent": "أكمل الفعل المناسب: Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "repariert",
+      "gehört",
+      "stehe",
+      "wandern"
+    ],
+    "ans": "wandern",
+    "ar": "في الويك إند نحب المشي في الجبال."
+  },
+  {
+    "id": "vb_B1_211",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "يقرر",
+    "sent": "Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "entscheiden",
+      "überzeugt",
+      "bestehen",
+      "verändert"
+    ],
+    "ans": "entscheiden",
+    "ar": "يجب أن نقرر قريباً لصالح حل."
+  },
+  {
+    "id": "vb_B1_212",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "يتقدم لوظيفة",
+    "sent": "Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "reagiert",
+      "Erinnerst",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "bewirbt",
+    "ar": "هي تتقدم لوظيفة في المستشفى."
+  },
+  {
+    "id": "vb_B1_213",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "يستعد",
+    "sent": "Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "entwickelt",
+      "bestehen",
+      "bereite",
+      "verlassen"
+    ],
+    "ans": "bereite",
+    "ar": "أستعد بعمق لامتحان B1."
+  },
+  {
+    "id": "vb_B1_214",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "يشارك",
+    "sent": "Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "unterstützt",
+      "überzeugt",
+      "schützen",
+      "nehme"
+    ],
+    "ans": "nehme",
+    "ar": "الأسبوع القادم أشارك في ندوة."
+  },
+  {
+    "id": "vb_B1_215",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "يشتكي",
+    "sent": "Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "beschweren",
+      "beachten",
+      "erlaubt",
+      "hängen"
+    ],
+    "ans": "beschweren",
+    "ar": "يشتكي النزلاء من الضوضاء في الفندق."
+  },
+  {
+    "id": "vb_B1_216",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "يتذكر",
+    "sent": "___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "vermeiden",
+      "verzichten",
+      "Erinnerst",
+      "diskutieren"
+    ],
+    "ans": "Erinnerst",
+    "ar": "هل ما زلت تتذكر أول يوم لنا في الكورس؟"
+  },
+  {
+    "id": "vb_B1_217",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "يعتاد",
+    "sent": "Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "entscheiden",
+      "gewöhnt",
+      "diskutieren",
+      "erlaubt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "يعتاد المرء سريعاً على الطقس البارد."
+  },
+  {
+    "id": "vb_B1_218",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "يعتمد على",
+    "sent": "Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "unterstützt",
+      "informiere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "يمكنني دائماً الاعتماد على أصدقائي."
+  },
+  {
+    "id": "vb_B1_219",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "يستغني عن",
+    "sent": "Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "ablehnen",
+      "verbessere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verzichten",
+    "ar": "صباحاً لا أستطيع الاستغناء عن القهوة."
+  },
+  {
+    "id": "vb_B1_220",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "يعتمد على",
+    "sent": "Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "diskutieren",
+      "hängen",
+      "überzeugt",
+      "reagiert"
+    ],
+    "ans": "hängen",
+    "ar": "خططنا تتوقف بشدة على الطقس."
+  },
+  {
+    "id": "vb_B1_221",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "ينجح",
+    "sent": "Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "vergleichen",
+      "bestehen",
+      "informiere",
+      "verändert"
+    ],
+    "ans": "bestehen",
+    "ar": "أنا متأكد أنك ستنجح في الامتحان."
+  },
+  {
+    "id": "vb_B1_222",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "يقارن",
+    "sent": "Man sollte immer Preise online ___.",
+    "opts": [
+      "verlassen",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "vergleichen",
+    "ar": "ينبغي دائماً مقارنة الأسعار أونلاين."
+  },
+  {
+    "id": "vb_B1_223",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ينشغل بـ",
+    "sent": "Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "verlassen",
+      "kümmert",
+      "beschäftigt",
+      "verzichten"
+    ],
+    "ans": "beschäftigt",
+    "ar": "ينشغل بعمق بالذكاء الاصطناعي."
+  },
+  {
+    "id": "vb_B1_224",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "يعتني بـ",
+    "sent": "Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "entscheiden",
+      "schützen",
+      "kümmert",
+      "überzeugt"
+    ],
+    "ans": "kümmert",
+    "ar": "من يعتني بالنباتات أثناء العطلة؟"
+  },
+  {
+    "id": "vb_B1_225",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "يستعلم",
+    "sent": "Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "bewirbt",
+      "informiere",
+      "erlaubt",
+      "vergleichen"
+    ],
+    "ans": "informiere",
+    "ar": "أستعلم بانتظام عن الأخبار الحالية."
+  },
+  {
+    "id": "vb_B1_226",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "يناقش",
+    "sent": "Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "berichtet",
+      "diskutieren",
+      "verändert",
+      "kümmert"
+    ],
+    "ans": "diskutieren",
+    "ar": "نناقش في الدرس حماية البيئة."
+  },
+  {
+    "id": "vb_B1_227",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "يقنع",
+    "sent": "Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "bewirbt",
+      "nehme",
+      "verzichten",
+      "überzeugt"
+    ],
+    "ans": "überzeugt",
+    "ar": "حججك أقنعتني تماماً."
+  },
+  {
+    "id": "vb_B1_228",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "يدعم",
+    "sent": "Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "unterstützt",
+      "schlage",
+      "bereite",
+      "entwickelt"
+    ],
+    "ans": "unterstützt",
+    "ar": "عائلتي تدعمني في كل خطوة."
+  },
+  {
+    "id": "vb_B1_229",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "يطور",
+    "sent": "Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "vergleichen",
+      "verzichten",
+      "entwickelt",
+      "erlaubt"
+    ],
+    "ans": "entwickelt",
+    "ar": "تطور الشركة تطبيق تعلم جديد."
+  },
+  {
+    "id": "vb_B1_230",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "يغيّر",
+    "sent": "Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "nehme",
+      "verändert",
+      "warnen",
+      "bewirbt"
+    ],
+    "ans": "verändert",
+    "ar": "الرقمنة تغيّر حياتنا اليومية بسرعة."
+  },
+  {
+    "id": "vb_B1_231",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "يحسّن",
+    "sent": "Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "erlaubt",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "verbessere",
+    "ar": "من خلال الشادوينج اليومي أحسّن نطقي."
+  },
+  {
+    "id": "vb_B1_232",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "يحقق",
+    "sent": "Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "überzeugt",
+      "erlaubt",
+      "verändert",
+      "erreichen"
+    ],
+    "ans": "erreichen",
+    "ar": "بالمثابرة يمكن تحقيق كل هدف."
+  },
+  {
+    "id": "vb_B1_233",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "يراعي",
+    "sent": "Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "warnen",
+      "beachten",
+      "verlassen",
+      "hängen"
+    ],
+    "ans": "beachten",
+    "ar": "يرجى مراعاة إرشادات السلامة المهمة."
+  },
+  {
+    "id": "vb_B1_234",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "يتجنب",
+    "sent": "Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "vermeiden",
+      "Erinnerst",
+      "schlage",
+      "vergleichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "بالتخطيط الجيد يمكن تجنب أخطاء كثيرة."
+  },
+  {
+    "id": "vb_B1_235",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "يوفر",
+    "sent": "Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "schlage",
+      "kümmert",
+      "beachten"
+    ],
+    "ans": "spart",
+    "ar": "بالدراجة نوفر الوقت والمال."
+  },
+  {
+    "id": "vb_B1_236",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "يحمي",
+    "sent": "Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "schützen",
+      "entscheiden",
+      "verbessere",
+      "warnen"
+    ],
+    "ans": "schützen",
+    "ar": "التطعيمات تحمي من العدوى الخطيرة."
+  },
+  {
+    "id": "vb_B1_237",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "يحذر",
+    "sent": "Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "warnen",
+      "unterstützt",
+      "hängen",
+      "Erinnerst"
+    ],
+    "ans": "warnen",
+    "ar": "يحذر الخبراء من الاحتيال عبر الإنترنت."
+  },
+  {
+    "id": "vb_B1_238",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "يتفاعل",
+    "sent": "Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "verbietet",
+      "hängen",
+      "spart",
+      "reagiert"
+    ],
+    "ans": "reagiert",
+    "ar": "كيف كان رد فعل مديرك على الاقتراح؟"
+  },
+  {
+    "id": "vb_B1_239",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "يعرض/يقدم",
+    "sent": "Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "gewöhnt",
+      "warnen",
+      "verlassen"
+    ],
+    "ans": "bietet",
+    "ar": "تقدم الشركة ساعات عمل مرنة."
+  },
+  {
+    "id": "vb_B1_240",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "يقبل",
+    "sent": "Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "berichtet",
+      "bietet",
+      "nehme",
+      "beschweren"
+    ],
+    "ans": "nehme",
+    "ar": "أقبل عرضك العادل بكل سرور."
+  },
+  {
+    "id": "vb_B1_241",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "يرفض",
+    "sent": "Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "bietet",
+      "entwickelt",
+      "hängen",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "للأسف اضطر لرفض الدعوة بسبب المرض."
+  },
+  {
+    "id": "vb_B1_242",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "يقترح",
+    "sent": "Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "bestehen",
+      "schlage",
+      "unterstützt",
+      "verzichten"
+    ],
+    "ans": "schlage",
+    "ar": "أقترح أن نتقابل الساعة 6 مساءً."
+  },
+  {
+    "id": "vb_B1_243",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "يقدم تقريراً",
+    "sent": "Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "entwickelt",
+      "beschweren",
+      "unterstützt"
+    ],
+    "ans": "berichtet",
+    "ar": "تذكر الصحيفة اليوم تقريراً عن المشروع الجديد."
+  },
+  {
+    "id": "vb_B1_244",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "يسمح",
+    "sent": "Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "berichtet",
+      "erlaubt",
+      "verzichten",
+      "verbessere"
+    ],
+    "ans": "erlaubt",
+    "ar": "القانون لا يسمح باستثناءات في هذه الحالة."
+  },
+  {
+    "id": "vb_B1_245",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "يمنع",
+    "sent": "Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "berichtet",
+      "verbietet",
+      "schlage",
+      "verbessere"
+    ],
+    "ans": "verbietet",
+    "ar": "اللافتة تمنع الوقوف أمام المدخل."
+  },
+  {
+    "id": "vb_B1_246",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "يقرر",
+    "sent": "أي فعل ألماني يعني «يقرر»؟  ___",
+    "opts": [
+      "verlassen",
+      "schützen",
+      "anbieten",
+      "entscheiden"
+    ],
+    "ans": "entscheiden",
+    "ar": "يقرر"
+  },
+  {
+    "id": "vb_B1_247",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "يتقدم لوظيفة",
+    "sent": "أي فعل ألماني يعني «يتقدم لوظيفة»؟  ___",
+    "opts": [
+      "bewerben",
+      "vergleichen",
+      "informieren",
+      "warnen"
+    ],
+    "ans": "bewerben",
+    "ar": "يتقدم لوظيفة"
+  },
+  {
+    "id": "vb_B1_248",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "يستعد",
+    "sent": "أي فعل ألماني يعني «يستعد»؟  ___",
+    "opts": [
+      "vorbereiten",
+      "warnen",
+      "beschäftigen",
+      "berichten"
+    ],
+    "ans": "vorbereiten",
+    "ar": "يستعد"
+  },
+  {
+    "id": "vb_B1_249",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "يشارك",
+    "sent": "أي فعل ألماني يعني «يشارك»؟  ___",
+    "opts": [
+      "ablehnen",
+      "teilnehmen",
+      "verändern",
+      "vorbereiten"
+    ],
+    "ans": "teilnehmen",
+    "ar": "يشارك"
+  },
+  {
+    "id": "vb_B1_250",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "يشتكي",
+    "sent": "أي فعل ألماني يعني «يشتكي»؟  ___",
+    "opts": [
+      "warnen",
+      "erreichen",
+      "kümmern",
+      "beschweren"
+    ],
+    "ans": "beschweren",
+    "ar": "يشتكي"
+  },
+  {
+    "id": "vb_B1_251",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "يتذكر",
+    "sent": "أي فعل ألماني يعني «يتذكر»؟  ___",
+    "opts": [
+      "teilnehmen",
+      "entwickeln",
+      "erinnern",
+      "verzichten"
+    ],
+    "ans": "erinnern",
+    "ar": "يتذكر"
+  },
+  {
+    "id": "vb_B1_252",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "يعتاد",
+    "sent": "أي فعل ألماني يعني «يعتاد»؟  ___",
+    "opts": [
+      "gewöhnen",
+      "entscheiden",
+      "berichten",
+      "sparen"
+    ],
+    "ans": "gewöhnen",
+    "ar": "يعتاد"
+  },
+  {
+    "id": "vb_B1_253",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "يعتمد على",
+    "sent": "أي فعل ألماني يعني «يعتمد على»؟  ___",
+    "opts": [
+      "diskutieren",
+      "annehmen",
+      "überzeugen",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "يعتمد على"
+  },
+  {
+    "id": "vb_B1_254",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "يستغني عن",
+    "sent": "أي فعل ألماني يعني «يستغني عن»؟  ___",
+    "opts": [
+      "verzichten",
+      "verändern",
+      "erinnern",
+      "unterstützen"
+    ],
+    "ans": "verzichten",
+    "ar": "يستغني عن"
+  },
+  {
+    "id": "vb_B1_255",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "يعتمد على",
+    "sent": "أي فعل ألماني يعني «يعتمد على»؟  ___",
+    "opts": [
+      "verändern",
+      "abhängen",
+      "erlauben",
+      "verlassen"
+    ],
+    "ans": "abhängen",
+    "ar": "يعتمد على"
+  },
+  {
+    "id": "vb_B1_256",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "ينجح",
+    "sent": "أي فعل ألماني يعني «ينجح»؟  ___",
+    "opts": [
+      "bestehen",
+      "berichten",
+      "erreichen",
+      "vorschlagen"
+    ],
+    "ans": "bestehen",
+    "ar": "ينجح"
+  },
+  {
+    "id": "vb_B1_257",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "يقارن",
+    "sent": "أي فعل ألماني يعني «يقارن»؟  ___",
+    "opts": [
+      "vergleichen",
+      "schützen",
+      "beschweren",
+      "kümmern"
+    ],
+    "ans": "vergleichen",
+    "ar": "يقارن"
+  },
+  {
+    "id": "vb_B1_258",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ينشغل بـ",
+    "sent": "أي فعل ألماني يعني «ينشغل بـ»؟  ___",
+    "opts": [
+      "erinnern",
+      "bewerben",
+      "verändern",
+      "beschäftigen"
+    ],
+    "ans": "beschäftigen",
+    "ar": "ينشغل بـ"
+  },
+  {
+    "id": "vb_B1_259",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "يعتني بـ",
+    "sent": "أي فعل ألماني يعني «يعتني بـ»؟  ___",
+    "opts": [
+      "verbieten",
+      "abhängen",
+      "kümmern",
+      "informieren"
+    ],
+    "ans": "kümmern",
+    "ar": "يعتني بـ"
+  },
+  {
+    "id": "vb_B1_260",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "يستعلم",
+    "sent": "أي فعل ألماني يعني «يستعلم»؟  ___",
+    "opts": [
+      "bestehen",
+      "sparen",
+      "informieren",
+      "annehmen"
+    ],
+    "ans": "informieren",
+    "ar": "يستعلم"
+  },
+  {
+    "id": "vb_B1_261",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "يناقش",
+    "sent": "أي فعل ألماني يعني «يناقش»؟  ___",
+    "opts": [
+      "reagieren",
+      "beschäftigen",
+      "erlauben",
+      "diskutieren"
+    ],
+    "ans": "diskutieren",
+    "ar": "يناقش"
+  },
+  {
+    "id": "vb_B1_262",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "يقنع",
+    "sent": "أي فعل ألماني يعني «يقنع»؟  ___",
+    "opts": [
+      "überzeugen",
+      "beschweren",
+      "schützen",
+      "erlauben"
+    ],
+    "ans": "überzeugen",
+    "ar": "يقنع"
+  },
+  {
+    "id": "vb_B1_263",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "يدعم",
+    "sent": "أي فعل ألماني يعني «يدعم»؟  ___",
+    "opts": [
+      "erinnern",
+      "sparen",
+      "unterstützen",
+      "gewöhnen"
+    ],
+    "ans": "unterstützen",
+    "ar": "يدعم"
+  },
+  {
+    "id": "vb_B1_264",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "يطور",
+    "sent": "أي فعل ألماني يعني «يطور»؟  ___",
+    "opts": [
+      "vermeiden",
+      "sparen",
+      "informieren",
+      "entwickeln"
+    ],
+    "ans": "entwickeln",
+    "ar": "يطور"
+  },
+  {
+    "id": "vb_B1_265",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "يغيّر",
+    "sent": "أي فعل ألماني يعني «يغيّر»؟  ___",
+    "opts": [
+      "verlassen",
+      "verändern",
+      "warnen",
+      "verbessern"
+    ],
+    "ans": "verändern",
+    "ar": "يغيّر"
+  },
+  {
+    "id": "vb_B1_266",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "يحسّن",
+    "sent": "أي فعل ألماني يعني «يحسّن»؟  ___",
+    "opts": [
+      "unterstützen",
+      "diskutieren",
+      "verbessern",
+      "gewöhnen"
+    ],
+    "ans": "verbessern",
+    "ar": "يحسّن"
+  },
+  {
+    "id": "vb_B1_267",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "يحقق",
+    "sent": "أي فعل ألماني يعني «يحقق»؟  ___",
+    "opts": [
+      "gewöhnen",
+      "erreichen",
+      "teilnehmen",
+      "beachten"
+    ],
+    "ans": "erreichen",
+    "ar": "يحقق"
+  },
+  {
+    "id": "vb_B1_268",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "يراعي",
+    "sent": "أي فعل ألماني يعني «يراعي»؟  ___",
+    "opts": [
+      "überzeugen",
+      "annehmen",
+      "beachten",
+      "verlassen"
+    ],
+    "ans": "beachten",
+    "ar": "يراعي"
+  },
+  {
+    "id": "vb_B1_269",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "يتجنب",
+    "sent": "أي فعل ألماني يعني «يتجنب»؟  ___",
+    "opts": [
+      "vermeiden",
+      "schützen",
+      "annehmen",
+      "verlassen"
+    ],
+    "ans": "vermeiden",
+    "ar": "يتجنب"
+  },
+  {
+    "id": "vb_B1_270",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "يوفر",
+    "sent": "أي فعل ألماني يعني «يوفر»؟  ___",
+    "opts": [
+      "verändern",
+      "verbessern",
+      "überzeugen",
+      "sparen"
+    ],
+    "ans": "sparen",
+    "ar": "يوفر"
+  },
+  {
+    "id": "vb_B1_271",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "يحمي",
+    "sent": "أي فعل ألماني يعني «يحمي»؟  ___",
+    "opts": [
+      "sparen",
+      "schützen",
+      "annehmen",
+      "vorschlagen"
+    ],
+    "ans": "schützen",
+    "ar": "يحمي"
+  },
+  {
+    "id": "vb_B1_272",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "يحذر",
+    "sent": "أي فعل ألماني يعني «يحذر»؟  ___",
+    "opts": [
+      "schützen",
+      "warnen",
+      "bestehen",
+      "verlassen"
+    ],
+    "ans": "warnen",
+    "ar": "يحذر"
+  },
+  {
+    "id": "vb_B1_273",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "يتفاعل",
+    "sent": "أي فعل ألماني يعني «يتفاعل»؟  ___",
+    "opts": [
+      "sparen",
+      "reagieren",
+      "verändern",
+      "kümmern"
+    ],
+    "ans": "reagieren",
+    "ar": "يتفاعل"
+  },
+  {
+    "id": "vb_B1_274",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "يعرض/يقدم",
+    "sent": "أي فعل ألماني يعني «يعرض/يقدم»؟  ___",
+    "opts": [
+      "erlauben",
+      "anbieten",
+      "sparen",
+      "bewerben"
+    ],
+    "ans": "anbieten",
+    "ar": "يعرض/يقدم"
+  },
+  {
+    "id": "vb_B1_275",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "يقبل",
+    "sent": "أي فعل ألماني يعني «يقبل»؟  ___",
+    "opts": [
+      "unterstützen",
+      "verlassen",
+      "warnen",
+      "annehmen"
+    ],
+    "ans": "annehmen",
+    "ar": "يقبل"
+  },
+  {
+    "id": "vb_B1_276",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "يرفض",
+    "sent": "أي فعل ألماني يعني «يرفض»؟  ___",
+    "opts": [
+      "reagieren",
+      "bewerben",
+      "verbieten",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "يرفض"
+  },
+  {
+    "id": "vb_B1_277",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "يقترح",
+    "sent": "أي فعل ألماني يعني «يقترح»؟  ___",
+    "opts": [
+      "vorschlagen",
+      "gewöhnen",
+      "erinnern",
+      "entscheiden"
+    ],
+    "ans": "vorschlagen",
+    "ar": "يقترح"
+  },
+  {
+    "id": "vb_B1_278",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "يقدم تقريراً",
+    "sent": "أي فعل ألماني يعني «يقدم تقريراً»؟  ___",
+    "opts": [
+      "unterstützen",
+      "beachten",
+      "verzichten",
+      "berichten"
+    ],
+    "ans": "berichten",
+    "ar": "يقدم تقريراً"
+  },
+  {
+    "id": "vb_B1_279",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "يسمح",
+    "sent": "أي فعل ألماني يعني «يسمح»؟  ___",
+    "opts": [
+      "erlauben",
+      "verbessern",
+      "entwickeln",
+      "kümmern"
+    ],
+    "ans": "erlauben",
+    "ar": "يسمح"
+  },
+  {
+    "id": "vb_B1_280",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "يمنع",
+    "sent": "أي فعل ألماني يعني «يمنع»؟  ___",
+    "opts": [
+      "ablehnen",
+      "bewerben",
+      "verbieten",
+      "vergleichen"
+    ],
+    "ans": "verbieten",
+    "ar": "يمنع"
+  },
+  {
+    "id": "vb_B1_281",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "يقرر",
+    "sent": "أكمل الفعل المناسب: Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "verlassen",
+      "gewöhnt",
+      "entscheiden",
+      "spart"
+    ],
+    "ans": "entscheiden",
+    "ar": "يجب أن نقرر قريباً لصالح حل."
+  },
+  {
+    "id": "vb_B1_282",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "يتقدم لوظيفة",
+    "sent": "أكمل الفعل المناسب: Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "bewirbt",
+      "spart",
+      "diskutieren",
+      "verändert"
+    ],
+    "ans": "bewirbt",
+    "ar": "هي تتقدم لوظيفة في المستشفى."
+  },
+  {
+    "id": "vb_B1_283",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "يستعد",
+    "sent": "أكمل الفعل المناسب: Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "bereite",
+      "nehme",
+      "berichtet",
+      "Erinnerst"
+    ],
+    "ans": "bereite",
+    "ar": "أستعد بعمق لامتحان B1."
+  },
+  {
+    "id": "vb_B1_284",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "يشارك",
+    "sent": "أكمل الفعل المناسب: Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "bietet",
+      "verbietet",
+      "nehme",
+      "bereite"
+    ],
+    "ans": "nehme",
+    "ar": "الأسبوع القادم أشارك في ندوة."
+  },
+  {
+    "id": "vb_B1_285",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "يشتكي",
+    "sent": "أكمل الفعل المناسب: Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "spart",
+      "beschweren",
+      "bewirbt",
+      "verändert"
+    ],
+    "ans": "beschweren",
+    "ar": "يشتكي النزلاء من الضوضاء في الفندق."
+  },
+  {
+    "id": "vb_B1_286",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "يتذكر",
+    "sent": "أكمل الفعل المناسب: ___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "hängen",
+      "Erinnerst",
+      "überzeugt",
+      "informiere"
+    ],
+    "ans": "Erinnerst",
+    "ar": "هل ما زلت تتذكر أول يوم لنا في الكورس؟"
+  },
+  {
+    "id": "vb_B1_287",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "يعتاد",
+    "sent": "أكمل الفعل المناسب: Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "verbessere",
+      "beschäftigt",
+      "informiere",
+      "gewöhnt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "يعتاد المرء سريعاً على الطقس البارد."
+  },
+  {
+    "id": "vb_B1_288",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "يعتمد على",
+    "sent": "أكمل الفعل المناسب: Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "spart",
+      "bereite",
+      "verlassen",
+      "beachten"
+    ],
+    "ans": "verlassen",
+    "ar": "يمكنني دائماً الاعتماد على أصدقائي."
+  },
+  {
+    "id": "vb_B1_289",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "يستغني عن",
+    "sent": "أكمل الفعل المناسب: Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "nehme",
+      "verzichten",
+      "hängen",
+      "bestehen"
+    ],
+    "ans": "verzichten",
+    "ar": "صباحاً لا أستطيع الاستغناء عن القهوة."
+  },
+  {
+    "id": "vb_B1_290",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "يعتمد على",
+    "sent": "أكمل الفعل المناسب: Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "berichtet",
+      "hängen",
+      "verlassen",
+      "schlage"
+    ],
+    "ans": "hängen",
+    "ar": "خططنا تتوقف بشدة على الطقس."
+  },
+  {
+    "id": "vb_B1_291",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "ينجح",
+    "sent": "أكمل الفعل المناسب: Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "bestehen",
+      "entwickelt",
+      "unterstützt",
+      "bereite"
+    ],
+    "ans": "bestehen",
+    "ar": "أنا متأكد أنك ستنجح في الامتحان."
+  },
+  {
+    "id": "vb_B1_292",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "يقارن",
+    "sent": "أكمل الفعل المناسب: Man sollte immer Preise online ___.",
+    "opts": [
+      "erlaubt",
+      "vergleichen",
+      "schützen",
+      "informiere"
+    ],
+    "ans": "vergleichen",
+    "ar": "ينبغي دائماً مقارنة الأسعار أونلاين."
+  },
+  {
+    "id": "vb_B1_293",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ينشغل بـ",
+    "sent": "أكمل الفعل المناسب: Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "berichtet",
+      "erlaubt",
+      "verbessere",
+      "beschäftigt"
+    ],
+    "ans": "beschäftigt",
+    "ar": "ينشغل بعمق بالذكاء الاصطناعي."
+  },
+  {
+    "id": "vb_B1_294",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "يعتني بـ",
+    "sent": "أكمل الفعل المناسب: Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "kümmert",
+      "bewirbt",
+      "erlaubt",
+      "beschäftigt"
+    ],
+    "ans": "kümmert",
+    "ar": "من يعتني بالنباتات أثناء العطلة؟"
+  },
+  {
+    "id": "vb_B1_295",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "يستعلم",
+    "sent": "أكمل الفعل المناسب: Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "verbessere",
+      "informiere",
+      "kümmert",
+      "schützen"
+    ],
+    "ans": "informiere",
+    "ar": "أستعلم بانتظام عن الأخبار الحالية."
+  },
+  {
+    "id": "vb_B1_296",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "يناقش",
+    "sent": "أكمل الفعل المناسب: Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "beachten",
+      "Erinnerst",
+      "bietet",
+      "diskutieren"
+    ],
+    "ans": "diskutieren",
+    "ar": "نناقش في الدرس حماية البيئة."
+  },
+  {
+    "id": "vb_B1_297",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "يقنع",
+    "sent": "أكمل الفعل المناسب: Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "vermeiden",
+      "überzeugt",
+      "verbessere",
+      "ablehnen"
+    ],
+    "ans": "überzeugt",
+    "ar": "حججك أقنعتني تماماً."
+  },
+  {
+    "id": "vb_B1_298",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "يدعم",
+    "sent": "أكمل الفعل المناسب: Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "verbessere",
+      "unterstützt",
+      "verlassen",
+      "vermeiden"
+    ],
+    "ans": "unterstützt",
+    "ar": "عائلتي تدعمني في كل خطوة."
+  },
+  {
+    "id": "vb_B1_299",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "يطور",
+    "sent": "أكمل الفعل المناسب: Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "warnen",
+      "entwickelt",
+      "gewöhnt",
+      "Erinnerst"
+    ],
+    "ans": "entwickelt",
+    "ar": "تطور الشركة تطبيق تعلم جديد."
+  },
+  {
+    "id": "vb_B1_300",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "يغيّر",
+    "sent": "أكمل الفعل المناسب: Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "gewöhnt",
+      "verbietet",
+      "verändert",
+      "erlaubt"
+    ],
+    "ans": "verändert",
+    "ar": "الرقمنة تغيّر حياتنا اليومية بسرعة."
+  },
+  {
+    "id": "vb_B1_301",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "يحسّن",
+    "sent": "أكمل الفعل المناسب: Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "verbietet",
+      "verbessere",
+      "verändert",
+      "schützen"
+    ],
+    "ans": "verbessere",
+    "ar": "من خلال الشادوينج اليومي أحسّن نطقي."
+  },
+  {
+    "id": "vb_B1_302",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "يحقق",
+    "sent": "أكمل الفعل المناسب: Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "bereite",
+      "diskutieren",
+      "erreichen",
+      "bietet"
+    ],
+    "ans": "erreichen",
+    "ar": "بالمثابرة يمكن تحقيق كل هدف."
+  },
+  {
+    "id": "vb_B1_303",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "يراعي",
+    "sent": "أكمل الفعل المناسب: Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "bestehen",
+      "vermeiden",
+      "beachten",
+      "gewöhnt"
+    ],
+    "ans": "beachten",
+    "ar": "يرجى مراعاة إرشادات السلامة المهمة."
+  },
+  {
+    "id": "vb_B1_304",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "يتجنب",
+    "sent": "أكمل الفعل المناسب: Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "vermeiden",
+      "diskutieren",
+      "verbietet",
+      "erreichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "بالتخطيط الجيد يمكن تجنب أخطاء كثيرة."
+  },
+  {
+    "id": "vb_B1_305",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "يوفر",
+    "sent": "أكمل الفعل المناسب: Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "berichtet",
+      "verzichten",
+      "Erinnerst"
+    ],
+    "ans": "spart",
+    "ar": "بالدراجة نوفر الوقت والمال."
+  },
+  {
+    "id": "vb_B1_306",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "يحمي",
+    "sent": "أكمل الفعل المناسب: Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "Erinnerst",
+      "berichtet",
+      "schützen",
+      "informiere"
+    ],
+    "ans": "schützen",
+    "ar": "التطعيمات تحمي من العدوى الخطيرة."
+  },
+  {
+    "id": "vb_B1_307",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "يحذر",
+    "sent": "أكمل الفعل المناسب: Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "warnen",
+      "erlaubt",
+      "beachten",
+      "bewirbt"
+    ],
+    "ans": "warnen",
+    "ar": "يحذر الخبراء من الاحتيال عبر الإنترنت."
+  },
+  {
+    "id": "vb_B1_308",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "يتفاعل",
+    "sent": "أكمل الفعل المناسب: Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "beschäftigt",
+      "überzeugt",
+      "reagiert",
+      "diskutieren"
+    ],
+    "ans": "reagiert",
+    "ar": "كيف كان رد فعل مديرك على الاقتراح؟"
+  },
+  {
+    "id": "vb_B1_309",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "يعرض/يقدم",
+    "sent": "أكمل الفعل المناسب: Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "nehme",
+      "verändert",
+      "hängen",
+      "bietet"
+    ],
+    "ans": "bietet",
+    "ar": "تقدم الشركة ساعات عمل مرنة."
+  },
+  {
+    "id": "vb_B1_310",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "يقبل",
+    "sent": "أكمل الفعل المناسب: Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "nehme",
+      "vergleichen",
+      "entscheiden",
+      "Erinnerst"
+    ],
+    "ans": "nehme",
+    "ar": "أقبل عرضك العادل بكل سرور."
+  },
+  {
+    "id": "vb_B1_311",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "يرفض",
+    "sent": "أكمل الفعل المناسب: Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "nehme",
+      "ablehnen",
+      "bestehen",
+      "bewirbt"
+    ],
+    "ans": "ablehnen",
+    "ar": "للأسف اضطر لرفض الدعوة بسبب المرض."
+  },
+  {
+    "id": "vb_B1_312",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "يقترح",
+    "sent": "أكمل الفعل المناسب: Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "bereite",
+      "kümmert",
+      "Erinnerst",
+      "schlage"
+    ],
+    "ans": "schlage",
+    "ar": "أقترح أن نتقابل الساعة 6 مساءً."
+  },
+  {
+    "id": "vb_B1_313",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "يقدم تقريراً",
+    "sent": "أكمل الفعل المناسب: Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "beachten",
+      "vergleichen",
+      "spart"
+    ],
+    "ans": "berichtet",
+    "ar": "تذكر الصحيفة اليوم تقريراً عن المشروع الجديد."
+  },
+  {
+    "id": "vb_B1_314",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "يسمح",
+    "sent": "أكمل الفعل المناسب: Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "erlaubt",
+      "erreichen",
+      "beachten",
+      "gewöhnt"
+    ],
+    "ans": "erlaubt",
+    "ar": "القانون لا يسمح باستثناءات في هذه الحالة."
+  },
+  {
+    "id": "vb_B1_315",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "يمنع",
+    "sent": "أكمل الفعل المناسب: Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "verändert",
+      "warnen",
+      "schützen",
+      "verbietet"
+    ],
+    "ans": "verbietet",
+    "ar": "اللافتة تمنع الوقوف أمام المدخل."
+  },
+  {
+    "id": "vb_B2_316",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "يأخذ بعين الاعتبار",
+    "sent": "Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "erfordert",
+      "beeinflussen",
+      "zweifelt"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "في هذا التخطيط يجب أن نأخذ كل التكاليف في الحسبان."
+  },
+  {
+    "id": "vb_B2_317",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "يؤثر على",
+    "sent": "Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "beeinflussen",
+      "wirkt",
+      "erweitert",
+      "gewährleisten"
+    ],
+    "ans": "beeinflussen",
+    "ar": "تؤثر وسائل التواصل بقوة على تشكيل الرأي."
+  },
+  {
+    "id": "vb_B2_318",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "يساهم في",
+    "sent": "Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "hebt",
+      "abwägen",
+      "trägt",
+      "fördert"
+    ],
+    "ans": "trägt",
+    "ar": "الرياضة المنتظمة تساهم بشكل كبير في الصحة."
+  },
+  {
+    "id": "vb_B2_319",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "يشترط",
+    "sent": "Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "hinweisen",
+      "erschweren",
+      "setzt",
+      "zweifelt"
+    ],
+    "ans": "setzt",
+    "ar": "تشترط هذه الوظيفة إجادة ممتازة للألمانية."
+  },
+  {
+    "id": "vb_B2_320",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "ينفذ/يفرض",
+    "sent": "Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "gewährleisten",
+      "durchsetzen",
+      "scheiterte",
+      "wirkt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "استطاع فرض فكرته المبتكرة وإنجاحها في الفريق."
+  },
+  {
+    "id": "vb_B2_321",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "يمتلك",
+    "sent": "Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "berücksichtigen",
+      "scheiterte",
+      "hebt",
+      "verfügt"
+    ],
+    "ans": "verfügt",
+    "ar": "هي تمتلك خبرة مهنية لسنوات طويلة."
+  },
+  {
+    "id": "vb_B2_322",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "يتطلب",
+    "sent": "Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "übernimmt",
+      "gewährleisten",
+      "erfordert",
+      "berücksichtigen"
+    ],
+    "ans": "erfordert",
+    "ar": "يتطلب امتحان B2 تحضيراً عميقاً."
+  },
+  {
+    "id": "vb_B2_323",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "يتغلب على",
+    "sent": "Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "bewältigen",
+      "trägt",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bewältigen",
+    "ar": "معاً نستطيع التغلب على الأزمات الصعبة أيضاً."
+  },
+  {
+    "id": "vb_B2_324",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "يضمن",
+    "sent": "Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "festhalten",
+      "abwägen",
+      "beeinflussen",
+      "gewährleisten"
+    ],
+    "ans": "gewährleisten",
+    "ar": "المعايير الواضحة تضمن جودة رعاية عالية."
+  },
+  {
+    "id": "vb_B2_325",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "ينفّذ عملياً",
+    "sent": "Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "gehen",
+      "hinterfragen",
+      "trägt",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "المقترحات الجديدة ستُنفّذ عملياً بدءاً من مايو."
+  },
+  {
+    "id": "vb_B2_326",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "يتساءل نقدياً",
+    "sent": "Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "entschärfen",
+      "scheiterte",
+      "abwägen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "ينبغي دائماً فحص المصادر أونلاين بنقد."
+  },
+  {
+    "id": "vb_B2_327",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "يتعارض مع",
+    "sent": "Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "durchsetzen",
+      "widerspricht",
+      "erfordert",
+      "verschärfen"
+    ],
+    "ans": "widerspricht",
+    "ar": "هذه الدراسة تتعارض مع الافتراضات السابقة."
+  },
+  {
+    "id": "vb_B2_328",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "يُبرز",
+    "sent": "Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "erfordert",
+      "zweifelt",
+      "hebt",
+      "verschärfen"
+    ],
+    "ans": "hebt",
+    "ar": "تبرز المتحدثة المزايا طويلة المدى."
+  },
+  {
+    "id": "vb_B2_329",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "يوضّح بصرياً",
+    "sent": "Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "veranschaulicht",
+      "fördert",
+      "widerspricht",
+      "berücksichtigen"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "الرسم البياني الجيد يوضح العلاقات المعقدة."
+  },
+  {
+    "id": "vb_B2_330",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "يقيّد",
+    "sent": "Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "trägt",
+      "beeinflussen",
+      "veranschaulicht",
+      "schränken"
+    ],
+    "ans": "schränken",
+    "ar": "القواعد الجديدة تقيد حركة السيارات في المركز."
+  },
+  {
+    "id": "vb_B2_331",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "يوسّع",
+    "sent": "Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "gelingt",
+      "berücksichtigen",
+      "erweitert",
+      "verschärfen"
+    ],
+    "ans": "erweitert",
+    "ar": "بالقراءة يوسّع المرء حصيلته اللغوية بشكل هائل."
+  },
+  {
+    "id": "vb_B2_332",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "يعمّق",
+    "sent": "Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "vertiefen",
+      "beeinflussen",
+      "schränken",
+      "berücksichtigen"
+    ],
+    "ans": "vertiefen",
+    "ar": "في الكورس نعمّق معرفتنا بصيغة التمني."
+  },
+  {
+    "id": "vb_B2_333",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "يفشل بسبب",
+    "sent": "Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "zweifelt",
+      "scheiterte",
+      "verschärfen",
+      "gewährleisten"
+    ],
+    "ans": "scheiterte",
+    "ar": "فشل المشروع للأسف بسبب نقص التمويل."
+  },
+  {
+    "id": "vb_B2_334",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "ينجح",
+    "sent": "Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "hinterfragen",
+      "hinweisen",
+      "gelingt",
+      "vertiefen"
+    ],
+    "ans": "gelingt",
+    "ar": "بالانضباط ينجح كل شخص في التحدث بطلاقة."
+  },
+  {
+    "id": "vb_B2_335",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "يشك في",
+    "sent": "Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "verfügt",
+      "zweifelt",
+      "belegen",
+      "erweitert"
+    ],
+    "ans": "zweifelt",
+    "ar": "لا أحد يشك في كفاءتك المهنية."
+  },
+  {
+    "id": "vb_B2_336",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "يؤكد",
+    "sent": "Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "scheiterte",
+      "erschweren",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bestätigen",
+    "ar": "الأرقام الحالية تؤكد هذا الاتجاه الإيجابي."
+  },
+  {
+    "id": "vb_B2_337",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "يثبت بالدليل",
+    "sent": "Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "belegen",
+      "entschärfen",
+      "veranschaulicht",
+      "erleichtern"
+    ],
+    "ans": "belegen",
+    "ar": "الدراسات العلمية تثبت فائدة التكرار المتباعد."
+  },
+  {
+    "id": "vb_B2_338",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "يفاقم",
+    "sent": "Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "festhalten",
+      "belegen",
+      "erfordert"
+    ],
+    "ans": "verschärfen",
+    "ar": "ارتفاع الإيجارات يفاقم الوضع في سوق السكن."
+  },
+  {
+    "id": "vb_B2_339",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "ينزع فتيل",
+    "sent": "Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "setzt",
+      "fordert",
+      "entschärfen",
+      "bewältigen"
+    ],
+    "ans": "entschärfen",
+    "ar": "المحادثات الصريحة تنزع فتيل الخلافات مبكراً."
+  },
+  {
+    "id": "vb_B2_340",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "يسهّل",
+    "sent": "Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "erleichtern",
+      "abwägen",
+      "übernimmt",
+      "trägt"
+    ],
+    "ans": "erleichtern",
+    "ar": "الأدوات الرقمية تسهّل التوثيق اليومي."
+  },
+  {
+    "id": "vb_B2_341",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "يصعّب",
+    "sent": "Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "trägt",
+      "hinweisen",
+      "entschärfen",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "التعليمات غير الواضحة تصعّب التعاون."
+  },
+  {
+    "id": "vb_B2_342",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "يدعم/يعزز",
+    "sent": "Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "vertiefen",
+      "zweifelt",
+      "fördert",
+      "verfügt"
+    ],
+    "ans": "fördert",
+    "ar": "تدعم الدولة الطاقات المتجددة بشكل موجه."
+  },
+  {
+    "id": "vb_B2_343",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "يطالب بـ",
+    "sent": "Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "gewährleisten",
+      "hinterfragen",
+      "fordert",
+      "zweifelt"
+    ],
+    "ans": "fordert",
+    "ar": "تطالب النقابة بظروف عمل أكثر عدالة."
+  },
+  {
+    "id": "vb_B2_344",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "يفترض",
+    "sent": "Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "umgesetzt",
+      "widerspricht",
+      "gehen",
+      "berücksichtigen"
+    ],
+    "ans": "gehen",
+    "ar": "نفترض أن الموعد سيُعقد في وقته."
+  },
+  {
+    "id": "vb_B2_345",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "يشير إلى",
+    "sent": "Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinterfragen",
+      "erleichtern",
+      "hinweisen",
+      "berücksichtigen"
+    ],
+    "ans": "hinweisen",
+    "ar": "أود الإشارة صراحة إلى هذه المهلة."
+  },
+  {
+    "id": "vb_B2_346",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "يتولى",
+    "sent": "Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "bestätigen",
+      "verfügt",
+      "fördert",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "تتولى إدارة القسم بدءاً من أبريل."
+  },
+  {
+    "id": "vb_B2_347",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "يتفهّم",
+    "sent": "Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "festhalten",
+      "nachvollziehen",
+      "schränken",
+      "vertiefen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "أستطيع تفهّم قرارك جيداً."
+  },
+  {
+    "id": "vb_B2_348",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "يؤثر على",
+    "sent": "Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "beeinflussen",
+      "fordert",
+      "wirkt",
+      "berücksichtigen"
+    ],
+    "ans": "wirkt",
+    "ar": "قلة النوم تؤثر سلباً على التركيز."
+  },
+  {
+    "id": "vb_B2_349",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "يوازن",
+    "sent": "Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "nachvollziehen",
+      "bewältigen",
+      "abwägen",
+      "erfordert"
+    ],
+    "ans": "abwägen",
+    "ar": "قبل الخطوات الكبيرة ينبغي وزن كل المخاطر."
+  },
+  {
+    "id": "vb_B2_350",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "يؤكد/يثبّت",
+    "sent": "Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "scheiterte",
+      "vertiefen",
+      "hinweisen",
+      "festhalten"
+    ],
+    "ans": "festhalten",
+    "ar": "ختاماً يمكن التأكيد على أن الممارسة حاسمة."
+  },
+  {
+    "id": "vb_B2_351",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "يأخذ بعين الاعتبار",
+    "sent": "أي فعل ألماني يعني «يأخذ بعين الاعتبار»؟  ___",
+    "opts": [
+      "auswirken",
+      "ausgehen",
+      "fördern",
+      "berücksichtigen"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "يأخذ بعين الاعتبار"
+  },
+  {
+    "id": "vb_B2_352",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "يؤثر على",
+    "sent": "أي فعل ألماني يعني «يؤثر على»؟  ___",
+    "opts": [
+      "bestätigen",
+      "beeinflussen",
+      "beitragen",
+      "abwägen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "يؤثر على"
+  },
+  {
+    "id": "vb_B2_353",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "يساهم في",
+    "sent": "أي فعل ألماني يعني «يساهم في»؟  ___",
+    "opts": [
+      "hinweisen",
+      "umsetzen",
+      "beitragen",
+      "durchsetzen"
+    ],
+    "ans": "beitragen",
+    "ar": "يساهم في"
+  },
+  {
+    "id": "vb_B2_354",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "يشترط",
+    "sent": "أي فعل ألماني يعني «يشترط»؟  ___",
+    "opts": [
+      "abwägen",
+      "hervorheben",
+      "beeinflussen",
+      "voraussetzen"
+    ],
+    "ans": "voraussetzen",
+    "ar": "يشترط"
+  },
+  {
+    "id": "vb_B2_355",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "ينفذ/يفرض",
+    "sent": "أي فعل ألماني يعني «ينفذ/يفرض»؟  ___",
+    "opts": [
+      "übernehmen",
+      "widersprechen",
+      "durchsetzen",
+      "belegen"
+    ],
+    "ans": "durchsetzen",
+    "ar": "ينفذ/يفرض"
+  },
+  {
+    "id": "vb_B2_356",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "يمتلك",
+    "sent": "أي فعل ألماني يعني «يمتلك»؟  ___",
+    "opts": [
+      "einschränken",
+      "bewältigen",
+      "verfügen",
+      "erschweren"
+    ],
+    "ans": "verfügen",
+    "ar": "يمتلك"
+  },
+  {
+    "id": "vb_B2_357",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "يتطلب",
+    "sent": "أي فعل ألماني يعني «يتطلب»؟  ___",
+    "opts": [
+      "erfordern",
+      "hinterfragen",
+      "gewährleisten",
+      "verfügen"
+    ],
+    "ans": "erfordern",
+    "ar": "يتطلب"
+  },
+  {
+    "id": "vb_B2_358",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "يتغلب على",
+    "sent": "أي فعل ألماني يعني «يتغلب على»؟  ___",
+    "opts": [
+      "bewältigen",
+      "bestätigen",
+      "durchsetzen",
+      "hinterfragen"
+    ],
+    "ans": "bewältigen",
+    "ar": "يتغلب على"
+  },
+  {
+    "id": "vb_B2_359",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "يضمن",
+    "sent": "أي فعل ألماني يعني «يضمن»؟  ___",
+    "opts": [
+      "gewährleisten",
+      "verfügen",
+      "beeinflussen",
+      "erleichtern"
+    ],
+    "ans": "gewährleisten",
+    "ar": "يضمن"
+  },
+  {
+    "id": "vb_B2_360",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "ينفّذ عملياً",
+    "sent": "أي فعل ألماني يعني «ينفّذ عملياً»؟  ___",
+    "opts": [
+      "umsetzen",
+      "ausgehen",
+      "scheitern",
+      "erweitern"
+    ],
+    "ans": "umsetzen",
+    "ar": "ينفّذ عملياً"
+  },
+  {
+    "id": "vb_B2_361",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "يتساءل نقدياً",
+    "sent": "أي فعل ألماني يعني «يتساءل نقدياً»؟  ___",
+    "opts": [
+      "veranschaulichen",
+      "belegen",
+      "hinterfragen",
+      "bestätigen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "يتساءل نقدياً"
+  },
+  {
+    "id": "vb_B2_362",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "يتعارض مع",
+    "sent": "أي فعل ألماني يعني «يتعارض مع»؟  ___",
+    "opts": [
+      "beeinflussen",
+      "scheitern",
+      "hinweisen",
+      "widersprechen"
+    ],
+    "ans": "widersprechen",
+    "ar": "يتعارض مع"
+  },
+  {
+    "id": "vb_B2_363",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "يُبرز",
+    "sent": "أي فعل ألماني يعني «يُبرز»؟  ___",
+    "opts": [
+      "beeinflussen",
+      "fördern",
+      "zweifeln",
+      "hervorheben"
+    ],
+    "ans": "hervorheben",
+    "ar": "يُبرز"
+  },
+  {
+    "id": "vb_B2_364",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "يوضّح بصرياً",
+    "sent": "أي فعل ألماني يعني «يوضّح بصرياً»؟  ___",
+    "opts": [
+      "ausgehen",
+      "verschärfen",
+      "fordern",
+      "veranschaulichen"
+    ],
+    "ans": "veranschaulichen",
+    "ar": "يوضّح بصرياً"
+  },
+  {
+    "id": "vb_B2_365",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "يقيّد",
+    "sent": "أي فعل ألماني يعني «يقيّد»؟  ___",
+    "opts": [
+      "abwägen",
+      "einschränken",
+      "veranschaulichen",
+      "fördern"
+    ],
+    "ans": "einschränken",
+    "ar": "يقيّد"
+  },
+  {
+    "id": "vb_B2_366",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "يوسّع",
+    "sent": "أي فعل ألماني يعني «يوسّع»؟  ___",
+    "opts": [
+      "berücksichtigen",
+      "erfordern",
+      "erweitern",
+      "widersprechen"
+    ],
+    "ans": "erweitern",
+    "ar": "يوسّع"
+  },
+  {
+    "id": "vb_B2_367",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "يعمّق",
+    "sent": "أي فعل ألماني يعني «يعمّق»؟  ___",
+    "opts": [
+      "auswirken",
+      "vertiefen",
+      "beitragen",
+      "zweifeln"
+    ],
+    "ans": "vertiefen",
+    "ar": "يعمّق"
+  },
+  {
+    "id": "vb_B2_368",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "يفشل بسبب",
+    "sent": "أي فعل ألماني يعني «يفشل بسبب»؟  ___",
+    "opts": [
+      "auswirken",
+      "scheitern",
+      "fördern",
+      "umsetzen"
+    ],
+    "ans": "scheitern",
+    "ar": "يفشل بسبب"
+  },
+  {
+    "id": "vb_B2_369",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "ينجح",
+    "sent": "أي فعل ألماني يعني «ينجح»؟  ___",
+    "opts": [
+      "scheitern",
+      "vertiefen",
+      "gelingen",
+      "abwägen"
+    ],
+    "ans": "gelingen",
+    "ar": "ينجح"
+  },
+  {
+    "id": "vb_B2_370",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "يشك في",
+    "sent": "أي فعل ألماني يعني «يشك في»؟  ___",
+    "opts": [
+      "zweifeln",
+      "nachvollziehen",
+      "gewährleisten",
+      "festhalten"
+    ],
+    "ans": "zweifeln",
+    "ar": "يشك في"
+  },
+  {
+    "id": "vb_B2_371",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "يؤكد",
+    "sent": "أي فعل ألماني يعني «يؤكد»؟  ___",
+    "opts": [
+      "nachvollziehen",
+      "fördern",
+      "bestätigen",
+      "verfügen"
+    ],
+    "ans": "bestätigen",
+    "ar": "يؤكد"
+  },
+  {
+    "id": "vb_B2_372",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "يثبت بالدليل",
+    "sent": "أي فعل ألماني يعني «يثبت بالدليل»؟  ___",
+    "opts": [
+      "scheitern",
+      "belegen",
+      "beeinflussen",
+      "fördern"
+    ],
+    "ans": "belegen",
+    "ar": "يثبت بالدليل"
+  },
+  {
+    "id": "vb_B2_373",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "يفاقم",
+    "sent": "أي فعل ألماني يعني «يفاقم»؟  ___",
+    "opts": [
+      "bestätigen",
+      "verschärfen",
+      "festhalten",
+      "berücksichtigen"
+    ],
+    "ans": "verschärfen",
+    "ar": "يفاقم"
+  },
+  {
+    "id": "vb_B2_374",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "ينزع فتيل",
+    "sent": "أي فعل ألماني يعني «ينزع فتيل»؟  ___",
+    "opts": [
+      "veranschaulichen",
+      "einschränken",
+      "übernehmen",
+      "entschärfen"
+    ],
+    "ans": "entschärfen",
+    "ar": "ينزع فتيل"
+  },
+  {
+    "id": "vb_B2_375",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "يسهّل",
+    "sent": "أي فعل ألماني يعني «يسهّل»؟  ___",
+    "opts": [
+      "nachvollziehen",
+      "erleichtern",
+      "übernehmen",
+      "festhalten"
+    ],
+    "ans": "erleichtern",
+    "ar": "يسهّل"
+  },
+  {
+    "id": "vb_B2_376",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "يصعّب",
+    "sent": "أي فعل ألماني يعني «يصعّب»؟  ___",
+    "opts": [
+      "bewältigen",
+      "erschweren",
+      "veranschaulichen",
+      "umsetzen"
+    ],
+    "ans": "erschweren",
+    "ar": "يصعّب"
+  },
+  {
+    "id": "vb_B2_377",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "يدعم/يعزز",
+    "sent": "أي فعل ألماني يعني «يدعم/يعزز»؟  ___",
+    "opts": [
+      "vertiefen",
+      "umsetzen",
+      "widersprechen",
+      "fördern"
+    ],
+    "ans": "fördern",
+    "ar": "يدعم/يعزز"
+  },
+  {
+    "id": "vb_B2_378",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "يطالب بـ",
+    "sent": "أي فعل ألماني يعني «يطالب بـ»؟  ___",
+    "opts": [
+      "fordern",
+      "veranschaulichen",
+      "bestätigen",
+      "verfügen"
+    ],
+    "ans": "fordern",
+    "ar": "يطالب بـ"
+  },
+  {
+    "id": "vb_B2_379",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "يفترض",
+    "sent": "أي فعل ألماني يعني «يفترض»؟  ___",
+    "opts": [
+      "ausgehen",
+      "veranschaulichen",
+      "erweitern",
+      "übernehmen"
+    ],
+    "ans": "ausgehen",
+    "ar": "يفترض"
+  },
+  {
+    "id": "vb_B2_380",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "يشير إلى",
+    "sent": "أي فعل ألماني يعني «يشير إلى»؟  ___",
+    "opts": [
+      "erfordern",
+      "gelingen",
+      "nachvollziehen",
+      "hinweisen"
+    ],
+    "ans": "hinweisen",
+    "ar": "يشير إلى"
+  },
+  {
+    "id": "vb_B2_381",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "يتولى",
+    "sent": "أي فعل ألماني يعني «يتولى»؟  ___",
+    "opts": [
+      "erweitern",
+      "widersprechen",
+      "übernehmen",
+      "gelingen"
+    ],
+    "ans": "übernehmen",
+    "ar": "يتولى"
+  },
+  {
+    "id": "vb_B2_382",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "يتفهّم",
+    "sent": "أي فعل ألماني يعني «يتفهّم»؟  ___",
+    "opts": [
+      "scheitern",
+      "nachvollziehen",
+      "gewährleisten",
+      "beeinflussen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "يتفهّم"
+  },
+  {
+    "id": "vb_B2_383",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "يؤثر على",
+    "sent": "أي فعل ألماني يعني «يؤثر على»؟  ___",
+    "opts": [
+      "hinterfragen",
+      "auswirken",
+      "beeinflussen",
+      "berücksichtigen"
+    ],
+    "ans": "auswirken",
+    "ar": "يؤثر على"
+  },
+  {
+    "id": "vb_B2_384",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "يوازن",
+    "sent": "أي فعل ألماني يعني «يوازن»؟  ___",
+    "opts": [
+      "abwägen",
+      "belegen",
+      "erschweren",
+      "erleichtern"
+    ],
+    "ans": "abwägen",
+    "ar": "يوازن"
+  },
+  {
+    "id": "vb_B2_385",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "يؤكد/يثبّت",
+    "sent": "أي فعل ألماني يعني «يؤكد/يثبّت»؟  ___",
+    "opts": [
+      "umsetzen",
+      "scheitern",
+      "festhalten",
+      "verfügen"
+    ],
+    "ans": "festhalten",
+    "ar": "يؤكد/يثبّت"
+  },
+  {
+    "id": "vb_B2_386",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "يأخذ بعين الاعتبار",
+    "sent": "أكمل الفعل المناسب: Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "gehen",
+      "berücksichtigen",
+      "hinweisen",
+      "gewährleisten"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "في هذا التخطيط يجب أن نأخذ كل التكاليف في الحسبان."
+  },
+  {
+    "id": "vb_B2_387",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "يؤثر على",
+    "sent": "أكمل الفعل المناسب: Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "beeinflussen",
+      "setzt",
+      "belegen",
+      "vertiefen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "تؤثر وسائل التواصل بقوة على تشكيل الرأي."
+  },
+  {
+    "id": "vb_B2_388",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "يساهم في",
+    "sent": "أكمل الفعل المناسب: Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "erleichtern",
+      "scheiterte",
+      "trägt",
+      "erweitert"
+    ],
+    "ans": "trägt",
+    "ar": "الرياضة المنتظمة تساهم بشكل كبير في الصحة."
+  },
+  {
+    "id": "vb_B2_389",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "يشترط",
+    "sent": "أكمل الفعل المناسب: Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "setzt",
+      "berücksichtigen",
+      "trägt",
+      "scheiterte"
+    ],
+    "ans": "setzt",
+    "ar": "تشترط هذه الوظيفة إجادة ممتازة للألمانية."
+  },
+  {
+    "id": "vb_B2_390",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "ينفذ/يفرض",
+    "sent": "أكمل الفعل المناسب: Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "belegen",
+      "beeinflussen",
+      "durchsetzen",
+      "setzt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "استطاع فرض فكرته المبتكرة وإنجاحها في الفريق."
+  },
+  {
+    "id": "vb_B2_391",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "يمتلك",
+    "sent": "أكمل الفعل المناسب: Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "verfügt",
+      "bewältigen",
+      "gelingt",
+      "fordert"
+    ],
+    "ans": "verfügt",
+    "ar": "هي تمتلك خبرة مهنية لسنوات طويلة."
+  },
+  {
+    "id": "vb_B2_392",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "يتطلب",
+    "sent": "أكمل الفعل المناسب: Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "gelingt",
+      "erfordert",
+      "nachvollziehen",
+      "scheiterte"
+    ],
+    "ans": "erfordert",
+    "ar": "يتطلب امتحان B2 تحضيراً عميقاً."
+  },
+  {
+    "id": "vb_B2_393",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "يتغلب على",
+    "sent": "أكمل الفعل المناسب: Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "verfügt",
+      "bewältigen",
+      "belegen",
+      "durchsetzen"
+    ],
+    "ans": "bewältigen",
+    "ar": "معاً نستطيع التغلب على الأزمات الصعبة أيضاً."
+  },
+  {
+    "id": "vb_B2_394",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "يضمن",
+    "sent": "أكمل الفعل المناسب: Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "erfordert",
+      "durchsetzen",
+      "gewährleisten",
+      "gehen"
+    ],
+    "ans": "gewährleisten",
+    "ar": "المعايير الواضحة تضمن جودة رعاية عالية."
+  },
+  {
+    "id": "vb_B2_395",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "ينفّذ عملياً",
+    "sent": "أكمل الفعل المناسب: Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "scheiterte",
+      "umgesetzt",
+      "erfordert",
+      "festhalten"
+    ],
+    "ans": "umgesetzt",
+    "ar": "المقترحات الجديدة ستُنفّذ عملياً بدءاً من مايو."
+  },
+  {
+    "id": "vb_B2_396",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "يتساءل نقدياً",
+    "sent": "أكمل الفعل المناسب: Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "berücksichtigen",
+      "hinterfragen",
+      "umgesetzt",
+      "erweitert"
+    ],
+    "ans": "hinterfragen",
+    "ar": "ينبغي دائماً فحص المصادر أونلاين بنقد."
+  },
+  {
+    "id": "vb_B2_397",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "يتعارض مع",
+    "sent": "أكمل الفعل المناسب: Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "erleichtern",
+      "widerspricht",
+      "gehen",
+      "festhalten"
+    ],
+    "ans": "widerspricht",
+    "ar": "هذه الدراسة تتعارض مع الافتراضات السابقة."
+  },
+  {
+    "id": "vb_B2_398",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "يُبرز",
+    "sent": "أكمل الفعل المناسب: Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "gelingt",
+      "hebt",
+      "schränken",
+      "hinterfragen"
+    ],
+    "ans": "hebt",
+    "ar": "تبرز المتحدثة المزايا طويلة المدى."
+  },
+  {
+    "id": "vb_B2_399",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "يوضّح بصرياً",
+    "sent": "أكمل الفعل المناسب: Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "vertiefen",
+      "veranschaulicht",
+      "festhalten",
+      "erweitert"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "الرسم البياني الجيد يوضح العلاقات المعقدة."
+  },
+  {
+    "id": "vb_B2_400",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "يقيّد",
+    "sent": "أكمل الفعل المناسب: Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "hinweisen",
+      "setzt",
+      "schränken",
+      "durchsetzen"
+    ],
+    "ans": "schränken",
+    "ar": "القواعد الجديدة تقيد حركة السيارات في المركز."
+  },
+  {
+    "id": "vb_B2_401",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "يوسّع",
+    "sent": "أكمل الفعل المناسب: Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "erweitert",
+      "beeinflussen",
+      "schränken",
+      "fordert"
+    ],
+    "ans": "erweitert",
+    "ar": "بالقراءة يوسّع المرء حصيلته اللغوية بشكل هائل."
+  },
+  {
+    "id": "vb_B2_402",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "يعمّق",
+    "sent": "أكمل الفعل المناسب: Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "gehen",
+      "festhalten",
+      "erfordert",
+      "vertiefen"
+    ],
+    "ans": "vertiefen",
+    "ar": "في الكورس نعمّق معرفتنا بصيغة التمني."
+  },
+  {
+    "id": "vb_B2_403",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "يفشل بسبب",
+    "sent": "أكمل الفعل المناسب: Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "trägt",
+      "widerspricht",
+      "scheiterte",
+      "erfordert"
+    ],
+    "ans": "scheiterte",
+    "ar": "فشل المشروع للأسف بسبب نقص التمويل."
+  },
+  {
+    "id": "vb_B2_404",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "ينجح",
+    "sent": "أكمل الفعل المناسب: Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "scheiterte",
+      "schränken",
+      "zweifelt",
+      "gelingt"
+    ],
+    "ans": "gelingt",
+    "ar": "بالانضباط ينجح كل شخص في التحدث بطلاقة."
+  },
+  {
+    "id": "vb_B2_405",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "يشك في",
+    "sent": "أكمل الفعل المناسب: Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "setzt",
+      "zweifelt",
+      "schränken",
+      "bestätigen"
+    ],
+    "ans": "zweifelt",
+    "ar": "لا أحد يشك في كفاءتك المهنية."
+  },
+  {
+    "id": "vb_B2_406",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "يؤكد",
+    "sent": "أكمل الفعل المناسب: Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "erleichtern",
+      "bestätigen",
+      "gehen",
+      "berücksichtigen"
+    ],
+    "ans": "bestätigen",
+    "ar": "الأرقام الحالية تؤكد هذا الاتجاه الإيجابي."
+  },
+  {
+    "id": "vb_B2_407",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "يثبت بالدليل",
+    "sent": "أكمل الفعل المناسب: Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "gewährleisten",
+      "bestätigen",
+      "trägt",
+      "belegen"
+    ],
+    "ans": "belegen",
+    "ar": "الدراسات العلمية تثبت فائدة التكرار المتباعد."
+  },
+  {
+    "id": "vb_B2_408",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "يفاقم",
+    "sent": "أكمل الفعل المناسب: Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "fördert",
+      "fordert",
+      "verfügt"
+    ],
+    "ans": "verschärfen",
+    "ar": "ارتفاع الإيجارات يفاقم الوضع في سوق السكن."
+  },
+  {
+    "id": "vb_B2_409",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "ينزع فتيل",
+    "sent": "أكمل الفعل المناسب: Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "nachvollziehen",
+      "gehen",
+      "entschärfen",
+      "gelingt"
+    ],
+    "ans": "entschärfen",
+    "ar": "المحادثات الصريحة تنزع فتيل الخلافات مبكراً."
+  },
+  {
+    "id": "vb_B2_410",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "يسهّل",
+    "sent": "أكمل الفعل المناسب: Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "erleichtern",
+      "erschweren",
+      "verschärfen",
+      "hebt"
+    ],
+    "ans": "erleichtern",
+    "ar": "الأدوات الرقمية تسهّل التوثيق اليومي."
+  },
+  {
+    "id": "vb_B2_411",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "يصعّب",
+    "sent": "أكمل الفعل المناسب: Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "fördert",
+      "nachvollziehen",
+      "erleichtern",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "التعليمات غير الواضحة تصعّب التعاون."
+  },
+  {
+    "id": "vb_B2_412",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "يدعم/يعزز",
+    "sent": "أكمل الفعل المناسب: Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "scheiterte",
+      "veranschaulicht",
+      "umgesetzt",
+      "fördert"
+    ],
+    "ans": "fördert",
+    "ar": "تدعم الدولة الطاقات المتجددة بشكل موجه."
+  },
+  {
+    "id": "vb_B2_413",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "يطالب بـ",
+    "sent": "أكمل الفعل المناسب: Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "fordert",
+      "scheiterte",
+      "widerspricht",
+      "durchsetzen"
+    ],
+    "ans": "fordert",
+    "ar": "تطالب النقابة بظروف عمل أكثر عدالة."
+  },
+  {
+    "id": "vb_B2_414",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "يفترض",
+    "sent": "أكمل الفعل المناسب: Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "gelingt",
+      "scheiterte",
+      "gehen",
+      "setzt"
+    ],
+    "ans": "gehen",
+    "ar": "نفترض أن الموعد سيُعقد في وقته."
+  },
+  {
+    "id": "vb_B2_415",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "يشير إلى",
+    "sent": "أكمل الفعل المناسب: Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "zweifelt",
+      "vertiefen",
+      "hinweisen",
+      "erschweren"
+    ],
+    "ans": "hinweisen",
+    "ar": "أود الإشارة صراحة إلى هذه المهلة."
+  },
+  {
+    "id": "vb_B2_416",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "يتولى",
+    "sent": "أكمل الفعل المناسب: Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "berücksichtigen",
+      "übernimmt",
+      "beeinflussen",
+      "erweitert"
+    ],
+    "ans": "übernimmt",
+    "ar": "تتولى إدارة القسم بدءاً من أبريل."
+  },
+  {
+    "id": "vb_B2_417",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "يتفهّم",
+    "sent": "أكمل الفعل المناسب: Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "entschärfen",
+      "berücksichtigen",
+      "hinterfragen",
+      "nachvollziehen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "أستطيع تفهّم قرارك جيداً."
+  },
+  {
+    "id": "vb_B2_418",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "يؤثر على",
+    "sent": "أكمل الفعل المناسب: Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "hinweisen",
+      "wirkt",
+      "schränken",
+      "verfügt"
+    ],
+    "ans": "wirkt",
+    "ar": "قلة النوم تؤثر سلباً على التركيز."
+  },
+  {
+    "id": "vb_B2_419",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "يوازن",
+    "sent": "أكمل الفعل المناسب: Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "verschärfen",
+      "schränken",
+      "abwägen",
+      "vertiefen"
+    ],
+    "ans": "abwägen",
+    "ar": "قبل الخطوات الكبيرة ينبغي وزن كل المخاطر."
+  },
+  {
+    "id": "vb_B2_420",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "يؤكد/يثبّت",
+    "sent": "أكمل الفعل المناسب: Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "festhalten",
+      "hinterfragen",
+      "erschweren",
+      "verfügt"
+    ],
+    "ans": "festhalten",
+    "ar": "ختاماً يمكن التأكيد على أن الممارسة حاسمة."
+  }
+]

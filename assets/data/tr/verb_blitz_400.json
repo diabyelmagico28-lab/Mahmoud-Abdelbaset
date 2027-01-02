@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "vb_A1_1",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "olmak",
+    "sent": "Ich ___ heute sehr glücklich.",
+    "opts": [
+      "schreibe",
+      "warten",
+      "bin",
+      "macht"
+    ],
+    "ans": "bin",
+    "ar": "Bugün çok mutluyum."
+  },
+  {
+    "id": "vb_A1_2",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "sahip olmak",
+    "sent": "Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "helfen",
+      "geben",
+      "haben",
+      "geht"
+    ],
+    "ans": "haben",
+    "ar": "Berlin'de küçük bir dairemiz var."
+  },
+  {
+    "id": "vb_A1_3",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "gitmek",
+    "sent": "Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "kommst",
+      "warten",
+      "geht",
+      "finde"
+    ],
+    "ans": "geht",
+    "ar": "Her sabah saat 8'de işe gider."
+  },
+  {
+    "id": "vb_A1_4",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "geliyor",
+    "sent": "Woher ___ du ursprünglich?",
+    "opts": [
+      "geht",
+      "antworten",
+      "liest",
+      "kommst"
+    ],
+    "ans": "kommst",
+    "ar": "Aslen nerelisin?"
+  },
+  {
+    "id": "vb_A1_5",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "oturmak / ikamet etmek",
+    "sent": "Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "suchen",
+      "schreibe",
+      "wohnt",
+      "kommst"
+    ],
+    "ans": "wohnt",
+    "ar": "Kız kardeşim bir yıldır Münih'te yaşıyor."
+  },
+  {
+    "id": "vb_A1_6",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "öğrenmek",
+    "sent": "Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "brauche",
+      "lerne",
+      "Sprechen",
+      "finde"
+    ],
+    "ans": "lerne",
+    "ar": "Her gün yirmi dakika Almanca çalışıyorum."
+  },
+  {
+    "id": "vb_A1_7",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "konuşmak",
+    "sent": "___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "geben",
+      "kostet",
+      "höre"
+    ],
+    "ans": "Sprechen",
+    "ar": "İngilizce de konuşuyor musun yoksa sadece Almanca mı?"
+  },
+  {
+    "id": "vb_A1_8",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "çalışmak",
+    "sent": "Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "liest",
+      "antworten",
+      "wohnt"
+    ],
+    "ans": "arbeitet",
+    "ar": "Babam büyük bir hastanede çalışıyor."
+  },
+  {
+    "id": "vb_A1_9",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "içmek",
+    "sent": "Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "bezahlen",
+      "verstehe",
+      "trinke",
+      "kaufe"
+    ],
+    "ans": "trinke",
+    "ar": "Kahvaltıda bir fincan kahve içmeyi severim."
+  },
+  {
+    "id": "vb_A1_10",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "yemek",
+    "sent": "Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "brauche",
+      "essen",
+      "öffnet",
+      "geht"
+    ],
+    "ans": "essen",
+    "ar": "Akşamları birlikte sıcak bir çorba içiyoruz."
+  },
+  {
+    "id": "vb_A1_11",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "satın almak",
+    "sent": "Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "fährt",
+      "schreibe",
+      "kaufe",
+      "trinke"
+    ],
+    "ans": "kaufe",
+    "ar": "Pazardan taze elma ve ekmek alıyorum."
+  },
+  {
+    "id": "vb_A1_12",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "yapmak",
+    "sent": "Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "fragt",
+      "geben",
+      "macht",
+      "Sprechen"
+    ],
+    "ans": "macht",
+    "ar": "Önümüzdeki hafta sonu ne yapıyorsunuz?"
+  },
+  {
+    "id": "vb_A1_13",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "okumak",
+    "sent": "Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "arbeitet",
+      "warten",
+      "kommst",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "Akşamları sürükleyici bir roman okumayı sever."
+  },
+  {
+    "id": "vb_A1_14",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "yazmak",
+    "sent": "Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "höre",
+      "Sprechen",
+      "sehen",
+      "schreibe"
+    ],
+    "ans": "schreibe",
+    "ar": "Arkadaşıma kısa bir e-posta yazıyorum."
+  },
+  {
+    "id": "vb_A1_15",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "duymak",
+    "sent": "Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "schließt",
+      "höre",
+      "arbeitet",
+      "Sprechen"
+    ],
+    "ans": "höre",
+    "ar": "Otobüste her zaman Almanca bir podcast dinlerim."
+  },
+  {
+    "id": "vb_A1_16",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "görmek",
+    "sent": "Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "bin",
+      "sehen",
+      "haben",
+      "kostet"
+    ],
+    "ans": "sehen",
+    "ar": "Balkondan güzel bahçeyi görebiliyoruz."
+  },
+  {
+    "id": "vb_A1_17",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "seyahat etmek / sürmek",
+    "sent": "Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "fährt",
+      "bezahlen",
+      "schließt",
+      "lerne"
+    ],
+    "ans": "fährt",
+    "ar": "Frankfurt treni saat 10'da kalkıyor."
+  },
+  {
+    "id": "vb_A1_18",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "uyumak",
+    "sent": "Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "verstehe",
+      "suchen",
+      "schlafe",
+      "lerne"
+    ],
+    "ans": "schlafe",
+    "ar": "Pazar günleri biraz daha uzun uyumayı severim."
+  },
+  {
+    "id": "vb_A1_19",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "yemek pişirmek",
+    "sent": "Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "spielen",
+      "kocht",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "kocht",
+    "ar": "Erkek kardeşim bu akşam domatesli makarna yapıyor."
+  },
+  {
+    "id": "vb_A1_20",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "oynamak",
+    "sent": "Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "finde",
+      "Sprechen",
+      "fährt",
+      "spielen"
+    ],
+    "ans": "spielen",
+    "ar": "Çocuklar bahçede neşeyle oynuyor."
+  },
+  {
+    "id": "vb_A1_21",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "sormak",
+    "sent": "Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "fragt",
+      "arbeitet",
+      "schlafe",
+      "wohnt"
+    ],
+    "ans": "fragt",
+    "ar": "Turist istasyona giden yolu soruyor."
+  },
+  {
+    "id": "vb_A1_22",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "cevap vermek",
+    "sent": "Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "kaufe",
+      "arbeitet",
+      "geben"
+    ],
+    "ans": "antworten",
+    "ar": "Lütfen mesajıma kısaca yanıt ver."
+  },
+  {
+    "id": "vb_A1_23",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "ihtiyacı olmak",
+    "sent": "Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "arbeitet",
+      "öffnet",
+      "brauche",
+      "Sprechen"
+    ],
+    "ans": "brauche",
+    "ar": "Kurs için yeni bir deftere ihtiyacım var."
+  },
+  {
+    "id": "vb_A1_24",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "aramak",
+    "sent": "Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "suchen",
+      "wohnt",
+      "bin",
+      "trinke"
+    ],
+    "ans": "suchen",
+    "ar": "Balkonlu, aydınlık bir daire arıyoruz."
+  },
+  {
+    "id": "vb_A1_25",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "bulmak",
+    "sent": "Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "Sprechen",
+      "kostet",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "finde",
+    "ar": "Almanca dil bilgisini çok mantıklı buluyorum."
+  },
+  {
+    "id": "vb_A1_26",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "vermek",
+    "sent": "Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "geben",
+      "fährt",
+      "macht",
+      "essen"
+    ],
+    "ans": "geben",
+    "ar": "Tuzu uzatabilir misin lütfen?"
+  },
+  {
+    "id": "vb_A1_27",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "almak",
+    "sent": "Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "wohnt",
+      "nehme",
+      "essen",
+      "macht"
+    ],
+    "ans": "nehme",
+    "ar": "Limonlu bir çay alayım, lütfen."
+  },
+  {
+    "id": "vb_A1_28",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "yardım etmek",
+    "sent": "Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "verstehe",
+      "helfen",
+      "essen",
+      "bezahlen"
+    ],
+    "ans": "helfen",
+    "ar": "Ödevde bana biraz yardımcı olabilir misin?"
+  },
+  {
+    "id": "vb_A1_29",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Ödemek",
+    "sent": "Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "kommst",
+      "liest",
+      "bezahlen",
+      "macht"
+    ],
+    "ans": "bezahlen",
+    "ar": "Nakit mi yoksa kartla mı ödemek istersin?"
+  },
+  {
+    "id": "vb_A1_30",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "mal olmak",
+    "sent": "Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kommst",
+      "finde",
+      "kostet",
+      "kocht"
+    ],
+    "ans": "kostet",
+    "ar": "Bugün çileğin kilosu ne kadar?"
+  },
+  {
+    "id": "vb_A1_31",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "açmak",
+    "sent": "Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "geben",
+      "öffnet",
+      "kostet",
+      "höre"
+    ],
+    "ans": "öffnet",
+    "ar": "Fırın sabah saat altıdan itibaren açılıyor."
+  },
+  {
+    "id": "vb_A1_32",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "kapatmak",
+    "sent": "Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "macht",
+      "kocht",
+      "lerne"
+    ],
+    "ans": "schließt",
+    "ar": "Müze maalesef bugün saat 17:00'de kapanıyor."
+  },
+  {
+    "id": "vb_A1_33",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "beklemek",
+    "sent": "Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "höre",
+      "helfen",
+      "fragt"
+    ],
+    "ans": "warten",
+    "ar": "On dakikadır metroyu bekliyoruz."
+  },
+  {
+    "id": "vb_A1_34",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "kalmak",
+    "sent": "Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "kaufe",
+      "bleibe",
+      "schlafe",
+      "arbeitet"
+    ],
+    "ans": "bleibe",
+    "ar": "Bugün yağmur yüzünden evde kalıyorum."
+  },
+  {
+    "id": "vb_A1_35",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "anlamak",
+    "sent": "Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "antworten",
+      "haben",
+      "verstehe",
+      "höre"
+    ],
+    "ans": "verstehe",
+    "ar": "Affedersiniz, bu kelimeyi anlamadım."
+  },
+  {
+    "id": "vb_A1_36",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "olmak",
+    "sent": "\"olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "haben",
+      "helfen",
+      "warten",
+      "sein"
+    ],
+    "ans": "sein",
+    "ar": "olmak"
+  },
+  {
+    "id": "vb_A1_37",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "sahip olmak",
+    "sent": "\"sahip olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kommen",
+      "haben",
+      "verstehen",
+      "warten"
+    ],
+    "ans": "haben",
+    "ar": "sahip olmak"
+  },
+  {
+    "id": "vb_A1_38",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "gitmek",
+    "sent": "\"gitmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "geben",
+      "spielen",
+      "gehen",
+      "fahren"
+    ],
+    "ans": "gehen",
+    "ar": "gitmek"
+  },
+  {
+    "id": "vb_A1_39",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "geliyor",
+    "sent": "\"geliyor\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "wohnen",
+      "kommen",
+      "haben",
+      "antworten"
+    ],
+    "ans": "kommen",
+    "ar": "geliyor"
+  },
+  {
+    "id": "vb_A1_40",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "oturmak / ikamet etmek",
+    "sent": "\"oturmak / ikamet etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bezahlen",
+      "wohnen",
+      "antworten",
+      "nehmen"
+    ],
+    "ans": "wohnen",
+    "ar": "oturmak / ikamet etmek"
+  },
+  {
+    "id": "vb_A1_41",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "öğrenmek",
+    "sent": "\"öğrenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "lernen",
+      "fragen",
+      "spielen",
+      "gehen"
+    ],
+    "ans": "lernen",
+    "ar": "öğrenmek"
+  },
+  {
+    "id": "vb_A1_42",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "konuşmak",
+    "sent": "\"konuşmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sprechen",
+      "lernen",
+      "helfen",
+      "trinken"
+    ],
+    "ans": "sprechen",
+    "ar": "konuşmak"
+  },
+  {
+    "id": "vb_A1_43",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "çalışmak",
+    "sent": "\"çalışmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "brauchen",
+      "arbeiten",
+      "sein",
+      "haben"
+    ],
+    "ans": "arbeiten",
+    "ar": "çalışmak"
+  },
+  {
+    "id": "vb_A1_44",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "içmek",
+    "sent": "\"içmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kaufen",
+      "kommen",
+      "arbeiten",
+      "trinken"
+    ],
+    "ans": "trinken",
+    "ar": "içmek"
+  },
+  {
+    "id": "vb_A1_45",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "yemek",
+    "sent": "\"yemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "spielen",
+      "gehen",
+      "warten",
+      "essen"
+    ],
+    "ans": "essen",
+    "ar": "yemek"
+  },
+  {
+    "id": "vb_A1_46",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "satın almak",
+    "sent": "\"satın almak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kaufen",
+      "sein",
+      "antworten",
+      "lesen"
+    ],
+    "ans": "kaufen",
+    "ar": "satın almak"
+  },
+  {
+    "id": "vb_A1_47",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "yapmak",
+    "sent": "\"yapmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "nehmen",
+      "brauchen",
+      "machen",
+      "schreiben"
+    ],
+    "ans": "machen",
+    "ar": "yapmak"
+  },
+  {
+    "id": "vb_A1_48",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "okumak",
+    "sent": "\"okumak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sehen",
+      "lesen",
+      "lernen",
+      "kochen"
+    ],
+    "ans": "lesen",
+    "ar": "okumak"
+  },
+  {
+    "id": "vb_A1_49",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "yazmak",
+    "sent": "\"yazmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kochen",
+      "schreiben",
+      "trinken",
+      "sein"
+    ],
+    "ans": "schreiben",
+    "ar": "yazmak"
+  },
+  {
+    "id": "vb_A1_50",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "duymak",
+    "sent": "\"duymak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kommen",
+      "hören",
+      "fahren",
+      "lernen"
+    ],
+    "ans": "hören",
+    "ar": "duymak"
+  },
+  {
+    "id": "vb_A1_51",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "görmek",
+    "sent": "\"görmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sehen",
+      "finden",
+      "schreiben",
+      "kosten"
+    ],
+    "ans": "sehen",
+    "ar": "görmek"
+  },
+  {
+    "id": "vb_A1_52",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "seyahat etmek / sürmek",
+    "sent": "\"seyahat etmek / sürmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "fahren",
+      "geben",
+      "arbeiten",
+      "schlafen"
+    ],
+    "ans": "fahren",
+    "ar": "seyahat etmek / sürmek"
+  },
+  {
+    "id": "vb_A1_53",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "uyumak",
+    "sent": "\"uyumak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "schlafen",
+      "trinken",
+      "lernen",
+      "bezahlen"
+    ],
+    "ans": "schlafen",
+    "ar": "uyumak"
+  },
+  {
+    "id": "vb_A1_54",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "yemek pişirmek",
+    "sent": "\"yemek pişirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "arbeiten",
+      "haben",
+      "kochen",
+      "kommen"
+    ],
+    "ans": "kochen",
+    "ar": "yemek pişirmek"
+  },
+  {
+    "id": "vb_A1_55",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "oynamak",
+    "sent": "\"oynamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "spielen",
+      "warten",
+      "helfen",
+      "gehen"
+    ],
+    "ans": "spielen",
+    "ar": "oynamak"
+  },
+  {
+    "id": "vb_A1_56",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "sormak",
+    "sent": "\"sormak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "schreiben",
+      "öffnen",
+      "gehen",
+      "fragen"
+    ],
+    "ans": "fragen",
+    "ar": "sormak"
+  },
+  {
+    "id": "vb_A1_57",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "cevap vermek",
+    "sent": "\"cevap vermek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kaufen",
+      "antworten",
+      "gehen",
+      "finden"
+    ],
+    "ans": "antworten",
+    "ar": "cevap vermek"
+  },
+  {
+    "id": "vb_A1_58",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "ihtiyacı olmak",
+    "sent": "\"ihtiyacı olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "spielen",
+      "brauchen",
+      "bleiben",
+      "fahren"
+    ],
+    "ans": "brauchen",
+    "ar": "ihtiyacı olmak"
+  },
+  {
+    "id": "vb_A1_59",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "aramak",
+    "sent": "\"aramak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "lesen",
+      "suchen",
+      "helfen",
+      "warten"
+    ],
+    "ans": "suchen",
+    "ar": "aramak"
+  },
+  {
+    "id": "vb_A1_60",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "bulmak",
+    "sent": "\"bulmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "essen",
+      "antworten",
+      "sein",
+      "finden"
+    ],
+    "ans": "finden",
+    "ar": "bulmak"
+  },
+  {
+    "id": "vb_A1_61",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "vermek",
+    "sent": "\"vermek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "geben",
+      "nehmen",
+      "bleiben",
+      "fragen"
+    ],
+    "ans": "geben",
+    "ar": "vermek"
+  },
+  {
+    "id": "vb_A1_62",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "almak",
+    "sent": "\"almak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gehen",
+      "nehmen",
+      "machen",
+      "schlafen"
+    ],
+    "ans": "nehmen",
+    "ar": "almak"
+  },
+  {
+    "id": "vb_A1_63",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "yardım etmek",
+    "sent": "\"yardım etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kommen",
+      "helfen",
+      "schließen",
+      "arbeiten"
+    ],
+    "ans": "helfen",
+    "ar": "yardım etmek"
+  },
+  {
+    "id": "vb_A1_64",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Ödemek",
+    "sent": "\"Ödemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sein",
+      "helfen",
+      "bezahlen",
+      "lernen"
+    ],
+    "ans": "bezahlen",
+    "ar": "Ödemek"
+  },
+  {
+    "id": "vb_A1_65",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "mal olmak",
+    "sent": "\"mal olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "fragen",
+      "essen",
+      "machen",
+      "kosten"
+    ],
+    "ans": "kosten",
+    "ar": "mal olmak"
+  },
+  {
+    "id": "vb_A1_66",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "açmak",
+    "sent": "\"açmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "öffnen",
+      "kochen",
+      "fragen",
+      "gehen"
+    ],
+    "ans": "öffnen",
+    "ar": "açmak"
+  },
+  {
+    "id": "vb_A1_67",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "kapatmak",
+    "sent": "\"kapatmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "lernen",
+      "suchen",
+      "schließen",
+      "bezahlen"
+    ],
+    "ans": "schließen",
+    "ar": "kapatmak"
+  },
+  {
+    "id": "vb_A1_68",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "beklemek",
+    "sent": "\"beklemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "lernen",
+      "warten",
+      "essen",
+      "arbeiten"
+    ],
+    "ans": "warten",
+    "ar": "beklemek"
+  },
+  {
+    "id": "vb_A1_69",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "kalmak",
+    "sent": "\"kalmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sehen",
+      "sein",
+      "finden",
+      "bleiben"
+    ],
+    "ans": "bleiben",
+    "ar": "kalmak"
+  },
+  {
+    "id": "vb_A1_70",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "anlamak",
+    "sent": "\"anlamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "wohnen",
+      "verstehen",
+      "öffnen",
+      "sprechen"
+    ],
+    "ans": "verstehen",
+    "ar": "anlamak"
+  },
+  {
+    "id": "vb_A1_71",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "olmak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ heute sehr glücklich.",
+    "opts": [
+      "kaufe",
+      "fährt",
+      "kocht",
+      "bin"
+    ],
+    "ans": "bin",
+    "ar": "Bugün çok mutluyum."
+  },
+  {
+    "id": "vb_A1_72",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "sahip olmak",
+    "sent": "Doğru fiili tamamlayın: Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "nehme",
+      "fährt",
+      "bin",
+      "haben"
+    ],
+    "ans": "haben",
+    "ar": "Berlin'de küçük bir dairemiz var."
+  },
+  {
+    "id": "vb_A1_73",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "gitmek",
+    "sent": "Doğru fiili tamamlayın: Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "bleibe",
+      "bezahlen",
+      "geht",
+      "helfen"
+    ],
+    "ans": "geht",
+    "ar": "Her sabah saat 8'de işe gider."
+  },
+  {
+    "id": "vb_A1_74",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "geliyor",
+    "sent": "Doğru fiili tamamlayın: Woher ___ du ursprünglich?",
+    "opts": [
+      "kocht",
+      "kommst",
+      "spielen",
+      "essen"
+    ],
+    "ans": "kommst",
+    "ar": "Aslen nerelisin?"
+  },
+  {
+    "id": "vb_A1_75",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "oturmak / ikamet etmek",
+    "sent": "Doğru fiili tamamlayın: Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "kocht",
+      "wohnt",
+      "schlafe",
+      "fährt"
+    ],
+    "ans": "wohnt",
+    "ar": "Kız kardeşim bir yıldır Münih'te yaşıyor."
+  },
+  {
+    "id": "vb_A1_76",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "öğrenmek",
+    "sent": "Doğru fiili tamamlayın: Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "macht",
+      "spielen",
+      "fährt",
+      "lerne"
+    ],
+    "ans": "lerne",
+    "ar": "Her gün yirmi dakika Almanca çalışıyorum."
+  },
+  {
+    "id": "vb_A1_77",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "konuşmak",
+    "sent": "Doğru fiili tamamlayın: ___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "macht",
+      "fragt",
+      "fährt",
+      "Sprechen"
+    ],
+    "ans": "Sprechen",
+    "ar": "İngilizce de konuşuyor musun yoksa sadece Almanca mı?"
+  },
+  {
+    "id": "vb_A1_78",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "çalışmak",
+    "sent": "Doğru fiili tamamlayın: Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "schließt",
+      "fährt",
+      "lerne"
+    ],
+    "ans": "arbeitet",
+    "ar": "Babam büyük bir hastanede çalışıyor."
+  },
+  {
+    "id": "vb_A1_79",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "içmek",
+    "sent": "Doğru fiili tamamlayın: Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "kocht",
+      "trinke",
+      "kommst",
+      "schlafe"
+    ],
+    "ans": "trinke",
+    "ar": "Kahvaltıda bir fincan kahve içmeyi severim."
+  },
+  {
+    "id": "vb_A1_80",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "yemek",
+    "sent": "Doğru fiili tamamlayın: Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "bezahlen",
+      "essen",
+      "antworten",
+      "arbeitet"
+    ],
+    "ans": "essen",
+    "ar": "Akşamları birlikte sıcak bir çorba içiyoruz."
+  },
+  {
+    "id": "vb_A1_81",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "satın almak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "kaufe",
+      "sehen",
+      "liest",
+      "verstehe"
+    ],
+    "ans": "kaufe",
+    "ar": "Pazardan taze elma ve ekmek alıyorum."
+  },
+  {
+    "id": "vb_A1_82",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "yapmak",
+    "sent": "Doğru fiili tamamlayın: Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "macht",
+      "suchen",
+      "geht",
+      "kommst"
+    ],
+    "ans": "macht",
+    "ar": "Önümüzdeki hafta sonu ne yapıyorsunuz?"
+  },
+  {
+    "id": "vb_A1_83",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "okumak",
+    "sent": "Doğru fiili tamamlayın: Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "antworten",
+      "brauche",
+      "liest",
+      "lerne"
+    ],
+    "ans": "liest",
+    "ar": "Akşamları sürükleyici bir roman okumayı sever."
+  },
+  {
+    "id": "vb_A1_84",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "yazmak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "bin",
+      "helfen",
+      "wohnt",
+      "schreibe"
+    ],
+    "ans": "schreibe",
+    "ar": "Arkadaşıma kısa bir e-posta yazıyorum."
+  },
+  {
+    "id": "vb_A1_85",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "duymak",
+    "sent": "Doğru fiili tamamlayın: Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "höre",
+      "lerne",
+      "öffnet",
+      "antworten"
+    ],
+    "ans": "höre",
+    "ar": "Otobüste her zaman Almanca bir podcast dinlerim."
+  },
+  {
+    "id": "vb_A1_86",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "görmek",
+    "sent": "Doğru fiili tamamlayın: Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "schlafe",
+      "macht",
+      "sehen",
+      "fährt"
+    ],
+    "ans": "sehen",
+    "ar": "Balkondan güzel bahçeyi görebiliyoruz."
+  },
+  {
+    "id": "vb_A1_87",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "seyahat etmek / sürmek",
+    "sent": "Doğru fiili tamamlayın: Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "verstehe",
+      "bin",
+      "fährt",
+      "warten"
+    ],
+    "ans": "fährt",
+    "ar": "Frankfurt treni saat 10'da kalkıyor."
+  },
+  {
+    "id": "vb_A1_88",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "uyumak",
+    "sent": "Doğru fiili tamamlayın: Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "spielen",
+      "bleibe",
+      "schlafe",
+      "essen"
+    ],
+    "ans": "schlafe",
+    "ar": "Pazar günleri biraz daha uzun uyumayı severim."
+  },
+  {
+    "id": "vb_A1_89",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "yemek pişirmek",
+    "sent": "Doğru fiili tamamlayın: Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "verstehe",
+      "kocht",
+      "schlafe",
+      "arbeitet"
+    ],
+    "ans": "kocht",
+    "ar": "Erkek kardeşim bu akşam domatesli makarna yapıyor."
+  },
+  {
+    "id": "vb_A1_90",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "oynamak",
+    "sent": "Doğru fiili tamamlayın: Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "geben",
+      "spielen",
+      "schließt",
+      "trinke"
+    ],
+    "ans": "spielen",
+    "ar": "Çocuklar bahçede neşeyle oynuyor."
+  },
+  {
+    "id": "vb_A1_91",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "sormak",
+    "sent": "Doğru fiili tamamlayın: Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "spielen",
+      "macht",
+      "öffnet",
+      "fragt"
+    ],
+    "ans": "fragt",
+    "ar": "Turist istasyona giden yolu soruyor."
+  },
+  {
+    "id": "vb_A1_92",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "cevap vermek",
+    "sent": "Doğru fiili tamamlayın: Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "suchen",
+      "öffnet",
+      "liest"
+    ],
+    "ans": "antworten",
+    "ar": "Lütfen mesajıma kısaca yanıt ver."
+  },
+  {
+    "id": "vb_A1_93",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "ihtiyacı olmak",
+    "sent": "Doğru fiili tamamlayın: Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "trinke",
+      "brauche",
+      "antworten",
+      "schlafe"
+    ],
+    "ans": "brauche",
+    "ar": "Kurs için yeni bir deftere ihtiyacım var."
+  },
+  {
+    "id": "vb_A1_94",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "aramak",
+    "sent": "Doğru fiili tamamlayın: Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "suchen",
+      "liest",
+      "geben",
+      "kaufe"
+    ],
+    "ans": "suchen",
+    "ar": "Balkonlu, aydınlık bir daire arıyoruz."
+  },
+  {
+    "id": "vb_A1_95",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "bulmak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "geht",
+      "bleibe",
+      "finde",
+      "suchen"
+    ],
+    "ans": "finde",
+    "ar": "Almanca dil bilgisini çok mantıklı buluyorum."
+  },
+  {
+    "id": "vb_A1_96",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "vermek",
+    "sent": "Doğru fiili tamamlayın: Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "schreibe",
+      "geben",
+      "schlafe",
+      "geht"
+    ],
+    "ans": "geben",
+    "ar": "Tuzu uzatabilir misin lütfen?"
+  },
+  {
+    "id": "vb_A1_97",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "almak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "schlafe",
+      "nehme",
+      "liest",
+      "brauche"
+    ],
+    "ans": "nehme",
+    "ar": "Limonlu bir çay alayım, lütfen."
+  },
+  {
+    "id": "vb_A1_98",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "yardım etmek",
+    "sent": "Doğru fiili tamamlayın: Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "fährt",
+      "helfen",
+      "suchen",
+      "kommst"
+    ],
+    "ans": "helfen",
+    "ar": "Ödevde bana biraz yardımcı olabilir misin?"
+  },
+  {
+    "id": "vb_A1_99",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Ödemek",
+    "sent": "Doğru fiili tamamlayın: Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "bleibe",
+      "Sprechen",
+      "bezahlen",
+      "bin"
+    ],
+    "ans": "bezahlen",
+    "ar": "Nakit mi yoksa kartla mı ödemek istersin?"
+  },
+  {
+    "id": "vb_A1_100",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "mal olmak",
+    "sent": "Doğru fiili tamamlayın: Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "essen",
+      "bleibe",
+      "kostet",
+      "bin"
+    ],
+    "ans": "kostet",
+    "ar": "Bugün çileğin kilosu ne kadar?"
+  },
+  {
+    "id": "vb_A1_101",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "açmak",
+    "sent": "Doğru fiili tamamlayın: Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "brauche",
+      "finde",
+      "arbeitet",
+      "öffnet"
+    ],
+    "ans": "öffnet",
+    "ar": "Fırın sabah saat altıdan itibaren açılıyor."
+  },
+  {
+    "id": "vb_A1_102",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "kapatmak",
+    "sent": "Doğru fiili tamamlayın: Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "höre",
+      "bezahlen",
+      "nehme"
+    ],
+    "ans": "schließt",
+    "ar": "Müze maalesef bugün saat 17:00'de kapanıyor."
+  },
+  {
+    "id": "vb_A1_103",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "beklemek",
+    "sent": "Doğru fiili tamamlayın: Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "geben",
+      "lerne",
+      "antworten"
+    ],
+    "ans": "warten",
+    "ar": "On dakikadır metroyu bekliyoruz."
+  },
+  {
+    "id": "vb_A1_104",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "kalmak",
+    "sent": "Doğru fiili tamamlayın: Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "fragt",
+      "bleibe",
+      "sehen",
+      "fährt"
+    ],
+    "ans": "bleibe",
+    "ar": "Bugün yağmur yüzünden evde kalıyorum."
+  },
+  {
+    "id": "vb_A1_105",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "anlamak",
+    "sent": "Doğru fiili tamamlayın: Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "schreibe",
+      "verstehe",
+      "spielen",
+      "arbeitet"
+    ],
+    "ans": "verstehe",
+    "ar": "Affedersiniz, bu kelimeyi anlamadım."
+  },
+  {
+    "id": "vb_A2_106",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "başlamak",
+    "sent": "Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "passt",
+      "fängt",
+      "vergiss",
+      "empfehlen"
+    ],
+    "ans": "fängt",
+    "ar": "Yeni A2 kursu önümüzdeki hafta ne zaman başlıyor?"
+  },
+  {
+    "id": "vb_A2_107",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "durmak",
+    "sent": "Es ___ endlich auf zu regnen.",
+    "opts": [
+      "absagen",
+      "danke",
+      "entschuldige",
+      "hört"
+    ],
+    "ans": "hört",
+    "ar": "Yağmur nihayet dindi."
+  },
+  {
+    "id": "vb_A2_108",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "davet etmek",
+    "sent": "Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "schenke",
+      "lade",
+      "passt",
+      "vereinbaren"
+    ],
+    "ans": "lade",
+    "ar": "Seni partime içtenlikle davet ediyorum."
+  },
+  {
+    "id": "vb_A2_109",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "alışveriş yapmak",
+    "sent": "Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "freuen",
+      "kaufen",
+      "ärgert",
+      "hört"
+    ],
+    "ans": "kaufen",
+    "ar": "Cumartesi günleri tüm haftanın alışverişini yaparız."
+  },
+  {
+    "id": "vb_A2_110",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "uyanmak",
+    "sent": "Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "repariert",
+      "entschuldige",
+      "gehört",
+      "stehe"
+    ],
+    "ans": "stehe",
+    "ar": "Hafta içi saat 6'da uyanıyorum."
+  },
+  {
+    "id": "vb_A2_111",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "yanında getirmek",
+    "sent": "Was soll ich zum Picknick ___?",
+    "opts": [
+      "anprobieren",
+      "mitbringen",
+      "vergiss",
+      "wandern"
+    ],
+    "ans": "mitbringen",
+    "ar": "Piknik için yanımda ne getirmeliyim?"
+  },
+  {
+    "id": "vb_A2_112",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "aramak (telefonla)",
+    "sent": "Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "repariert",
+      "rufe",
+      "träumen",
+      "hört"
+    ],
+    "ans": "rufe",
+    "ar": "Seni bugün akşam işten sonra arayacağım."
+  },
+  {
+    "id": "vb_A2_113",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "taşınmak",
+    "sent": "Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "verschieben",
+      "ziehen",
+      "bestellen",
+      "mieten"
+    ],
+    "ans": "ziehen",
+    "ar": "Gelecek ay daha büyük bir eve taşınıyoruz."
+  },
+  {
+    "id": "vb_A2_114",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "karşılamak",
+    "sent": "Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "verloren",
+      "holt",
+      "empfehlen",
+      "mitbringen"
+    ],
+    "ans": "holt",
+    "ar": "Arkadaşım beni havaalanında karşılıyor."
+  },
+  {
+    "id": "vb_A2_115",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "unutmak",
+    "sent": "Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "verschieben",
+      "interessiert",
+      "ziehen",
+      "vergiss"
+    ],
+    "ans": "vergiss",
+    "ar": "Lütfen pasaportunu unutma!"
+  },
+  {
+    "id": "vb_A2_116",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "kaybetmek",
+    "sent": "Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "wandern",
+      "vergiss",
+      "verloren",
+      "freuen"
+    ],
+    "ans": "verloren",
+    "ar": "Dün anahtarımı kaybettim."
+  },
+  {
+    "id": "vb_A2_117",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "kazanmak",
+    "sent": "Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "gewonnen",
+      "vereinbaren",
+      "fängt",
+      "vergiss"
+    ],
+    "ans": "gewonnen",
+    "ar": "Takımımız maçı kazandı."
+  },
+  {
+    "id": "vb_A2_118",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "açıklamak / anlatmak",
+    "sent": "Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "erklärt",
+      "verschieben",
+      "vereinbaren",
+      "erzählt"
+    ],
+    "ans": "erklärt",
+    "ar": "Öğretmen kuralı çok net bir şekilde açıklıyor."
+  },
+  {
+    "id": "vb_A2_119",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "anlatmak",
+    "sent": "Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "vergiss",
+      "besuchen",
+      "erklärt",
+      "erzählt"
+    ],
+    "ans": "erzählt",
+    "ar": "Dedem gençliğinden çok ilginç hikayeler anlatır."
+  },
+  {
+    "id": "vb_A2_120",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "ziyaret etmek",
+    "sent": "Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "ärgert",
+      "stehe",
+      "reservieren",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "Pazar günleri büyüklerimizi ziyaret ederiz."
+  },
+  {
+    "id": "vb_A2_121",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "rezervasyon yapmak",
+    "sent": "Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "wandern",
+      "reservieren",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "reservieren",
+    "ar": "Dört kişilik bir masa ayırtmak istiyorum."
+  },
+  {
+    "id": "vb_A2_122",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "tamir etmek",
+    "sent": "Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "liefert",
+      "passt",
+      "repariert",
+      "schenke"
+    ],
+    "ans": "repariert",
+    "ar": "Tamirci bozuk bisikletimi tamir ediyor."
+  },
+  {
+    "id": "vb_A2_123",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "tavsiye etmek",
+    "sent": "Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "ärgert",
+      "wandern",
+      "empfehlen",
+      "besuchen"
+    ],
+    "ans": "empfehlen",
+    "ar": "Bana hangi restoranı tavsiye edebilirsin?"
+  },
+  {
+    "id": "vb_A2_124",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "özür dilemek",
+    "sent": "Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "gehört",
+      "entschuldige",
+      "passt",
+      "reservieren"
+    ],
+    "ans": "entschuldige",
+    "ar": "Ufak gecikme için özür dilerim."
+  },
+  {
+    "id": "vb_A2_125",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "sevinmek",
+    "sent": "Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "danke",
+      "wandern",
+      "empfehlen",
+      "freuen"
+    ],
+    "ans": "freuen",
+    "ar": "Yaz tatili için çok heyecanlıyız."
+  },
+  {
+    "id": "vb_A2_126",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "rahatsız olmak",
+    "sent": "Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "lade",
+      "interessiert",
+      "stehe",
+      "ärgert"
+    ],
+    "ans": "ärgert",
+    "ar": "Sabahları trafikten çok rahatsız oluyor."
+  },
+  {
+    "id": "vb_A2_127",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "önemsemek",
+    "sent": "Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "mitbringen",
+      "erzählt",
+      "liefert",
+      "interessiert"
+    ],
+    "ans": "interessiert",
+    "ar": "Alman tarihine çok ilgili."
+  },
+  {
+    "id": "vb_A2_128",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "hayal kurmak",
+    "sent": "Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "träumen",
+      "mitbringen",
+      "rufe",
+      "liefert"
+    ],
+    "ans": "träumen",
+    "ar": "Birçok insan deniz kenarında bir ev hayali kurar."
+  },
+  {
+    "id": "vb_A2_129",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "randevu almak",
+    "sent": "Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "empfehlen",
+      "stehe",
+      "vereinbaren",
+      "besuchen"
+    ],
+    "ans": "vereinbaren",
+    "ar": "Aile hekiminden randevu almak istiyorum."
+  },
+  {
+    "id": "vb_A2_130",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "iptal etmek",
+    "sent": "Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "absagen",
+      "holt",
+      "hört",
+      "ärgert"
+    ],
+    "ans": "absagen",
+    "ar": "Maalesef yarınki buluşmamızı iptal etmem gerekiyor."
+  },
+  {
+    "id": "vb_A2_131",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "ertelemek",
+    "sent": "Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "erzählt",
+      "verschieben",
+      "wandern",
+      "liefert"
+    ],
+    "ans": "verschieben",
+    "ar": "Toplantıyı perşembe gününe erteleyebilir miyiz?"
+  },
+  {
+    "id": "vb_A2_132",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "sipariş etmek",
+    "sent": "Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "interessiert",
+      "kaufen"
+    ],
+    "ans": "bestellen",
+    "ar": "İki pizza ve iki şişe maden suyu sipariş ediyoruz."
+  },
+  {
+    "id": "vb_A2_133",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "teslim etmek",
+    "sent": "Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "anprobieren",
+      "liefert",
+      "erzählt",
+      "absagen"
+    ],
+    "ans": "liefert",
+    "ar": "Mağaza paketi iki gün içinde teslim ediyor."
+  },
+  {
+    "id": "vb_A2_134",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "kıyafet denemek",
+    "sent": "Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "gehört",
+      "anprobieren",
+      "freuen",
+      "fängt"
+    ],
+    "ans": "anprobieren",
+    "ar": "Bu kışlık ceketi hızlıca deneyebilir miyim?"
+  },
+  {
+    "id": "vb_A2_135",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "uymak",
+    "sent": "Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "besuchen",
+      "mitbringen",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "passt",
+    "ar": "Yeni pantolon üzerime tam oldu."
+  },
+  {
+    "id": "vb_A2_136",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "ilgili olmak",
+    "sent": "Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "gehört",
+      "besuchen",
+      "schenke",
+      "vereinbaren"
+    ],
+    "ans": "gehört",
+    "ar": "Buradaki siyah çanta kime ait?"
+  },
+  {
+    "id": "vb_A2_137",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "teşekkür etmek",
+    "sent": "Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "danke",
+      "mitbringen",
+      "bestellen",
+      "gehört"
+    ],
+    "ans": "danke",
+    "ar": "Hızlı yardımın için sana yürekten teşekkür ederim."
+  },
+  {
+    "id": "vb_A2_138",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "hediye etmek",
+    "sent": "Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "wandern",
+      "schenke",
+      "ärgert",
+      "mitbringen"
+    ],
+    "ans": "schenke",
+    "ar": "Noel'de anneme çiçek hediye ederim."
+  },
+  {
+    "id": "vb_A2_139",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "kiralamak",
+    "sent": "Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mitbringen",
+      "lade",
+      "mieten",
+      "vereinbaren"
+    ],
+    "ans": "mieten",
+    "ar": "Tatilde küçük bir araba kiralıyoruz."
+  },
+  {
+    "id": "vb_A2_140",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "yürüyüş yapmak",
+    "sent": "Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "gewonnen",
+      "wandern",
+      "erklärt",
+      "mieten"
+    ],
+    "ans": "wandern",
+    "ar": "Hafta sonları dağlarda yürüyüş yapmayı severiz."
+  },
+  {
+    "id": "vb_A2_141",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "başlamak",
+    "sent": "\"başlamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verlieren",
+      "anfangen",
+      "abholen",
+      "entschuldigen"
+    ],
+    "ans": "anfangen",
+    "ar": "başlamak"
+  },
+  {
+    "id": "vb_A2_142",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "durmak",
+    "sent": "\"durmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vereinbaren",
+      "träumen",
+      "verlieren",
+      "aufhören"
+    ],
+    "ans": "aufhören",
+    "ar": "durmak"
+  },
+  {
+    "id": "vb_A2_143",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "davet etmek",
+    "sent": "\"davet etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verlieren",
+      "reservieren",
+      "vergessen",
+      "einladen"
+    ],
+    "ans": "einladen",
+    "ar": "davet etmek"
+  },
+  {
+    "id": "vb_A2_144",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "alışveriş yapmak",
+    "sent": "\"alışveriş yapmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "aufstehen",
+      "verlieren",
+      "erklären",
+      "einkaufen"
+    ],
+    "ans": "einkaufen",
+    "ar": "alışveriş yapmak"
+  },
+  {
+    "id": "vb_A2_145",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "uyanmak",
+    "sent": "\"uyanmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "einkaufen",
+      "aufstehen",
+      "entschuldigen",
+      "anrufen"
+    ],
+    "ans": "aufstehen",
+    "ar": "uyanmak"
+  },
+  {
+    "id": "vb_A2_146",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "yanında getirmek",
+    "sent": "\"yanında getirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "einladen",
+      "vergessen",
+      "abholen",
+      "mitbringen"
+    ],
+    "ans": "mitbringen",
+    "ar": "yanında getirmek"
+  },
+  {
+    "id": "vb_A2_147",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "aramak (telefonla)",
+    "sent": "\"aramak (telefonla)\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "abholen",
+      "vereinbaren",
+      "einkaufen",
+      "anrufen"
+    ],
+    "ans": "anrufen",
+    "ar": "aramak (telefonla)"
+  },
+  {
+    "id": "vb_A2_148",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "taşınmak",
+    "sent": "\"taşınmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verschieben",
+      "interessieren",
+      "umziehen",
+      "passen"
+    ],
+    "ans": "umziehen",
+    "ar": "taşınmak"
+  },
+  {
+    "id": "vb_A2_149",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "karşılamak",
+    "sent": "\"karşılamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "abholen",
+      "träumen",
+      "verschieben",
+      "besuchen"
+    ],
+    "ans": "abholen",
+    "ar": "karşılamak"
+  },
+  {
+    "id": "vb_A2_150",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "unutmak",
+    "sent": "\"unutmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "anfangen",
+      "freuen",
+      "vergessen",
+      "passen"
+    ],
+    "ans": "vergessen",
+    "ar": "unutmak"
+  },
+  {
+    "id": "vb_A2_151",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "kaybetmek",
+    "sent": "\"kaybetmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verlieren",
+      "mitbringen",
+      "bestellen",
+      "reservieren"
+    ],
+    "ans": "verlieren",
+    "ar": "kaybetmek"
+  },
+  {
+    "id": "vb_A2_152",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "kazanmak",
+    "sent": "\"kazanmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "passen",
+      "aufstehen",
+      "verschieben",
+      "gewinnen"
+    ],
+    "ans": "gewinnen",
+    "ar": "kazanmak"
+  },
+  {
+    "id": "vb_A2_153",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "açıklamak / anlatmak",
+    "sent": "\"açıklamak / anlatmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "anrufen",
+      "vergessen",
+      "schenken",
+      "erklären"
+    ],
+    "ans": "erklären",
+    "ar": "açıklamak / anlatmak"
+  },
+  {
+    "id": "vb_A2_154",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "anlatmak",
+    "sent": "\"anlatmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erklären",
+      "wandern",
+      "anrufen",
+      "erzählen"
+    ],
+    "ans": "erzählen",
+    "ar": "anlatmak"
+  },
+  {
+    "id": "vb_A2_155",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "ziyaret etmek",
+    "sent": "\"ziyaret etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "entschuldigen",
+      "vereinbaren",
+      "besuchen",
+      "verschieben"
+    ],
+    "ans": "besuchen",
+    "ar": "ziyaret etmek"
+  },
+  {
+    "id": "vb_A2_156",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "rezervasyon yapmak",
+    "sent": "\"rezervasyon yapmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "reservieren",
+      "entschuldigen",
+      "empfehlen",
+      "gewinnen"
+    ],
+    "ans": "reservieren",
+    "ar": "rezervasyon yapmak"
+  },
+  {
+    "id": "vb_A2_157",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "tamir etmek",
+    "sent": "\"tamir etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "reparieren",
+      "umziehen",
+      "entschuldigen",
+      "erklären"
+    ],
+    "ans": "reparieren",
+    "ar": "tamir etmek"
+  },
+  {
+    "id": "vb_A2_158",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "tavsiye etmek",
+    "sent": "\"tavsiye etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "aufhören",
+      "bestellen",
+      "absagen",
+      "empfehlen"
+    ],
+    "ans": "empfehlen",
+    "ar": "tavsiye etmek"
+  },
+  {
+    "id": "vb_A2_159",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "özür dilemek",
+    "sent": "\"özür dilemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "wandern",
+      "träumen",
+      "bestellen",
+      "entschuldigen"
+    ],
+    "ans": "entschuldigen",
+    "ar": "özür dilemek"
+  },
+  {
+    "id": "vb_A2_160",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "sevinmek",
+    "sent": "\"sevinmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "freuen",
+      "anfangen",
+      "mitbringen",
+      "anprobieren"
+    ],
+    "ans": "freuen",
+    "ar": "sevinmek"
+  },
+  {
+    "id": "vb_A2_161",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "rahatsız olmak",
+    "sent": "\"rahatsız olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "danken",
+      "ärgern",
+      "mitbringen",
+      "einkaufen"
+    ],
+    "ans": "ärgern",
+    "ar": "rahatsız olmak"
+  },
+  {
+    "id": "vb_A2_162",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "önemsemek",
+    "sent": "\"önemsemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "ärgern",
+      "entschuldigen",
+      "gehören",
+      "interessieren"
+    ],
+    "ans": "interessieren",
+    "ar": "önemsemek"
+  },
+  {
+    "id": "vb_A2_163",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "hayal kurmak",
+    "sent": "\"hayal kurmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "träumen",
+      "entschuldigen",
+      "einkaufen",
+      "vereinbaren"
+    ],
+    "ans": "träumen",
+    "ar": "hayal kurmak"
+  },
+  {
+    "id": "vb_A2_164",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "randevu almak",
+    "sent": "\"randevu almak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "passen",
+      "abholen",
+      "vereinbaren",
+      "anprobieren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "randevu almak"
+  },
+  {
+    "id": "vb_A2_165",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "iptal etmek",
+    "sent": "\"iptal etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "absagen",
+      "umziehen",
+      "reparieren",
+      "vereinbaren"
+    ],
+    "ans": "absagen",
+    "ar": "iptal etmek"
+  },
+  {
+    "id": "vb_A2_166",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "ertelemek",
+    "sent": "\"ertelemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "aufstehen",
+      "verschieben",
+      "danken",
+      "gehören"
+    ],
+    "ans": "verschieben",
+    "ar": "ertelemek"
+  },
+  {
+    "id": "vb_A2_167",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "sipariş etmek",
+    "sent": "\"sipariş etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bestellen",
+      "abholen",
+      "entschuldigen",
+      "anfangen"
+    ],
+    "ans": "bestellen",
+    "ar": "sipariş etmek"
+  },
+  {
+    "id": "vb_A2_168",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "teslim etmek",
+    "sent": "\"teslim etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "liefern",
+      "mitbringen",
+      "reparieren",
+      "empfehlen"
+    ],
+    "ans": "liefern",
+    "ar": "teslim etmek"
+  },
+  {
+    "id": "vb_A2_169",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "kıyafet denemek",
+    "sent": "\"kıyafet denemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "danken",
+      "anprobieren",
+      "liefern",
+      "vergessen"
+    ],
+    "ans": "anprobieren",
+    "ar": "kıyafet denemek"
+  },
+  {
+    "id": "vb_A2_170",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "uymak",
+    "sent": "\"uymak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "schenken",
+      "freuen",
+      "anrufen",
+      "passen"
+    ],
+    "ans": "passen",
+    "ar": "uymak"
+  },
+  {
+    "id": "vb_A2_171",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "ilgili olmak",
+    "sent": "\"ilgili olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gehören",
+      "reservieren",
+      "ärgern",
+      "anrufen"
+    ],
+    "ans": "gehören",
+    "ar": "ilgili olmak"
+  },
+  {
+    "id": "vb_A2_172",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "teşekkür etmek",
+    "sent": "\"teşekkür etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "einladen",
+      "freuen",
+      "danken",
+      "gehören"
+    ],
+    "ans": "danken",
+    "ar": "teşekkür etmek"
+  },
+  {
+    "id": "vb_A2_173",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "hediye etmek",
+    "sent": "\"hediye etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "mieten",
+      "schenken",
+      "absagen",
+      "verlieren"
+    ],
+    "ans": "schenken",
+    "ar": "hediye etmek"
+  },
+  {
+    "id": "vb_A2_174",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "kiralamak",
+    "sent": "\"kiralamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "wandern",
+      "gehören",
+      "mieten",
+      "aufhören"
+    ],
+    "ans": "mieten",
+    "ar": "kiralamak"
+  },
+  {
+    "id": "vb_A2_175",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "yürüyüş yapmak",
+    "sent": "\"yürüyüş yapmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "mitbringen",
+      "anprobieren",
+      "entschuldigen",
+      "wandern"
+    ],
+    "ans": "wandern",
+    "ar": "yürüyüş yapmak"
+  },
+  {
+    "id": "vb_A2_176",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "başlamak",
+    "sent": "Doğru fiili tamamlayın: Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "ärgert",
+      "gewonnen",
+      "entschuldige",
+      "fängt"
+    ],
+    "ans": "fängt",
+    "ar": "Yeni A2 kursu önümüzdeki hafta ne zaman başlıyor?"
+  },
+  {
+    "id": "vb_A2_177",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "durmak",
+    "sent": "Doğru fiili tamamlayın: Es ___ endlich auf zu regnen.",
+    "opts": [
+      "hört",
+      "besuchen",
+      "anprobieren",
+      "mitbringen"
+    ],
+    "ans": "hört",
+    "ar": "Yağmur nihayet dindi."
+  },
+  {
+    "id": "vb_A2_178",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "davet etmek",
+    "sent": "Doğru fiili tamamlayın: Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "absagen",
+      "freuen",
+      "vergiss",
+      "lade"
+    ],
+    "ans": "lade",
+    "ar": "Seni partime içtenlikle davet ediyorum."
+  },
+  {
+    "id": "vb_A2_179",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "alışveriş yapmak",
+    "sent": "Doğru fiili tamamlayın: Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "kaufen",
+      "träumen",
+      "mitbringen",
+      "repariert"
+    ],
+    "ans": "kaufen",
+    "ar": "Cumartesi günleri tüm haftanın alışverişini yaparız."
+  },
+  {
+    "id": "vb_A2_180",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "uyanmak",
+    "sent": "Doğru fiili tamamlayın: Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "besuchen",
+      "holt",
+      "stehe",
+      "wandern"
+    ],
+    "ans": "stehe",
+    "ar": "Hafta içi saat 6'da uyanıyorum."
+  },
+  {
+    "id": "vb_A2_181",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "yanında getirmek",
+    "sent": "Doğru fiili tamamlayın: Was soll ich zum Picknick ___?",
+    "opts": [
+      "schenke",
+      "lade",
+      "mitbringen",
+      "erzählt"
+    ],
+    "ans": "mitbringen",
+    "ar": "Piknik için yanımda ne getirmeliyim?"
+  },
+  {
+    "id": "vb_A2_182",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "aramak (telefonla)",
+    "sent": "Doğru fiili tamamlayın: Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "ärgert",
+      "stehe",
+      "verschieben",
+      "rufe"
+    ],
+    "ans": "rufe",
+    "ar": "Seni bugün akşam işten sonra arayacağım."
+  },
+  {
+    "id": "vb_A2_183",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "taşınmak",
+    "sent": "Doğru fiili tamamlayın: Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "freuen",
+      "kaufen",
+      "stehe",
+      "ziehen"
+    ],
+    "ans": "ziehen",
+    "ar": "Gelecek ay daha büyük bir eve taşınıyoruz."
+  },
+  {
+    "id": "vb_A2_184",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "karşılamak",
+    "sent": "Doğru fiili tamamlayın: Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "träumen",
+      "reservieren",
+      "holt",
+      "stehe"
+    ],
+    "ans": "holt",
+    "ar": "Arkadaşım beni havaalanında karşılıyor."
+  },
+  {
+    "id": "vb_A2_185",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "unutmak",
+    "sent": "Doğru fiili tamamlayın: Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "vergiss",
+      "träumen",
+      "liefert",
+      "passt"
+    ],
+    "ans": "vergiss",
+    "ar": "Lütfen pasaportunu unutma!"
+  },
+  {
+    "id": "vb_A2_186",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "kaybetmek",
+    "sent": "Doğru fiili tamamlayın: Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "bestellen",
+      "verloren",
+      "lade",
+      "rufe"
+    ],
+    "ans": "verloren",
+    "ar": "Dün anahtarımı kaybettim."
+  },
+  {
+    "id": "vb_A2_187",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "kazanmak",
+    "sent": "Doğru fiili tamamlayın: Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "gehört",
+      "holt",
+      "gewonnen",
+      "lade"
+    ],
+    "ans": "gewonnen",
+    "ar": "Takımımız maçı kazandı."
+  },
+  {
+    "id": "vb_A2_188",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "açıklamak / anlatmak",
+    "sent": "Doğru fiili tamamlayın: Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "erklärt",
+      "fängt",
+      "gewonnen",
+      "besuchen"
+    ],
+    "ans": "erklärt",
+    "ar": "Öğretmen kuralı çok net bir şekilde açıklıyor."
+  },
+  {
+    "id": "vb_A2_189",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "anlatmak",
+    "sent": "Doğru fiili tamamlayın: Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "stehe",
+      "verschieben",
+      "erzählt",
+      "hört"
+    ],
+    "ans": "erzählt",
+    "ar": "Dedem gençliğinden çok ilginç hikayeler anlatır."
+  },
+  {
+    "id": "vb_A2_190",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "ziyaret etmek",
+    "sent": "Doğru fiili tamamlayın: Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "besuchen",
+      "absagen",
+      "entschuldige",
+      "anprobieren"
+    ],
+    "ans": "besuchen",
+    "ar": "Pazar günleri büyüklerimizi ziyaret ederiz."
+  },
+  {
+    "id": "vb_A2_191",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "rezervasyon yapmak",
+    "sent": "Doğru fiili tamamlayın: Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "kaufen",
+      "entschuldige",
+      "reservieren",
+      "lade"
+    ],
+    "ans": "reservieren",
+    "ar": "Dört kişilik bir masa ayırtmak istiyorum."
+  },
+  {
+    "id": "vb_A2_192",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "tamir etmek",
+    "sent": "Doğru fiili tamamlayın: Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "hört",
+      "repariert",
+      "absagen",
+      "mieten"
+    ],
+    "ans": "repariert",
+    "ar": "Tamirci bozuk bisikletimi tamir ediyor."
+  },
+  {
+    "id": "vb_A2_193",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "tavsiye etmek",
+    "sent": "Doğru fiili tamamlayın: Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "stehe",
+      "kaufen",
+      "empfehlen",
+      "verloren"
+    ],
+    "ans": "empfehlen",
+    "ar": "Bana hangi restoranı tavsiye edebilirsin?"
+  },
+  {
+    "id": "vb_A2_194",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "özür dilemek",
+    "sent": "Doğru fiili tamamlayın: Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "mitbringen",
+      "danke",
+      "entschuldige",
+      "freuen"
+    ],
+    "ans": "entschuldige",
+    "ar": "Ufak gecikme için özür dilerim."
+  },
+  {
+    "id": "vb_A2_195",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "sevinmek",
+    "sent": "Doğru fiili tamamlayın: Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "besuchen",
+      "freuen",
+      "passt",
+      "kaufen"
+    ],
+    "ans": "freuen",
+    "ar": "Yaz tatili için çok heyecanlıyız."
+  },
+  {
+    "id": "vb_A2_196",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "rahatsız olmak",
+    "sent": "Doğru fiili tamamlayın: Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "vereinbaren",
+      "reservieren",
+      "erzählt",
+      "ärgert"
+    ],
+    "ans": "ärgert",
+    "ar": "Sabahları trafikten çok rahatsız oluyor."
+  },
+  {
+    "id": "vb_A2_197",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "önemsemek",
+    "sent": "Doğru fiili tamamlayın: Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "stehe",
+      "besuchen",
+      "interessiert",
+      "fängt"
+    ],
+    "ans": "interessiert",
+    "ar": "Alman tarihine çok ilgili."
+  },
+  {
+    "id": "vb_A2_198",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "hayal kurmak",
+    "sent": "Doğru fiili tamamlayın: Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "erzählt",
+      "ziehen",
+      "freuen",
+      "träumen"
+    ],
+    "ans": "träumen",
+    "ar": "Birçok insan deniz kenarında bir ev hayali kurar."
+  },
+  {
+    "id": "vb_A2_199",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "randevu almak",
+    "sent": "Doğru fiili tamamlayın: Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "gewonnen",
+      "absagen",
+      "träumen",
+      "vereinbaren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "Aile hekiminden randevu almak istiyorum."
+  },
+  {
+    "id": "vb_A2_200",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "iptal etmek",
+    "sent": "Doğru fiili tamamlayın: Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "mieten",
+      "danke",
+      "mitbringen",
+      "absagen"
+    ],
+    "ans": "absagen",
+    "ar": "Maalesef yarınki buluşmamızı iptal etmem gerekiyor."
+  },
+  {
+    "id": "vb_A2_201",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "ertelemek",
+    "sent": "Doğru fiili tamamlayın: Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "hört",
+      "absagen",
+      "verschieben",
+      "vergiss"
+    ],
+    "ans": "verschieben",
+    "ar": "Toplantıyı perşembe gününe erteleyebilir miyiz?"
+  },
+  {
+    "id": "vb_A2_202",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "sipariş etmek",
+    "sent": "Doğru fiili tamamlayın: Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "mitbringen",
+      "bestellen",
+      "reservieren",
+      "holt"
+    ],
+    "ans": "bestellen",
+    "ar": "İki pizza ve iki şişe maden suyu sipariş ediyoruz."
+  },
+  {
+    "id": "vb_A2_203",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "teslim etmek",
+    "sent": "Doğru fiili tamamlayın: Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "schenke",
+      "liefert",
+      "verschieben",
+      "bestellen"
+    ],
+    "ans": "liefert",
+    "ar": "Mağaza paketi iki gün içinde teslim ediyor."
+  },
+  {
+    "id": "vb_A2_204",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "kıyafet denemek",
+    "sent": "Doğru fiili tamamlayın: Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "repariert",
+      "liefert",
+      "anprobieren",
+      "holt"
+    ],
+    "ans": "anprobieren",
+    "ar": "Bu kışlık ceketi hızlıca deneyebilir miyim?"
+  },
+  {
+    "id": "vb_A2_205",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "uymak",
+    "sent": "Doğru fiili tamamlayın: Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "verschieben",
+      "entschuldige",
+      "passt",
+      "hört"
+    ],
+    "ans": "passt",
+    "ar": "Yeni pantolon üzerime tam oldu."
+  },
+  {
+    "id": "vb_A2_206",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "ilgili olmak",
+    "sent": "Doğru fiili tamamlayın: Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "vergiss",
+      "passt",
+      "gehört",
+      "danke"
+    ],
+    "ans": "gehört",
+    "ar": "Buradaki siyah çanta kime ait?"
+  },
+  {
+    "id": "vb_A2_207",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "teşekkür etmek",
+    "sent": "Doğru fiili tamamlayın: Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "mieten",
+      "ärgert",
+      "schenke",
+      "danke"
+    ],
+    "ans": "danke",
+    "ar": "Hızlı yardımın için sana yürekten teşekkür ederim."
+  },
+  {
+    "id": "vb_A2_208",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "hediye etmek",
+    "sent": "Doğru fiili tamamlayın: Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "empfehlen",
+      "schenke",
+      "rufe",
+      "fängt"
+    ],
+    "ans": "schenke",
+    "ar": "Noel'de anneme çiçek hediye ederim."
+  },
+  {
+    "id": "vb_A2_209",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "kiralamak",
+    "sent": "Doğru fiili tamamlayın: Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mieten",
+      "gewonnen",
+      "reservieren",
+      "absagen"
+    ],
+    "ans": "mieten",
+    "ar": "Tatilde küçük bir araba kiralıyoruz."
+  },
+  {
+    "id": "vb_A2_210",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "yürüyüş yapmak",
+    "sent": "Doğru fiili tamamlayın: Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "verloren",
+      "wandern",
+      "entschuldige",
+      "ziehen"
+    ],
+    "ans": "wandern",
+    "ar": "Hafta sonları dağlarda yürüyüş yapmayı severiz."
+  },
+  {
+    "id": "vb_B1_211",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "karar vermek",
+    "sent": "Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "entscheiden",
+      "überzeugt",
+      "bestehen",
+      "verändert"
+    ],
+    "ans": "entscheiden",
+    "ar": "Yakında bir çözüm lehine karar vermeliyiz."
+  },
+  {
+    "id": "vb_B1_212",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "iş başvurusunda bulunmak",
+    "sent": "Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "reagiert",
+      "Erinnerst",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "bewirbt",
+    "ar": "O, hastanede bir işe başvuruyor."
+  },
+  {
+    "id": "vb_B1_213",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "hazırlanmak",
+    "sent": "Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "entwickelt",
+      "bestehen",
+      "bereite",
+      "verlassen"
+    ],
+    "ans": "bereite",
+    "ar": "B1 sınavına derinlemesine hazırlanıyorum."
+  },
+  {
+    "id": "vb_B1_214",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "paylaşmak",
+    "sent": "Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "unterstützt",
+      "überzeugt",
+      "schützen",
+      "nehme"
+    ],
+    "ans": "nehme",
+    "ar": "Gelecek hafta bir seminere katılıyorum."
+  },
+  {
+    "id": "vb_B1_215",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "şikayet etmek",
+    "sent": "Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "beschweren",
+      "beachten",
+      "erlaubt",
+      "hängen"
+    ],
+    "ans": "beschweren",
+    "ar": "Müşteriler oteldeki gürültüden şikayet ediyor."
+  },
+  {
+    "id": "vb_B1_216",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "hatırlamak",
+    "sent": "___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "vermeiden",
+      "verzichten",
+      "Erinnerst",
+      "diskutieren"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Kurstaki ilk günümüzü hala hatırlıyor musun?"
+  },
+  {
+    "id": "vb_B1_217",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "Alışmak",
+    "sent": "Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "entscheiden",
+      "gewöhnt",
+      "diskutieren",
+      "erlaubt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "İnsan soğuk havaya çabuk alışır."
+  },
+  {
+    "id": "vb_B1_218",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "unterstützt",
+      "informiere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "Arkadaşlarıma her zaman güvenebilirim."
+  },
+  {
+    "id": "vb_B1_219",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "vazgeçmek / olmadan yapabilmek",
+    "sent": "Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "ablehnen",
+      "verbessere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verzichten",
+    "ar": "Sabahları kahvesiz yapamam."
+  },
+  {
+    "id": "vb_B1_220",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "diskutieren",
+      "hängen",
+      "überzeugt",
+      "reagiert"
+    ],
+    "ans": "hängen",
+    "ar": "Planlarımız büyük ölçüde hava durumuna bağlı."
+  },
+  {
+    "id": "vb_B1_221",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "başarmak",
+    "sent": "Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "vergleichen",
+      "bestehen",
+      "informiere",
+      "verändert"
+    ],
+    "ans": "bestehen",
+    "ar": "Sınavda başarılı olacağına eminim."
+  },
+  {
+    "id": "vb_B1_222",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "karşılaştırmak",
+    "sent": "Man sollte immer Preise online ___.",
+    "opts": [
+      "verlassen",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "vergleichen",
+    "ar": "Online fiyatlar her zaman karşılaştırılmalıdır."
+  },
+  {
+    "id": "vb_B1_223",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ile meşgul olmak",
+    "sent": "Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "verlassen",
+      "kümmert",
+      "beschäftigt",
+      "verzichten"
+    ],
+    "ans": "beschäftigt",
+    "ar": "Yapay zeka ile derinlemesine ilgileniyor."
+  },
+  {
+    "id": "vb_B1_224",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "ilgilenmek",
+    "sent": "Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "entscheiden",
+      "schützen",
+      "kümmert",
+      "überzeugt"
+    ],
+    "ans": "kümmert",
+    "ar": "Tatil sırasında bitkilerle kim ilgileniyor?"
+  },
+  {
+    "id": "vb_B1_225",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "bilgi almak",
+    "sent": "Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "bewirbt",
+      "informiere",
+      "erlaubt",
+      "vergleichen"
+    ],
+    "ans": "informiere",
+    "ar": "Güncel haberleri düzenli olarak takip ediyorum."
+  },
+  {
+    "id": "vb_B1_226",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "tartışmak",
+    "sent": "Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "berichtet",
+      "diskutieren",
+      "verändert",
+      "kümmert"
+    ],
+    "ans": "diskutieren",
+    "ar": "Dersin içinde çevre korumayı tartışıyoruz."
+  },
+  {
+    "id": "vb_B1_227",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "ikna etmek",
+    "sent": "Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "bewirbt",
+      "nehme",
+      "verzichten",
+      "überzeugt"
+    ],
+    "ans": "überzeugt",
+    "ar": "Argümanların beni tamamen ikna etti."
+  },
+  {
+    "id": "vb_B1_228",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "desteklemek",
+    "sent": "Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "unterstützt",
+      "schlage",
+      "bereite",
+      "entwickelt"
+    ],
+    "ans": "unterstützt",
+    "ar": "Ailem her adımımda beni destekliyor."
+  },
+  {
+    "id": "vb_B1_229",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "geliştirmek",
+    "sent": "Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "vergleichen",
+      "verzichten",
+      "entwickelt",
+      "erlaubt"
+    ],
+    "ans": "entwickelt",
+    "ar": "Şirket yeni bir öğrenme uygulaması geliştiriyor."
+  },
+  {
+    "id": "vb_B1_230",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "değiştirmek",
+    "sent": "Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "nehme",
+      "verändert",
+      "warnen",
+      "bewirbt"
+    ],
+    "ans": "verändert",
+    "ar": "Dijitalleşme günlük hayatımızı hızla değiştiriyor."
+  },
+  {
+    "id": "vb_B1_231",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "geliştirmek, iyileştirmek",
+    "sent": "Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "erlaubt",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "verbessere",
+    "ar": "Günlük shadowing çalışmalarıyla telaffuzumu geliştiriyorum."
+  },
+  {
+    "id": "vb_B1_232",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "araştırmak",
+    "sent": "Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "überzeugt",
+      "erlaubt",
+      "verändert",
+      "erreichen"
+    ],
+    "ans": "erreichen",
+    "ar": "Azimle her hedefe ulaşılabilir."
+  },
+  {
+    "id": "vb_B1_233",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "dikkate almak",
+    "sent": "Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "warnen",
+      "beachten",
+      "verlassen",
+      "hängen"
+    ],
+    "ans": "beachten",
+    "ar": "Lütfen önemli güvenlik talimatlarını dikkate alın."
+  },
+  {
+    "id": "vb_B1_234",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Kaçınmak",
+    "sent": "Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "vermeiden",
+      "Erinnerst",
+      "schlage",
+      "vergleichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "İyi bir planlamayla birçok hatadan kaçınmak mümkündür."
+  },
+  {
+    "id": "vb_B1_235",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "tasarruf etmek",
+    "sent": "Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "schlage",
+      "kümmert",
+      "beachten"
+    ],
+    "ans": "spart",
+    "ar": "Bisikletle hem zamandan hem de paradan tasarruf ederiz."
+  },
+  {
+    "id": "vb_B1_236",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "korumak",
+    "sent": "Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "schützen",
+      "entscheiden",
+      "verbessere",
+      "warnen"
+    ],
+    "ans": "schützen",
+    "ar": "Aşılar tehlikeli enfeksiyonlara karşı korur."
+  },
+  {
+    "id": "vb_B1_237",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "uyarmak",
+    "sent": "Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "warnen",
+      "unterstützt",
+      "hängen",
+      "Erinnerst"
+    ],
+    "ans": "warnen",
+    "ar": "Uzmanlar internet dolandırıcılığına karşı uyarıyor."
+  },
+  {
+    "id": "vb_B1_238",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "etkileşime girmek",
+    "sent": "Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "verbietet",
+      "hängen",
+      "spart",
+      "reagiert"
+    ],
+    "ans": "reagiert",
+    "ar": "Yöneticin öneriye nasıl tepki gösterdi?"
+  },
+  {
+    "id": "vb_B1_239",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "sunmak",
+    "sent": "Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "gewöhnt",
+      "warnen",
+      "verlassen"
+    ],
+    "ans": "bietet",
+    "ar": "Şirket esnek çalışma saatleri sunuyor."
+  },
+  {
+    "id": "vb_B1_240",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "kabul etmek",
+    "sent": "Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "berichtet",
+      "bietet",
+      "nehme",
+      "beschweren"
+    ],
+    "ans": "nehme",
+    "ar": "Adil teklifini memnuniyetle kabul ediyorum."
+  },
+  {
+    "id": "vb_B1_241",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "reddetmek",
+    "sent": "Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "bietet",
+      "entwickelt",
+      "hängen",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "Maalesef hastalık nedeniyle daveti reddetmek zorundayım."
+  },
+  {
+    "id": "vb_B1_242",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "ikamet süresini uzatmak",
+    "sent": "Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "bestehen",
+      "schlage",
+      "unterstützt",
+      "verzichten"
+    ],
+    "ans": "schlage",
+    "ar": "Akşam saat 6'da buluşmayı öneriyorum."
+  },
+  {
+    "id": "vb_B1_243",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "rapor sunmak",
+    "sent": "Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "entwickelt",
+      "beschweren",
+      "unterstützt"
+    ],
+    "ans": "berichtet",
+    "ar": "Gazete bugün yeni proje hakkında bir haber veriyor."
+  },
+  {
+    "id": "vb_B1_244",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "izin vermek",
+    "sent": "Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "berichtet",
+      "erlaubt",
+      "verzichten",
+      "verbessere"
+    ],
+    "ans": "erlaubt",
+    "ar": "Yasa bu durumda istisnalara izin vermiyor."
+  },
+  {
+    "id": "vb_B1_245",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "yasaklamak",
+    "sent": "Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "berichtet",
+      "verbietet",
+      "schlage",
+      "verbessere"
+    ],
+    "ans": "verbietet",
+    "ar": "Tabela girişin önünde park etmeyi yasaklıyor."
+  },
+  {
+    "id": "vb_B1_246",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "karar vermek",
+    "sent": "\"karar vermek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "entwickeln",
+      "gewöhnen",
+      "vermeiden",
+      "entscheiden"
+    ],
+    "ans": "entscheiden",
+    "ar": "karar vermek"
+  },
+  {
+    "id": "vb_B1_247",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "iş başvurusunda bulunmak",
+    "sent": "\"iş başvurusunda bulunmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "kümmern",
+      "abhängen",
+      "entwickeln",
+      "bewerben"
+    ],
+    "ans": "bewerben",
+    "ar": "iş başvurusunda bulunmak"
+  },
+  {
+    "id": "vb_B1_248",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "hazırlanmak",
+    "sent": "\"hazırlanmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beschäftigen",
+      "verzichten",
+      "informieren",
+      "vorbereiten"
+    ],
+    "ans": "vorbereiten",
+    "ar": "hazırlanmak"
+  },
+  {
+    "id": "vb_B1_249",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "paylaşmak",
+    "sent": "\"paylaşmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "teilnehmen",
+      "entscheiden",
+      "warnen",
+      "verbieten"
+    ],
+    "ans": "teilnehmen",
+    "ar": "paylaşmak"
+  },
+  {
+    "id": "vb_B1_250",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "şikayet etmek",
+    "sent": "\"şikayet etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "ablehnen",
+      "bewerben",
+      "beschweren",
+      "vorschlagen"
+    ],
+    "ans": "beschweren",
+    "ar": "şikayet etmek"
+  },
+  {
+    "id": "vb_B1_251",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "hatırlamak",
+    "sent": "\"hatırlamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verzichten",
+      "reagieren",
+      "überzeugen",
+      "erinnern"
+    ],
+    "ans": "erinnern",
+    "ar": "hatırlamak"
+  },
+  {
+    "id": "vb_B1_252",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "Alışmak",
+    "sent": "\"Alışmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vorbereiten",
+      "verlassen",
+      "gewöhnen",
+      "überzeugen"
+    ],
+    "ans": "gewöhnen",
+    "ar": "Alışmak"
+  },
+  {
+    "id": "vb_B1_253",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "\"bağlı olmak / güvenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "sparen",
+      "bestehen",
+      "verlassen",
+      "anbieten"
+    ],
+    "ans": "verlassen",
+    "ar": "bağlı olmak / güvenmek"
+  },
+  {
+    "id": "vb_B1_254",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "vazgeçmek / olmadan yapabilmek",
+    "sent": "\"vazgeçmek / olmadan yapabilmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "warnen",
+      "verzichten",
+      "erreichen",
+      "entscheiden"
+    ],
+    "ans": "verzichten",
+    "ar": "vazgeçmek / olmadan yapabilmek"
+  },
+  {
+    "id": "vb_B1_255",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "\"bağlı olmak / güvenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "informieren",
+      "verbieten",
+      "abhängen",
+      "entscheiden"
+    ],
+    "ans": "abhängen",
+    "ar": "bağlı olmak / güvenmek"
+  },
+  {
+    "id": "vb_B1_256",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "başarmak",
+    "sent": "\"başarmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bestehen",
+      "anbieten",
+      "vorschlagen",
+      "vorbereiten"
+    ],
+    "ans": "bestehen",
+    "ar": "başarmak"
+  },
+  {
+    "id": "vb_B1_257",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "karşılaştırmak",
+    "sent": "\"karşılaştırmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beschweren",
+      "vergleichen",
+      "ablehnen",
+      "reagieren"
+    ],
+    "ans": "vergleichen",
+    "ar": "karşılaştırmak"
+  },
+  {
+    "id": "vb_B1_258",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ile meşgul olmak",
+    "sent": "\"ile meşgul olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "entscheiden",
+      "vorbereiten",
+      "beschäftigen",
+      "verbieten"
+    ],
+    "ans": "beschäftigen",
+    "ar": "ile meşgul olmak"
+  },
+  {
+    "id": "vb_B1_259",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "ilgilenmek",
+    "sent": "\"ilgilenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vorbereiten",
+      "bestehen",
+      "anbieten",
+      "kümmern"
+    ],
+    "ans": "kümmern",
+    "ar": "ilgilenmek"
+  },
+  {
+    "id": "vb_B1_260",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "bilgi almak",
+    "sent": "\"bilgi almak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "entscheiden",
+      "ablehnen",
+      "abhängen",
+      "informieren"
+    ],
+    "ans": "informieren",
+    "ar": "bilgi almak"
+  },
+  {
+    "id": "vb_B1_261",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "tartışmak",
+    "sent": "\"tartışmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vergleichen",
+      "sparen",
+      "diskutieren",
+      "beachten"
+    ],
+    "ans": "diskutieren",
+    "ar": "tartışmak"
+  },
+  {
+    "id": "vb_B1_262",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "ikna etmek",
+    "sent": "\"ikna etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "berichten",
+      "anbieten",
+      "überzeugen",
+      "erinnern"
+    ],
+    "ans": "überzeugen",
+    "ar": "ikna etmek"
+  },
+  {
+    "id": "vb_B1_263",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "desteklemek",
+    "sent": "\"desteklemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vorschlagen",
+      "warnen",
+      "gewöhnen",
+      "unterstützen"
+    ],
+    "ans": "unterstützen",
+    "ar": "desteklemek"
+  },
+  {
+    "id": "vb_B1_264",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "geliştirmek",
+    "sent": "\"geliştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "abhängen",
+      "entwickeln",
+      "verbessern",
+      "erreichen"
+    ],
+    "ans": "entwickeln",
+    "ar": "geliştirmek"
+  },
+  {
+    "id": "vb_B1_265",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "değiştirmek",
+    "sent": "\"değiştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "schützen",
+      "verändern",
+      "kümmern",
+      "gewöhnen"
+    ],
+    "ans": "verändern",
+    "ar": "değiştirmek"
+  },
+  {
+    "id": "vb_B1_266",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "geliştirmek, iyileştirmek",
+    "sent": "\"geliştirmek, iyileştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gewöhnen",
+      "verbessern",
+      "teilnehmen",
+      "vermeiden"
+    ],
+    "ans": "verbessern",
+    "ar": "geliştirmek, iyileştirmek"
+  },
+  {
+    "id": "vb_B1_267",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "araştırmak",
+    "sent": "\"araştırmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "berichten",
+      "erinnern",
+      "erreichen",
+      "beschäftigen"
+    ],
+    "ans": "erreichen",
+    "ar": "araştırmak"
+  },
+  {
+    "id": "vb_B1_268",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "dikkate almak",
+    "sent": "\"dikkate almak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vergleichen",
+      "anbieten",
+      "beachten",
+      "gewöhnen"
+    ],
+    "ans": "beachten",
+    "ar": "dikkate almak"
+  },
+  {
+    "id": "vb_B1_269",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Kaçınmak",
+    "sent": "\"Kaçınmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vorschlagen",
+      "entscheiden",
+      "kümmern",
+      "vermeiden"
+    ],
+    "ans": "vermeiden",
+    "ar": "Kaçınmak"
+  },
+  {
+    "id": "vb_B1_270",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "tasarruf etmek",
+    "sent": "\"tasarruf etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "warnen",
+      "verbieten",
+      "sparen",
+      "beachten"
+    ],
+    "ans": "sparen",
+    "ar": "tasarruf etmek"
+  },
+  {
+    "id": "vb_B1_271",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "korumak",
+    "sent": "\"korumak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "berichten",
+      "schützen",
+      "sparen",
+      "verzichten"
+    ],
+    "ans": "schützen",
+    "ar": "korumak"
+  },
+  {
+    "id": "vb_B1_272",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "uyarmak",
+    "sent": "\"uyarmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "unterstützen",
+      "warnen",
+      "schützen",
+      "verbessern"
+    ],
+    "ans": "warnen",
+    "ar": "uyarmak"
+  },
+  {
+    "id": "vb_B1_273",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "etkileşime girmek",
+    "sent": "\"etkileşime girmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erlauben",
+      "reagieren",
+      "erreichen",
+      "ablehnen"
+    ],
+    "ans": "reagieren",
+    "ar": "etkileşime girmek"
+  },
+  {
+    "id": "vb_B1_274",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "sunmak",
+    "sent": "\"sunmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verändern",
+      "anbieten",
+      "erlauben",
+      "unterstützen"
+    ],
+    "ans": "anbieten",
+    "ar": "sunmak"
+  },
+  {
+    "id": "vb_B1_275",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "kabul etmek",
+    "sent": "\"kabul etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vorschlagen",
+      "annehmen",
+      "verlassen",
+      "anbieten"
+    ],
+    "ans": "annehmen",
+    "ar": "kabul etmek"
+  },
+  {
+    "id": "vb_B1_276",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "reddetmek",
+    "sent": "\"reddetmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "vergleichen",
+      "vorschlagen",
+      "entscheiden",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "reddetmek"
+  },
+  {
+    "id": "vb_B1_277",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "ikamet süresini uzatmak",
+    "sent": "\"ikamet süresini uzatmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "überzeugen",
+      "verlassen",
+      "beschweren",
+      "vorschlagen"
+    ],
+    "ans": "vorschlagen",
+    "ar": "ikamet süresini uzatmak"
+  },
+  {
+    "id": "vb_B1_278",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "rapor sunmak",
+    "sent": "\"rapor sunmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "entwickeln",
+      "vermeiden",
+      "verlassen",
+      "berichten"
+    ],
+    "ans": "berichten",
+    "ar": "rapor sunmak"
+  },
+  {
+    "id": "vb_B1_279",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "izin vermek",
+    "sent": "\"izin vermek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beachten",
+      "vermeiden",
+      "erlauben",
+      "verändern"
+    ],
+    "ans": "erlauben",
+    "ar": "izin vermek"
+  },
+  {
+    "id": "vb_B1_280",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "yasaklamak",
+    "sent": "\"yasaklamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verbieten",
+      "vorschlagen",
+      "entscheiden",
+      "anbieten"
+    ],
+    "ans": "verbieten",
+    "ar": "yasaklamak"
+  },
+  {
+    "id": "vb_B1_281",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "karar vermek",
+    "sent": "Doğru fiili tamamlayın: Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "bietet",
+      "verzichten",
+      "entscheiden",
+      "reagiert"
+    ],
+    "ans": "entscheiden",
+    "ar": "Yakında bir çözüm lehine karar vermeliyiz."
+  },
+  {
+    "id": "vb_B1_282",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "iş başvurusunda bulunmak",
+    "sent": "Doğru fiili tamamlayın: Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "bewirbt",
+      "beschweren",
+      "bereite",
+      "entscheiden"
+    ],
+    "ans": "bewirbt",
+    "ar": "O, hastanede bir işe başvuruyor."
+  },
+  {
+    "id": "vb_B1_283",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "hazırlanmak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "beachten",
+      "verbessere",
+      "hängen",
+      "bereite"
+    ],
+    "ans": "bereite",
+    "ar": "B1 sınavına derinlemesine hazırlanıyorum."
+  },
+  {
+    "id": "vb_B1_284",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "paylaşmak",
+    "sent": "Doğru fiili tamamlayın: Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "entscheiden",
+      "nehme",
+      "bestehen",
+      "bietet"
+    ],
+    "ans": "nehme",
+    "ar": "Gelecek hafta bir seminere katılıyorum."
+  },
+  {
+    "id": "vb_B1_285",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "şikayet etmek",
+    "sent": "Doğru fiili tamamlayın: Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "gewöhnt",
+      "diskutieren",
+      "beschweren",
+      "verändert"
+    ],
+    "ans": "beschweren",
+    "ar": "Müşteriler oteldeki gürültüden şikayet ediyor."
+  },
+  {
+    "id": "vb_B1_286",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "hatırlamak",
+    "sent": "Doğru fiili tamamlayın: ___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "Erinnerst",
+      "ablehnen",
+      "spart",
+      "verändert"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Kurstaki ilk günümüzü hala hatırlıyor musun?"
+  },
+  {
+    "id": "vb_B1_287",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "Alışmak",
+    "sent": "Doğru fiili tamamlayın: Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "erreichen",
+      "Erinnerst",
+      "berichtet",
+      "gewöhnt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "İnsan soğuk havaya çabuk alışır."
+  },
+  {
+    "id": "vb_B1_288",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "Doğru fiili tamamlayın: Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "verlassen",
+      "kümmert",
+      "entscheiden",
+      "entwickelt"
+    ],
+    "ans": "verlassen",
+    "ar": "Arkadaşlarıma her zaman güvenebilirim."
+  },
+  {
+    "id": "vb_B1_289",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "vazgeçmek / olmadan yapabilmek",
+    "sent": "Doğru fiili tamamlayın: Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "reagiert",
+      "verzichten",
+      "beachten",
+      "nehme"
+    ],
+    "ans": "verzichten",
+    "ar": "Sabahları kahvesiz yapamam."
+  },
+  {
+    "id": "vb_B1_290",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "bağlı olmak / güvenmek",
+    "sent": "Doğru fiili tamamlayın: Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "nehme",
+      "vermeiden",
+      "hängen",
+      "Erinnerst"
+    ],
+    "ans": "hängen",
+    "ar": "Planlarımız büyük ölçüde hava durumuna bağlı."
+  },
+  {
+    "id": "vb_B1_291",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "başarmak",
+    "sent": "Doğru fiili tamamlayın: Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "entwickelt",
+      "bestehen",
+      "reagiert",
+      "bietet"
+    ],
+    "ans": "bestehen",
+    "ar": "Sınavda başarılı olacağına eminim."
+  },
+  {
+    "id": "vb_B1_292",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "karşılaştırmak",
+    "sent": "Doğru fiili tamamlayın: Man sollte immer Preise online ___.",
+    "opts": [
+      "verbietet",
+      "überzeugt",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "vergleichen",
+    "ar": "Online fiyatlar her zaman karşılaştırılmalıdır."
+  },
+  {
+    "id": "vb_B1_293",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "ile meşgul olmak",
+    "sent": "Doğru fiili tamamlayın: Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "beschäftigt",
+      "erreichen",
+      "diskutieren",
+      "nehme"
+    ],
+    "ans": "beschäftigt",
+    "ar": "Yapay zeka ile derinlemesine ilgileniyor."
+  },
+  {
+    "id": "vb_B1_294",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "ilgilenmek",
+    "sent": "Doğru fiili tamamlayın: Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "erreichen",
+      "beschweren",
+      "bewirbt",
+      "kümmert"
+    ],
+    "ans": "kümmert",
+    "ar": "Tatil sırasında bitkilerle kim ilgileniyor?"
+  },
+  {
+    "id": "vb_B1_295",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "bilgi almak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "bietet",
+      "überzeugt",
+      "gewöhnt",
+      "informiere"
+    ],
+    "ans": "informiere",
+    "ar": "Güncel haberleri düzenli olarak takip ediyorum."
+  },
+  {
+    "id": "vb_B1_296",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "tartışmak",
+    "sent": "Doğru fiili tamamlayın: Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "erlaubt",
+      "verbessere",
+      "bietet",
+      "diskutieren"
+    ],
+    "ans": "diskutieren",
+    "ar": "Dersin içinde çevre korumayı tartışıyoruz."
+  },
+  {
+    "id": "vb_B1_297",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "ikna etmek",
+    "sent": "Doğru fiili tamamlayın: Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "schützen",
+      "hängen",
+      "überzeugt",
+      "reagiert"
+    ],
+    "ans": "überzeugt",
+    "ar": "Argümanların beni tamamen ikna etti."
+  },
+  {
+    "id": "vb_B1_298",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "desteklemek",
+    "sent": "Doğru fiili tamamlayın: Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "unterstützt",
+      "ablehnen",
+      "berichtet",
+      "reagiert"
+    ],
+    "ans": "unterstützt",
+    "ar": "Ailem her adımımda beni destekliyor."
+  },
+  {
+    "id": "vb_B1_299",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "geliştirmek",
+    "sent": "Doğru fiili tamamlayın: Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "unterstützt",
+      "beschweren",
+      "bewirbt",
+      "entwickelt"
+    ],
+    "ans": "entwickelt",
+    "ar": "Şirket yeni bir öğrenme uygulaması geliştiriyor."
+  },
+  {
+    "id": "vb_B1_300",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "değiştirmek",
+    "sent": "Doğru fiili tamamlayın: Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "verbessere",
+      "informiere",
+      "entwickelt",
+      "verändert"
+    ],
+    "ans": "verändert",
+    "ar": "Dijitalleşme günlük hayatımızı hızla değiştiriyor."
+  },
+  {
+    "id": "vb_B1_301",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "geliştirmek, iyileştirmek",
+    "sent": "Doğru fiili tamamlayın: Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "verbessere",
+      "schützen",
+      "spart",
+      "kümmert"
+    ],
+    "ans": "verbessere",
+    "ar": "Günlük shadowing çalışmalarıyla telaffuzumu geliştiriyorum."
+  },
+  {
+    "id": "vb_B1_302",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "araştırmak",
+    "sent": "Doğru fiili tamamlayın: Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "schützen",
+      "verbietet",
+      "erreichen",
+      "vermeiden"
+    ],
+    "ans": "erreichen",
+    "ar": "Azimle her hedefe ulaşılabilir."
+  },
+  {
+    "id": "vb_B1_303",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "dikkate almak",
+    "sent": "Doğru fiili tamamlayın: Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "überzeugt",
+      "beachten",
+      "kümmert",
+      "spart"
+    ],
+    "ans": "beachten",
+    "ar": "Lütfen önemli güvenlik talimatlarını dikkate alın."
+  },
+  {
+    "id": "vb_B1_304",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Kaçınmak",
+    "sent": "Doğru fiili tamamlayın: Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "bereite",
+      "vermeiden",
+      "hängen",
+      "bestehen"
+    ],
+    "ans": "vermeiden",
+    "ar": "İyi bir planlamayla birçok hatadan kaçınmak mümkündür."
+  },
+  {
+    "id": "vb_B1_305",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "tasarruf etmek",
+    "sent": "Doğru fiili tamamlayın: Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "verbessere",
+      "verbietet",
+      "warnen"
+    ],
+    "ans": "spart",
+    "ar": "Bisikletle hem zamandan hem de paradan tasarruf ederiz."
+  },
+  {
+    "id": "vb_B1_306",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "korumak",
+    "sent": "Doğru fiili tamamlayın: Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "schützen",
+      "reagiert",
+      "erlaubt",
+      "hängen"
+    ],
+    "ans": "schützen",
+    "ar": "Aşılar tehlikeli enfeksiyonlara karşı korur."
+  },
+  {
+    "id": "vb_B1_307",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "uyarmak",
+    "sent": "Doğru fiili tamamlayın: Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "nehme",
+      "warnen",
+      "bereite",
+      "überzeugt"
+    ],
+    "ans": "warnen",
+    "ar": "Uzmanlar internet dolandırıcılığına karşı uyarıyor."
+  },
+  {
+    "id": "vb_B1_308",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "etkileşime girmek",
+    "sent": "Doğru fiili tamamlayın: Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "reagiert",
+      "diskutieren",
+      "warnen",
+      "schützen"
+    ],
+    "ans": "reagiert",
+    "ar": "Yöneticin öneriye nasıl tepki gösterdi?"
+  },
+  {
+    "id": "vb_B1_309",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "sunmak",
+    "sent": "Doğru fiili tamamlayın: Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "verändert",
+      "reagiert",
+      "nehme"
+    ],
+    "ans": "bietet",
+    "ar": "Şirket esnek çalışma saatleri sunuyor."
+  },
+  {
+    "id": "vb_B1_310",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "kabul etmek",
+    "sent": "Doğru fiili tamamlayın: Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "entscheiden",
+      "nehme",
+      "spart",
+      "schlage"
+    ],
+    "ans": "nehme",
+    "ar": "Adil teklifini memnuniyetle kabul ediyorum."
+  },
+  {
+    "id": "vb_B1_311",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "reddetmek",
+    "sent": "Doğru fiili tamamlayın: Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "informiere",
+      "ablehnen",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "ablehnen",
+    "ar": "Maalesef hastalık nedeniyle daveti reddetmek zorundayım."
+  },
+  {
+    "id": "vb_B1_312",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "ikamet süresini uzatmak",
+    "sent": "Doğru fiili tamamlayın: Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "erlaubt",
+      "beschäftigt",
+      "schlage",
+      "warnen"
+    ],
+    "ans": "schlage",
+    "ar": "Akşam saat 6'da buluşmayı öneriyorum."
+  },
+  {
+    "id": "vb_B1_313",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "rapor sunmak",
+    "sent": "Doğru fiili tamamlayın: Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "beschäftigt",
+      "gewöhnt",
+      "erlaubt"
+    ],
+    "ans": "berichtet",
+    "ar": "Gazete bugün yeni proje hakkında bir haber veriyor."
+  },
+  {
+    "id": "vb_B1_314",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "izin vermek",
+    "sent": "Doğru fiili tamamlayın: Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "überzeugt",
+      "reagiert",
+      "bereite",
+      "erlaubt"
+    ],
+    "ans": "erlaubt",
+    "ar": "Yasa bu durumda istisnalara izin vermiyor."
+  },
+  {
+    "id": "vb_B1_315",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "yasaklamak",
+    "sent": "Doğru fiili tamamlayın: Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "erreichen",
+      "nehme",
+      "verzichten",
+      "verbietet"
+    ],
+    "ans": "verbietet",
+    "ar": "Tabela girişin önünde park etmeyi yasaklıyor."
+  },
+  {
+    "id": "vb_B2_316",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "dikkate almak / göz önünde bulundurmak",
+    "sent": "Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "erfordert",
+      "beeinflussen",
+      "zweifelt"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "Bu planlamada tüm maliyetleri hesaba katmalıyız."
+  },
+  {
+    "id": "vb_B2_317",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "etkilemek",
+    "sent": "Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "beeinflussen",
+      "wirkt",
+      "erweitert",
+      "gewährleisten"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Sosyal medya, fikir oluşumu üzerinde güçlü bir etkiye sahiptir."
+  },
+  {
+    "id": "vb_B2_318",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "katkıda bulunmak",
+    "sent": "Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "hebt",
+      "abwägen",
+      "trägt",
+      "fördert"
+    ],
+    "ans": "trägt",
+    "ar": "Düzenli spor sağlığa büyük katkı sağlar."
+  },
+  {
+    "id": "vb_B2_319",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "şart koşmak",
+    "sent": "Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "hinweisen",
+      "erschweren",
+      "setzt",
+      "zweifelt"
+    ],
+    "ans": "setzt",
+    "ar": "Bu iş, mükemmel derecede Almanca bilmeyi şart koşuyor."
+  },
+  {
+    "id": "vb_B2_320",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "uygulamak",
+    "sent": "Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "gewährleisten",
+      "durchsetzen",
+      "scheiterte",
+      "wirkt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "Yenilikçi fikrini kabul ettirmeyi ve ekip içinde başarılı kılmayı başardı."
+  },
+  {
+    "id": "vb_B2_321",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "sahip olmak",
+    "sent": "Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "berücksichtigen",
+      "scheiterte",
+      "hebt",
+      "verfügt"
+    ],
+    "ans": "verfügt",
+    "ar": "Uzun yıllara dayanan bir mesleki deneyime sahip."
+  },
+  {
+    "id": "vb_B2_322",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "gerektirmek",
+    "sent": "Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "übernimmt",
+      "gewährleisten",
+      "erfordert",
+      "berücksichtigen"
+    ],
+    "ans": "erfordert",
+    "ar": "B2 sınavı derinlemesine bir hazırlık gerektirir."
+  },
+  {
+    "id": "vb_B2_323",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Üstesinden gelmek",
+    "sent": "Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "bewältigen",
+      "trägt",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bewältigen",
+    "ar": "Zorlu krizlerin üstesinden birlikte gelebiliriz."
+  },
+  {
+    "id": "vb_B2_324",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garanti etmek",
+    "sent": "Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "festhalten",
+      "abwägen",
+      "beeinflussen",
+      "gewährleisten"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Net standartlar yüksek bakım kalitesini garanti eder."
+  },
+  {
+    "id": "vb_B2_325",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "pratiğe dökmek",
+    "sent": "Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "gehen",
+      "hinterfragen",
+      "trägt",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "Yeni öneriler Mayıs ayından itibaren uygulamaya konulacak."
+  },
+  {
+    "id": "vb_B2_326",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "eleştirel bir şekilde sorgulamak",
+    "sent": "Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "entschärfen",
+      "scheiterte",
+      "abwägen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "Online kaynaklar her zaman eleştirel bir gözle kontrol edilmelidir."
+  },
+  {
+    "id": "vb_B2_327",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "ile çelişmek",
+    "sent": "Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "durchsetzen",
+      "widerspricht",
+      "erfordert",
+      "verschärfen"
+    ],
+    "ans": "widerspricht",
+    "ar": "Bu çalışma önceki varsayımlarla çelişiyor."
+  },
+  {
+    "id": "vb_B2_328",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Vurgulamak",
+    "sent": "Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "erfordert",
+      "zweifelt",
+      "hebt",
+      "verschärfen"
+    ],
+    "ans": "hebt",
+    "ar": "Konuşmacı uzun vadeli avantajları vurguluyor."
+  },
+  {
+    "id": "vb_B2_329",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "görselleştirmek",
+    "sent": "Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "veranschaulicht",
+      "fördert",
+      "widerspricht",
+      "berücksichtigen"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "İyi bir grafik karmaşık ilişkileri açıklar."
+  },
+  {
+    "id": "vb_B2_330",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "kısıtlamak",
+    "sent": "Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "trägt",
+      "beeinflussen",
+      "veranschaulicht",
+      "schränken"
+    ],
+    "ans": "schränken",
+    "ar": "Yeni kurallar merkezdeki araç trafiğini kısıtlıyor."
+  },
+  {
+    "id": "vb_B2_331",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "genişletmek",
+    "sent": "Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "gelingt",
+      "berücksichtigen",
+      "erweitert",
+      "verschärfen"
+    ],
+    "ans": "erweitert",
+    "ar": "Okuyarak insan kelime dağarcığını muazzam ölçüde genişletir."
+  },
+  {
+    "id": "vb_B2_332",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "derinleştirmek",
+    "sent": "Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "vertiefen",
+      "beeinflussen",
+      "schränken",
+      "berücksichtigen"
+    ],
+    "ans": "vertiefen",
+    "ar": "Kursta Konjunktiv II hakkındaki bilgimizi derinleştiriyoruz."
+  },
+  {
+    "id": "vb_B2_333",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "başarısız olmak",
+    "sent": "Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "zweifelt",
+      "scheiterte",
+      "verschärfen",
+      "gewährleisten"
+    ],
+    "ans": "scheiterte",
+    "ar": "Proje maalesef finansman eksikliği nedeniyle başarısız oldu."
+  },
+  {
+    "id": "vb_B2_334",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "başarmak",
+    "sent": "Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "hinterfragen",
+      "hinweisen",
+      "gelingt",
+      "vertiefen"
+    ],
+    "ans": "gelingt",
+    "ar": "Disiplinle herkes akıcı bir şekilde konuşmayı başarabilir."
+  },
+  {
+    "id": "vb_B2_335",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "şüphelenmek",
+    "sent": "Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "verfügt",
+      "zweifelt",
+      "belegen",
+      "erweitert"
+    ],
+    "ans": "zweifelt",
+    "ar": "Kimse mesleki yetkinliğinden şüphe etmiyor."
+  },
+  {
+    "id": "vb_B2_336",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "onaylamak",
+    "sent": "Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "scheiterte",
+      "erschweren",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bestätigen",
+    "ar": "Güncel rakamlar bu olumlu eğilimi doğruluyor."
+  },
+  {
+    "id": "vb_B2_337",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "kanıtlamak",
+    "sent": "Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "belegen",
+      "entschärfen",
+      "veranschaulicht",
+      "erleichtern"
+    ],
+    "ans": "belegen",
+    "ar": "Bilimsel çalışmalar SRS (aralıklı tekrar) yönteminin faydasını kanıtlıyor."
+  },
+  {
+    "id": "vb_B2_338",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "kötüleştirmek",
+    "sent": "Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "festhalten",
+      "belegen",
+      "erfordert"
+    ],
+    "ans": "verschärfen",
+    "ar": "Kira artışları konut piyasasındaki durumu kötüleştiriyor."
+  },
+  {
+    "id": "vb_B2_339",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "yatıştırmak",
+    "sent": "Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "setzt",
+      "fordert",
+      "entschärfen",
+      "bewältigen"
+    ],
+    "ans": "entschärfen",
+    "ar": "Açık konuşmalar anlaşmazlıkları erkenden çözer."
+  },
+  {
+    "id": "vb_B2_340",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "kolaylaştırmak",
+    "sent": "Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "erleichtern",
+      "abwägen",
+      "übernimmt",
+      "trägt"
+    ],
+    "ans": "erleichtern",
+    "ar": "Dijital araçlar günlük dokümantasyonu kolaylaştırıyor."
+  },
+  {
+    "id": "vb_B2_341",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "zorlaştırmak",
+    "sent": "Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "trägt",
+      "hinweisen",
+      "entschärfen",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "Belirsiz talimatlar iş birliğini zorlaştırıyor."
+  },
+  {
+    "id": "vb_B2_342",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "pekiştirmek",
+    "sent": "Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "vertiefen",
+      "zweifelt",
+      "fördert",
+      "verfügt"
+    ],
+    "ans": "fördert",
+    "ar": "Devlet, yenilenebilir enerjileri hedefli bir şekilde destekliyor."
+  },
+  {
+    "id": "vb_B2_343",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "talep etmek",
+    "sent": "Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "gewährleisten",
+      "hinterfragen",
+      "fordert",
+      "zweifelt"
+    ],
+    "ans": "fordert",
+    "ar": "Sendika daha adil çalışma koşulları talep ediyor."
+  },
+  {
+    "id": "vb_B2_344",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "varsaymak",
+    "sent": "Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "umgesetzt",
+      "widerspricht",
+      "gehen",
+      "berücksichtigen"
+    ],
+    "ans": "gehen",
+    "ar": "Randevunun zamanında gerçekleşeceğini varsayıyoruz."
+  },
+  {
+    "id": "vb_B2_345",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "işaret etmek",
+    "sent": "Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinterfragen",
+      "erleichtern",
+      "hinweisen",
+      "berücksichtigen"
+    ],
+    "ans": "hinweisen",
+    "ar": "Bu süreye açıkça dikkat çekmek istiyorum."
+  },
+  {
+    "id": "vb_B2_346",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "üstlenmek",
+    "sent": "Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "bestätigen",
+      "verfügt",
+      "fördert",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "Nisan ayından itibaren departman yönetimini devralıyor."
+  },
+  {
+    "id": "vb_B2_347",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "anlayışla karşılamak",
+    "sent": "Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "festhalten",
+      "nachvollziehen",
+      "schränken",
+      "vertiefen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "Kararını gayet iyi anlayabiliyorum."
+  },
+  {
+    "id": "vb_B2_348",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "etkilemek",
+    "sent": "Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "beeinflussen",
+      "fordert",
+      "wirkt",
+      "berücksichtigen"
+    ],
+    "ans": "wirkt",
+    "ar": "Uykusuzluk konsantrasyonu olumsuz etkiler."
+  },
+  {
+    "id": "vb_B2_349",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "dengelemek",
+    "sent": "Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "nachvollziehen",
+      "bewältigen",
+      "abwägen",
+      "erfordert"
+    ],
+    "ans": "abwägen",
+    "ar": "Büyük adımlardan önce tüm riskleri tartmak gerekir."
+  },
+  {
+    "id": "vb_B2_350",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "doğrulamak/sabitlemek",
+    "sent": "Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "scheiterte",
+      "vertiefen",
+      "hinweisen",
+      "festhalten"
+    ],
+    "ans": "festhalten",
+    "ar": "Sonuç olarak, pratik yapmanın belirleyici olduğunu vurgulayabiliriz."
+  },
+  {
+    "id": "vb_B2_351",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "dikkate almak / göz önünde bulundurmak",
+    "sent": "\"dikkate almak / göz önünde bulundurmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "scheitern",
+      "berücksichtigen",
+      "gewährleisten",
+      "erfordern"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "dikkate almak / göz önünde bulundurmak"
+  },
+  {
+    "id": "vb_B2_352",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "etkilemek",
+    "sent": "\"etkilemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beeinflussen",
+      "hervorheben",
+      "erweitern",
+      "auswirken"
+    ],
+    "ans": "beeinflussen",
+    "ar": "etkilemek"
+  },
+  {
+    "id": "vb_B2_353",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "katkıda bulunmak",
+    "sent": "\"katkıda bulunmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bestätigen",
+      "erweitern",
+      "entschärfen",
+      "beitragen"
+    ],
+    "ans": "beitragen",
+    "ar": "katkıda bulunmak"
+  },
+  {
+    "id": "vb_B2_354",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "şart koşmak",
+    "sent": "\"şart koşmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "voraussetzen",
+      "fordern",
+      "beeinflussen",
+      "abwägen"
+    ],
+    "ans": "voraussetzen",
+    "ar": "şart koşmak"
+  },
+  {
+    "id": "vb_B2_355",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "uygulamak",
+    "sent": "\"uygulamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gelingen",
+      "bewältigen",
+      "nachvollziehen",
+      "durchsetzen"
+    ],
+    "ans": "durchsetzen",
+    "ar": "uygulamak"
+  },
+  {
+    "id": "vb_B2_356",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "sahip olmak",
+    "sent": "\"sahip olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "fordern",
+      "verfügen",
+      "berücksichtigen",
+      "widersprechen"
+    ],
+    "ans": "verfügen",
+    "ar": "sahip olmak"
+  },
+  {
+    "id": "vb_B2_357",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "gerektirmek",
+    "sent": "\"gerektirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beeinflussen",
+      "übernehmen",
+      "erfordern",
+      "einschränken"
+    ],
+    "ans": "erfordern",
+    "ar": "gerektirmek"
+  },
+  {
+    "id": "vb_B2_358",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Üstesinden gelmek",
+    "sent": "\"Üstesinden gelmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "berücksichtigen",
+      "erschweren",
+      "nachvollziehen",
+      "bewältigen"
+    ],
+    "ans": "bewältigen",
+    "ar": "Üstesinden gelmek"
+  },
+  {
+    "id": "vb_B2_359",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garanti etmek",
+    "sent": "\"garanti etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "festhalten",
+      "gewährleisten",
+      "beitragen",
+      "ausgehen"
+    ],
+    "ans": "gewährleisten",
+    "ar": "garanti etmek"
+  },
+  {
+    "id": "vb_B2_360",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "pratiğe dökmek",
+    "sent": "\"pratiğe dökmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "ausgehen",
+      "verfügen",
+      "festhalten",
+      "umsetzen"
+    ],
+    "ans": "umsetzen",
+    "ar": "pratiğe dökmek"
+  },
+  {
+    "id": "vb_B2_361",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "eleştirel bir şekilde sorgulamak",
+    "sent": "\"eleştirel bir şekilde sorgulamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erleichtern",
+      "erweitern",
+      "hinterfragen",
+      "umsetzen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "eleştirel bir şekilde sorgulamak"
+  },
+  {
+    "id": "vb_B2_362",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "ile çelişmek",
+    "sent": "\"ile çelişmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erfordern",
+      "einschränken",
+      "auswirken",
+      "widersprechen"
+    ],
+    "ans": "widersprechen",
+    "ar": "ile çelişmek"
+  },
+  {
+    "id": "vb_B2_363",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Vurgulamak",
+    "sent": "\"Vurgulamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "verfügen",
+      "berücksichtigen",
+      "hervorheben",
+      "auswirken"
+    ],
+    "ans": "hervorheben",
+    "ar": "Vurgulamak"
+  },
+  {
+    "id": "vb_B2_364",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "görselleştirmek",
+    "sent": "\"görselleştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erleichtern",
+      "veranschaulichen",
+      "bewältigen",
+      "gelingen"
+    ],
+    "ans": "veranschaulichen",
+    "ar": "görselleştirmek"
+  },
+  {
+    "id": "vb_B2_365",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "kısıtlamak",
+    "sent": "\"kısıtlamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "einschränken",
+      "scheitern",
+      "berücksichtigen",
+      "erschweren"
+    ],
+    "ans": "einschränken",
+    "ar": "kısıtlamak"
+  },
+  {
+    "id": "vb_B2_366",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "genişletmek",
+    "sent": "\"genişletmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "festhalten",
+      "erweitern",
+      "hinterfragen",
+      "übernehmen"
+    ],
+    "ans": "erweitern",
+    "ar": "genişletmek"
+  },
+  {
+    "id": "vb_B2_367",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "derinleştirmek",
+    "sent": "\"derinleştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gelingen",
+      "beeinflussen",
+      "erfordern",
+      "vertiefen"
+    ],
+    "ans": "vertiefen",
+    "ar": "derinleştirmek"
+  },
+  {
+    "id": "vb_B2_368",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "başarısız olmak",
+    "sent": "\"başarısız olmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "übernehmen",
+      "durchsetzen",
+      "scheitern",
+      "fordern"
+    ],
+    "ans": "scheitern",
+    "ar": "başarısız olmak"
+  },
+  {
+    "id": "vb_B2_369",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "başarmak",
+    "sent": "\"başarmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erleichtern",
+      "gelingen",
+      "übernehmen",
+      "abwägen"
+    ],
+    "ans": "gelingen",
+    "ar": "başarmak"
+  },
+  {
+    "id": "vb_B2_370",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "şüphelenmek",
+    "sent": "\"şüphelenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "zweifeln",
+      "scheitern",
+      "abwägen",
+      "hinterfragen"
+    ],
+    "ans": "zweifeln",
+    "ar": "şüphelenmek"
+  },
+  {
+    "id": "vb_B2_371",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "onaylamak",
+    "sent": "\"onaylamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "auswirken",
+      "bestätigen",
+      "erleichtern",
+      "voraussetzen"
+    ],
+    "ans": "bestätigen",
+    "ar": "onaylamak"
+  },
+  {
+    "id": "vb_B2_372",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "kanıtlamak",
+    "sent": "\"kanıtlamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "voraussetzen",
+      "belegen",
+      "festhalten",
+      "umsetzen"
+    ],
+    "ans": "belegen",
+    "ar": "kanıtlamak"
+  },
+  {
+    "id": "vb_B2_373",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "kötüleştirmek",
+    "sent": "\"kötüleştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "fördern",
+      "verschärfen",
+      "voraussetzen",
+      "erweitern"
+    ],
+    "ans": "verschärfen",
+    "ar": "kötüleştirmek"
+  },
+  {
+    "id": "vb_B2_374",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "yatıştırmak",
+    "sent": "\"yatıştırmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "hinweisen",
+      "entschärfen",
+      "gewährleisten",
+      "erschweren"
+    ],
+    "ans": "entschärfen",
+    "ar": "yatıştırmak"
+  },
+  {
+    "id": "vb_B2_375",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "kolaylaştırmak",
+    "sent": "\"kolaylaştırmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "ausgehen",
+      "widersprechen",
+      "erleichtern",
+      "nachvollziehen"
+    ],
+    "ans": "erleichtern",
+    "ar": "kolaylaştırmak"
+  },
+  {
+    "id": "vb_B2_376",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "zorlaştırmak",
+    "sent": "\"zorlaştırmak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "einschränken",
+      "erschweren",
+      "auswirken",
+      "belegen"
+    ],
+    "ans": "erschweren",
+    "ar": "zorlaştırmak"
+  },
+  {
+    "id": "vb_B2_377",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "pekiştirmek",
+    "sent": "\"pekiştirmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bestätigen",
+      "fördern",
+      "verschärfen",
+      "berücksichtigen"
+    ],
+    "ans": "fördern",
+    "ar": "pekiştirmek"
+  },
+  {
+    "id": "vb_B2_378",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "talep etmek",
+    "sent": "\"talep etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "fordern",
+      "einschränken",
+      "erweitern",
+      "ausgehen"
+    ],
+    "ans": "fordern",
+    "ar": "talep etmek"
+  },
+  {
+    "id": "vb_B2_379",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "varsaymak",
+    "sent": "\"varsaymak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "gelingen",
+      "ausgehen",
+      "erfordern",
+      "hinterfragen"
+    ],
+    "ans": "ausgehen",
+    "ar": "varsaymak"
+  },
+  {
+    "id": "vb_B2_380",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "işaret etmek",
+    "sent": "\"işaret etmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "beitragen",
+      "ausgehen",
+      "bestätigen",
+      "hinweisen"
+    ],
+    "ans": "hinweisen",
+    "ar": "işaret etmek"
+  },
+  {
+    "id": "vb_B2_381",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "üstlenmek",
+    "sent": "\"üstlenmek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erfordern",
+      "beeinflussen",
+      "widersprechen",
+      "übernehmen"
+    ],
+    "ans": "übernehmen",
+    "ar": "üstlenmek"
+  },
+  {
+    "id": "vb_B2_382",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "anlayışla karşılamak",
+    "sent": "\"anlayışla karşılamak\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "nachvollziehen",
+      "bewältigen",
+      "fördern",
+      "gewährleisten"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "anlayışla karşılamak"
+  },
+  {
+    "id": "vb_B2_383",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "etkilemek",
+    "sent": "\"etkilemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "bewältigen",
+      "fordern",
+      "widersprechen",
+      "auswirken"
+    ],
+    "ans": "auswirken",
+    "ar": "etkilemek"
+  },
+  {
+    "id": "vb_B2_384",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "dengelemek",
+    "sent": "\"dengelemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "erfordern",
+      "nachvollziehen",
+      "ausgehen",
+      "abwägen"
+    ],
+    "ans": "abwägen",
+    "ar": "dengelemek"
+  },
+  {
+    "id": "vb_B2_385",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "doğrulamak/sabitlemek",
+    "sent": "\"doğrulamak/sabitlemek\" anlamına gelen Almanca fiil hangisidir?  ___",
+    "opts": [
+      "festhalten",
+      "verschärfen",
+      "voraussetzen",
+      "beitragen"
+    ],
+    "ans": "festhalten",
+    "ar": "doğrulamak/sabitlemek"
+  },
+  {
+    "id": "vb_B2_386",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "dikkate almak / göz önünde bulundurmak",
+    "sent": "Doğru fiili tamamlayın: Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "erschweren",
+      "berücksichtigen",
+      "wirkt",
+      "scheiterte"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "Bu planlamada tüm maliyetleri hesaba katmalıyız."
+  },
+  {
+    "id": "vb_B2_387",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "etkilemek",
+    "sent": "Doğru fiili tamamlayın: Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "verschärfen",
+      "festhalten",
+      "erschweren",
+      "beeinflussen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Sosyal medya, fikir oluşumu üzerinde güçlü bir etkiye sahiptir."
+  },
+  {
+    "id": "vb_B2_388",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "katkıda bulunmak",
+    "sent": "Doğru fiili tamamlayın: Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "trägt",
+      "durchsetzen",
+      "hinweisen",
+      "umgesetzt"
+    ],
+    "ans": "trägt",
+    "ar": "Düzenli spor sağlığa büyük katkı sağlar."
+  },
+  {
+    "id": "vb_B2_389",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "şart koşmak",
+    "sent": "Doğru fiili tamamlayın: Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "gehen",
+      "setzt",
+      "hebt",
+      "trägt"
+    ],
+    "ans": "setzt",
+    "ar": "Bu iş, mükemmel derecede Almanca bilmeyi şart koşuyor."
+  },
+  {
+    "id": "vb_B2_390",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "uygulamak",
+    "sent": "Doğru fiili tamamlayın: Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "entschärfen",
+      "durchsetzen",
+      "hinterfragen",
+      "verfügt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "Yenilikçi fikrini kabul ettirmeyi ve ekip içinde başarılı kılmayı başardı."
+  },
+  {
+    "id": "vb_B2_391",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "sahip olmak",
+    "sent": "Doğru fiili tamamlayın: Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "verfügt",
+      "hinterfragen",
+      "trägt",
+      "veranschaulicht"
+    ],
+    "ans": "verfügt",
+    "ar": "Uzun yıllara dayanan bir mesleki deneyime sahip."
+  },
+  {
+    "id": "vb_B2_392",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "gerektirmek",
+    "sent": "Doğru fiili tamamlayın: Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "erfordert",
+      "fordert",
+      "erschweren",
+      "durchsetzen"
+    ],
+    "ans": "erfordert",
+    "ar": "B2 sınavı derinlemesine bir hazırlık gerektirir."
+  },
+  {
+    "id": "vb_B2_393",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Üstesinden gelmek",
+    "sent": "Doğru fiili tamamlayın: Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "beeinflussen",
+      "entschärfen",
+      "nachvollziehen",
+      "bewältigen"
+    ],
+    "ans": "bewältigen",
+    "ar": "Zorlu krizlerin üstesinden birlikte gelebiliriz."
+  },
+  {
+    "id": "vb_B2_394",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garanti etmek",
+    "sent": "Doğru fiili tamamlayın: Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "erschweren",
+      "zweifelt",
+      "gewährleisten",
+      "fördert"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Net standartlar yüksek bakım kalitesini garanti eder."
+  },
+  {
+    "id": "vb_B2_395",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "pratiğe dökmek",
+    "sent": "Doğru fiili tamamlayın: Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "entschärfen",
+      "zweifelt",
+      "durchsetzen",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "Yeni öneriler Mayıs ayından itibaren uygulamaya konulacak."
+  },
+  {
+    "id": "vb_B2_396",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "eleştirel bir şekilde sorgulamak",
+    "sent": "Doğru fiili tamamlayın: Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "gehen",
+      "beeinflussen",
+      "wirkt"
+    ],
+    "ans": "hinterfragen",
+    "ar": "Online kaynaklar her zaman eleştirel bir gözle kontrol edilmelidir."
+  },
+  {
+    "id": "vb_B2_397",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "ile çelişmek",
+    "sent": "Doğru fiili tamamlayın: Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "widerspricht",
+      "umgesetzt",
+      "hinweisen",
+      "erleichtern"
+    ],
+    "ans": "widerspricht",
+    "ar": "Bu çalışma önceki varsayımlarla çelişiyor."
+  },
+  {
+    "id": "vb_B2_398",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Vurgulamak",
+    "sent": "Doğru fiili tamamlayın: Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "setzt",
+      "widerspricht",
+      "bewältigen",
+      "hebt"
+    ],
+    "ans": "hebt",
+    "ar": "Konuşmacı uzun vadeli avantajları vurguluyor."
+  },
+  {
+    "id": "vb_B2_399",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "görselleştirmek",
+    "sent": "Doğru fiili tamamlayın: Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "veranschaulicht",
+      "erfordert",
+      "übernimmt",
+      "gewährleisten"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "İyi bir grafik karmaşık ilişkileri açıklar."
+  },
+  {
+    "id": "vb_B2_400",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "kısıtlamak",
+    "sent": "Doğru fiili tamamlayın: Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "berücksichtigen",
+      "schränken",
+      "hinweisen",
+      "fördert"
+    ],
+    "ans": "schränken",
+    "ar": "Yeni kurallar merkezdeki araç trafiğini kısıtlıyor."
+  },
+  {
+    "id": "vb_B2_401",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "genişletmek",
+    "sent": "Doğru fiili tamamlayın: Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "scheiterte",
+      "erweitert",
+      "setzt",
+      "hinterfragen"
+    ],
+    "ans": "erweitert",
+    "ar": "Okuyarak insan kelime dağarcığını muazzam ölçüde genişletir."
+  },
+  {
+    "id": "vb_B2_402",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "derinleştirmek",
+    "sent": "Doğru fiili tamamlayın: Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "setzt",
+      "wirkt",
+      "vertiefen",
+      "erschweren"
+    ],
+    "ans": "vertiefen",
+    "ar": "Kursta Konjunktiv II hakkındaki bilgimizi derinleştiriyoruz."
+  },
+  {
+    "id": "vb_B2_403",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "başarısız olmak",
+    "sent": "Doğru fiili tamamlayın: Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "hinweisen",
+      "scheiterte",
+      "übernimmt",
+      "festhalten"
+    ],
+    "ans": "scheiterte",
+    "ar": "Proje maalesef finansman eksikliği nedeniyle başarısız oldu."
+  },
+  {
+    "id": "vb_B2_404",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "başarmak",
+    "sent": "Doğru fiili tamamlayın: Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "setzt",
+      "erfordert",
+      "gelingt",
+      "fördert"
+    ],
+    "ans": "gelingt",
+    "ar": "Disiplinle herkes akıcı bir şekilde konuşmayı başarabilir."
+  },
+  {
+    "id": "vb_B2_405",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "şüphelenmek",
+    "sent": "Doğru fiili tamamlayın: Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "widerspricht",
+      "hinweisen",
+      "zweifelt",
+      "vertiefen"
+    ],
+    "ans": "zweifelt",
+    "ar": "Kimse mesleki yetkinliğinden şüphe etmiyor."
+  },
+  {
+    "id": "vb_B2_406",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "onaylamak",
+    "sent": "Doğru fiili tamamlayın: Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "bestätigen",
+      "belegen",
+      "gelingt",
+      "umgesetzt"
+    ],
+    "ans": "bestätigen",
+    "ar": "Güncel rakamlar bu olumlu eğilimi doğruluyor."
+  },
+  {
+    "id": "vb_B2_407",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "kanıtlamak",
+    "sent": "Doğru fiili tamamlayın: Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "vertiefen",
+      "verfügt",
+      "setzt",
+      "belegen"
+    ],
+    "ans": "belegen",
+    "ar": "Bilimsel çalışmalar SRS (aralıklı tekrar) yönteminin faydasını kanıtlıyor."
+  },
+  {
+    "id": "vb_B2_408",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "kötüleştirmek",
+    "sent": "Doğru fiili tamamlayın: Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "entschärfen",
+      "durchsetzen",
+      "verschärfen",
+      "veranschaulicht"
+    ],
+    "ans": "verschärfen",
+    "ar": "Kira artışları konut piyasasındaki durumu kötüleştiriyor."
+  },
+  {
+    "id": "vb_B2_409",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "yatıştırmak",
+    "sent": "Doğru fiili tamamlayın: Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "entschärfen",
+      "beeinflussen",
+      "verschärfen",
+      "abwägen"
+    ],
+    "ans": "entschärfen",
+    "ar": "Açık konuşmalar anlaşmazlıkları erkenden çözer."
+  },
+  {
+    "id": "vb_B2_410",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "kolaylaştırmak",
+    "sent": "Doğru fiili tamamlayın: Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "berücksichtigen",
+      "zweifelt",
+      "erleichtern",
+      "verfügt"
+    ],
+    "ans": "erleichtern",
+    "ar": "Dijital araçlar günlük dokümantasyonu kolaylaştırıyor."
+  },
+  {
+    "id": "vb_B2_411",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "zorlaştırmak",
+    "sent": "Doğru fiili tamamlayın: Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "bestätigen",
+      "durchsetzen",
+      "beeinflussen",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "Belirsiz talimatlar iş birliğini zorlaştırıyor."
+  },
+  {
+    "id": "vb_B2_412",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "pekiştirmek",
+    "sent": "Doğru fiili tamamlayın: Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "fördert",
+      "wirkt",
+      "durchsetzen",
+      "hinweisen"
+    ],
+    "ans": "fördert",
+    "ar": "Devlet, yenilenebilir enerjileri hedefli bir şekilde destekliyor."
+  },
+  {
+    "id": "vb_B2_413",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "talep etmek",
+    "sent": "Doğru fiili tamamlayın: Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "fordert",
+      "gehen",
+      "schränken",
+      "verschärfen"
+    ],
+    "ans": "fordert",
+    "ar": "Sendika daha adil çalışma koşulları talep ediyor."
+  },
+  {
+    "id": "vb_B2_414",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "varsaymak",
+    "sent": "Doğru fiili tamamlayın: Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "gehen",
+      "gelingt",
+      "bewältigen",
+      "erweitert"
+    ],
+    "ans": "gehen",
+    "ar": "Randevunun zamanında gerçekleşeceğini varsayıyoruz."
+  },
+  {
+    "id": "vb_B2_415",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "işaret etmek",
+    "sent": "Doğru fiili tamamlayın: Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinweisen",
+      "scheiterte",
+      "hebt",
+      "fördert"
+    ],
+    "ans": "hinweisen",
+    "ar": "Bu süreye açıkça dikkat çekmek istiyorum."
+  },
+  {
+    "id": "vb_B2_416",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "üstlenmek",
+    "sent": "Doğru fiili tamamlayın: Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "hinweisen",
+      "berücksichtigen",
+      "setzt",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "Nisan ayından itibaren departman yönetimini devralıyor."
+  },
+  {
+    "id": "vb_B2_417",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "anlayışla karşılamak",
+    "sent": "Doğru fiili tamamlayın: Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "hinterfragen",
+      "wirkt",
+      "verfügt",
+      "nachvollziehen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "Kararını gayet iyi anlayabiliyorum."
+  },
+  {
+    "id": "vb_B2_418",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "etkilemek",
+    "sent": "Doğru fiili tamamlayın: Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "wirkt",
+      "setzt",
+      "festhalten",
+      "widerspricht"
+    ],
+    "ans": "wirkt",
+    "ar": "Uykusuzluk konsantrasyonu olumsuz etkiler."
+  },
+  {
+    "id": "vb_B2_419",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "dengelemek",
+    "sent": "Doğru fiili tamamlayın: Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "abwägen",
+      "gewährleisten",
+      "beeinflussen",
+      "trägt"
+    ],
+    "ans": "abwägen",
+    "ar": "Büyük adımlardan önce tüm riskleri tartmak gerekir."
+  },
+  {
+    "id": "vb_B2_420",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "doğrulamak/sabitlemek",
+    "sent": "Doğru fiili tamamlayın: Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "festhalten",
+      "verfügt",
+      "gewährleisten",
+      "setzt"
+    ],
+    "ans": "festhalten",
+    "ar": "Sonuç olarak, pratik yapmanın belirleyici olduğunu vurgulayabiliriz."
+  }
+]

@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "vb_A1_1",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "être",
+    "sent": "Ich ___ heute sehr glücklich.",
+    "opts": [
+      "schreibe",
+      "warten",
+      "bin",
+      "macht"
+    ],
+    "ans": "bin",
+    "ar": "Je suis très heureux aujourd'hui."
+  },
+  {
+    "id": "vb_A1_2",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "posséder",
+    "sent": "Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "helfen",
+      "geben",
+      "haben",
+      "geht"
+    ],
+    "ans": "haben",
+    "ar": "Nous avons un petit appartement à Berlin."
+  },
+  {
+    "id": "vb_A1_3",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "aller",
+    "sent": "Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "kommst",
+      "warten",
+      "geht",
+      "finde"
+    ],
+    "ans": "geht",
+    "ar": "Il va travailler tous les matins à 8h."
+  },
+  {
+    "id": "vb_A1_4",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "venir",
+    "sent": "Woher ___ du ursprünglich?",
+    "opts": [
+      "geht",
+      "antworten",
+      "liest",
+      "kommst"
+    ],
+    "ans": "kommst",
+    "ar": "D'où viens-tu à l'origine ?"
+  },
+  {
+    "id": "vb_A1_5",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "habiter",
+    "sent": "Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "suchen",
+      "schreibe",
+      "wohnt",
+      "kommst"
+    ],
+    "ans": "wohnt",
+    "ar": "Ma sœur habite à Munich depuis un an."
+  },
+  {
+    "id": "vb_A1_6",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "apprendre",
+    "sent": "Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "brauche",
+      "lerne",
+      "Sprechen",
+      "finde"
+    ],
+    "ans": "lerne",
+    "ar": "J'apprends l'allemand vingt minutes chaque jour."
+  },
+  {
+    "id": "vb_A1_7",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "parler",
+    "sent": "___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "geben",
+      "kostet",
+      "höre"
+    ],
+    "ans": "Sprechen",
+    "ar": "Parles-tu aussi anglais ou seulement allemand ?"
+  },
+  {
+    "id": "vb_A1_8",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "travailler",
+    "sent": "Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "liest",
+      "antworten",
+      "wohnt"
+    ],
+    "ans": "arbeitet",
+    "ar": "Mon père travaille dans un grand hôpital."
+  },
+  {
+    "id": "vb_A1_9",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "boire",
+    "sent": "Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "bezahlen",
+      "verstehe",
+      "trinke",
+      "kaufe"
+    ],
+    "ans": "trinke",
+    "ar": "Au petit-déjeuner, j'aime boire une tasse de café."
+  },
+  {
+    "id": "vb_A1_10",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "manger",
+    "sent": "Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "brauche",
+      "essen",
+      "öffnet",
+      "geht"
+    ],
+    "ans": "essen",
+    "ar": "Le soir, nous mangeons ensemble une soupe chaude."
+  },
+  {
+    "id": "vb_A1_11",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "acheter",
+    "sent": "Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "fährt",
+      "schreibe",
+      "kaufe",
+      "trinke"
+    ],
+    "ans": "kaufe",
+    "ar": "J'achète des pommes fraîches et du pain au marché."
+  },
+  {
+    "id": "vb_A1_12",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "faire",
+    "sent": "Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "fragt",
+      "geben",
+      "macht",
+      "Sprechen"
+    ],
+    "ans": "macht",
+    "ar": "Que faites-vous le week-end prochain ?"
+  },
+  {
+    "id": "vb_A1_13",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "lire",
+    "sent": "Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "arbeitet",
+      "warten",
+      "kommst",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "Le soir, elle aime lire un roman passionnant."
+  },
+  {
+    "id": "vb_A1_14",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "écrire",
+    "sent": "Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "höre",
+      "Sprechen",
+      "sehen",
+      "schreibe"
+    ],
+    "ans": "schreibe",
+    "ar": "J'écris un court e-mail à mon amie."
+  },
+  {
+    "id": "vb_A1_15",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "entendre",
+    "sent": "Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "schließt",
+      "höre",
+      "arbeitet",
+      "Sprechen"
+    ],
+    "ans": "höre",
+    "ar": "Dans le bus, j'écoute toujours un podcast en allemand."
+  },
+  {
+    "id": "vb_A1_16",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "voir",
+    "sent": "Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "bin",
+      "sehen",
+      "haben",
+      "kostet"
+    ],
+    "ans": "sehen",
+    "ar": "Depuis le balcon, nous voyons le beau jardin."
+  },
+  {
+    "id": "vb_A1_17",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "voyager/conduire",
+    "sent": "Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "fährt",
+      "bezahlen",
+      "schließt",
+      "lerne"
+    ],
+    "ans": "fährt",
+    "ar": "Le train pour Francfort part à 10h."
+  },
+  {
+    "id": "vb_A1_18",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "dormir",
+    "sent": "Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "verstehe",
+      "suchen",
+      "schlafe",
+      "lerne"
+    ],
+    "ans": "schlafe",
+    "ar": "Le dimanche, j'aime bien faire la grasse matinée."
+  },
+  {
+    "id": "vb_A1_19",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "cuisiner",
+    "sent": "Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "spielen",
+      "kocht",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "kocht",
+    "ar": "Mon frère cuisine des pâtes à la tomate ce soir."
+  },
+  {
+    "id": "vb_A1_20",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "jouer",
+    "sent": "Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "finde",
+      "Sprechen",
+      "fährt",
+      "spielen"
+    ],
+    "ans": "spielen",
+    "ar": "Les enfants jouent joyeusement dans le jardin."
+  },
+  {
+    "id": "vb_A1_21",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "demander",
+    "sent": "Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "fragt",
+      "arbeitet",
+      "schlafe",
+      "wohnt"
+    ],
+    "ans": "fragt",
+    "ar": "Le touriste demande le chemin pour aller à la gare."
+  },
+  {
+    "id": "vb_A1_22",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "répondre",
+    "sent": "Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "kaufe",
+      "arbeitet",
+      "geben"
+    ],
+    "ans": "antworten",
+    "ar": "S'il te plaît, réponds brièvement à mon message."
+  },
+  {
+    "id": "vb_A1_23",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "avoir besoin",
+    "sent": "Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "arbeitet",
+      "öffnet",
+      "brauche",
+      "Sprechen"
+    ],
+    "ans": "brauche",
+    "ar": "Pour le cours, j'ai besoin d'un nouveau cahier."
+  },
+  {
+    "id": "vb_A1_24",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "chercher",
+    "sent": "Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "suchen",
+      "wohnt",
+      "bin",
+      "trinke"
+    ],
+    "ans": "suchen",
+    "ar": "Nous cherchons un appartement lumineux avec un balcon."
+  },
+  {
+    "id": "vb_A1_25",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "trouver",
+    "sent": "Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "Sprechen",
+      "kostet",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "finde",
+    "ar": "Je trouve la grammaire allemande très logique."
+  },
+  {
+    "id": "vb_A1_26",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "donner",
+    "sent": "Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "geben",
+      "fährt",
+      "macht",
+      "essen"
+    ],
+    "ans": "geben",
+    "ar": "Peux-tu me passer le sel, s'il te plaît ?"
+  },
+  {
+    "id": "vb_A1_27",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "prendre",
+    "sent": "Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "wohnt",
+      "nehme",
+      "essen",
+      "macht"
+    ],
+    "ans": "nehme",
+    "ar": "Je prendrai un thé au citron, s'il vous plaît."
+  },
+  {
+    "id": "vb_A1_28",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "aider",
+    "sent": "Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "verstehe",
+      "helfen",
+      "essen",
+      "bezahlen"
+    ],
+    "ans": "helfen",
+    "ar": "Peux-tu m'aider un peu avec mes devoirs ?"
+  },
+  {
+    "id": "vb_A1_29",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Payer",
+    "sent": "Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "kommst",
+      "liest",
+      "bezahlen",
+      "macht"
+    ],
+    "ans": "bezahlen",
+    "ar": "Souhaitez-vous payer en espèces ou par carte ?"
+  },
+  {
+    "id": "vb_A1_30",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "coûter",
+    "sent": "Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kommst",
+      "finde",
+      "kostet",
+      "kocht"
+    ],
+    "ans": "kostet",
+    "ar": "Quel est le prix du kilo de fraises aujourd'hui ?"
+  },
+  {
+    "id": "vb_A1_31",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "ouvrir",
+    "sent": "Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "geben",
+      "öffnet",
+      "kostet",
+      "höre"
+    ],
+    "ans": "öffnet",
+    "ar": "La boulangerie ouvre dès 6h du matin."
+  },
+  {
+    "id": "vb_A1_32",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "fermer",
+    "sent": "Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "macht",
+      "kocht",
+      "lerne"
+    ],
+    "ans": "schließt",
+    "ar": "Malheureusement, le musée ferme aujourd'hui à 17h."
+  },
+  {
+    "id": "vb_A1_33",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "attendre",
+    "sent": "Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "höre",
+      "helfen",
+      "fragt"
+    ],
+    "ans": "warten",
+    "ar": "Nous attendons le métro depuis dix minutes."
+  },
+  {
+    "id": "vb_A1_34",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "rester",
+    "sent": "Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "kaufe",
+      "bleibe",
+      "schlafe",
+      "arbeitet"
+    ],
+    "ans": "bleibe",
+    "ar": "Aujourd'hui, je reste à la maison à cause de la pluie."
+  },
+  {
+    "id": "vb_A1_35",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "comprendre",
+    "sent": "Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "antworten",
+      "haben",
+      "verstehe",
+      "höre"
+    ],
+    "ans": "verstehe",
+    "ar": "Désolé, je ne comprends pas ce mot."
+  },
+  {
+    "id": "vb_A1_36",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "être",
+    "sent": "Quel verbe allemand signifie « être » ?  ___",
+    "opts": [
+      "essen",
+      "sein",
+      "bezahlen",
+      "finden"
+    ],
+    "ans": "sein",
+    "ar": "être"
+  },
+  {
+    "id": "vb_A1_37",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "posséder",
+    "sent": "Quel verbe allemand signifie « posséder » ?  ___",
+    "opts": [
+      "machen",
+      "haben",
+      "schlafen",
+      "lernen"
+    ],
+    "ans": "haben",
+    "ar": "posséder"
+  },
+  {
+    "id": "vb_A1_38",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "aller",
+    "sent": "Quel verbe allemand signifie « aller » ?  ___",
+    "opts": [
+      "haben",
+      "gehen",
+      "bezahlen",
+      "geben"
+    ],
+    "ans": "gehen",
+    "ar": "aller"
+  },
+  {
+    "id": "vb_A1_39",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "venir",
+    "sent": "Quel verbe allemand signifie « venir » ?  ___",
+    "opts": [
+      "gehen",
+      "kommen",
+      "lernen",
+      "schlafen"
+    ],
+    "ans": "kommen",
+    "ar": "venir"
+  },
+  {
+    "id": "vb_A1_40",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "habiter",
+    "sent": "Quel verbe allemand signifie « habiter » ?  ___",
+    "opts": [
+      "gehen",
+      "bleiben",
+      "warten",
+      "wohnen"
+    ],
+    "ans": "wohnen",
+    "ar": "habiter"
+  },
+  {
+    "id": "vb_A1_41",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "apprendre",
+    "sent": "Quel verbe allemand signifie « apprendre » ?  ___",
+    "opts": [
+      "lernen",
+      "hören",
+      "öffnen",
+      "kosten"
+    ],
+    "ans": "lernen",
+    "ar": "apprendre"
+  },
+  {
+    "id": "vb_A1_42",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "parler",
+    "sent": "Quel verbe allemand signifie « parler » ?  ___",
+    "opts": [
+      "schlafen",
+      "sehen",
+      "sprechen",
+      "schreiben"
+    ],
+    "ans": "sprechen",
+    "ar": "parler"
+  },
+  {
+    "id": "vb_A1_43",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "travailler",
+    "sent": "Quel verbe allemand signifie « travailler » ?  ___",
+    "opts": [
+      "wohnen",
+      "sprechen",
+      "arbeiten",
+      "lesen"
+    ],
+    "ans": "arbeiten",
+    "ar": "travailler"
+  },
+  {
+    "id": "vb_A1_44",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "boire",
+    "sent": "Quel verbe allemand signifie « boire » ?  ___",
+    "opts": [
+      "schreiben",
+      "finden",
+      "warten",
+      "trinken"
+    ],
+    "ans": "trinken",
+    "ar": "boire"
+  },
+  {
+    "id": "vb_A1_45",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "manger",
+    "sent": "Quel verbe allemand signifie « manger » ?  ___",
+    "opts": [
+      "sehen",
+      "kommen",
+      "essen",
+      "schließen"
+    ],
+    "ans": "essen",
+    "ar": "manger"
+  },
+  {
+    "id": "vb_A1_46",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "acheter",
+    "sent": "Quel verbe allemand signifie « acheter » ?  ___",
+    "opts": [
+      "kaufen",
+      "spielen",
+      "schreiben",
+      "helfen"
+    ],
+    "ans": "kaufen",
+    "ar": "acheter"
+  },
+  {
+    "id": "vb_A1_47",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "faire",
+    "sent": "Quel verbe allemand signifie « faire » ?  ___",
+    "opts": [
+      "machen",
+      "verstehen",
+      "arbeiten",
+      "essen"
+    ],
+    "ans": "machen",
+    "ar": "faire"
+  },
+  {
+    "id": "vb_A1_48",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "lire",
+    "sent": "Quel verbe allemand signifie « lire » ?  ___",
+    "opts": [
+      "lesen",
+      "kaufen",
+      "suchen",
+      "arbeiten"
+    ],
+    "ans": "lesen",
+    "ar": "lire"
+  },
+  {
+    "id": "vb_A1_49",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "écrire",
+    "sent": "Quel verbe allemand signifie « écrire » ?  ___",
+    "opts": [
+      "wohnen",
+      "verstehen",
+      "suchen",
+      "schreiben"
+    ],
+    "ans": "schreiben",
+    "ar": "écrire"
+  },
+  {
+    "id": "vb_A1_50",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "entendre",
+    "sent": "Quel verbe allemand signifie « entendre » ?  ___",
+    "opts": [
+      "warten",
+      "finden",
+      "hören",
+      "kommen"
+    ],
+    "ans": "hören",
+    "ar": "entendre"
+  },
+  {
+    "id": "vb_A1_51",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "voir",
+    "sent": "Quel verbe allemand signifie « voir » ?  ___",
+    "opts": [
+      "fahren",
+      "suchen",
+      "sehen",
+      "helfen"
+    ],
+    "ans": "sehen",
+    "ar": "voir"
+  },
+  {
+    "id": "vb_A1_52",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "voyager/conduire",
+    "sent": "Quel verbe allemand signifie « voyager/conduire » ?  ___",
+    "opts": [
+      "kochen",
+      "fahren",
+      "brauchen",
+      "haben"
+    ],
+    "ans": "fahren",
+    "ar": "voyager/conduire"
+  },
+  {
+    "id": "vb_A1_53",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "dormir",
+    "sent": "Quel verbe allemand signifie « dormir » ?  ___",
+    "opts": [
+      "verstehen",
+      "schlafen",
+      "warten",
+      "brauchen"
+    ],
+    "ans": "schlafen",
+    "ar": "dormir"
+  },
+  {
+    "id": "vb_A1_54",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "cuisiner",
+    "sent": "Quel verbe allemand signifie « cuisiner » ?  ___",
+    "opts": [
+      "kaufen",
+      "kochen",
+      "suchen",
+      "schlafen"
+    ],
+    "ans": "kochen",
+    "ar": "cuisiner"
+  },
+  {
+    "id": "vb_A1_55",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "jouer",
+    "sent": "Quel verbe allemand signifie « jouer » ?  ___",
+    "opts": [
+      "schreiben",
+      "spielen",
+      "lesen",
+      "wohnen"
+    ],
+    "ans": "spielen",
+    "ar": "jouer"
+  },
+  {
+    "id": "vb_A1_56",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "demander",
+    "sent": "Quel verbe allemand signifie « demander » ?  ___",
+    "opts": [
+      "kaufen",
+      "kommen",
+      "fragen",
+      "sehen"
+    ],
+    "ans": "fragen",
+    "ar": "demander"
+  },
+  {
+    "id": "vb_A1_57",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "répondre",
+    "sent": "Quel verbe allemand signifie « répondre » ?  ___",
+    "opts": [
+      "kosten",
+      "antworten",
+      "brauchen",
+      "kommen"
+    ],
+    "ans": "antworten",
+    "ar": "répondre"
+  },
+  {
+    "id": "vb_A1_58",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "avoir besoin",
+    "sent": "Quel verbe allemand signifie « avoir besoin » ?  ___",
+    "opts": [
+      "antworten",
+      "kommen",
+      "schreiben",
+      "brauchen"
+    ],
+    "ans": "brauchen",
+    "ar": "avoir besoin"
+  },
+  {
+    "id": "vb_A1_59",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "chercher",
+    "sent": "Quel verbe allemand signifie « chercher » ?  ___",
+    "opts": [
+      "trinken",
+      "kosten",
+      "antworten",
+      "suchen"
+    ],
+    "ans": "suchen",
+    "ar": "chercher"
+  },
+  {
+    "id": "vb_A1_60",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "trouver",
+    "sent": "Quel verbe allemand signifie « trouver » ?  ___",
+    "opts": [
+      "finden",
+      "sein",
+      "haben",
+      "kommen"
+    ],
+    "ans": "finden",
+    "ar": "trouver"
+  },
+  {
+    "id": "vb_A1_61",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "donner",
+    "sent": "Quel verbe allemand signifie « donner » ?  ___",
+    "opts": [
+      "geben",
+      "schlafen",
+      "lesen",
+      "kommen"
+    ],
+    "ans": "geben",
+    "ar": "donner"
+  },
+  {
+    "id": "vb_A1_62",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "prendre",
+    "sent": "Quel verbe allemand signifie « prendre » ?  ___",
+    "opts": [
+      "schreiben",
+      "öffnen",
+      "sein",
+      "nehmen"
+    ],
+    "ans": "nehmen",
+    "ar": "prendre"
+  },
+  {
+    "id": "vb_A1_63",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "aider",
+    "sent": "Quel verbe allemand signifie « aider » ?  ___",
+    "opts": [
+      "wohnen",
+      "sein",
+      "helfen",
+      "antworten"
+    ],
+    "ans": "helfen",
+    "ar": "aider"
+  },
+  {
+    "id": "vb_A1_64",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Payer",
+    "sent": "Quel verbe allemand signifie « Payer » ?  ___",
+    "opts": [
+      "wohnen",
+      "bezahlen",
+      "brauchen",
+      "bleiben"
+    ],
+    "ans": "bezahlen",
+    "ar": "Payer"
+  },
+  {
+    "id": "vb_A1_65",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "coûter",
+    "sent": "Quel verbe allemand signifie « coûter » ?  ___",
+    "opts": [
+      "lernen",
+      "lesen",
+      "kommen",
+      "kosten"
+    ],
+    "ans": "kosten",
+    "ar": "coûter"
+  },
+  {
+    "id": "vb_A1_66",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "ouvrir",
+    "sent": "Quel verbe allemand signifie « ouvrir » ?  ___",
+    "opts": [
+      "öffnen",
+      "lesen",
+      "sehen",
+      "sprechen"
+    ],
+    "ans": "öffnen",
+    "ar": "ouvrir"
+  },
+  {
+    "id": "vb_A1_67",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "fermer",
+    "sent": "Quel verbe allemand signifie « fermer » ?  ___",
+    "opts": [
+      "kosten",
+      "schließen",
+      "trinken",
+      "brauchen"
+    ],
+    "ans": "schließen",
+    "ar": "fermer"
+  },
+  {
+    "id": "vb_A1_68",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "attendre",
+    "sent": "Quel verbe allemand signifie « attendre » ?  ___",
+    "opts": [
+      "schlafen",
+      "helfen",
+      "warten",
+      "bezahlen"
+    ],
+    "ans": "warten",
+    "ar": "attendre"
+  },
+  {
+    "id": "vb_A1_69",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "rester",
+    "sent": "Quel verbe allemand signifie « rester » ?  ___",
+    "opts": [
+      "bezahlen",
+      "schließen",
+      "bleiben",
+      "antworten"
+    ],
+    "ans": "bleiben",
+    "ar": "rester"
+  },
+  {
+    "id": "vb_A1_70",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "comprendre",
+    "sent": "Quel verbe allemand signifie « comprendre » ?  ___",
+    "opts": [
+      "kaufen",
+      "verstehen",
+      "kochen",
+      "finden"
+    ],
+    "ans": "verstehen",
+    "ar": "comprendre"
+  },
+  {
+    "id": "vb_A1_71",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "être",
+    "sent": "Complétez le verbe : Ich ___ heute sehr glücklich.",
+    "opts": [
+      "helfen",
+      "verstehe",
+      "bin",
+      "fährt"
+    ],
+    "ans": "bin",
+    "ar": "Je suis très heureux aujourd'hui."
+  },
+  {
+    "id": "vb_A1_72",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "posséder",
+    "sent": "Complétez le verbe : Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "öffnet",
+      "schließt",
+      "haben",
+      "kostet"
+    ],
+    "ans": "haben",
+    "ar": "Nous avons un petit appartement à Berlin."
+  },
+  {
+    "id": "vb_A1_73",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "aller",
+    "sent": "Complétez le verbe : Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "arbeitet",
+      "fragt",
+      "schreibe",
+      "geht"
+    ],
+    "ans": "geht",
+    "ar": "Il va travailler tous les matins à 8h."
+  },
+  {
+    "id": "vb_A1_74",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "venir",
+    "sent": "Complétez le verbe : Woher ___ du ursprünglich?",
+    "opts": [
+      "kommst",
+      "fährt",
+      "schlafe",
+      "höre"
+    ],
+    "ans": "kommst",
+    "ar": "D'où viens-tu à l'origine ?"
+  },
+  {
+    "id": "vb_A1_75",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "habiter",
+    "sent": "Complétez le verbe : Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "schließt",
+      "bin",
+      "wohnt",
+      "antworten"
+    ],
+    "ans": "wohnt",
+    "ar": "Ma sœur habite à Munich depuis un an."
+  },
+  {
+    "id": "vb_A1_76",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "apprendre",
+    "sent": "Complétez le verbe : Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "kaufe",
+      "lerne",
+      "geht",
+      "bleibe"
+    ],
+    "ans": "lerne",
+    "ar": "J'apprends l'allemand vingt minutes chaque jour."
+  },
+  {
+    "id": "vb_A1_77",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "parler",
+    "sent": "Complétez le verbe : ___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "macht",
+      "bezahlen",
+      "trinke"
+    ],
+    "ans": "Sprechen",
+    "ar": "Parles-tu aussi anglais ou seulement allemand ?"
+  },
+  {
+    "id": "vb_A1_78",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "travailler",
+    "sent": "Complétez le verbe : Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "trinke",
+      "lerne",
+      "geht"
+    ],
+    "ans": "arbeitet",
+    "ar": "Mon père travaille dans un grand hôpital."
+  },
+  {
+    "id": "vb_A1_79",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "boire",
+    "sent": "Complétez le verbe : Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "trinke",
+      "essen",
+      "spielen",
+      "kostet"
+    ],
+    "ans": "trinke",
+    "ar": "Au petit-déjeuner, j'aime boire une tasse de café."
+  },
+  {
+    "id": "vb_A1_80",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "manger",
+    "sent": "Complétez le verbe : Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "bin",
+      "essen",
+      "fragt",
+      "warten"
+    ],
+    "ans": "essen",
+    "ar": "Le soir, nous mangeons ensemble une soupe chaude."
+  },
+  {
+    "id": "vb_A1_81",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "acheter",
+    "sent": "Complétez le verbe : Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "kostet",
+      "kaufe",
+      "geben",
+      "bleibe"
+    ],
+    "ans": "kaufe",
+    "ar": "J'achète des pommes fraîches et du pain au marché."
+  },
+  {
+    "id": "vb_A1_82",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "faire",
+    "sent": "Complétez le verbe : Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "brauche",
+      "arbeitet",
+      "warten",
+      "macht"
+    ],
+    "ans": "macht",
+    "ar": "Que faites-vous le week-end prochain ?"
+  },
+  {
+    "id": "vb_A1_83",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "lire",
+    "sent": "Complétez le verbe : Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "finde",
+      "kostet",
+      "geben",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "Le soir, elle aime lire un roman passionnant."
+  },
+  {
+    "id": "vb_A1_84",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "écrire",
+    "sent": "Complétez le verbe : Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "finde",
+      "bleibe",
+      "schreibe",
+      "kocht"
+    ],
+    "ans": "schreibe",
+    "ar": "J'écris un court e-mail à mon amie."
+  },
+  {
+    "id": "vb_A1_85",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "entendre",
+    "sent": "Complétez le verbe : Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "spielen",
+      "öffnet",
+      "bleibe",
+      "höre"
+    ],
+    "ans": "höre",
+    "ar": "Dans le bus, j'écoute toujours un podcast en allemand."
+  },
+  {
+    "id": "vb_A1_86",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "voir",
+    "sent": "Complétez le verbe : Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "finde",
+      "verstehe",
+      "sehen",
+      "antworten"
+    ],
+    "ans": "sehen",
+    "ar": "Depuis le balcon, nous voyons le beau jardin."
+  },
+  {
+    "id": "vb_A1_87",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "voyager/conduire",
+    "sent": "Complétez le verbe : Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "schlafe",
+      "bin",
+      "kostet",
+      "fährt"
+    ],
+    "ans": "fährt",
+    "ar": "Le train pour Francfort part à 10h."
+  },
+  {
+    "id": "vb_A1_88",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "dormir",
+    "sent": "Complétez le verbe : Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "geht",
+      "schlafe",
+      "schließt",
+      "nehme"
+    ],
+    "ans": "schlafe",
+    "ar": "Le dimanche, j'aime bien faire la grasse matinée."
+  },
+  {
+    "id": "vb_A1_89",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "cuisiner",
+    "sent": "Complétez le verbe : Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "antworten",
+      "helfen",
+      "kocht",
+      "haben"
+    ],
+    "ans": "kocht",
+    "ar": "Mon frère cuisine des pâtes à la tomate ce soir."
+  },
+  {
+    "id": "vb_A1_90",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "jouer",
+    "sent": "Complétez le verbe : Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "spielen",
+      "macht",
+      "geht",
+      "liest"
+    ],
+    "ans": "spielen",
+    "ar": "Les enfants jouent joyeusement dans le jardin."
+  },
+  {
+    "id": "vb_A1_91",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "demander",
+    "sent": "Complétez le verbe : Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "schließt",
+      "antworten",
+      "öffnet",
+      "fragt"
+    ],
+    "ans": "fragt",
+    "ar": "Le touriste demande le chemin pour aller à la gare."
+  },
+  {
+    "id": "vb_A1_92",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "répondre",
+    "sent": "Complétez le verbe : Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "schreibe",
+      "antworten",
+      "bleibe",
+      "sehen"
+    ],
+    "ans": "antworten",
+    "ar": "S'il te plaît, réponds brièvement à mon message."
+  },
+  {
+    "id": "vb_A1_93",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "avoir besoin",
+    "sent": "Complétez le verbe : Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "nehme",
+      "brauche",
+      "bin",
+      "fährt"
+    ],
+    "ans": "brauche",
+    "ar": "Pour le cours, j'ai besoin d'un nouveau cahier."
+  },
+  {
+    "id": "vb_A1_94",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "chercher",
+    "sent": "Complétez le verbe : Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "bleibe",
+      "suchen",
+      "warten",
+      "kostet"
+    ],
+    "ans": "suchen",
+    "ar": "Nous cherchons un appartement lumineux avec un balcon."
+  },
+  {
+    "id": "vb_A1_95",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "trouver",
+    "sent": "Complétez le verbe : Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "bin",
+      "finde",
+      "wohnt",
+      "geben"
+    ],
+    "ans": "finde",
+    "ar": "Je trouve la grammaire allemande très logique."
+  },
+  {
+    "id": "vb_A1_96",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "donner",
+    "sent": "Complétez le verbe : Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "verstehe",
+      "helfen",
+      "schlafe",
+      "geben"
+    ],
+    "ans": "geben",
+    "ar": "Peux-tu me passer le sel, s'il te plaît ?"
+  },
+  {
+    "id": "vb_A1_97",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "prendre",
+    "sent": "Complétez le verbe : Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "kaufe",
+      "sehen",
+      "nehme",
+      "suchen"
+    ],
+    "ans": "nehme",
+    "ar": "Je prendrai un thé au citron, s'il vous plaît."
+  },
+  {
+    "id": "vb_A1_98",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "aider",
+    "sent": "Complétez le verbe : Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "schreibe",
+      "warten",
+      "helfen",
+      "kocht"
+    ],
+    "ans": "helfen",
+    "ar": "Peux-tu m'aider un peu avec mes devoirs ?"
+  },
+  {
+    "id": "vb_A1_99",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "Payer",
+    "sent": "Complétez le verbe : Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "schlafe",
+      "bezahlen",
+      "kostet",
+      "öffnet"
+    ],
+    "ans": "bezahlen",
+    "ar": "Souhaitez-vous payer en espèces ou par carte ?"
+  },
+  {
+    "id": "vb_A1_100",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "coûter",
+    "sent": "Complétez le verbe : Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kostet",
+      "nehme",
+      "verstehe",
+      "warten"
+    ],
+    "ans": "kostet",
+    "ar": "Quel est le prix du kilo de fraises aujourd'hui ?"
+  },
+  {
+    "id": "vb_A1_101",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "ouvrir",
+    "sent": "Complétez le verbe : Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "suchen",
+      "öffnet",
+      "antworten",
+      "liest"
+    ],
+    "ans": "öffnet",
+    "ar": "La boulangerie ouvre dès 6h du matin."
+  },
+  {
+    "id": "vb_A1_102",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "fermer",
+    "sent": "Complétez le verbe : Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "geht",
+      "suchen",
+      "bleibe",
+      "schließt"
+    ],
+    "ans": "schließt",
+    "ar": "Malheureusement, le musée ferme aujourd'hui à 17h."
+  },
+  {
+    "id": "vb_A1_103",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "attendre",
+    "sent": "Complétez le verbe : Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "antworten",
+      "suchen",
+      "nehme"
+    ],
+    "ans": "warten",
+    "ar": "Nous attendons le métro depuis dix minutes."
+  },
+  {
+    "id": "vb_A1_104",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "rester",
+    "sent": "Complétez le verbe : Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "schreibe",
+      "sehen",
+      "bleibe",
+      "Sprechen"
+    ],
+    "ans": "bleibe",
+    "ar": "Aujourd'hui, je reste à la maison à cause de la pluie."
+  },
+  {
+    "id": "vb_A1_105",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "comprendre",
+    "sent": "Complétez le verbe : Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "lerne",
+      "nehme",
+      "kostet",
+      "verstehe"
+    ],
+    "ans": "verstehe",
+    "ar": "Désolé, je ne comprends pas ce mot."
+  },
+  {
+    "id": "vb_A2_106",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "commencer",
+    "sent": "Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "passt",
+      "fängt",
+      "vergiss",
+      "empfehlen"
+    ],
+    "ans": "fängt",
+    "ar": "Quand commence le nouveau cours A2 la semaine prochaine ?"
+  },
+  {
+    "id": "vb_A2_107",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "s'arrêter",
+    "sent": "Es ___ endlich auf zu regnen.",
+    "opts": [
+      "absagen",
+      "danke",
+      "entschuldige",
+      "hört"
+    ],
+    "ans": "hört",
+    "ar": "La pluie s'est enfin arrêtée."
+  },
+  {
+    "id": "vb_A2_108",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "inviter",
+    "sent": "Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "schenke",
+      "lade",
+      "passt",
+      "vereinbaren"
+    ],
+    "ans": "lade",
+    "ar": "Je t'invite chaleureusement à ma fête."
+  },
+  {
+    "id": "vb_A2_109",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "faire des courses",
+    "sent": "Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "freuen",
+      "kaufen",
+      "ärgert",
+      "hört"
+    ],
+    "ans": "kaufen",
+    "ar": "Le samedi, nous faisons les courses pour toute la semaine."
+  },
+  {
+    "id": "vb_A2_110",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "se réveiller",
+    "sent": "Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "repariert",
+      "entschuldige",
+      "gehört",
+      "stehe"
+    ],
+    "ans": "stehe",
+    "ar": "En semaine, je me lève à 6h."
+  },
+  {
+    "id": "vb_A2_111",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "apporter avec soi",
+    "sent": "Was soll ich zum Picknick ___?",
+    "opts": [
+      "anprobieren",
+      "mitbringen",
+      "vergiss",
+      "wandern"
+    ],
+    "ans": "mitbringen",
+    "ar": "Que dois-je apporter pour le pique-nique ?"
+  },
+  {
+    "id": "vb_A2_112",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "appeler",
+    "sent": "Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "repariert",
+      "rufe",
+      "träumen",
+      "hört"
+    ],
+    "ans": "rufe",
+    "ar": "Je t'appellerai ce soir après le travail."
+  },
+  {
+    "id": "vb_A2_113",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "déménager",
+    "sent": "Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "verschieben",
+      "ziehen",
+      "bestellen",
+      "mieten"
+    ],
+    "ans": "ziehen",
+    "ar": "Le mois prochain, nous déménageons dans un appartement plus grand."
+  },
+  {
+    "id": "vb_A2_114",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "accueillir",
+    "sent": "Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "verloren",
+      "holt",
+      "empfehlen",
+      "mitbringen"
+    ],
+    "ans": "holt",
+    "ar": "Mon ami m'accueille à l'aéroport."
+  },
+  {
+    "id": "vb_A2_115",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "oublier",
+    "sent": "Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "verschieben",
+      "interessiert",
+      "ziehen",
+      "vergiss"
+    ],
+    "ans": "vergiss",
+    "ar": "S'il te plaît, n'oublie pas ton passeport !"
+  },
+  {
+    "id": "vb_A2_116",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "perdre",
+    "sent": "Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "wandern",
+      "vergiss",
+      "verloren",
+      "freuen"
+    ],
+    "ans": "verloren",
+    "ar": "J'ai perdu mes clés hier."
+  },
+  {
+    "id": "vb_A2_117",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "gagner",
+    "sent": "Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "gewonnen",
+      "vereinbaren",
+      "fängt",
+      "vergiss"
+    ],
+    "ans": "gewonnen",
+    "ar": "Notre équipe a gagné le match."
+  },
+  {
+    "id": "vb_A2_118",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "expliquer",
+    "sent": "Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "erklärt",
+      "verschieben",
+      "vereinbaren",
+      "erzählt"
+    ],
+    "ans": "erklärt",
+    "ar": "La professeure explique la règle très clairement."
+  },
+  {
+    "id": "vb_A2_119",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "raconter",
+    "sent": "Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "vergiss",
+      "besuchen",
+      "erklärt",
+      "erzählt"
+    ],
+    "ans": "erzählt",
+    "ar": "Grand-père raconte souvent des histoires passionnantes de sa jeunesse."
+  },
+  {
+    "id": "vb_A2_120",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "rendre visite",
+    "sent": "Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "ärgert",
+      "stehe",
+      "reservieren",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "Le dimanche, nous rendons visite à nos grands-parents."
+  },
+  {
+    "id": "vb_A2_121",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "réserver",
+    "sent": "Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "wandern",
+      "reservieren",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "reservieren",
+    "ar": "Je souhaiterais réserver une table pour quatre personnes."
+  },
+  {
+    "id": "vb_A2_122",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "réparer",
+    "sent": "Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "liefert",
+      "passt",
+      "repariert",
+      "schenke"
+    ],
+    "ans": "repariert",
+    "ar": "Le mécanicien répare mon vélo en panne."
+  },
+  {
+    "id": "vb_A2_123",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "recommander",
+    "sent": "Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "ärgert",
+      "wandern",
+      "empfehlen",
+      "besuchen"
+    ],
+    "ans": "empfehlen",
+    "ar": "Quel restaurant peux-tu me recommander ?"
+  },
+  {
+    "id": "vb_A2_124",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "s'excuser",
+    "sent": "Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "gehört",
+      "entschuldige",
+      "passt",
+      "reservieren"
+    ],
+    "ans": "entschuldige",
+    "ar": "Je m'excuse pour ce léger retard."
+  },
+  {
+    "id": "vb_A2_125",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "se réjouir",
+    "sent": "Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "danke",
+      "wandern",
+      "empfehlen",
+      "freuen"
+    ],
+    "ans": "freuen",
+    "ar": "Nous sommes très impatients d'être en vacances d'été."
+  },
+  {
+    "id": "vb_A2_126",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "s'énerver",
+    "sent": "Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "lade",
+      "interessiert",
+      "stehe",
+      "ärgert"
+    ],
+    "ans": "ärgert",
+    "ar": "Il s'énerve beaucoup à cause des embouteillages le matin."
+  },
+  {
+    "id": "vb_A2_127",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "s'intéresser à",
+    "sent": "Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "mitbringen",
+      "erzählt",
+      "liefert",
+      "interessiert"
+    ],
+    "ans": "interessiert",
+    "ar": "Elle s'intéresse beaucoup à l'histoire allemande."
+  },
+  {
+    "id": "vb_A2_128",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "rêver",
+    "sent": "Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "träumen",
+      "mitbringen",
+      "rufe",
+      "liefert"
+    ],
+    "ans": "träumen",
+    "ar": "Beaucoup de gens rêvent d'une maison au bord de la mer."
+  },
+  {
+    "id": "vb_A2_129",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "fixer un rendez-vous",
+    "sent": "Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "empfehlen",
+      "stehe",
+      "vereinbaren",
+      "besuchen"
+    ],
+    "ans": "vereinbaren",
+    "ar": "Je souhaite prendre rendez-vous chez le médecin généraliste."
+  },
+  {
+    "id": "vb_A2_130",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "annuler",
+    "sent": "Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "absagen",
+      "holt",
+      "hört",
+      "ärgert"
+    ],
+    "ans": "absagen",
+    "ar": "Malheureusement, je dois annuler notre rendez-vous de demain."
+  },
+  {
+    "id": "vb_A2_131",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "reporter",
+    "sent": "Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "erzählt",
+      "verschieben",
+      "wandern",
+      "liefert"
+    ],
+    "ans": "verschieben",
+    "ar": "Pouvons-nous reporter la réunion à jeudi ?"
+  },
+  {
+    "id": "vb_A2_132",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "commander",
+    "sent": "Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "interessiert",
+      "kaufen"
+    ],
+    "ans": "bestellen",
+    "ar": "Nous commandons deux pizzas et deux bouteilles d'eau minérale."
+  },
+  {
+    "id": "vb_A2_133",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "livrer",
+    "sent": "Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "anprobieren",
+      "liefert",
+      "erzählt",
+      "absagen"
+    ],
+    "ans": "liefert",
+    "ar": "Le magasin livre le colis en deux jours."
+  },
+  {
+    "id": "vb_A2_134",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "essayer des vêtements",
+    "sent": "Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "gehört",
+      "anprobieren",
+      "freuen",
+      "fängt"
+    ],
+    "ans": "anprobieren",
+    "ar": "Puis-je essayer rapidement cette veste d'hiver ?"
+  },
+  {
+    "id": "vb_A2_135",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "convenir / aller à",
+    "sent": "Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "besuchen",
+      "mitbringen",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "passt",
+    "ar": "Le nouveau pantalon me va parfaitement."
+  },
+  {
+    "id": "vb_A2_136",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerner",
+    "sent": "Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "gehört",
+      "besuchen",
+      "schenke",
+      "vereinbaren"
+    ],
+    "ans": "gehört",
+    "ar": "À qui appartient ce sac noir ici ?"
+  },
+  {
+    "id": "vb_A2_137",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "remercier",
+    "sent": "Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "danke",
+      "mitbringen",
+      "bestellen",
+      "gehört"
+    ],
+    "ans": "danke",
+    "ar": "Je te remercie du fond du cœur pour ton aide rapide."
+  },
+  {
+    "id": "vb_A2_138",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "offrir (un cadeau)",
+    "sent": "Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "wandern",
+      "schenke",
+      "ärgert",
+      "mitbringen"
+    ],
+    "ans": "schenke",
+    "ar": "À Noël, j'offre des fleurs à ma mère."
+  },
+  {
+    "id": "vb_A2_139",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "louer",
+    "sent": "Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mitbringen",
+      "lade",
+      "mieten",
+      "vereinbaren"
+    ],
+    "ans": "mieten",
+    "ar": "Nous louons une petite voiture pendant les vacances."
+  },
+  {
+    "id": "vb_A2_140",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "se promener à pied",
+    "sent": "Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "gewonnen",
+      "wandern",
+      "erklärt",
+      "mieten"
+    ],
+    "ans": "wandern",
+    "ar": "Le week-end, nous aimons faire de la randonnée en montagne."
+  },
+  {
+    "id": "vb_A2_141",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "commencer",
+    "sent": "Quel verbe allemand signifie « commencer » ?  ___",
+    "opts": [
+      "wandern",
+      "umziehen",
+      "anfangen",
+      "mieten"
+    ],
+    "ans": "anfangen",
+    "ar": "commencer"
+  },
+  {
+    "id": "vb_A2_142",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "s'arrêter",
+    "sent": "Quel verbe allemand signifie « s'arrêter » ?  ___",
+    "opts": [
+      "schenken",
+      "aufhören",
+      "gehören",
+      "entschuldigen"
+    ],
+    "ans": "aufhören",
+    "ar": "s'arrêter"
+  },
+  {
+    "id": "vb_A2_143",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "inviter",
+    "sent": "Quel verbe allemand signifie « inviter » ?  ___",
+    "opts": [
+      "einladen",
+      "bestellen",
+      "liefern",
+      "gehören"
+    ],
+    "ans": "einladen",
+    "ar": "inviter"
+  },
+  {
+    "id": "vb_A2_144",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "faire des courses",
+    "sent": "Quel verbe allemand signifie « faire des courses » ?  ___",
+    "opts": [
+      "einkaufen",
+      "reparieren",
+      "entschuldigen",
+      "aufstehen"
+    ],
+    "ans": "einkaufen",
+    "ar": "faire des courses"
+  },
+  {
+    "id": "vb_A2_145",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "se réveiller",
+    "sent": "Quel verbe allemand signifie « se réveiller » ?  ___",
+    "opts": [
+      "aufhören",
+      "wandern",
+      "vergessen",
+      "aufstehen"
+    ],
+    "ans": "aufstehen",
+    "ar": "se réveiller"
+  },
+  {
+    "id": "vb_A2_146",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "apporter avec soi",
+    "sent": "Quel verbe allemand signifie « apporter avec soi » ?  ___",
+    "opts": [
+      "verlieren",
+      "erzählen",
+      "vereinbaren",
+      "mitbringen"
+    ],
+    "ans": "mitbringen",
+    "ar": "apporter avec soi"
+  },
+  {
+    "id": "vb_A2_147",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "appeler",
+    "sent": "Quel verbe allemand signifie « appeler » ?  ___",
+    "opts": [
+      "danken",
+      "freuen",
+      "anrufen",
+      "passen"
+    ],
+    "ans": "anrufen",
+    "ar": "appeler"
+  },
+  {
+    "id": "vb_A2_148",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "déménager",
+    "sent": "Quel verbe allemand signifie « déménager » ?  ___",
+    "opts": [
+      "vergessen",
+      "anprobieren",
+      "umziehen",
+      "entschuldigen"
+    ],
+    "ans": "umziehen",
+    "ar": "déménager"
+  },
+  {
+    "id": "vb_A2_149",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "accueillir",
+    "sent": "Quel verbe allemand signifie « accueillir » ?  ___",
+    "opts": [
+      "erklären",
+      "abholen",
+      "anrufen",
+      "verlieren"
+    ],
+    "ans": "abholen",
+    "ar": "accueillir"
+  },
+  {
+    "id": "vb_A2_150",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "oublier",
+    "sent": "Quel verbe allemand signifie « oublier » ?  ___",
+    "opts": [
+      "träumen",
+      "anfangen",
+      "vergessen",
+      "aufstehen"
+    ],
+    "ans": "vergessen",
+    "ar": "oublier"
+  },
+  {
+    "id": "vb_A2_151",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "perdre",
+    "sent": "Quel verbe allemand signifie « perdre » ?  ___",
+    "opts": [
+      "verschieben",
+      "träumen",
+      "empfehlen",
+      "verlieren"
+    ],
+    "ans": "verlieren",
+    "ar": "perdre"
+  },
+  {
+    "id": "vb_A2_152",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "gagner",
+    "sent": "Quel verbe allemand signifie « gagner » ?  ___",
+    "opts": [
+      "empfehlen",
+      "abholen",
+      "gewinnen",
+      "aufstehen"
+    ],
+    "ans": "gewinnen",
+    "ar": "gagner"
+  },
+  {
+    "id": "vb_A2_153",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "expliquer",
+    "sent": "Quel verbe allemand signifie « expliquer » ?  ___",
+    "opts": [
+      "gehören",
+      "erklären",
+      "schenken",
+      "wandern"
+    ],
+    "ans": "erklären",
+    "ar": "expliquer"
+  },
+  {
+    "id": "vb_A2_154",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "raconter",
+    "sent": "Quel verbe allemand signifie « raconter » ?  ___",
+    "opts": [
+      "vereinbaren",
+      "erzählen",
+      "mieten",
+      "abholen"
+    ],
+    "ans": "erzählen",
+    "ar": "raconter"
+  },
+  {
+    "id": "vb_A2_155",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "rendre visite",
+    "sent": "Quel verbe allemand signifie « rendre visite » ?  ___",
+    "opts": [
+      "passen",
+      "schenken",
+      "reparieren",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "rendre visite"
+  },
+  {
+    "id": "vb_A2_156",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "réserver",
+    "sent": "Quel verbe allemand signifie « réserver » ?  ___",
+    "opts": [
+      "umziehen",
+      "reservieren",
+      "reparieren",
+      "interessieren"
+    ],
+    "ans": "reservieren",
+    "ar": "réserver"
+  },
+  {
+    "id": "vb_A2_157",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "réparer",
+    "sent": "Quel verbe allemand signifie « réparer » ?  ___",
+    "opts": [
+      "verlieren",
+      "mieten",
+      "bestellen",
+      "reparieren"
+    ],
+    "ans": "reparieren",
+    "ar": "réparer"
+  },
+  {
+    "id": "vb_A2_158",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "recommander",
+    "sent": "Quel verbe allemand signifie « recommander » ?  ___",
+    "opts": [
+      "einladen",
+      "aufstehen",
+      "empfehlen",
+      "absagen"
+    ],
+    "ans": "empfehlen",
+    "ar": "recommander"
+  },
+  {
+    "id": "vb_A2_159",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "s'excuser",
+    "sent": "Quel verbe allemand signifie « s'excuser » ?  ___",
+    "opts": [
+      "abholen",
+      "anrufen",
+      "entschuldigen",
+      "einkaufen"
+    ],
+    "ans": "entschuldigen",
+    "ar": "s'excuser"
+  },
+  {
+    "id": "vb_A2_160",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "se réjouir",
+    "sent": "Quel verbe allemand signifie « se réjouir » ?  ___",
+    "opts": [
+      "danken",
+      "freuen",
+      "anrufen",
+      "mieten"
+    ],
+    "ans": "freuen",
+    "ar": "se réjouir"
+  },
+  {
+    "id": "vb_A2_161",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "s'énerver",
+    "sent": "Quel verbe allemand signifie « s'énerver » ?  ___",
+    "opts": [
+      "ärgern",
+      "gewinnen",
+      "vergessen",
+      "träumen"
+    ],
+    "ans": "ärgern",
+    "ar": "s'énerver"
+  },
+  {
+    "id": "vb_A2_162",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "s'intéresser à",
+    "sent": "Quel verbe allemand signifie « s'intéresser à » ?  ___",
+    "opts": [
+      "träumen",
+      "reservieren",
+      "interessieren",
+      "empfehlen"
+    ],
+    "ans": "interessieren",
+    "ar": "s'intéresser à"
+  },
+  {
+    "id": "vb_A2_163",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "rêver",
+    "sent": "Quel verbe allemand signifie « rêver » ?  ___",
+    "opts": [
+      "vereinbaren",
+      "abholen",
+      "bestellen",
+      "träumen"
+    ],
+    "ans": "träumen",
+    "ar": "rêver"
+  },
+  {
+    "id": "vb_A2_164",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "fixer un rendez-vous",
+    "sent": "Quel verbe allemand signifie « fixer un rendez-vous » ?  ___",
+    "opts": [
+      "freuen",
+      "vereinbaren",
+      "umziehen",
+      "verschieben"
+    ],
+    "ans": "vereinbaren",
+    "ar": "fixer un rendez-vous"
+  },
+  {
+    "id": "vb_A2_165",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "annuler",
+    "sent": "Quel verbe allemand signifie « annuler » ?  ___",
+    "opts": [
+      "verlieren",
+      "anprobieren",
+      "absagen",
+      "anrufen"
+    ],
+    "ans": "absagen",
+    "ar": "annuler"
+  },
+  {
+    "id": "vb_A2_166",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "reporter",
+    "sent": "Quel verbe allemand signifie « reporter » ?  ___",
+    "opts": [
+      "verschieben",
+      "bestellen",
+      "einladen",
+      "liefern"
+    ],
+    "ans": "verschieben",
+    "ar": "reporter"
+  },
+  {
+    "id": "vb_A2_167",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "commander",
+    "sent": "Quel verbe allemand signifie « commander » ?  ___",
+    "opts": [
+      "aufhören",
+      "entschuldigen",
+      "anfangen",
+      "bestellen"
+    ],
+    "ans": "bestellen",
+    "ar": "commander"
+  },
+  {
+    "id": "vb_A2_168",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "livrer",
+    "sent": "Quel verbe allemand signifie « livrer » ?  ___",
+    "opts": [
+      "liefern",
+      "vereinbaren",
+      "vergessen",
+      "verschieben"
+    ],
+    "ans": "liefern",
+    "ar": "livrer"
+  },
+  {
+    "id": "vb_A2_169",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "essayer des vêtements",
+    "sent": "Quel verbe allemand signifie « essayer des vêtements » ?  ___",
+    "opts": [
+      "anprobieren",
+      "empfehlen",
+      "freuen",
+      "mieten"
+    ],
+    "ans": "anprobieren",
+    "ar": "essayer des vêtements"
+  },
+  {
+    "id": "vb_A2_170",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "convenir / aller à",
+    "sent": "Quel verbe allemand signifie « convenir / aller à » ?  ___",
+    "opts": [
+      "passen",
+      "einladen",
+      "träumen",
+      "gewinnen"
+    ],
+    "ans": "passen",
+    "ar": "convenir / aller à"
+  },
+  {
+    "id": "vb_A2_171",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerner",
+    "sent": "Quel verbe allemand signifie « concerner » ?  ___",
+    "opts": [
+      "gehören",
+      "gewinnen",
+      "träumen",
+      "verschieben"
+    ],
+    "ans": "gehören",
+    "ar": "concerner"
+  },
+  {
+    "id": "vb_A2_172",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "remercier",
+    "sent": "Quel verbe allemand signifie « remercier » ?  ___",
+    "opts": [
+      "danken",
+      "einkaufen",
+      "erzählen",
+      "einladen"
+    ],
+    "ans": "danken",
+    "ar": "remercier"
+  },
+  {
+    "id": "vb_A2_173",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "offrir (un cadeau)",
+    "sent": "Quel verbe allemand signifie « offrir (un cadeau) » ?  ___",
+    "opts": [
+      "aufhören",
+      "danken",
+      "liefern",
+      "schenken"
+    ],
+    "ans": "schenken",
+    "ar": "offrir (un cadeau)"
+  },
+  {
+    "id": "vb_A2_174",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "louer",
+    "sent": "Quel verbe allemand signifie « louer » ?  ___",
+    "opts": [
+      "mieten",
+      "einladen",
+      "erklären",
+      "danken"
+    ],
+    "ans": "mieten",
+    "ar": "louer"
+  },
+  {
+    "id": "vb_A2_175",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "se promener à pied",
+    "sent": "Quel verbe allemand signifie « se promener à pied » ?  ___",
+    "opts": [
+      "wandern",
+      "verschieben",
+      "vergessen",
+      "entschuldigen"
+    ],
+    "ans": "wandern",
+    "ar": "se promener à pied"
+  },
+  {
+    "id": "vb_A2_176",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "commencer",
+    "sent": "Complétez le verbe : Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "verloren",
+      "ärgert",
+      "erklärt",
+      "fängt"
+    ],
+    "ans": "fängt",
+    "ar": "Quand commence le nouveau cours A2 la semaine prochaine ?"
+  },
+  {
+    "id": "vb_A2_177",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "s'arrêter",
+    "sent": "Complétez le verbe : Es ___ endlich auf zu regnen.",
+    "opts": [
+      "stehe",
+      "erklärt",
+      "repariert",
+      "hört"
+    ],
+    "ans": "hört",
+    "ar": "La pluie s'est enfin arrêtée."
+  },
+  {
+    "id": "vb_A2_178",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "inviter",
+    "sent": "Complétez le verbe : Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "gehört",
+      "empfehlen",
+      "lade",
+      "freuen"
+    ],
+    "ans": "lade",
+    "ar": "Je t'invite chaleureusement à ma fête."
+  },
+  {
+    "id": "vb_A2_179",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "faire des courses",
+    "sent": "Complétez le verbe : Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "kaufen",
+      "entschuldige",
+      "vereinbaren",
+      "gehört"
+    ],
+    "ans": "kaufen",
+    "ar": "Le samedi, nous faisons les courses pour toute la semaine."
+  },
+  {
+    "id": "vb_A2_180",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "se réveiller",
+    "sent": "Complétez le verbe : Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "stehe",
+      "schenke",
+      "liefert",
+      "passt"
+    ],
+    "ans": "stehe",
+    "ar": "En semaine, je me lève à 6h."
+  },
+  {
+    "id": "vb_A2_181",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "apporter avec soi",
+    "sent": "Complétez le verbe : Was soll ich zum Picknick ___?",
+    "opts": [
+      "mitbringen",
+      "liefert",
+      "mieten",
+      "vereinbaren"
+    ],
+    "ans": "mitbringen",
+    "ar": "Que dois-je apporter pour le pique-nique ?"
+  },
+  {
+    "id": "vb_A2_182",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "appeler",
+    "sent": "Complétez le verbe : Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "anprobieren",
+      "verloren",
+      "mitbringen",
+      "rufe"
+    ],
+    "ans": "rufe",
+    "ar": "Je t'appellerai ce soir après le travail."
+  },
+  {
+    "id": "vb_A2_183",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "déménager",
+    "sent": "Complétez le verbe : Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "vereinbaren",
+      "reservieren",
+      "ziehen",
+      "träumen"
+    ],
+    "ans": "ziehen",
+    "ar": "Le mois prochain, nous déménageons dans un appartement plus grand."
+  },
+  {
+    "id": "vb_A2_184",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "accueillir",
+    "sent": "Complétez le verbe : Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "holt",
+      "schenke",
+      "danke",
+      "bestellen"
+    ],
+    "ans": "holt",
+    "ar": "Mon ami m'accueille à l'aéroport."
+  },
+  {
+    "id": "vb_A2_185",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "oublier",
+    "sent": "Complétez le verbe : Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "vergiss",
+      "lade",
+      "erklärt",
+      "rufe"
+    ],
+    "ans": "vergiss",
+    "ar": "S'il te plaît, n'oublie pas ton passeport !"
+  },
+  {
+    "id": "vb_A2_186",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "perdre",
+    "sent": "Complétez le verbe : Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "gehört",
+      "verloren",
+      "anprobieren",
+      "mitbringen"
+    ],
+    "ans": "verloren",
+    "ar": "J'ai perdu mes clés hier."
+  },
+  {
+    "id": "vb_A2_187",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "gagner",
+    "sent": "Complétez le verbe : Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "rufe",
+      "wandern",
+      "gewonnen",
+      "träumen"
+    ],
+    "ans": "gewonnen",
+    "ar": "Notre équipe a gagné le match."
+  },
+  {
+    "id": "vb_A2_188",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "expliquer",
+    "sent": "Complétez le verbe : Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "fängt",
+      "liefert",
+      "holt",
+      "erklärt"
+    ],
+    "ans": "erklärt",
+    "ar": "La professeure explique la règle très clairement."
+  },
+  {
+    "id": "vb_A2_189",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "raconter",
+    "sent": "Complétez le verbe : Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "mitbringen",
+      "absagen",
+      "erzählt",
+      "ziehen"
+    ],
+    "ans": "erzählt",
+    "ar": "Grand-père raconte souvent des histoires passionnantes de sa jeunesse."
+  },
+  {
+    "id": "vb_A2_190",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "rendre visite",
+    "sent": "Complétez le verbe : Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "fängt",
+      "besuchen",
+      "kaufen",
+      "erzählt"
+    ],
+    "ans": "besuchen",
+    "ar": "Le dimanche, nous rendons visite à nos grands-parents."
+  },
+  {
+    "id": "vb_A2_191",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "réserver",
+    "sent": "Complétez le verbe : Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "ziehen",
+      "fängt",
+      "reservieren",
+      "holt"
+    ],
+    "ans": "reservieren",
+    "ar": "Je souhaiterais réserver une table pour quatre personnes."
+  },
+  {
+    "id": "vb_A2_192",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "réparer",
+    "sent": "Complétez le verbe : Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "anprobieren",
+      "repariert",
+      "vergiss",
+      "empfehlen"
+    ],
+    "ans": "repariert",
+    "ar": "Le mécanicien répare mon vélo en panne."
+  },
+  {
+    "id": "vb_A2_193",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "recommander",
+    "sent": "Complétez le verbe : Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "kaufen",
+      "empfehlen",
+      "reservieren",
+      "lade"
+    ],
+    "ans": "empfehlen",
+    "ar": "Quel restaurant peux-tu me recommander ?"
+  },
+  {
+    "id": "vb_A2_194",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "s'excuser",
+    "sent": "Complétez le verbe : Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "freuen",
+      "ärgert",
+      "liefert",
+      "entschuldige"
+    ],
+    "ans": "entschuldige",
+    "ar": "Je m'excuse pour ce léger retard."
+  },
+  {
+    "id": "vb_A2_195",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "se réjouir",
+    "sent": "Complétez le verbe : Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "reservieren",
+      "stehe",
+      "freuen",
+      "interessiert"
+    ],
+    "ans": "freuen",
+    "ar": "Nous sommes très impatients d'être en vacances d'été."
+  },
+  {
+    "id": "vb_A2_196",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "s'énerver",
+    "sent": "Complétez le verbe : Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "schenke",
+      "liefert",
+      "ärgert",
+      "gewonnen"
+    ],
+    "ans": "ärgert",
+    "ar": "Il s'énerve beaucoup à cause des embouteillages le matin."
+  },
+  {
+    "id": "vb_A2_197",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "s'intéresser à",
+    "sent": "Complétez le verbe : Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "interessiert",
+      "erklärt",
+      "mieten",
+      "besuchen"
+    ],
+    "ans": "interessiert",
+    "ar": "Elle s'intéresse beaucoup à l'histoire allemande."
+  },
+  {
+    "id": "vb_A2_198",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "rêver",
+    "sent": "Complétez le verbe : Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "vergiss",
+      "kaufen",
+      "vereinbaren",
+      "träumen"
+    ],
+    "ans": "träumen",
+    "ar": "Beaucoup de gens rêvent d'une maison au bord de la mer."
+  },
+  {
+    "id": "vb_A2_199",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "fixer un rendez-vous",
+    "sent": "Complétez le verbe : Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "freuen",
+      "bestellen",
+      "gehört",
+      "vereinbaren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "Je souhaite prendre rendez-vous chez le médecin généraliste."
+  },
+  {
+    "id": "vb_A2_200",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "annuler",
+    "sent": "Complétez le verbe : Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "bestellen",
+      "vereinbaren",
+      "absagen",
+      "danke"
+    ],
+    "ans": "absagen",
+    "ar": "Malheureusement, je dois annuler notre rendez-vous de demain."
+  },
+  {
+    "id": "vb_A2_201",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "reporter",
+    "sent": "Complétez le verbe : Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "verschieben",
+      "mieten",
+      "ziehen",
+      "gehört"
+    ],
+    "ans": "verschieben",
+    "ar": "Pouvons-nous reporter la réunion à jeudi ?"
+  },
+  {
+    "id": "vb_A2_202",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "commander",
+    "sent": "Complétez le verbe : Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "ziehen",
+      "schenke",
+      "bestellen",
+      "entschuldige"
+    ],
+    "ans": "bestellen",
+    "ar": "Nous commandons deux pizzas et deux bouteilles d'eau minérale."
+  },
+  {
+    "id": "vb_A2_203",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "livrer",
+    "sent": "Complétez le verbe : Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "freuen",
+      "stehe",
+      "empfehlen",
+      "liefert"
+    ],
+    "ans": "liefert",
+    "ar": "Le magasin livre le colis en deux jours."
+  },
+  {
+    "id": "vb_A2_204",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "essayer des vêtements",
+    "sent": "Complétez le verbe : Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "anprobieren",
+      "hört",
+      "stehe",
+      "besuchen"
+    ],
+    "ans": "anprobieren",
+    "ar": "Puis-je essayer rapidement cette veste d'hiver ?"
+  },
+  {
+    "id": "vb_A2_205",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "convenir / aller à",
+    "sent": "Complétez le verbe : Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "fängt",
+      "passt",
+      "ziehen",
+      "reservieren"
+    ],
+    "ans": "passt",
+    "ar": "Le nouveau pantalon me va parfaitement."
+  },
+  {
+    "id": "vb_A2_206",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerner",
+    "sent": "Complétez le verbe : Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "entschuldige",
+      "bestellen",
+      "gehört",
+      "stehe"
+    ],
+    "ans": "gehört",
+    "ar": "À qui appartient ce sac noir ici ?"
+  },
+  {
+    "id": "vb_A2_207",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "remercier",
+    "sent": "Complétez le verbe : Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "gewonnen",
+      "repariert",
+      "danke",
+      "vereinbaren"
+    ],
+    "ans": "danke",
+    "ar": "Je te remercie du fond du cœur pour ton aide rapide."
+  },
+  {
+    "id": "vb_A2_208",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "offrir (un cadeau)",
+    "sent": "Complétez le verbe : Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "danke",
+      "träumen",
+      "freuen",
+      "schenke"
+    ],
+    "ans": "schenke",
+    "ar": "À Noël, j'offre des fleurs à ma mère."
+  },
+  {
+    "id": "vb_A2_209",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "louer",
+    "sent": "Complétez le verbe : Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mieten",
+      "passt",
+      "fängt",
+      "ärgert"
+    ],
+    "ans": "mieten",
+    "ar": "Nous louons une petite voiture pendant les vacances."
+  },
+  {
+    "id": "vb_A2_210",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "se promener à pied",
+    "sent": "Complétez le verbe : Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "verloren",
+      "wandern",
+      "ärgert",
+      "kaufen"
+    ],
+    "ans": "wandern",
+    "ar": "Le week-end, nous aimons faire de la randonnée en montagne."
+  },
+  {
+    "id": "vb_B1_211",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "décider",
+    "sent": "Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "entscheiden",
+      "überzeugt",
+      "bestehen",
+      "verändert"
+    ],
+    "ans": "entscheiden",
+    "ar": "Nous devons bientôt opter pour une solution."
+  },
+  {
+    "id": "vb_B1_212",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "postuler à un emploi",
+    "sent": "Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "reagiert",
+      "Erinnerst",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "bewirbt",
+    "ar": "Elle postule pour un emploi à l'hôpital."
+  },
+  {
+    "id": "vb_B1_213",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "se préparer",
+    "sent": "Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "entwickelt",
+      "bestehen",
+      "bereite",
+      "verlassen"
+    ],
+    "ans": "bereite",
+    "ar": "Je me prépare intensivement pour l'examen B1."
+  },
+  {
+    "id": "vb_B1_214",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participer",
+    "sent": "Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "unterstützt",
+      "überzeugt",
+      "schützen",
+      "nehme"
+    ],
+    "ans": "nehme",
+    "ar": "La semaine prochaine, je participe à un séminaire."
+  },
+  {
+    "id": "vb_B1_215",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "se plaindre",
+    "sent": "Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "beschweren",
+      "beachten",
+      "erlaubt",
+      "hängen"
+    ],
+    "ans": "beschweren",
+    "ar": "Les clients se plaignent du bruit à l'hôtel."
+  },
+  {
+    "id": "vb_B1_216",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "se souvenir de",
+    "sent": "___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "vermeiden",
+      "verzichten",
+      "Erinnerst",
+      "diskutieren"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Te souviens-tu encore de notre premier jour de cours ?"
+  },
+  {
+    "id": "vb_B1_217",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "S'habituer",
+    "sent": "Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "entscheiden",
+      "gewöhnt",
+      "diskutieren",
+      "erlaubt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "On s'habitue rapidement au temps froid."
+  },
+  {
+    "id": "vb_B1_218",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "dépendre de",
+    "sent": "Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "unterstützt",
+      "informiere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "Je peux toujours compter sur mes amis."
+  },
+  {
+    "id": "vb_B1_219",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "se passer de",
+    "sent": "Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "ablehnen",
+      "verbessere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verzichten",
+    "ar": "Le matin, je ne peux pas me passer de café."
+  },
+  {
+    "id": "vb_B1_220",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "dépendre de",
+    "sent": "Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "diskutieren",
+      "hängen",
+      "überzeugt",
+      "reagiert"
+    ],
+    "ans": "hängen",
+    "ar": "Nos plans dépendent fortement de la météo."
+  },
+  {
+    "id": "vb_B1_221",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "réussir",
+    "sent": "Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "vergleichen",
+      "bestehen",
+      "informiere",
+      "verändert"
+    ],
+    "ans": "bestehen",
+    "ar": "Je suis sûr que tu réussiras l'examen."
+  },
+  {
+    "id": "vb_B1_222",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "comparer",
+    "sent": "Man sollte immer Preise online ___.",
+    "opts": [
+      "verlassen",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "vergleichen",
+    "ar": "Il faut toujours comparer les prix en ligne."
+  },
+  {
+    "id": "vb_B1_223",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "s'occuper de / être occupé par",
+    "sent": "Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "verlassen",
+      "kümmert",
+      "beschäftigt",
+      "verzichten"
+    ],
+    "ans": "beschäftigt",
+    "ar": "Il s'investit profondément dans l'intelligence artificielle."
+  },
+  {
+    "id": "vb_B1_224",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "s'occuper de",
+    "sent": "Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "entscheiden",
+      "schützen",
+      "kümmert",
+      "überzeugt"
+    ],
+    "ans": "kümmert",
+    "ar": "Qui s'occupe des plantes pendant les vacances ?"
+  },
+  {
+    "id": "vb_B1_225",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "se renseigner",
+    "sent": "Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "bewirbt",
+      "informiere",
+      "erlaubt",
+      "vergleichen"
+    ],
+    "ans": "informiere",
+    "ar": "Je m'informe régulièrement de l'actualité."
+  },
+  {
+    "id": "vb_B1_226",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "discuter",
+    "sent": "Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "berichtet",
+      "diskutieren",
+      "verändert",
+      "kümmert"
+    ],
+    "ans": "diskutieren",
+    "ar": "Nous discutons de la protection de l'environnement en cours."
+  },
+  {
+    "id": "vb_B1_227",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "convaincre",
+    "sent": "Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "bewirbt",
+      "nehme",
+      "verzichten",
+      "überzeugt"
+    ],
+    "ans": "überzeugt",
+    "ar": "Tes arguments m'ont totalement convaincu."
+  },
+  {
+    "id": "vb_B1_228",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "soutenir",
+    "sent": "Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "unterstützt",
+      "schlage",
+      "bereite",
+      "entwickelt"
+    ],
+    "ans": "unterstützt",
+    "ar": "Ma famille me soutient à chaque étape."
+  },
+  {
+    "id": "vb_B1_229",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "développer",
+    "sent": "Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "vergleichen",
+      "verzichten",
+      "entwickelt",
+      "erlaubt"
+    ],
+    "ans": "entwickelt",
+    "ar": "L'entreprise développe une nouvelle application d'apprentissage."
+  },
+  {
+    "id": "vb_B1_230",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "changer",
+    "sent": "Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "nehme",
+      "verändert",
+      "warnen",
+      "bewirbt"
+    ],
+    "ans": "verändert",
+    "ar": "La numérisation change rapidement notre quotidien."
+  },
+  {
+    "id": "vb_B1_231",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "améliorer",
+    "sent": "Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "erlaubt",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "verbessere",
+    "ar": "Grâce au shadowing quotidien, j'améliore ma prononciation."
+  },
+  {
+    "id": "vb_B1_232",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "enquêter",
+    "sent": "Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "überzeugt",
+      "erlaubt",
+      "verändert",
+      "erreichen"
+    ],
+    "ans": "erreichen",
+    "ar": "Avec de la persévérance, on peut atteindre n'importe quel objectif."
+  },
+  {
+    "id": "vb_B1_233",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "prendre en compte",
+    "sent": "Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "warnen",
+      "beachten",
+      "verlassen",
+      "hängen"
+    ],
+    "ans": "beachten",
+    "ar": "Veuillez respecter les consignes de sécurité importantes."
+  },
+  {
+    "id": "vb_B1_234",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "éviter",
+    "sent": "Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "vermeiden",
+      "Erinnerst",
+      "schlage",
+      "vergleichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "Avec une bonne planification, on peut éviter beaucoup d'erreurs."
+  },
+  {
+    "id": "vb_B1_235",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "économiser / fournir",
+    "sent": "Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "schlage",
+      "kümmert",
+      "beachten"
+    ],
+    "ans": "spart",
+    "ar": "À vélo, on gagne du temps et de l'argent."
+  },
+  {
+    "id": "vb_B1_236",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "protéger",
+    "sent": "Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "schützen",
+      "entscheiden",
+      "verbessere",
+      "warnen"
+    ],
+    "ans": "schützen",
+    "ar": "Les vaccins protègent contre les infections graves."
+  },
+  {
+    "id": "vb_B1_237",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "avertir",
+    "sent": "Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "warnen",
+      "unterstützt",
+      "hängen",
+      "Erinnerst"
+    ],
+    "ans": "warnen",
+    "ar": "Les experts mettent en garde contre les fraudes en ligne."
+  },
+  {
+    "id": "vb_B1_238",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "interagir",
+    "sent": "Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "verbietet",
+      "hängen",
+      "spart",
+      "reagiert"
+    ],
+    "ans": "reagiert",
+    "ar": "Comment ton responsable a-t-il réagi à la proposition ?"
+  },
+  {
+    "id": "vb_B1_239",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "présenter / offrir",
+    "sent": "Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "gewöhnt",
+      "warnen",
+      "verlassen"
+    ],
+    "ans": "bietet",
+    "ar": "L'entreprise propose des horaires de travail flexibles."
+  },
+  {
+    "id": "vb_B1_240",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "accepter",
+    "sent": "Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "berichtet",
+      "bietet",
+      "nehme",
+      "beschweren"
+    ],
+    "ans": "nehme",
+    "ar": "J'accepte volontiers ton offre équitable."
+  },
+  {
+    "id": "vb_B1_241",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuser",
+    "sent": "Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "bietet",
+      "entwickelt",
+      "hängen",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "Malheureusement, je dois décliner l'invitation à cause de la maladie."
+  },
+  {
+    "id": "vb_B1_242",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggérer",
+    "sent": "Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "bestehen",
+      "schlage",
+      "unterstützt",
+      "verzichten"
+    ],
+    "ans": "schlage",
+    "ar": "Je propose que nous nous rencontrions à 18h."
+  },
+  {
+    "id": "vb_B1_243",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "faire un rapport",
+    "sent": "Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "entwickelt",
+      "beschweren",
+      "unterstützt"
+    ],
+    "ans": "berichtet",
+    "ar": "Le journal publie aujourd'hui un rapport sur le nouveau projet."
+  },
+  {
+    "id": "vb_B1_244",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "permettre",
+    "sent": "Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "berichtet",
+      "erlaubt",
+      "verzichten",
+      "verbessere"
+    ],
+    "ans": "erlaubt",
+    "ar": "La loi ne permet aucune exception dans ce cas."
+  },
+  {
+    "id": "vb_B1_245",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "interdire",
+    "sent": "Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "berichtet",
+      "verbietet",
+      "schlage",
+      "verbessere"
+    ],
+    "ans": "verbietet",
+    "ar": "Le panneau interdit le stationnement devant l'entrée."
+  },
+  {
+    "id": "vb_B1_246",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "décider",
+    "sent": "Quel verbe allemand signifie « décider » ?  ___",
+    "opts": [
+      "anbieten",
+      "schützen",
+      "entscheiden",
+      "vorbereiten"
+    ],
+    "ans": "entscheiden",
+    "ar": "décider"
+  },
+  {
+    "id": "vb_B1_247",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "postuler à un emploi",
+    "sent": "Quel verbe allemand signifie « postuler à un emploi » ?  ___",
+    "opts": [
+      "bewerben",
+      "bestehen",
+      "beschweren",
+      "annehmen"
+    ],
+    "ans": "bewerben",
+    "ar": "postuler à un emploi"
+  },
+  {
+    "id": "vb_B1_248",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "se préparer",
+    "sent": "Quel verbe allemand signifie « se préparer » ?  ___",
+    "opts": [
+      "entwickeln",
+      "vorbereiten",
+      "erreichen",
+      "reagieren"
+    ],
+    "ans": "vorbereiten",
+    "ar": "se préparer"
+  },
+  {
+    "id": "vb_B1_249",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participer",
+    "sent": "Quel verbe allemand signifie « participer » ?  ___",
+    "opts": [
+      "informieren",
+      "reagieren",
+      "teilnehmen",
+      "gewöhnen"
+    ],
+    "ans": "teilnehmen",
+    "ar": "participer"
+  },
+  {
+    "id": "vb_B1_250",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "se plaindre",
+    "sent": "Quel verbe allemand signifie « se plaindre » ?  ___",
+    "opts": [
+      "bewerben",
+      "berichten",
+      "schützen",
+      "beschweren"
+    ],
+    "ans": "beschweren",
+    "ar": "se plaindre"
+  },
+  {
+    "id": "vb_B1_251",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "se souvenir de",
+    "sent": "Quel verbe allemand signifie « se souvenir de » ?  ___",
+    "opts": [
+      "abhängen",
+      "vermeiden",
+      "erinnern",
+      "beschäftigen"
+    ],
+    "ans": "erinnern",
+    "ar": "se souvenir de"
+  },
+  {
+    "id": "vb_B1_252",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "S'habituer",
+    "sent": "Quel verbe allemand signifie « S'habituer » ?  ___",
+    "opts": [
+      "gewöhnen",
+      "verbieten",
+      "abhängen",
+      "erinnern"
+    ],
+    "ans": "gewöhnen",
+    "ar": "S'habituer"
+  },
+  {
+    "id": "vb_B1_253",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "dépendre de",
+    "sent": "Quel verbe allemand signifie « dépendre de » ?  ___",
+    "opts": [
+      "vergleichen",
+      "beachten",
+      "teilnehmen",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "dépendre de"
+  },
+  {
+    "id": "vb_B1_254",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "se passer de",
+    "sent": "Quel verbe allemand signifie « se passer de » ?  ___",
+    "opts": [
+      "verzichten",
+      "vorschlagen",
+      "verlassen",
+      "verbessern"
+    ],
+    "ans": "verzichten",
+    "ar": "se passer de"
+  },
+  {
+    "id": "vb_B1_255",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "dépendre de",
+    "sent": "Quel verbe allemand signifie « dépendre de » ?  ___",
+    "opts": [
+      "beschweren",
+      "schützen",
+      "warnen",
+      "abhängen"
+    ],
+    "ans": "abhängen",
+    "ar": "dépendre de"
+  },
+  {
+    "id": "vb_B1_256",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "réussir",
+    "sent": "Quel verbe allemand signifie « réussir » ?  ___",
+    "opts": [
+      "bestehen",
+      "verbieten",
+      "erinnern",
+      "entscheiden"
+    ],
+    "ans": "bestehen",
+    "ar": "réussir"
+  },
+  {
+    "id": "vb_B1_257",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "comparer",
+    "sent": "Quel verbe allemand signifie « comparer » ?  ___",
+    "opts": [
+      "entwickeln",
+      "vergleichen",
+      "beschäftigen",
+      "teilnehmen"
+    ],
+    "ans": "vergleichen",
+    "ar": "comparer"
+  },
+  {
+    "id": "vb_B1_258",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "s'occuper de / être occupé par",
+    "sent": "Quel verbe allemand signifie « s'occuper de / être occupé par » ?  ___",
+    "opts": [
+      "anbieten",
+      "verbessern",
+      "beschäftigen",
+      "beachten"
+    ],
+    "ans": "beschäftigen",
+    "ar": "s'occuper de / être occupé par"
+  },
+  {
+    "id": "vb_B1_259",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "s'occuper de",
+    "sent": "Quel verbe allemand signifie « s'occuper de » ?  ___",
+    "opts": [
+      "bewerben",
+      "kümmern",
+      "berichten",
+      "warnen"
+    ],
+    "ans": "kümmern",
+    "ar": "s'occuper de"
+  },
+  {
+    "id": "vb_B1_260",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "se renseigner",
+    "sent": "Quel verbe allemand signifie « se renseigner » ?  ___",
+    "opts": [
+      "verbieten",
+      "informieren",
+      "vorbereiten",
+      "verbessern"
+    ],
+    "ans": "informieren",
+    "ar": "se renseigner"
+  },
+  {
+    "id": "vb_B1_261",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "discuter",
+    "sent": "Quel verbe allemand signifie « discuter » ?  ___",
+    "opts": [
+      "überzeugen",
+      "schützen",
+      "informieren",
+      "diskutieren"
+    ],
+    "ans": "diskutieren",
+    "ar": "discuter"
+  },
+  {
+    "id": "vb_B1_262",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "convaincre",
+    "sent": "Quel verbe allemand signifie « convaincre » ?  ___",
+    "opts": [
+      "ablehnen",
+      "überzeugen",
+      "vorbereiten",
+      "beschäftigen"
+    ],
+    "ans": "überzeugen",
+    "ar": "convaincre"
+  },
+  {
+    "id": "vb_B1_263",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "soutenir",
+    "sent": "Quel verbe allemand signifie « soutenir » ?  ___",
+    "opts": [
+      "überzeugen",
+      "unterstützen",
+      "erlauben",
+      "anbieten"
+    ],
+    "ans": "unterstützen",
+    "ar": "soutenir"
+  },
+  {
+    "id": "vb_B1_264",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "développer",
+    "sent": "Quel verbe allemand signifie « développer » ?  ___",
+    "opts": [
+      "beachten",
+      "entwickeln",
+      "abhängen",
+      "annehmen"
+    ],
+    "ans": "entwickeln",
+    "ar": "développer"
+  },
+  {
+    "id": "vb_B1_265",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "changer",
+    "sent": "Quel verbe allemand signifie « changer » ?  ___",
+    "opts": [
+      "verändern",
+      "erreichen",
+      "verbessern",
+      "entwickeln"
+    ],
+    "ans": "verändern",
+    "ar": "changer"
+  },
+  {
+    "id": "vb_B1_266",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "améliorer",
+    "sent": "Quel verbe allemand signifie « améliorer » ?  ___",
+    "opts": [
+      "entwickeln",
+      "kümmern",
+      "verlassen",
+      "verbessern"
+    ],
+    "ans": "verbessern",
+    "ar": "améliorer"
+  },
+  {
+    "id": "vb_B1_267",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "enquêter",
+    "sent": "Quel verbe allemand signifie « enquêter » ?  ___",
+    "opts": [
+      "unterstützen",
+      "erreichen",
+      "entscheiden",
+      "kümmern"
+    ],
+    "ans": "erreichen",
+    "ar": "enquêter"
+  },
+  {
+    "id": "vb_B1_268",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "prendre en compte",
+    "sent": "Quel verbe allemand signifie « prendre en compte » ?  ___",
+    "opts": [
+      "informieren",
+      "diskutieren",
+      "schützen",
+      "beachten"
+    ],
+    "ans": "beachten",
+    "ar": "prendre en compte"
+  },
+  {
+    "id": "vb_B1_269",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "éviter",
+    "sent": "Quel verbe allemand signifie « éviter » ?  ___",
+    "opts": [
+      "vermeiden",
+      "vorbereiten",
+      "vorschlagen",
+      "unterstützen"
+    ],
+    "ans": "vermeiden",
+    "ar": "éviter"
+  },
+  {
+    "id": "vb_B1_270",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "économiser / fournir",
+    "sent": "Quel verbe allemand signifie « économiser / fournir » ?  ___",
+    "opts": [
+      "unterstützen",
+      "abhängen",
+      "sparen",
+      "berichten"
+    ],
+    "ans": "sparen",
+    "ar": "économiser / fournir"
+  },
+  {
+    "id": "vb_B1_271",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "protéger",
+    "sent": "Quel verbe allemand signifie « protéger » ?  ___",
+    "opts": [
+      "schützen",
+      "verzichten",
+      "erreichen",
+      "unterstützen"
+    ],
+    "ans": "schützen",
+    "ar": "protéger"
+  },
+  {
+    "id": "vb_B1_272",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "avertir",
+    "sent": "Quel verbe allemand signifie « avertir » ?  ___",
+    "opts": [
+      "bewerben",
+      "warnen",
+      "beschäftigen",
+      "bestehen"
+    ],
+    "ans": "warnen",
+    "ar": "avertir"
+  },
+  {
+    "id": "vb_B1_273",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "interagir",
+    "sent": "Quel verbe allemand signifie « interagir » ?  ___",
+    "opts": [
+      "reagieren",
+      "bestehen",
+      "annehmen",
+      "erlauben"
+    ],
+    "ans": "reagieren",
+    "ar": "interagir"
+  },
+  {
+    "id": "vb_B1_274",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "présenter / offrir",
+    "sent": "Quel verbe allemand signifie « présenter / offrir » ?  ___",
+    "opts": [
+      "vorbereiten",
+      "warnen",
+      "verbieten",
+      "anbieten"
+    ],
+    "ans": "anbieten",
+    "ar": "présenter / offrir"
+  },
+  {
+    "id": "vb_B1_275",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "accepter",
+    "sent": "Quel verbe allemand signifie « accepter » ?  ___",
+    "opts": [
+      "verändern",
+      "verbieten",
+      "annehmen",
+      "erreichen"
+    ],
+    "ans": "annehmen",
+    "ar": "accepter"
+  },
+  {
+    "id": "vb_B1_276",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuser",
+    "sent": "Quel verbe allemand signifie « refuser » ?  ___",
+    "opts": [
+      "abhängen",
+      "annehmen",
+      "ablehnen",
+      "verlassen"
+    ],
+    "ans": "ablehnen",
+    "ar": "refuser"
+  },
+  {
+    "id": "vb_B1_277",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggérer",
+    "sent": "Quel verbe allemand signifie « suggérer » ?  ___",
+    "opts": [
+      "warnen",
+      "beschweren",
+      "gewöhnen",
+      "vorschlagen"
+    ],
+    "ans": "vorschlagen",
+    "ar": "suggérer"
+  },
+  {
+    "id": "vb_B1_278",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "faire un rapport",
+    "sent": "Quel verbe allemand signifie « faire un rapport » ?  ___",
+    "opts": [
+      "verlassen",
+      "berichten",
+      "teilnehmen",
+      "beschweren"
+    ],
+    "ans": "berichten",
+    "ar": "faire un rapport"
+  },
+  {
+    "id": "vb_B1_279",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "permettre",
+    "sent": "Quel verbe allemand signifie « permettre » ?  ___",
+    "opts": [
+      "erlauben",
+      "verlassen",
+      "entscheiden",
+      "bestehen"
+    ],
+    "ans": "erlauben",
+    "ar": "permettre"
+  },
+  {
+    "id": "vb_B1_280",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "interdire",
+    "sent": "Quel verbe allemand signifie « interdire » ?  ___",
+    "opts": [
+      "verbieten",
+      "entscheiden",
+      "vergleichen",
+      "vorschlagen"
+    ],
+    "ans": "verbieten",
+    "ar": "interdire"
+  },
+  {
+    "id": "vb_B1_281",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "décider",
+    "sent": "Complétez le verbe : Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "vergleichen",
+      "verzichten",
+      "entscheiden",
+      "bewirbt"
+    ],
+    "ans": "entscheiden",
+    "ar": "Nous devons bientôt opter pour une solution."
+  },
+  {
+    "id": "vb_B1_282",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "postuler à un emploi",
+    "sent": "Complétez le verbe : Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "spart",
+      "verbessere",
+      "bewirbt",
+      "beschweren"
+    ],
+    "ans": "bewirbt",
+    "ar": "Elle postule pour un emploi à l'hôpital."
+  },
+  {
+    "id": "vb_B1_283",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "se préparer",
+    "sent": "Complétez le verbe : Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "kümmert",
+      "vergleichen",
+      "bereite",
+      "warnen"
+    ],
+    "ans": "bereite",
+    "ar": "Je me prépare intensivement pour l'examen B1."
+  },
+  {
+    "id": "vb_B1_284",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participer",
+    "sent": "Complétez le verbe : Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "erlaubt",
+      "nehme",
+      "reagiert",
+      "verbietet"
+    ],
+    "ans": "nehme",
+    "ar": "La semaine prochaine, je participe à un séminaire."
+  },
+  {
+    "id": "vb_B1_285",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "se plaindre",
+    "sent": "Complétez le verbe : Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "verbessere",
+      "verzichten",
+      "beschweren",
+      "unterstützt"
+    ],
+    "ans": "beschweren",
+    "ar": "Les clients se plaignent du bruit à l'hôtel."
+  },
+  {
+    "id": "vb_B1_286",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "se souvenir de",
+    "sent": "Complétez le verbe : ___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "erlaubt",
+      "Erinnerst",
+      "bietet",
+      "hängen"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Te souviens-tu encore de notre premier jour de cours ?"
+  },
+  {
+    "id": "vb_B1_287",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "S'habituer",
+    "sent": "Complétez le verbe : Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "ablehnen",
+      "gewöhnt",
+      "überzeugt",
+      "verbessere"
+    ],
+    "ans": "gewöhnt",
+    "ar": "On s'habitue rapidement au temps froid."
+  },
+  {
+    "id": "vb_B1_288",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "dépendre de",
+    "sent": "Complétez le verbe : Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "entscheiden",
+      "entwickelt",
+      "reagiert",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "Je peux toujours compter sur mes amis."
+  },
+  {
+    "id": "vb_B1_289",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "se passer de",
+    "sent": "Complétez le verbe : Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "verzichten",
+      "vermeiden",
+      "hängen",
+      "vergleichen"
+    ],
+    "ans": "verzichten",
+    "ar": "Le matin, je ne peux pas me passer de café."
+  },
+  {
+    "id": "vb_B1_290",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "dépendre de",
+    "sent": "Complétez le verbe : Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "verlassen",
+      "vergleichen",
+      "schützen",
+      "hängen"
+    ],
+    "ans": "hängen",
+    "ar": "Nos plans dépendent fortement de la météo."
+  },
+  {
+    "id": "vb_B1_291",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "réussir",
+    "sent": "Complétez le verbe : Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "bestehen",
+      "berichtet",
+      "nehme",
+      "ablehnen"
+    ],
+    "ans": "bestehen",
+    "ar": "Je suis sûr que tu réussiras l'examen."
+  },
+  {
+    "id": "vb_B1_292",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "comparer",
+    "sent": "Complétez le verbe : Man sollte immer Preise online ___.",
+    "opts": [
+      "verzichten",
+      "vergleichen",
+      "entwickelt",
+      "kümmert"
+    ],
+    "ans": "vergleichen",
+    "ar": "Il faut toujours comparer les prix en ligne."
+  },
+  {
+    "id": "vb_B1_293",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "s'occuper de / être occupé par",
+    "sent": "Complétez le verbe : Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "nehme",
+      "verbietet",
+      "berichtet",
+      "beschäftigt"
+    ],
+    "ans": "beschäftigt",
+    "ar": "Il s'investit profondément dans l'intelligence artificielle."
+  },
+  {
+    "id": "vb_B1_294",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "s'occuper de",
+    "sent": "Complétez le verbe : Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "reagiert",
+      "entwickelt",
+      "kümmert",
+      "ablehnen"
+    ],
+    "ans": "kümmert",
+    "ar": "Qui s'occupe des plantes pendant les vacances ?"
+  },
+  {
+    "id": "vb_B1_295",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "se renseigner",
+    "sent": "Complétez le verbe : Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "verbietet",
+      "diskutieren",
+      "informiere",
+      "bietet"
+    ],
+    "ans": "informiere",
+    "ar": "Je m'informe régulièrement de l'actualité."
+  },
+  {
+    "id": "vb_B1_296",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "discuter",
+    "sent": "Complétez le verbe : Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "diskutieren",
+      "entwickelt",
+      "informiere",
+      "Erinnerst"
+    ],
+    "ans": "diskutieren",
+    "ar": "Nous discutons de la protection de l'environnement en cours."
+  },
+  {
+    "id": "vb_B1_297",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "convaincre",
+    "sent": "Complétez le verbe : Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "überzeugt",
+      "beschäftigt",
+      "warnen",
+      "informiere"
+    ],
+    "ans": "überzeugt",
+    "ar": "Tes arguments m'ont totalement convaincu."
+  },
+  {
+    "id": "vb_B1_298",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "soutenir",
+    "sent": "Complétez le verbe : Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "reagiert",
+      "ablehnen",
+      "unterstützt",
+      "hängen"
+    ],
+    "ans": "unterstützt",
+    "ar": "Ma famille me soutient à chaque étape."
+  },
+  {
+    "id": "vb_B1_299",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "développer",
+    "sent": "Complétez le verbe : Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "Erinnerst",
+      "bereite",
+      "entwickelt",
+      "verbietet"
+    ],
+    "ans": "entwickelt",
+    "ar": "L'entreprise développe une nouvelle application d'apprentissage."
+  },
+  {
+    "id": "vb_B1_300",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "changer",
+    "sent": "Complétez le verbe : Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "verändert",
+      "erreichen",
+      "hängen",
+      "bestehen"
+    ],
+    "ans": "verändert",
+    "ar": "La numérisation change rapidement notre quotidien."
+  },
+  {
+    "id": "vb_B1_301",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "améliorer",
+    "sent": "Complétez le verbe : Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "spart",
+      "ablehnen",
+      "informiere",
+      "verbessere"
+    ],
+    "ans": "verbessere",
+    "ar": "Grâce au shadowing quotidien, j'améliore ma prononciation."
+  },
+  {
+    "id": "vb_B1_302",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "enquêter",
+    "sent": "Complétez le verbe : Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "kümmert",
+      "erreichen",
+      "verbietet",
+      "entwickelt"
+    ],
+    "ans": "erreichen",
+    "ar": "Avec de la persévérance, on peut atteindre n'importe quel objectif."
+  },
+  {
+    "id": "vb_B1_303",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "prendre en compte",
+    "sent": "Complétez le verbe : Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "nehme",
+      "bereite",
+      "kümmert",
+      "beachten"
+    ],
+    "ans": "beachten",
+    "ar": "Veuillez respecter les consignes de sécurité importantes."
+  },
+  {
+    "id": "vb_B1_304",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "éviter",
+    "sent": "Complétez le verbe : Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "unterstützt",
+      "hängen",
+      "vermeiden",
+      "bewirbt"
+    ],
+    "ans": "vermeiden",
+    "ar": "Avec une bonne planification, on peut éviter beaucoup d'erreurs."
+  },
+  {
+    "id": "vb_B1_305",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "économiser / fournir",
+    "sent": "Complétez le verbe : Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "bewirbt",
+      "spart",
+      "nehme",
+      "diskutieren"
+    ],
+    "ans": "spart",
+    "ar": "À vélo, on gagne du temps et de l'argent."
+  },
+  {
+    "id": "vb_B1_306",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "protéger",
+    "sent": "Complétez le verbe : Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "verbietet",
+      "schützen",
+      "diskutieren",
+      "beschäftigt"
+    ],
+    "ans": "schützen",
+    "ar": "Les vaccins protègent contre les infections graves."
+  },
+  {
+    "id": "vb_B1_307",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "avertir",
+    "sent": "Complétez le verbe : Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "reagiert",
+      "erlaubt",
+      "warnen",
+      "spart"
+    ],
+    "ans": "warnen",
+    "ar": "Les experts mettent en garde contre les fraudes en ligne."
+  },
+  {
+    "id": "vb_B1_308",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "interagir",
+    "sent": "Complétez le verbe : Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "vergleichen",
+      "reagiert",
+      "bestehen",
+      "entwickelt"
+    ],
+    "ans": "reagiert",
+    "ar": "Comment ton responsable a-t-il réagi à la proposition ?"
+  },
+  {
+    "id": "vb_B1_309",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "présenter / offrir",
+    "sent": "Complétez le verbe : Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "vergleichen",
+      "Erinnerst",
+      "bietet",
+      "erlaubt"
+    ],
+    "ans": "bietet",
+    "ar": "L'entreprise propose des horaires de travail flexibles."
+  },
+  {
+    "id": "vb_B1_310",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "accepter",
+    "sent": "Complétez le verbe : Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "nehme",
+      "informiere",
+      "überzeugt",
+      "entscheiden"
+    ],
+    "ans": "nehme",
+    "ar": "J'accepte volontiers ton offre équitable."
+  },
+  {
+    "id": "vb_B1_311",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuser",
+    "sent": "Complétez le verbe : Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "beachten",
+      "schlage",
+      "ablehnen",
+      "bestehen"
+    ],
+    "ans": "ablehnen",
+    "ar": "Malheureusement, je dois décliner l'invitation à cause de la maladie."
+  },
+  {
+    "id": "vb_B1_312",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggérer",
+    "sent": "Complétez le verbe : Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "schlage",
+      "beschweren",
+      "entwickelt",
+      "bereite"
+    ],
+    "ans": "schlage",
+    "ar": "Je propose que nous nous rencontrions à 18h."
+  },
+  {
+    "id": "vb_B1_313",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "faire un rapport",
+    "sent": "Complétez le verbe : Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "vergleichen",
+      "diskutieren",
+      "hängen",
+      "berichtet"
+    ],
+    "ans": "berichtet",
+    "ar": "Le journal publie aujourd'hui un rapport sur le nouveau projet."
+  },
+  {
+    "id": "vb_B1_314",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "permettre",
+    "sent": "Complétez le verbe : Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "schützen",
+      "ablehnen",
+      "beschäftigt",
+      "erlaubt"
+    ],
+    "ans": "erlaubt",
+    "ar": "La loi ne permet aucune exception dans ce cas."
+  },
+  {
+    "id": "vb_B1_315",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "interdire",
+    "sent": "Complétez le verbe : Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "gewöhnt",
+      "verbietet",
+      "erreichen",
+      "informiere"
+    ],
+    "ans": "verbietet",
+    "ar": "Le panneau interdit le stationnement devant l'entrée."
+  },
+  {
+    "id": "vb_B2_316",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "prendre en compte",
+    "sent": "Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "erfordert",
+      "beeinflussen",
+      "zweifelt"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "Dans ce planning, nous devons prendre en compte tous les coûts."
+  },
+  {
+    "id": "vb_B2_317",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "beeinflussen",
+      "wirkt",
+      "erweitert",
+      "gewährleisten"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Les réseaux sociaux influencent fortement la formation de l'opinion."
+  },
+  {
+    "id": "vb_B2_318",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "contribuer à",
+    "sent": "Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "hebt",
+      "abwägen",
+      "trägt",
+      "fördert"
+    ],
+    "ans": "trägt",
+    "ar": "Le sport régulier contribue grandement à la santé."
+  },
+  {
+    "id": "vb_B2_319",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "exiger",
+    "sent": "Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "hinweisen",
+      "erschweren",
+      "setzt",
+      "zweifelt"
+    ],
+    "ans": "setzt",
+    "ar": "Ce poste exige une excellente maîtrise de l'allemand."
+  },
+  {
+    "id": "vb_B2_320",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "exécuter / imposer",
+    "sent": "Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "gewährleisten",
+      "durchsetzen",
+      "scheiterte",
+      "wirkt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "Il a réussi à imposer son idée innovante et à la faire aboutir dans l'équipe."
+  },
+  {
+    "id": "vb_B2_321",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "posséder",
+    "sent": "Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "berücksichtigen",
+      "scheiterte",
+      "hebt",
+      "verfügt"
+    ],
+    "ans": "verfügt",
+    "ar": "Elle possède une longue expérience professionnelle."
+  },
+  {
+    "id": "vb_B2_322",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "exiger",
+    "sent": "Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "übernimmt",
+      "gewährleisten",
+      "erfordert",
+      "berücksichtigen"
+    ],
+    "ans": "erfordert",
+    "ar": "L'examen B2 exige une préparation approfondie."
+  },
+  {
+    "id": "vb_B2_323",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "surmonter",
+    "sent": "Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "bewältigen",
+      "trägt",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bewältigen",
+    "ar": "Ensemble, nous pouvons aussi surmonter les crises difficiles."
+  },
+  {
+    "id": "vb_B2_324",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garantir",
+    "sent": "Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "festhalten",
+      "abwägen",
+      "beeinflussen",
+      "gewährleisten"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Des normes claires garantissent une haute qualité de soins."
+  },
+  {
+    "id": "vb_B2_325",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "mettre en pratique",
+    "sent": "Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "gehen",
+      "hinterfragen",
+      "trägt",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "Les nouvelles propositions seront mises en œuvre à partir de mai."
+  },
+  {
+    "id": "vb_B2_326",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "se questionner de manière critique",
+    "sent": "Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "entschärfen",
+      "scheiterte",
+      "abwägen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "Il faut toujours vérifier les sources en ligne avec un esprit critique."
+  },
+  {
+    "id": "vb_B2_327",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "être en contradiction avec",
+    "sent": "Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "durchsetzen",
+      "widerspricht",
+      "erfordert",
+      "verschärfen"
+    ],
+    "ans": "widerspricht",
+    "ar": "Cette étude contredit les hypothèses précédentes."
+  },
+  {
+    "id": "vb_B2_328",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Mettre en évidence",
+    "sent": "Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "erfordert",
+      "zweifelt",
+      "hebt",
+      "verschärfen"
+    ],
+    "ans": "hebt",
+    "ar": "L'oratrice souligne les avantages à long terme."
+  },
+  {
+    "id": "vb_B2_329",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "illustrer",
+    "sent": "Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "veranschaulicht",
+      "fördert",
+      "widerspricht",
+      "berücksichtigen"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "Un bon graphique illustre les relations complexes."
+  },
+  {
+    "id": "vb_B2_330",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "restreindre",
+    "sent": "Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "trägt",
+      "beeinflussen",
+      "veranschaulicht",
+      "schränken"
+    ],
+    "ans": "schränken",
+    "ar": "Les nouvelles règles limitent la circulation automobile dans le centre."
+  },
+  {
+    "id": "vb_B2_331",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "élargir",
+    "sent": "Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "gelingt",
+      "berücksichtigen",
+      "erweitert",
+      "verschärfen"
+    ],
+    "ans": "erweitert",
+    "ar": "En lisant, on enrichit considérablement son vocabulaire."
+  },
+  {
+    "id": "vb_B2_332",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "approfondir",
+    "sent": "Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "vertiefen",
+      "beeinflussen",
+      "schränken",
+      "berücksichtigen"
+    ],
+    "ans": "vertiefen",
+    "ar": "Pendant le cours, nous approfondissons nos connaissances sur le Konjunktiv II."
+  },
+  {
+    "id": "vb_B2_333",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "échouer à cause de",
+    "sent": "Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "zweifelt",
+      "scheiterte",
+      "verschärfen",
+      "gewährleisten"
+    ],
+    "ans": "scheiterte",
+    "ar": "Le projet a malheureusement échoué par manque de financement."
+  },
+  {
+    "id": "vb_B2_334",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "réussir",
+    "sent": "Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "hinterfragen",
+      "hinweisen",
+      "gelingt",
+      "vertiefen"
+    ],
+    "ans": "gelingt",
+    "ar": "Avec de la discipline, tout le monde peut parler couramment."
+  },
+  {
+    "id": "vb_B2_335",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "douter de",
+    "sent": "Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "verfügt",
+      "zweifelt",
+      "belegen",
+      "erweitert"
+    ],
+    "ans": "zweifelt",
+    "ar": "Personne ne doute de tes compétences professionnelles."
+  },
+  {
+    "id": "vb_B2_336",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "confirmer",
+    "sent": "Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "scheiterte",
+      "erschweren",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bestätigen",
+    "ar": "Les chiffres actuels confirment cette tendance positive."
+  },
+  {
+    "id": "vb_B2_337",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "prouver par des faits / démontrer",
+    "sent": "Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "belegen",
+      "entschärfen",
+      "veranschaulicht",
+      "erleichtern"
+    ],
+    "ans": "belegen",
+    "ar": "Les études scientifiques prouvent l'utilité de la répétition espacée (SRS)."
+  },
+  {
+    "id": "vb_B2_338",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "aggraver",
+    "sent": "Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "festhalten",
+      "belegen",
+      "erfordert"
+    ],
+    "ans": "verschärfen",
+    "ar": "La hausse des loyers aggrave la situation sur le marché du logement."
+  },
+  {
+    "id": "vb_B2_339",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "désamorcer",
+    "sent": "Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "setzt",
+      "fordert",
+      "entschärfen",
+      "bewältigen"
+    ],
+    "ans": "entschärfen",
+    "ar": "Des conversations franches désamorcent les conflits précocement."
+  },
+  {
+    "id": "vb_B2_340",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "faciliter",
+    "sent": "Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "erleichtern",
+      "abwägen",
+      "übernimmt",
+      "trägt"
+    ],
+    "ans": "erleichtern",
+    "ar": "Les outils numériques facilitent la documentation quotidienne."
+  },
+  {
+    "id": "vb_B2_341",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "rendre difficile",
+    "sent": "Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "trägt",
+      "hinweisen",
+      "entschärfen",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "Des instructions peu claires compliquent la collaboration."
+  },
+  {
+    "id": "vb_B2_342",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "renforcer",
+    "sent": "Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "vertiefen",
+      "zweifelt",
+      "fördert",
+      "verfügt"
+    ],
+    "ans": "fördert",
+    "ar": "L'État soutient les énergies renouvelables de manière ciblée."
+  },
+  {
+    "id": "vb_B2_343",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "réclamer",
+    "sent": "Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "gewährleisten",
+      "hinterfragen",
+      "fordert",
+      "zweifelt"
+    ],
+    "ans": "fordert",
+    "ar": "Le syndicat réclame des conditions de travail plus justes."
+  },
+  {
+    "id": "vb_B2_344",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "supposer",
+    "sent": "Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "umgesetzt",
+      "widerspricht",
+      "gehen",
+      "berücksichtigen"
+    ],
+    "ans": "gehen",
+    "ar": "Nous supposons que le rendez-vous aura lieu à l'heure."
+  },
+  {
+    "id": "vb_B2_345",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "indiquer",
+    "sent": "Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinterfragen",
+      "erleichtern",
+      "hinweisen",
+      "berücksichtigen"
+    ],
+    "ans": "hinweisen",
+    "ar": "Je tiens à souligner explicitement ce délai."
+  },
+  {
+    "id": "vb_B2_346",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "prendre en charge",
+    "sent": "Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "bestätigen",
+      "verfügt",
+      "fördert",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "Elle prendra la direction du département à partir d'avril."
+  },
+  {
+    "id": "vb_B2_347",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "comprendre",
+    "sent": "Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "festhalten",
+      "nachvollziehen",
+      "schränken",
+      "vertiefen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "Je comprends très bien ta décision."
+  },
+  {
+    "id": "vb_B2_348",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "beeinflussen",
+      "fordert",
+      "wirkt",
+      "berücksichtigen"
+    ],
+    "ans": "wirkt",
+    "ar": "Le manque de sommeil affecte négativement la concentration."
+  },
+  {
+    "id": "vb_B2_349",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "équilibrer",
+    "sent": "Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "nachvollziehen",
+      "bewältigen",
+      "abwägen",
+      "erfordert"
+    ],
+    "ans": "abwägen",
+    "ar": "Avant de prendre de grandes décisions, il faut peser tous les risques."
+  },
+  {
+    "id": "vb_B2_350",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "confirmer/valider",
+    "sent": "Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "scheiterte",
+      "vertiefen",
+      "hinweisen",
+      "festhalten"
+    ],
+    "ans": "festhalten",
+    "ar": "En conclusion, on peut affirmer que la pratique est décisive."
+  },
+  {
+    "id": "vb_B2_351",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "prendre en compte",
+    "sent": "Quel verbe allemand signifie « prendre en compte » ?  ___",
+    "opts": [
+      "hervorheben",
+      "entschärfen",
+      "erschweren",
+      "berücksichtigen"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "prendre en compte"
+  },
+  {
+    "id": "vb_B2_352",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Quel verbe allemand signifie « avoir un impact sur / influencer » ?  ___",
+    "opts": [
+      "erschweren",
+      "beitragen",
+      "beeinflussen",
+      "verschärfen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "avoir un impact sur / influencer"
+  },
+  {
+    "id": "vb_B2_353",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "contribuer à",
+    "sent": "Quel verbe allemand signifie « contribuer à » ?  ___",
+    "opts": [
+      "vertiefen",
+      "verfügen",
+      "verschärfen",
+      "beitragen"
+    ],
+    "ans": "beitragen",
+    "ar": "contribuer à"
+  },
+  {
+    "id": "vb_B2_354",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "exiger",
+    "sent": "Quel verbe allemand signifie « exiger » ?  ___",
+    "opts": [
+      "voraussetzen",
+      "hinterfragen",
+      "gewährleisten",
+      "umsetzen"
+    ],
+    "ans": "voraussetzen",
+    "ar": "exiger"
+  },
+  {
+    "id": "vb_B2_355",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "exécuter / imposer",
+    "sent": "Quel verbe allemand signifie « exécuter / imposer » ?  ___",
+    "opts": [
+      "beeinflussen",
+      "hervorheben",
+      "nachvollziehen",
+      "durchsetzen"
+    ],
+    "ans": "durchsetzen",
+    "ar": "exécuter / imposer"
+  },
+  {
+    "id": "vb_B2_356",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "posséder",
+    "sent": "Quel verbe allemand signifie « posséder » ?  ___",
+    "opts": [
+      "verschärfen",
+      "verfügen",
+      "bestätigen",
+      "zweifeln"
+    ],
+    "ans": "verfügen",
+    "ar": "posséder"
+  },
+  {
+    "id": "vb_B2_357",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "exiger",
+    "sent": "Quel verbe allemand signifie « exiger » ?  ___",
+    "opts": [
+      "zweifeln",
+      "nachvollziehen",
+      "erfordern",
+      "festhalten"
+    ],
+    "ans": "erfordern",
+    "ar": "exiger"
+  },
+  {
+    "id": "vb_B2_358",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "surmonter",
+    "sent": "Quel verbe allemand signifie « surmonter » ?  ___",
+    "opts": [
+      "berücksichtigen",
+      "bewältigen",
+      "zweifeln",
+      "gelingen"
+    ],
+    "ans": "bewältigen",
+    "ar": "surmonter"
+  },
+  {
+    "id": "vb_B2_359",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garantir",
+    "sent": "Quel verbe allemand signifie « garantir » ?  ___",
+    "opts": [
+      "hinterfragen",
+      "bewältigen",
+      "veranschaulichen",
+      "gewährleisten"
+    ],
+    "ans": "gewährleisten",
+    "ar": "garantir"
+  },
+  {
+    "id": "vb_B2_360",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "mettre en pratique",
+    "sent": "Quel verbe allemand signifie « mettre en pratique » ?  ___",
+    "opts": [
+      "entschärfen",
+      "durchsetzen",
+      "umsetzen",
+      "vertiefen"
+    ],
+    "ans": "umsetzen",
+    "ar": "mettre en pratique"
+  },
+  {
+    "id": "vb_B2_361",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "se questionner de manière critique",
+    "sent": "Quel verbe allemand signifie « se questionner de manière critique » ?  ___",
+    "opts": [
+      "festhalten",
+      "hinterfragen",
+      "verschärfen",
+      "erfordern"
+    ],
+    "ans": "hinterfragen",
+    "ar": "se questionner de manière critique"
+  },
+  {
+    "id": "vb_B2_362",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "être en contradiction avec",
+    "sent": "Quel verbe allemand signifie « être en contradiction avec » ?  ___",
+    "opts": [
+      "widersprechen",
+      "hervorheben",
+      "verfügen",
+      "zweifeln"
+    ],
+    "ans": "widersprechen",
+    "ar": "être en contradiction avec"
+  },
+  {
+    "id": "vb_B2_363",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Mettre en évidence",
+    "sent": "Quel verbe allemand signifie « Mettre en évidence » ?  ___",
+    "opts": [
+      "verfügen",
+      "durchsetzen",
+      "hervorheben",
+      "erweitern"
+    ],
+    "ans": "hervorheben",
+    "ar": "Mettre en évidence"
+  },
+  {
+    "id": "vb_B2_364",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "illustrer",
+    "sent": "Quel verbe allemand signifie « illustrer » ?  ___",
+    "opts": [
+      "vertiefen",
+      "verschärfen",
+      "veranschaulichen",
+      "voraussetzen"
+    ],
+    "ans": "veranschaulichen",
+    "ar": "illustrer"
+  },
+  {
+    "id": "vb_B2_365",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "restreindre",
+    "sent": "Quel verbe allemand signifie « restreindre » ?  ___",
+    "opts": [
+      "einschränken",
+      "bewältigen",
+      "erschweren",
+      "entschärfen"
+    ],
+    "ans": "einschränken",
+    "ar": "restreindre"
+  },
+  {
+    "id": "vb_B2_366",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "élargir",
+    "sent": "Quel verbe allemand signifie « élargir » ?  ___",
+    "opts": [
+      "hinweisen",
+      "erweitern",
+      "zweifeln",
+      "entschärfen"
+    ],
+    "ans": "erweitern",
+    "ar": "élargir"
+  },
+  {
+    "id": "vb_B2_367",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "approfondir",
+    "sent": "Quel verbe allemand signifie « approfondir » ?  ___",
+    "opts": [
+      "vertiefen",
+      "festhalten",
+      "bestätigen",
+      "fordern"
+    ],
+    "ans": "vertiefen",
+    "ar": "approfondir"
+  },
+  {
+    "id": "vb_B2_368",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "échouer à cause de",
+    "sent": "Quel verbe allemand signifie « échouer à cause de » ?  ___",
+    "opts": [
+      "verschärfen",
+      "bestätigen",
+      "scheitern",
+      "ausgehen"
+    ],
+    "ans": "scheitern",
+    "ar": "échouer à cause de"
+  },
+  {
+    "id": "vb_B2_369",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "réussir",
+    "sent": "Quel verbe allemand signifie « réussir » ?  ___",
+    "opts": [
+      "verfügen",
+      "zweifeln",
+      "fordern",
+      "gelingen"
+    ],
+    "ans": "gelingen",
+    "ar": "réussir"
+  },
+  {
+    "id": "vb_B2_370",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "douter de",
+    "sent": "Quel verbe allemand signifie « douter de » ?  ___",
+    "opts": [
+      "bewältigen",
+      "umsetzen",
+      "zweifeln",
+      "scheitern"
+    ],
+    "ans": "zweifeln",
+    "ar": "douter de"
+  },
+  {
+    "id": "vb_B2_371",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "confirmer",
+    "sent": "Quel verbe allemand signifie « confirmer » ?  ___",
+    "opts": [
+      "bestätigen",
+      "gewährleisten",
+      "erleichtern",
+      "abwägen"
+    ],
+    "ans": "bestätigen",
+    "ar": "confirmer"
+  },
+  {
+    "id": "vb_B2_372",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "prouver par des faits / démontrer",
+    "sent": "Quel verbe allemand signifie « prouver par des faits / démontrer » ?  ___",
+    "opts": [
+      "belegen",
+      "fördern",
+      "einschränken",
+      "gelingen"
+    ],
+    "ans": "belegen",
+    "ar": "prouver par des faits / démontrer"
+  },
+  {
+    "id": "vb_B2_373",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "aggraver",
+    "sent": "Quel verbe allemand signifie « aggraver » ?  ___",
+    "opts": [
+      "nachvollziehen",
+      "erweitern",
+      "übernehmen",
+      "verschärfen"
+    ],
+    "ans": "verschärfen",
+    "ar": "aggraver"
+  },
+  {
+    "id": "vb_B2_374",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "désamorcer",
+    "sent": "Quel verbe allemand signifie « désamorcer » ?  ___",
+    "opts": [
+      "hinweisen",
+      "auswirken",
+      "erleichtern",
+      "entschärfen"
+    ],
+    "ans": "entschärfen",
+    "ar": "désamorcer"
+  },
+  {
+    "id": "vb_B2_375",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "faciliter",
+    "sent": "Quel verbe allemand signifie « faciliter » ?  ___",
+    "opts": [
+      "erleichtern",
+      "vertiefen",
+      "zweifeln",
+      "einschränken"
+    ],
+    "ans": "erleichtern",
+    "ar": "faciliter"
+  },
+  {
+    "id": "vb_B2_376",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "rendre difficile",
+    "sent": "Quel verbe allemand signifie « rendre difficile » ?  ___",
+    "opts": [
+      "scheitern",
+      "widersprechen",
+      "zweifeln",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "rendre difficile"
+  },
+  {
+    "id": "vb_B2_377",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "renforcer",
+    "sent": "Quel verbe allemand signifie « renforcer » ?  ___",
+    "opts": [
+      "fördern",
+      "hinweisen",
+      "durchsetzen",
+      "gewährleisten"
+    ],
+    "ans": "fördern",
+    "ar": "renforcer"
+  },
+  {
+    "id": "vb_B2_378",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "réclamer",
+    "sent": "Quel verbe allemand signifie « réclamer » ?  ___",
+    "opts": [
+      "beitragen",
+      "ausgehen",
+      "fordern",
+      "vertiefen"
+    ],
+    "ans": "fordern",
+    "ar": "réclamer"
+  },
+  {
+    "id": "vb_B2_379",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "supposer",
+    "sent": "Quel verbe allemand signifie « supposer » ?  ___",
+    "opts": [
+      "gelingen",
+      "bestätigen",
+      "übernehmen",
+      "ausgehen"
+    ],
+    "ans": "ausgehen",
+    "ar": "supposer"
+  },
+  {
+    "id": "vb_B2_380",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "indiquer",
+    "sent": "Quel verbe allemand signifie « indiquer » ?  ___",
+    "opts": [
+      "verschärfen",
+      "durchsetzen",
+      "hinweisen",
+      "nachvollziehen"
+    ],
+    "ans": "hinweisen",
+    "ar": "indiquer"
+  },
+  {
+    "id": "vb_B2_381",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "prendre en charge",
+    "sent": "Quel verbe allemand signifie « prendre en charge » ?  ___",
+    "opts": [
+      "fordern",
+      "abwägen",
+      "übernehmen",
+      "ausgehen"
+    ],
+    "ans": "übernehmen",
+    "ar": "prendre en charge"
+  },
+  {
+    "id": "vb_B2_382",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "comprendre",
+    "sent": "Quel verbe allemand signifie « comprendre » ?  ___",
+    "opts": [
+      "erleichtern",
+      "zweifeln",
+      "nachvollziehen",
+      "einschränken"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "comprendre"
+  },
+  {
+    "id": "vb_B2_383",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Quel verbe allemand signifie « avoir un impact sur / influencer » ?  ___",
+    "opts": [
+      "hinweisen",
+      "erweitern",
+      "veranschaulichen",
+      "auswirken"
+    ],
+    "ans": "auswirken",
+    "ar": "avoir un impact sur / influencer"
+  },
+  {
+    "id": "vb_B2_384",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "équilibrer",
+    "sent": "Quel verbe allemand signifie « équilibrer » ?  ___",
+    "opts": [
+      "abwägen",
+      "zweifeln",
+      "widersprechen",
+      "gewährleisten"
+    ],
+    "ans": "abwägen",
+    "ar": "équilibrer"
+  },
+  {
+    "id": "vb_B2_385",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "confirmer/valider",
+    "sent": "Quel verbe allemand signifie « confirmer/valider » ?  ___",
+    "opts": [
+      "festhalten",
+      "fordern",
+      "erleichtern",
+      "durchsetzen"
+    ],
+    "ans": "festhalten",
+    "ar": "confirmer/valider"
+  },
+  {
+    "id": "vb_B2_386",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "prendre en compte",
+    "sent": "Complétez le verbe : Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "gehen",
+      "belegen",
+      "erweitert"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "Dans ce planning, nous devons prendre en compte tous les coûts."
+  },
+  {
+    "id": "vb_B2_387",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Complétez le verbe : Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "fördert",
+      "erschweren",
+      "berücksichtigen",
+      "beeinflussen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Les réseaux sociaux influencent fortement la formation de l'opinion."
+  },
+  {
+    "id": "vb_B2_388",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "contribuer à",
+    "sent": "Complétez le verbe : Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "zweifelt",
+      "veranschaulicht",
+      "trägt",
+      "gehen"
+    ],
+    "ans": "trägt",
+    "ar": "Le sport régulier contribue grandement à la santé."
+  },
+  {
+    "id": "vb_B2_389",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "exiger",
+    "sent": "Complétez le verbe : Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "setzt",
+      "nachvollziehen",
+      "widerspricht",
+      "festhalten"
+    ],
+    "ans": "setzt",
+    "ar": "Ce poste exige une excellente maîtrise de l'allemand."
+  },
+  {
+    "id": "vb_B2_390",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "exécuter / imposer",
+    "sent": "Complétez le verbe : Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "durchsetzen",
+      "veranschaulicht",
+      "verschärfen",
+      "erschweren"
+    ],
+    "ans": "durchsetzen",
+    "ar": "Il a réussi à imposer son idée innovante et à la faire aboutir dans l'équipe."
+  },
+  {
+    "id": "vb_B2_391",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "posséder",
+    "sent": "Complétez le verbe : Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "bewältigen",
+      "nachvollziehen",
+      "erleichtern",
+      "verfügt"
+    ],
+    "ans": "verfügt",
+    "ar": "Elle possède une longue expérience professionnelle."
+  },
+  {
+    "id": "vb_B2_392",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "exiger",
+    "sent": "Complétez le verbe : Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "entschärfen",
+      "erfordert",
+      "hinweisen",
+      "bewältigen"
+    ],
+    "ans": "erfordert",
+    "ar": "L'examen B2 exige une préparation approfondie."
+  },
+  {
+    "id": "vb_B2_393",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "surmonter",
+    "sent": "Complétez le verbe : Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "erfordert",
+      "widerspricht",
+      "bewältigen",
+      "gewährleisten"
+    ],
+    "ans": "bewältigen",
+    "ar": "Ensemble, nous pouvons aussi surmonter les crises difficiles."
+  },
+  {
+    "id": "vb_B2_394",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "garantir",
+    "sent": "Complétez le verbe : Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "erweitert",
+      "verfügt",
+      "gewährleisten",
+      "bewältigen"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Des normes claires garantissent une haute qualité de soins."
+  },
+  {
+    "id": "vb_B2_395",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "mettre en pratique",
+    "sent": "Complétez le verbe : Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "widerspricht",
+      "erweitert",
+      "erleichtern",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "Les nouvelles propositions seront mises en œuvre à partir de mai."
+  },
+  {
+    "id": "vb_B2_396",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "se questionner de manière critique",
+    "sent": "Complétez le verbe : Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "verschärfen",
+      "gewährleisten",
+      "festhalten"
+    ],
+    "ans": "hinterfragen",
+    "ar": "Il faut toujours vérifier les sources en ligne avec un esprit critique."
+  },
+  {
+    "id": "vb_B2_397",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "être en contradiction avec",
+    "sent": "Complétez le verbe : Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "beeinflussen",
+      "festhalten",
+      "wirkt",
+      "widerspricht"
+    ],
+    "ans": "widerspricht",
+    "ar": "Cette étude contredit les hypothèses précédentes."
+  },
+  {
+    "id": "vb_B2_398",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "Mettre en évidence",
+    "sent": "Complétez le verbe : Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "gewährleisten",
+      "nachvollziehen",
+      "fordert",
+      "hebt"
+    ],
+    "ans": "hebt",
+    "ar": "L'oratrice souligne les avantages à long terme."
+  },
+  {
+    "id": "vb_B2_399",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "illustrer",
+    "sent": "Complétez le verbe : Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "übernimmt",
+      "gehen",
+      "erschweren",
+      "veranschaulicht"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "Un bon graphique illustre les relations complexes."
+  },
+  {
+    "id": "vb_B2_400",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "restreindre",
+    "sent": "Complétez le verbe : Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "schränken",
+      "zweifelt",
+      "gehen",
+      "erweitert"
+    ],
+    "ans": "schränken",
+    "ar": "Les nouvelles règles limitent la circulation automobile dans le centre."
+  },
+  {
+    "id": "vb_B2_401",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "élargir",
+    "sent": "Complétez le verbe : Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "trägt",
+      "hinweisen",
+      "erweitert",
+      "beeinflussen"
+    ],
+    "ans": "erweitert",
+    "ar": "En lisant, on enrichit considérablement son vocabulaire."
+  },
+  {
+    "id": "vb_B2_402",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "approfondir",
+    "sent": "Complétez le verbe : Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "vertiefen",
+      "entschärfen",
+      "belegen",
+      "hinweisen"
+    ],
+    "ans": "vertiefen",
+    "ar": "Pendant le cours, nous approfondissons nos connaissances sur le Konjunktiv II."
+  },
+  {
+    "id": "vb_B2_403",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "échouer à cause de",
+    "sent": "Complétez le verbe : Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "scheiterte",
+      "nachvollziehen",
+      "belegen",
+      "übernimmt"
+    ],
+    "ans": "scheiterte",
+    "ar": "Le projet a malheureusement échoué par manque de financement."
+  },
+  {
+    "id": "vb_B2_404",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "réussir",
+    "sent": "Complétez le verbe : Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "gelingt",
+      "setzt",
+      "festhalten",
+      "übernimmt"
+    ],
+    "ans": "gelingt",
+    "ar": "Avec de la discipline, tout le monde peut parler couramment."
+  },
+  {
+    "id": "vb_B2_405",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "douter de",
+    "sent": "Complétez le verbe : Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "hinterfragen",
+      "hebt",
+      "nachvollziehen",
+      "zweifelt"
+    ],
+    "ans": "zweifelt",
+    "ar": "Personne ne doute de tes compétences professionnelles."
+  },
+  {
+    "id": "vb_B2_406",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "confirmer",
+    "sent": "Complétez le verbe : Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "vertiefen",
+      "bestätigen",
+      "durchsetzen",
+      "beeinflussen"
+    ],
+    "ans": "bestätigen",
+    "ar": "Les chiffres actuels confirment cette tendance positive."
+  },
+  {
+    "id": "vb_B2_407",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "prouver par des faits / démontrer",
+    "sent": "Complétez le verbe : Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "belegen",
+      "bewältigen",
+      "erschweren",
+      "übernimmt"
+    ],
+    "ans": "belegen",
+    "ar": "Les études scientifiques prouvent l'utilité de la répétition espacée (SRS)."
+  },
+  {
+    "id": "vb_B2_408",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "aggraver",
+    "sent": "Complétez le verbe : Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "veranschaulicht",
+      "trägt",
+      "hinweisen"
+    ],
+    "ans": "verschärfen",
+    "ar": "La hausse des loyers aggrave la situation sur le marché du logement."
+  },
+  {
+    "id": "vb_B2_409",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "désamorcer",
+    "sent": "Complétez le verbe : Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "entschärfen",
+      "gehen",
+      "abwägen",
+      "beeinflussen"
+    ],
+    "ans": "entschärfen",
+    "ar": "Des conversations franches désamorcent les conflits précocement."
+  },
+  {
+    "id": "vb_B2_410",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "faciliter",
+    "sent": "Complétez le verbe : Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "gelingt",
+      "entschärfen",
+      "zweifelt",
+      "erleichtern"
+    ],
+    "ans": "erleichtern",
+    "ar": "Les outils numériques facilitent la documentation quotidienne."
+  },
+  {
+    "id": "vb_B2_411",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "rendre difficile",
+    "sent": "Complétez le verbe : Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "erschweren",
+      "schränken",
+      "nachvollziehen",
+      "gelingt"
+    ],
+    "ans": "erschweren",
+    "ar": "Des instructions peu claires compliquent la collaboration."
+  },
+  {
+    "id": "vb_B2_412",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "renforcer",
+    "sent": "Complétez le verbe : Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "wirkt",
+      "fördert",
+      "hinterfragen",
+      "widerspricht"
+    ],
+    "ans": "fördert",
+    "ar": "L'État soutient les énergies renouvelables de manière ciblée."
+  },
+  {
+    "id": "vb_B2_413",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "réclamer",
+    "sent": "Complétez le verbe : Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "fordert",
+      "schränken",
+      "erleichtern",
+      "trägt"
+    ],
+    "ans": "fordert",
+    "ar": "Le syndicat réclame des conditions de travail plus justes."
+  },
+  {
+    "id": "vb_B2_414",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "supposer",
+    "sent": "Complétez le verbe : Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "gehen",
+      "abwägen",
+      "zweifelt",
+      "entschärfen"
+    ],
+    "ans": "gehen",
+    "ar": "Nous supposons que le rendez-vous aura lieu à l'heure."
+  },
+  {
+    "id": "vb_B2_415",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "indiquer",
+    "sent": "Complétez le verbe : Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "festhalten",
+      "verschärfen",
+      "trägt",
+      "hinweisen"
+    ],
+    "ans": "hinweisen",
+    "ar": "Je tiens à souligner explicitement ce délai."
+  },
+  {
+    "id": "vb_B2_416",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "prendre en charge",
+    "sent": "Complétez le verbe : Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "berücksichtigen",
+      "erweitert",
+      "übernimmt",
+      "erfordert"
+    ],
+    "ans": "übernimmt",
+    "ar": "Elle prendra la direction du département à partir d'avril."
+  },
+  {
+    "id": "vb_B2_417",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "comprendre",
+    "sent": "Complétez le verbe : Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "erleichtern",
+      "hinweisen",
+      "nachvollziehen",
+      "hinterfragen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "Je comprends très bien ta décision."
+  },
+  {
+    "id": "vb_B2_418",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "avoir un impact sur / influencer",
+    "sent": "Complétez le verbe : Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "wirkt",
+      "gewährleisten",
+      "gehen",
+      "verschärfen"
+    ],
+    "ans": "wirkt",
+    "ar": "Le manque de sommeil affecte négativement la concentration."
+  },
+  {
+    "id": "vb_B2_419",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "équilibrer",
+    "sent": "Complétez le verbe : Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "berücksichtigen",
+      "vertiefen",
+      "entschärfen",
+      "abwägen"
+    ],
+    "ans": "abwägen",
+    "ar": "Avant de prendre de grandes décisions, il faut peser tous les risques."
+  },
+  {
+    "id": "vb_B2_420",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "confirmer/valider",
+    "sent": "Complétez le verbe : Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "fordert",
+      "übernimmt",
+      "festhalten",
+      "erschweren"
+    ],
+    "ans": "festhalten",
+    "ar": "En conclusion, on peut affirmer que la pratique est décisive."
+  }
+]

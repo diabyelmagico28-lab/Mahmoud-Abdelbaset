@@ -1,0 +1,252 @@
+[
+  {
+    "q": "Bir kelimenin artikelinin (der / die / das) ne olduğunu nasıl anlarım?",
+    "a": "Altın kural: Ekleri ezberle! Örneğin -ung, -heit, -keit, -schaft, -tion, -ik her zaman die; -chen, -lein, -ment, -um her zaman das; -ling, -ig, -ich, -ismus ile haftanın günleri ve mevsimler her zaman der.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Akkusativ ve Dativ arasındaki fark nedir?",
+    "a": "Akkusativ doğrudan nesnedir (eylemden etkilenen şey: Ich kaufe den Tisch), Dativ ise yararlanan veya alan kişidir (Ich gebe dem Freund das Buch) ya da belirli fiil ve edatlardan sonra gelir.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "nicht ve kein ne zaman kullanılır?",
+    "a": "Belgisiz veya artikelsiz isimleri olumsuz yapmak için kein kullan (Ich habe kein Auto / Ich trinke keinen Kaffee), fiilleri, sıfatları ve belirli isimleri olumsuz yapmak için ise nicht kullan (Ich arbeite nicht / Das ist nicht mein Buch).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "weil, denn ve deshalb arasındaki fark nedir?",
+    "a": "Üçü de (çünkü / bu yüzden) anlamına gelir ancak kelime dizilimleri farklıdır: weil fiili cümlenin sonuna atar, denn fiili normal şekilde ikinci pozisyonda tutar, deshalb'den sonra ise doğrudan fiil gelir (Deshalb bleibe ich zu Hause).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Perfekt (geçmiş zaman) yapılırken ne zaman haben, ne zaman sein kullanılır?",
+    "a": "Hareket ve yer değişimi bildiren fiillerle (gehen, fahren, fliegen), durum değişimi bildiren fiillerle (aufwachen, einschlafen, sterben) ve sein/bleiben/werden ile sein kullanılır. Diğer fiillerin (çoğunluğun) yardımcı fiili haben'dir.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Perfekt ve Präteritum arasındaki fark nedir?",
+    "a": "Günlük konuşmada Almanlar, sein (war), haben (hatte) ve modal fiiller (konnte, musste, wollte) dışındaki neredeyse tüm fiiller için Perfekt kullanır; bu istisnalar ise konuşmada bile Präteritum ile kullanılır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Almancadaki R harfini doğru şekilde nasıl telaffuz ederim?",
+    "a": "Kelimenin başında veya sesli harften önce gırtlaktan hafif bir g sesine yakın okunur (rot, richtig gibi). Kelimenin sonunda veya uzun bir sesli harften sonra ise çok hafif, kısa bir a sesine yakın okunur (Mutter → Mutta gibi).",
+    "cat": "Telaffuz"
+  },
+  {
+    "q": "ich ve buch kelimelerindeki ch seslerinin telaffuz farkı nedir?",
+    "a": "(a, o, u, au) seslerinden sonra gırtlaktan hırıltılı bir h/k sesiyle okunur (ach-Laut: Buch, machen, auch). Diğer sesli harflerden ve umlautlardan (e, i, ä, ö, ü) sonra ise dil ortasından çıkan yumuşak, hafif bir ş sesiyle okunur (ich-Laut: ich, Milch, sprechen).",
+    "cat": "Telaffuz"
+  },
+  {
+    "q": "ü ve ö seslerini kolayca nasıl telaffuz edebilirim?",
+    "a": "ü için: Dudaklarını (o) sesini çıkaracak gibi yap ama dilinle (i) de! ö için: Dudaklarını (o) yap ve (e) sesi çıkar.",
+    "cat": "Telaffuz"
+  },
+  {
+    "q": "Doğru Almanca cümle dizilimi (TeKaMoLo) nasıldır?",
+    "a": "Zarflar şu sıra ile gelir: Temporal (Zaman) → Kausal (Sebep) → Modal (Yöntem) → Lokal (Yer). Örnek: Ich fahre heute (T) wegen des Regens (K) schnell (M) nach Hause (L).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Fiil ne zaman ikinci sırada, ne zaman en sonda yer alır?",
+    "a": "Normal düz cümlelerde (Hauptsatz) çekimli fiil her zaman 2. pozisyondadır. Yan cümlelerde (Nebensatz) ise weil, dass, obwohl, wenn gibi bağlaçlardan sonra çekimli fiil cümlenin en sonuna gider.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Ayrılabilen fiiller (Trennbare Verben) nelerdir?",
+    "a": "an-, auf-, aus-, ein-, mit-, vor-, zu- gibi öneklerle başlayan fiiller ayrılabilen fiillerdir (einkaufen, aufstehen gibi). Geniş zamanda bu önek cümlenin sonuna gider: Ich stehe um 7 Uhr auf.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Asla ayrılamayan önekler hangileridir?",
+    "a": "Şu 8 ön ek: be-, ge-, er-, ver-, zer-, emp-, ent-, miss- (verstehen, bezahlen gibi). Asla ayrılamazlar ve geçmiş zamanda ge- almazlar (habe verstanden).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "kennen, wissen ve können arasındaki fark nedir?",
+    "a": "kennen = Bir kişiyi, yeri veya şeyi bilmek/tanımak (Ich kenne Berlin). wissen = Bir bilgiyi veya gerçeği bilmek (Ich weiß, wo er wohnt). können = Yapabilmek, bir dili veya beceriyi bilmek (Ich kann Deutsch).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "Zaman belirten vor, seit ve für arasındaki fark nedir?",
+    "a": "vor + Dativ = Önce / -dır (-dir) (geçmişte bitmiş eylem: vor zwei Jahren). seit + Dativ = -den beri (hala devam eden eylemler için: seit 2023). für + Akkusativ = Boyunca / için (für eine Woche).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Mekanlar için kullanılan nach, zu ve in edatları arasındaki fark nedir?",
+    "a": "nach, artikelsiz ülke ve şehirlerle ve Hause kelimesiyle kullanılır (nach Deutschland, nach Hause). zu, kişiler ve mekanlarla kullanılır (zum Arzt, zur Arbeit). in ise artikelli ülkeler ve kapalı mekanlarla kullanılır (in die Schweiz, ins Kino).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Her zaman Akkusativ alan edatlar hangileridir?",
+    "a": "FUDGO kelimesiyle ezberle: für, um, durch, gegen, ohne (ayrıca bis, entlang).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Her zaman Dativ alan edatlar hangileridir?",
+    "a": "Şu sırayla ezberle: aus, außer, bei, mit, nach, seit, von, zu, gegenüber.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Değişken edatlar (Wechselpräpositionen) ne zaman Akkusativ, ne zaman Dativ alır?",
+    "a": "Soruya bak: Eğer bir hareket ve yer değişimi varsa (Wohin? Nereye) Akkusativ alr (Ich gehe in den Park). Eğer durgunluk ve sabitlik varsa (Wo? Nerede) Dativ alr (Ich bin im Park).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "stellen/stehen ile legen/liegen arasındaki fark nedir?",
+    "a": "stellen/legen (dikey veya yatay olarak yerleştirmek) hareket bildiren fiillerdir ve Akkusativ alır. stehen/liegen (ayakta durmak/yatay durmak) ise durum/konum bildiren fiillerdir ve Dativ alır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Konjunktiv II ne zaman kullanılır?",
+    "a": "Çok kibar ricalarda (Könnten Sie mir helfen? / Ich hätte gern...), dilek ve hayallerde (Wenn ich Zeit hätte, würde ich reisen) kullanılır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Pasiv (edilgen) cümle nasıl kurarım?",
+    "a": "Kural: Çekimlenmiş werden + Partizip III (Partizip II) sonda. Örnek: Das Auto wird repariert (Araba tamir ediliyor).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Bir gelecek zaman fiili ve edilgen çatı (Passiv) olarak werden arasındaki fark nedir?",
+    "a": "Mastarla (Infinitiv) birlikte gelecekteki zamanı yapar: Ich werde lernen. Partizip II ile birlikte ise edilgen çatıyı (Passiv) yapar: Das Buch wird gelesen.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "DeutschMeister B1 sınavına nasıl başarılı bir şekilde hazırlanabilirim?",
+    "a": "4 temel noktaya odaklan: Her gün okuma ve dinleme örnekleri çöz, yazma ve konuşma için Redemittel kalıplarını ezberle, her gün 15 dakika görsel betimleme ve mikrofonla konuşma pratikleri yap.",
+    "cat": "Sınavlar"
+  },
+  {
+    "q": "Deneme puanı nasıl hesaplanır?",
+    "a": "Tüm becerileri tamamlayın. Geçme sınırlarını görmek için modeli ve seviyeyi seçin. Kısa alıştırmalar seviye açmaz. Modell A · A1 ≥ 60/100 · A2 ≥ 45/75 + ≥ 15/25 · B1/B2 ≥ 60/100 × 4. Modell B · A1/A2 ≥ 36/60 · B1/B2 ≥ 135/225 + ≥ 45/75.",
+    "cat": "Sınavlar"
+  },
+  {
+    "q": "als ve wenn arasındaki fark nedir?",
+    "a": "als, geçmişte sadece bir kez gerçekleşmiş olaylar için kullanılır (Als ich Kind war...). wenn ise şimdiki/gelecek zamanlar veya geçmişte tekrarlanan olaylar içindir (Immer wenn es regnete...).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "aber ve sondern arasındaki fark nedir?",
+    "a": "sondern, olumsuz bir cümlenin ardından gelerek bilgiyi düzeltir ve (bilakis, aksine) anlamı katar: Das ist nicht rot, sondern blau. aber ise normal zıtlıklar için (ama, fakat) anlamındadır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "sich freuen auf ile sich freuen über arasındaki fark nedir?",
+    "a": "sich freuen auf + Akk = Gelecekte gerçekleşecek bir şey için duyulan heyecan ve sevinç (tatil için). sich freuen über + Akk = Gerçekleşmiş veya hali hazırda var olan bir şey için duyulan sevinç (hediye için).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "um ... zu ve damit arasındaki fark nedir?",
+    "a": "İkisi de (için) anlamına gelir. Cümledeki özneler aynı olduğunda um ... zu kullan (Ich lerne, um eine Stelle zu finden). Özneler farklı olduğunda ise damit kullan (Ich spreche langsam, damit du mich verstehst).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Fiilin yalın halinden (Infinitiv) önce zu eki ne zaman gelir?",
+    "a": "Çoğu fiil ve sıfattan sonra zu gelir (Ich versuche, pünktlich zu kommen), ancak modal fiillerden (können, müssen...) sonra veya gehen, fahren, sehen, hören, lassen fiillerinden sonra **zu gelmez**.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "müssen ve sollen arasındaki fark nedir?",
+    "a": "müssen = Mecburiyet ve zorunluluk (şart, -meli/-malı). sollen = Başkasının veya doktorun tavsiyesi/önerisi (-meli/-malı: Der Arzt sagt, ich soll viel trinken).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "dürfen ve können arasındaki fark nedir?",
+    "a": "können = Yetenek ve beceri (yapabilmek). dürfen = Yasal veya kurallara dayalı izin ve müsaade (yapılmasına izin verilmek: Darf ich hier parken?).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Bir isim (der/die/das) belirticisinden sonra sıfatı nasıl çekimlerim?",
+    "a": "Oldukça basit: Son ek sadece 5 durumda -e olur (Nominativ tekil ve Akkusativ dişil ile nötr), diğer tüm durumlarda (çoğul, Dativ, Genitiv veil eril Akk) -en alır!",
+    "cat": "Gramer"
+  },
+  {
+    "q": "n-Deklination (n-çekimi) nedir?",
+    "a": "Bazı erkek isimler (der Mensch, der Student, der Kollege, der Kunde, der Herr gibi) Akkusativ, Dativ ve Genitiv tekil hallerinde sonlarına -n veya -en takısı alır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "sprechen, reden ve sagen arasındaki fark nedir?",
+    "a": "sagen = Bilgi vermek, söylemek (Er sagt, dass...). sprechen = Bir dili konuşmak veya resmi düzeyde konuşmak (Ich spreche Deutsch). reden = Sohbet etmek veya samimi bir şekilde konuşmak (Wir reden über alles).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "sehen, schauen ve gucken arasındaki fark nedir?",
+    "a": "sehen = Görmek (görme yetisi). schauen / ansehen = Dikkatle bakmak (günlük sokak dilinde sıklıkla gucken de kullanılır).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "viel ve viele arasındaki fark nedir?",
+    "a": "viel (e takısı olmadan) sayılamayan isimlerle kullanılır (viel Zeit, viel Wasser, viel Geld). viele ise çoğul ve sayılabilen isimlerle kullanılır (viele Freunde, viele Bücher).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Genitiv (ilgi hali) ne zaman kullanılır?",
+    "a": "Aitlik bildirmek (das Auto meines Vaters) ve B1/B2 düzeyindeki wegen, trotz, während, aufgrund, statt gibi önemli edatlardan sonra kullanılır.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "obwohl ve trotzdem arasındaki fark nedir?",
+    "a": "obwohl, yan cümlecik kurarak fiili sona atan bir bağlaçtır (Obwohl es regnet, gehe ich raus). trotzdem ise fiilin hemen ardından gelen bir zarftır (Es regnet, trotzdem gehe ich raus).",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Almanca kelimeleri unutmamak için en iyi ezber taktiği nedir?",
+    "a": "Kelimeyi artikeli ve rengiyle birlikte bütün bir cümle içinde ezberle, unutmadan hemen önce SRS (aralıklı tekrar sistemi) ile tekrar et ve kendi hayatından iki cümlede sesli olarak kullan.",
+    "cat": "Öğrenme Stratejisi"
+  },
+  {
+    "q": "hören ve zuhören arasındaki fark nedir?",
+    "a": "hören = Herhangi bir sesi duymak (bazen istem dışı). zuhören + Dativ = Birini dikkatle dinlemek, kulak vermek (Ich höre dir zu).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "bekommen ve werden arasındaki fark nedir?",
+    "a": "Dikkat, bu çok bilinen bir tuzaktır! bekommen (elde etmek / teslim almak) anlamına gelir, dönüşmek demek değildir! (Dönüşmek) anlamındaki kelime werden'dir.",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "Almancada yılları nasıl okurum?",
+    "a": "2000 öncesi yıllar yüzyıllar baz alınarak ikiye bölünür: 1995 = neunzehnhundertfünfundneunzig. 2000 ve sonrasında ise normal okunur: 2026 = zweitausendsechsundzwanzig.",
+    "cat": "Telaffuz"
+  },
+  {
+    "q": "halb acht ile 8:30 arasındaki fark nedir?",
+    "a": "Çok yaygın bir tuzak! halb acht **07:30** demektir (saat sekize yarım saat var), 08:30 demek değildir!",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "Uhr ve Stunde arasındaki fark nedir?",
+    "a": "Uhr = Belirli bir saat anı (Es ist 5 Uhr) veya kol saati demektir. Stunde = Zaman süresi, süre olarak saat (tam bir saat: Der Kurs dauert zwei Stunden).",
+    "cat": "Kelime Bilgisi"
+  },
+  {
+    "q": "man zamiri nedir ve fiil bu zamirle nasıl çekimlenir?",
+    "a": "man zamiri (genel olarak insan, birisi) anlamı verir ve fiil her zaman er/sie/es gibi çekimlenir: Hier darf man nicht rauchen.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "je ... desto yapısı nasıl kullanılır ve ne anlama gelir?",
+    "a": "B1/B2 düzeyindeki (ne kadar ... o kadar) anlamına gelir: je ile kurulan ilk cümlede fiil sona gider, desto ile kurulan ikinci cümlede ise sıfat ve hemen ardından fiil gelir: Je mehr ich übe, desto besser spreche ich.",
+    "cat": "Gramer"
+  },
+  {
+    "q": "Günlük shadowing (gölgeleme) çalışması için en ideal süre ne kadardır?",
+    "a": "Günde 10 ila 15 dakikalık odaklı çalışma (5-8 tekrar eden cümleyle), haftada bir kez yapılan bütün bir saatten çok daha etkilidir.",
+    "cat": "Öğrenme Stratejisi"
+  },
+  {
+    "q": "B2 düzeyinde resmi bir şikayet mektubu (Beschwerde) nasıl yazılır?",
+    "a": "Sehr geehrte Damen und Herren ile başla, şikayet sebebini ve ilan ile gerçek arasındaki farkı sakin ve kararlı bir dille belirt, ardından belirli bir süre içinde (14 gün) bir tazminat veya çözüm talep et, Mit freundlichen Grüßen ile bitir.",
+    "cat": "Sınavlar"
+  },
+  {
+    "q": "Ne zaman Guten Tag, ne zaman Hallo denir?",
+    "a": "Hallo, arkadaşlar ve yakın meslektaşlar arasında kullanılırken; Guten Tag / Guten Morgen / Guten Abend resmi ortamlarda, dükkanlarda, kliniklerde ve sınavlarda tercih edilir.",
+    "cat": "Günlük Yaşam"
+  }
+]

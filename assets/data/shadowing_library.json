@@ -1,0 +1,3352 @@
+[
+  {
+    "id": "tat_a1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "التحيات والحياة اليومية",
+    "titleDe": "Alltag & kurze Sätze",
+    "topic": "جمل قصيرة للتعارف والمحادثة اليومية",
+    "durationSec": 66,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich wohne hier.",
+        "tr": "أنا ساكن هنا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34465.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34465.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/444985"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte beeil dich!",
+        "tr": "لو سمحت استعجل!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34977.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34977.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/454208"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wie geht es euch?",
+        "tr": "عاملين إيه يا جماعة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745154.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745154.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/901351"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Kannst du kommen?",
+        "tr": "تقدر تيجي؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69353.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69353.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1313789"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Komm bitte wieder.",
+        "tr": "تعالى تاني لو سمحت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69539.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314890"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte sag es mir.",
+        "tr": "قولّي لو سمحت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69487.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314661"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Bitte schau mich an.",
+        "tr": "بصّلي لو سمحت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/46383.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/46383.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/876440"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Was ist mit morgen?",
+        "tr": "إيه رأيك في بكرة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70615.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1341999"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wie war deine Nacht?",
+        "tr": "كانت ليلتك عاملة إزاي؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70616.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1342000"
+      },
+      {
+        "s": 0,
+        "e": 1260,
+        "de": "Ich wohne in der Stadt.",
+        "tr": "أنا ساكن في المدينة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690564.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690564.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/931308"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich wohne auf dem Land.",
+        "tr": "أنا ساكن في الريف.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690565.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690565.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/942314"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich komme nach Hause.",
+        "tr": "أنا راجع البيت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745442.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745442.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2661004"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "البيت والطعام والوقت",
+    "titleDe": "Zuhause, Essen & Zeit",
+    "topic": "مفردات وجمل بسيطة عن البيت والأكل والوقت",
+    "durationSec": 67,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Sie essen Äpfel.",
+        "tr": "همّ بياكلوا تفاح.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34744.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34744.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450538"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich esse einen Apfel.",
+        "tr": "أنا باكل تفاحة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690556.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690556.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/451361"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Räum den Tisch ab.",
+        "tr": "شيل السفرة / لمّ الترابيزة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34846.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34846.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/452677"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Lies dieses Buch.",
+        "tr": "اقرأ الكتاب ده.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/35258.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/35258.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/458605"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Dieses Buch ist neu.",
+        "tr": "الكتاب ده جديد.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/40357.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/40357.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/586952"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Das ist meine Küche.",
+        "tr": "ده مطبخي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745091.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745091.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/613643"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wessen Zimmer ist das?",
+        "tr": "دي أوضة مين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745081.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745081.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/516039"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Der Kaffee ist bitter.",
+        "tr": "القهوة مُرّة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690570.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690570.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1133943"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Das Essen ist kalt.",
+        "tr": "الأكل بارد.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69526.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69526.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314800"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Die Uhr geht falsch.",
+        "tr": "الساعة مش مظبوطة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/44127.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/44127.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/722071"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich habe morgen Nachmittag Zeit.",
+        "tr": "عندي وقت بكرة بعد الظهر.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/633604"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Ich hatte Hunger.",
+        "tr": "كنت جعان.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/45807.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/45807.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/837344"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "المواصلات والتسوق والسفر",
+    "titleDe": "Reisen, Bus & Einkaufen",
+    "topic": "التنقل بالقطار والباص والأسئلة في السوق",
+    "durationSec": 71,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Er kam mit dem Bus.",
+        "tr": "هو جه بالأتوبيس.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69435.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69435.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314530"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ist das Frühstück im Preis enthalten?",
+        "tr": "هل الفطار شامل السعر؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745057.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745057.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/370210"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo kann ich es kaufen?",
+        "tr": "أقدر أشتريه منين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745280.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745280.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1693831"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Verzeihung, was kosten diese hier?",
+        "tr": "بعد إذنك، دول بكام؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745619.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745619.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3868186"
+      },
+      {
+        "s": 0,
+        "e": 1908,
+        "de": "Wie soll ich die Rückfahrt bezahlen?",
+        "tr": "أدفع تمن رحلة العودة إزاي؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694859.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694859.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361701"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Lass uns zusammen zum Bahnhof gehen.",
+        "tr": "يلا نروح محطة القطار سوا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694909.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694909.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432430"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Wie oft kommt der Bus?",
+        "tr": "الأتوبيس بيجي كل قد إيه؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695037.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695037.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220735"
+      },
+      {
+        "s": 0,
+        "e": 2916,
+        "de": "Hast du schonmal dein Gepäck am Flughafen verloren?",
+        "tr": "عمرك ضيّعت شنطتك في المطار قبل كده؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746670.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746670.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220880"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Dieses Zimmer ist zu klein.",
+        "tr": "الأوضة دي صغيرة أوي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8332795"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wo ist mein Ticket?",
+        "tr": "فين تذكرتي؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698527.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698527.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333048"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Ich bin mit dem Zug gekommen.",
+        "tr": "أنا جيت بالقطار.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698539.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8334945"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Von welchem Flughafen fliege ich ab?",
+        "tr": "هسافر من أنهي مطار؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708173.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708173.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8360801"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "المشاعر والصحة والروتين",
+    "titleDe": "Gefühle, Gesundheit & Alltag",
+    "topic": "التعبير عن الشعور والأنشطة اليومية",
+    "durationSec": 72,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Warum bist du so traurig?",
+        "tr": "ليه أنت زعلان كده؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/518625"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ich habe ihn gestern getroffen.",
+        "tr": "قابلته إمبارح.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745087.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745087.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/562115"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich gehe nach dem Abendessen raus.",
+        "tr": "هخرج بعد العشا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745141.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745141.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/790176"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Iss deine Suppe, bevor sie kalt wird.",
+        "tr": "كُل شوربتك قبل ما تبرد.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745184.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745184.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1071851"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Nach dem Aufstehen bin ich schwimmen gegangen.",
+        "tr": "بعد ما صحيت رحت أسبح.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745208.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745208.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1248072"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Hab keine Angst, Fehler zu machen.",
+        "tr": "متخافش إنك تغلط.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745219.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745219.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1334417"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Das hier ist ein Krankenhaus.",
+        "tr": "المكان ده مستشفى.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745250.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745250.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1537613"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Hab keine Angst, Neues auszuprobieren.",
+        "tr": "متخافش تجرّب حاجات جديدة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745320.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745320.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1913829"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ich würde jetzt gern schlafen gehen.",
+        "tr": "نفسي أروح أنام دلوقتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745344.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745344.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2044318"
+      },
+      {
+        "s": 0,
+        "e": 1764,
+        "de": "Wer hat diesen Kuchen gebacken?",
+        "tr": "مين اللي عمل الكيكة دي؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745464.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745464.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2876648"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Ich bin mit meinem Hund spazieren gegangen.",
+        "tr": "طلعت أتمشى مع كلبي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746171.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746171.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6945812"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Ich habe den ganzen Tag geschlafen.",
+        "tr": "نمت طول اليوم.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746218.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746218.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7289977"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "العمل والخطط والآراء",
+    "titleDe": "Arbeit, Pläne & Meinungen",
+    "topic": "التعبير عن الرأي والأسباب والخطط المستقبلية",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 2700,
+        "de": "Würde es Sie stören, wenn ich den Fernseher leiser stelle?",
+        "tr": "هيضايق حضرتك لو وطّيت التليفزيون؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745181.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745181.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1030891"
+      },
+      {
+        "s": 0,
+        "e": 2340,
+        "de": "Bist du der Meinung, dass Englisch schwer ist?",
+        "tr": "هل رأيك إن الإنجليزي صعب؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745302.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745302.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1786259"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fürchte, dass Ihr Plan nicht funktionieren wird.",
+        "tr": "للأسف خايف خطة حضرتك متنجحش.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745829.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745829.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6487372"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich habe da drei Monate lang gearbeitet.",
+        "tr": "اشتغلت هناك لمدة 3 شهور.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745835.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745835.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6569366"
+      },
+      {
+        "s": 0,
+        "e": 2592,
+        "de": "Ich hab mich gefragt, was deine Meinung geändert hat.",
+        "tr": "كنت بسأل نفسي إيه اللي غيّر رأيك.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746249.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746249.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337546"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fuhr nach Hause, weil es schon spät war.",
+        "tr": "رجعت البيت بالعربية عشان الوقت كان اتأخر.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746263.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746263.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7345222"
+      },
+      {
+        "s": 0,
+        "e": 2196,
+        "de": "Ich wäre dir dankbar, wenn du das tätest.",
+        "tr": "هكون ممتن ليك لو عملت ده.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746339.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746339.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7421859"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Es stört mich nicht, wenn du hier bleibst.",
+        "tr": "مش مضايقني لو فضلت هنا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694929.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694929.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432510"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "المواقف الاجتماعية والتعاون",
+    "titleDe": "Gespräche & Miteinander",
+    "topic": "التواصل مع الناس والمساعدة والمواعيد",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3060,
+        "de": "Erfolg wird nicht notwendigerweise am Geld gemessen.",
+        "tr": "النجاح مش دايماً بيتقاس بالفلوس.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7706429"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Hast du die Lösung zu dem Problem gefunden.",
+        "tr": "لقيت حل للمشكلة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695083.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695083.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220876"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Stört es dich, wenn ich mit dir gehe?",
+        "tr": "هيضايقك لو جيت معاك؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695222.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695222.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237726"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Wo waren Sie im Frühling im Urlaub?",
+        "tr": "حضرتك قضّيت إجازة الربيع فين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708129.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708129.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333284"
+      },
+      {
+        "s": 0,
+        "e": 2664,
+        "de": "Wenn du nicht zur Party gehen willst, musst du nicht.",
+        "tr": "لو مش عايز تروح الحفلة، مش لازم.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745245.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745245.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1516383"
+      },
+      {
+        "s": 0,
+        "e": 2556,
+        "de": "Ich werde mich nach meiner Rückkehr mit ihm treffen.",
+        "tr": "هقابله بعد ما أرجع.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745387.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745387.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2251871"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich werde dir helfen, solang ich lebe.",
+        "tr": "هساعدك طول ما أنا عايش.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745487.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3028187"
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "أصوات ألمان حقيقية — لهجات متنوعة (1)",
+    "titleDe": "Alltagssätze von Muttersprachlern 1",
+    "topic": "تدريب استماع على سرعات ولهجات ألمانية طبيعية",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_1.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5105,
+        "de": "Kettenbriefe leite ich aus Prinzip nicht weiter.",
+        "tr": "ماببعتش رسائل السلسلة كمبدأ."
+      },
+      {
+        "s": 5105,
+        "e": 14293,
+        "de": "Plaaz besitzt einen Bahnhof an den Bahnstrecken Rostock–Neustrelitz und Plaaz–Güstrow.",
+        "tr": "بلدة بلاتس فيها محطة قطار على خطّي روستوك–نويشتريليتس وبلاتس–غوسترو."
+      },
+      {
+        "s": 14293,
+        "e": 19398,
+        "de": "Des Deutschen Volkes Edelstein.",
+        "tr": "جوهرة الشعب الألماني."
+      },
+      {
+        "s": 19398,
+        "e": 25524,
+        "de": "Das war im September letzten Jahres.",
+        "tr": "ده كان في سبتمبر السنة اللي فاتت."
+      },
+      {
+        "s": 25974,
+        "e": 28074,
+        "de": "Ach du Schreck!",
+        "tr": "يا خبر! / يا ساتر!"
+      },
+      {
+        "s": 28074,
+        "e": 30174,
+        "de": "Hilf mir mal.",
+        "tr": "ساعدني لحظة لو سمحت."
+      },
+      {
+        "s": 30174,
+        "e": 34374,
+        "de": "Der Strahl wird in kleinste Partikel zerstäubt.",
+        "tr": "التدفق بيتحوّل لجزيئات دقيقة جداً."
+      },
+      {
+        "s": 37524,
+        "e": 43824,
+        "de": "Vor der Kirche befindet sich ein Taufstein, in den Menschendarstellungen und Symbole eingearbeitet sind.",
+        "tr": "قدام الكنيسة فيه حجر معمودية منحوت عليه أشكال بشرية ورموز."
+      },
+      {
+        "s": 45924,
+        "e": 50286,
+        "de": "Eine entsprechende Satzung besteht beispielsweise in Lüneburg.",
+        "tr": "فيه لائحة مماثلة مثلاً في مدينة لونبورغ."
+      },
+      {
+        "s": 50736,
+        "e": 56796,
+        "de": "Dieser Anblick zog zahlreiche Neugierige an.",
+        "tr": "المنظر ده جذب ناس كتير فضولية."
+      },
+      {
+        "s": 56796,
+        "e": 62857,
+        "de": "In diesen drei Action-Filmen werden Themen des modernen organisierten Verbrechens behandelt.",
+        "tr": "أفلام الأكشن التلاتة دول بيناقشوا قضايا الجريمة المنظمة الحديثة."
+      },
+      {
+        "s": 64877,
+        "e": 70937,
+        "de": "Fördern bedeutet natürlich auch immer eine gewisse finanzielle Unterstützung.",
+        "tr": "الدعم معناه طبعاً دايماً مساندة مالية معينة."
+      },
+      {
+        "s": 70937,
+        "e": 74978,
+        "de": "Was hat sich darüber hinaus verändert?",
+        "tr": "وإيه كمان اتغيّر غير كده؟"
+      },
+      {
+        "s": 76998,
+        "e": 80028,
+        "de": "Karim eröffnet.",
+        "tr": "كريم بيبدأ / بيفتتح."
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "أصوات ألمان حقيقية — لهجات متنوعة (2)",
+    "titleDe": "Alltagssätze von Muttersprachlern 2",
+    "topic": "مواقف ووصف واضح بأصوات متطوعين ألمان",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_2.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5189,
+        "de": "Wie lange ist der letzte Ölwechsel her?",
+        "tr": "آخر تغيير زيت كان من قد إيه؟"
+      },
+      {
+        "s": 5189,
+        "e": 8302,
+        "de": "Keine Ahnung.",
+        "tr": "معنديش فكرة."
+      },
+      {
+        "s": 8302,
+        "e": 16603,
+        "de": "Auch die am Platz liegende Kindertagesstätte trägt den Namen der beiden Kinder.",
+        "tr": "كمان الحضانة اللي على الميدان شايلة اسم الطفلين."
+      },
+      {
+        "s": 16603,
+        "e": 21792,
+        "de": "Zwei Softball-Spieler versuchen, einen Ball zu fangen.",
+        "tr": "لاعبين سوفتبول بيحاولوا يمسكوا كورة."
+      },
+      {
+        "s": 22242,
+        "e": 26307,
+        "de": "Dieses Maß wird in Zoll angegeben.",
+        "tr": "القياس ده بيتكتب بالبوصة."
+      },
+      {
+        "s": 30372,
+        "e": 35454,
+        "de": "Aus den Prozessakten der Hexenverfolgung sind keine authentischen Rezepte bekannt.",
+        "tr": "مفيش وصفات حقيقية معروفة من سجلات المحاكمات التاريخية دي."
+      },
+      {
+        "s": 37486,
+        "e": 42568,
+        "de": "Ein großer Teil der Conciergerie wird heute für die Pariser Gerichte genutzt.",
+        "tr": "جزء كبير من مبنى الكونسيرجيري النهارده بيُستخدم لمحاكم باريس."
+      },
+      {
+        "s": 45616,
+        "e": 48665,
+        "de": "Weshalb möchtest du nach Bergheim?",
+        "tr": "ليه عايز تروح بيرجهايم؟"
+      },
+      {
+        "s": 49681,
+        "e": 51714,
+        "de": "Auflage des Wettbewerbes.",
+        "tr": "نسخة / دورة من المسابقة."
+      },
+      {
+        "s": 52164,
+        "e": 56364,
+        "de": "Alle Mitgliedstaaten profitieren direkt oder indirekt.",
+        "tr": "كل الدول الأعضاء بتستفيد بشكل مباشر أو غير مباشر."
+      },
+      {
+        "s": 57414,
+        "e": 62664,
+        "de": "Der Pfarrhof war von da an von Weltgeistlichen bewohnt.",
+        "tr": "من الوقت ده كان بيت الكاهن مسكون برجال دين."
+      },
+      {
+        "s": 63714,
+        "e": 66864,
+        "de": "Konstantinopel war die Hauptstadt des Byzantinischen Reichs.",
+        "tr": "القسطنطينية كانت عاصمة الإمبراطورية البيزنطية."
+      },
+      {
+        "s": 67914,
+        "e": 71064,
+        "de": "Sie muss Folge leisten.",
+        "tr": "لازم تلتزم وتنفّذ."
+      },
+      {
+        "s": 72114,
+        "e": 79680,
+        "de": "Sie gehört der Verbandsgemeinde Südeifel an und liegt am Naturschutzgebiet Ourschleife-Falkenstein.",
+        "tr": "هي تابعة لمنطقة زود أيفل وموجودة جنب محمية أور شلايفه–فالكنشتاين."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "ألماني واقعي — مجتمع وحياة (1)",
+    "titleDe": "Stimmen & Akzente 1",
+    "topic": "جمل متوسطة إلى متقدمة بلكنات أصلية",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_1.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4200,
+        "de": "Macht euch nur darüber lustig.",
+        "tr": "اتريقوا براحتكم."
+      },
+      {
+        "s": 5250,
+        "e": 9450,
+        "de": "Abschließend möchte ich Ihnen gerne etwas sehr Wichtiges mitteilen.",
+        "tr": "في الختام أحب أبلّغ حضرتك بحاجة مهمة جداً."
+      },
+      {
+        "s": 10500,
+        "e": 16800,
+        "de": "Inhaltlich gesehen hat die Kommission noch eine Bringschuld.",
+        "tr": "من ناحية المضمون لسه على اللجنة التزام لازم تقدمه."
+      },
+      {
+        "s": 19950,
+        "e": 25524,
+        "de": "Dieses Rittergut wird heute für private Wohnzwecke genutzt.",
+        "tr": "الضيعة القديمة دي بتُستخدم النهارده للسكن الخاص."
+      },
+      {
+        "s": 25974,
+        "e": 33037,
+        "de": "Seine ersten vier Lebensjahre verbrachte er in seinem Geburtsort.",
+        "tr": "قضّى أول أربع سنين من عمره في مكان ميلاده."
+      },
+      {
+        "s": 33037,
+        "e": 39091,
+        "de": "Außerdem gibt es ein Röhrenwerk und Betriebe der Bauwirtschaft.",
+        "tr": "كمان فيه مصنع أنابيب وشركات بناء."
+      },
+      {
+        "s": 39091,
+        "e": 44136,
+        "de": "Die Romane erschienen im Kelter Verlag.",
+        "tr": "الروايات صدرت عن دار نشر كيلتر."
+      },
+      {
+        "s": 44136,
+        "e": 50190,
+        "de": "Er ist verheiratet und hat fünf Kinder.",
+        "tr": "هو متجوز وعنده خمس أولاد."
+      },
+      {
+        "s": 50640,
+        "e": 57821,
+        "de": "Nach nur ein paar gespielten Partien zog sich die Mannschaft aber vom Spielbetrieb zurück.",
+        "tr": "بعد كام ماتش بس الفريق انسحب من البطولة."
+      },
+      {
+        "s": 57821,
+        "e": 61924,
+        "de": "Ein Wal ist gestrandet.",
+        "tr": "حوت جنح على الشط."
+      },
+      {
+        "s": 61924,
+        "e": 67053,
+        "de": "Die Strichfarbe ist weiß.",
+        "tr": "لون الخط (الأثر) أبيض."
+      },
+      {
+        "s": 67053,
+        "e": 71156,
+        "de": "Soweit zu dieser Sache!",
+        "tr": "وبس كده بالنسبة للموضوع ده!"
+      },
+      {
+        "s": 71156,
+        "e": 80388,
+        "de": "Es ist bedauerlich, wie viele Kinder beim Laternenumzug nur noch LED-Laternen tragen dürfen.",
+        "tr": "شيء مؤسف إن أطفال كتير في موكب الفوانيس بقى مسموح لهم بفوانيس LED بس."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "ألماني واقعي — مجتمع وحياة (2)",
+    "titleDe": "Stimmen & Akzente 2",
+    "topic": "تدريب على الإيقاع والربط بين الكلمات",
+    "durationSec": 81,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_2.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4945,
+        "de": "In geübter Hand sind die Risiken gering.",
+        "tr": "في إيد متدرّبة المخاطر بتكون قليلة."
+      },
+      {
+        "s": 4945,
+        "e": 10879,
+        "de": "Außerdem wurde das Armaturenbrett komplett neu gestaltet.",
+        "tr": "كمان تابلوه العربية اتصمّم من جديد بالكامل."
+      },
+      {
+        "s": 10879,
+        "e": 16812,
+        "de": "In Deutschland ist seine Verbreitung auf die Nordhälfte beschränkt.",
+        "tr": "في ألمانيا انتشاره مقتصر على النص الشمالي."
+      },
+      {
+        "s": 16812,
+        "e": 21757,
+        "de": "Was nicht passt, wird passend gemacht.",
+        "tr": "اللي مش جاي على المقاس بنظبطه (مثل ألماني شهير)."
+      },
+      {
+        "s": 21757,
+        "e": 28680,
+        "de": "Wegen Verstoßes gegen die Lizenzauflagen wurden dem Verein vier Punkte abgezogen.",
+        "tr": "بسبب مخالفة شروط الترخيص اتخصم من النادي أربع نقط."
+      },
+      {
+        "s": 29130,
+        "e": 33330,
+        "de": "Insgesamt ist der Sound etwas zu basslastig.",
+        "tr": "بشكل عام الصوت فيه بيس زيادة شوية."
+      },
+      {
+        "s": 35430,
+        "e": 38580,
+        "de": "Wie ist die derzeitige Verkehrssituation?",
+        "tr": "إيه حالة المرور دلوقتي؟"
+      },
+      {
+        "s": 40680,
+        "e": 44880,
+        "de": "Sein Vermögen vermachte er der Kirche zur Stiftung einer Vikarie.",
+        "tr": "وصّى بثروته لإنشاء مؤسسة دينية."
+      },
+      {
+        "s": 46980,
+        "e": 54390,
+        "de": "Vielleicht können Sie uns diese Frage am Ende der Aussprache beantworten.",
+        "tr": "يمكن حضرتك تقدر تجاوبنا على السؤال ده في آخر المناقشة."
+      },
+      {
+        "s": 54840,
+        "e": 62945,
+        "de": "Der schmale Anbau im Westen hatte ein Giebeldach.",
+        "tr": "الملحق الضيق من ناحية الغرب كان له سقف جملوني."
+      },
+      {
+        "s": 62945,
+        "e": 69023,
+        "de": "Hast du dein Ticket nach Görlitz schon gebucht?",
+        "tr": "حجزت تذكرتك لغورليتس خلاص؟"
+      },
+      {
+        "s": 69023,
+        "e": 75102,
+        "de": "Da wird Rebecca sich aber freuen!",
+        "tr": "ريبيكا هتفرح أوي بده!"
+      },
+      {
+        "s": 75102,
+        "e": 81180,
+        "de": "Es entstand dadurch das Gefühl, dass die Gerechtigkeit niemals siegen könne.",
+        "tr": "وده ولّد إحساس إن العدالة ممكن متنتصرش أبداً."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "نصوص ثقافية وعلمية (1)",
+    "titleDe": "Flüssiges Deutsch 1",
+    "topic": "مقتطفات متنوعة بأصوات ناطقين أصليين",
+    "durationSec": 85,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_1.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3150,
+        "de": "Wie blöd muss man sein?",
+        "tr": "معقول الواحد يبقى ساذج للدرجة دي؟"
+      },
+      {
+        "s": 4200,
+        "e": 9450,
+        "de": "Ein Merkmal des Filmes ist, dass keiner der Charaktere beim Namen genannt wird.",
+        "tr": "من مميزات الفيلم إن مفيش ولا شخصية بتتسمّى باسمها."
+      },
+      {
+        "s": 11550,
+        "e": 14700,
+        "de": "Ich werde Ihnen das sofort beweisen.",
+        "tr": "هثبت لحضرتك ده حالاً."
+      },
+      {
+        "s": 15750,
+        "e": 18900,
+        "de": "Hast du noch eine Ersatzpatrone?",
+        "tr": "معاك خرطوشة / عبوة حبر احتياطية؟"
+      },
+      {
+        "s": 21000,
+        "e": 23100,
+        "de": "Der einzige Unterschied ist die Dicke der Bauform.",
+        "tr": "الفرق الوحيد هو سُمك التصميم."
+      },
+      {
+        "s": 24150,
+        "e": 28404,
+        "de": "Die unabhängige Jury kann sich dabei auch gegen die Vergabe eines Prädikats entscheiden.",
+        "tr": "لجنة التحكيم المستقلة ممكن كمان تقرر متمنحش أي تقدير."
+      },
+      {
+        "s": 28854,
+        "e": 35005,
+        "de": "Meine Lieblingsfarbe ist schwarz, sagte Lola.",
+        "tr": "لولا قالت: لوني المفضل هو الأسود."
+      },
+      {
+        "s": 35005,
+        "e": 45256,
+        "de": "Nach dem Verlust dieser Funktion beschäftigten sich die Einwohner hauptsächlich mit Landwirtschaft.",
+        "tr": "بعد فقدان الدور ده السكان اشتغلوا بشكل أساسي بالزراعة."
+      },
+      {
+        "s": 45256,
+        "e": 51407,
+        "de": "Sie wurde nach der Stadt Boise in Idaho benannt.",
+        "tr": "اتسمّت على اسم مدينة بويزي في ولاية أيداهو."
+      },
+      {
+        "s": 51407,
+        "e": 57558,
+        "de": "Er arbeitete anschließend am Brookhaven National Laboratory.",
+        "tr": "وبعد كده اشتغل في مختبر بروكهافن الوطني."
+      },
+      {
+        "s": 58008,
+        "e": 63783,
+        "de": "Als Forscher hat er die Entwicklung der Psychiatrie stark beeinflusst.",
+        "tr": "كباحت أثّر بشكل كبير في تطوّر الطب النفسي."
+      },
+      {
+        "s": 63783,
+        "e": 70083,
+        "de": "Wir werden in diese Debatte nicht erneut eintreten.",
+        "tr": "مش هندخل في النقاش ده تاني."
+      },
+      {
+        "s": 70083,
+        "e": 74808,
+        "de": "Auch Todesfälle in bislang unbestimmter Zahl sind vorgefallen.",
+        "tr": "كمان حصلت وفيات بأعداد لسه مش محددة."
+      },
+      {
+        "s": 74808,
+        "e": 79533,
+        "de": "Im Winter wird Rugby Union gespielt, im Sommer Cricket.",
+        "tr": "في الشتاء بيتلعب رجبي، وفي الصيف كريكيت."
+      },
+      {
+        "s": 79533,
+        "e": 85356,
+        "de": "Er errang den ersten Platz in seiner Hubraumklasse.",
+        "tr": "فاز بالمركز الأول في فئة سعة المحرك بتاعته."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "نصوص ثقافية وعلمية (2)",
+    "titleDe": "Flüssiges Deutsch 2",
+    "topic": "جمل إخبارية وأدبية لتحدّي الاستماع",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_2.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3053,
+        "de": "Der Datenschutz ist gewährleistet.",
+        "tr": "حماية البيانات مضمونة."
+      },
+      {
+        "s": 4071,
+        "e": 12213,
+        "de": "Die Frühjahrstagung des Rates hat das unter Beweis gestellt.",
+        "tr": "اجتماع الربيع للمجلس أثبت الكلام ده."
+      },
+      {
+        "s": 14249,
+        "e": 18320,
+        "de": "Aus dieser Ehe stammt die Schauspielerin und Sängerin Laura Schneiderhan.",
+        "tr": "من الجواز ده جت الممثلة والمغنية لورا شنايدرهان."
+      },
+      {
+        "s": 18320,
+        "e": 27480,
+        "de": "Laut Clamp dienen diese beiden Manga dazu, das gesamte Clamp-Universum zu verbinden.",
+        "tr": "حسب كلام Clamp، المانجا الاتنين دول بيربطوا عالم Clamp كله ببعضه."
+      },
+      {
+        "s": 27930,
+        "e": 34219,
+        "de": "„Dann kann er jetzt vergnügt sein und schnell laufen“, sagte Tante Dahlia lebhaft.",
+        "tr": "قالت العمة داليا بحماس: «يبقى يقدر دلوقتي يفرح ويجري بسرعة»."
+      },
+      {
+        "s": 34219,
+        "e": 36315,
+        "de": "Müller, geboren.",
+        "tr": "وُلد في عائلة مولر."
+      },
+      {
+        "s": 37363,
+        "e": 41556,
+        "de": "Sie liegt im Osten des Landes, an der Grenze zu Tansania.",
+        "tr": "تقع في شرق البلد على حدود تنزانيا."
+      },
+      {
+        "s": 42604,
+        "e": 49941,
+        "de": "Zu seinen weiteren Aufgaben gehört die Abnahme von neu eingekauften oder geleasten Flugzeugen.",
+        "tr": "من مهامه التانية استلام وفحص الطيارات الجديدة أو المؤجّرة."
+      },
+      {
+        "s": 50989,
+        "e": 55182,
+        "de": "Der Standesbeamte war ein komischer Vogel.",
+        "tr": "موظف السجل المدني كان شخصية غريبة الأطوار."
+      },
+      {
+        "s": 55632,
+        "e": 61564,
+        "de": "Polnische Armee sich westlich der Weichsel Brückenköpfe erkämpften.",
+        "tr": "نجحت قوات في تثبيت مواقع غرب نهر فيستولا."
+      },
+      {
+        "s": 63542,
+        "e": 67497,
+        "de": "Sie sind heute noch in Kraft.",
+        "tr": "لا تزال سارية المفعول لحد النهارده."
+      },
+      {
+        "s": 67497,
+        "e": 74418,
+        "de": "Der Tunnel ist der längste dieser Eisenbahnstrecke und bildet mit den zweithöchsten Punkt.",
+        "tr": "النفق ده أطول نفق على خط السكة الحديد ده وبيمثل تاني أعلى نقطة."
+      },
+      {
+        "s": 78372,
+        "e": 83316,
+        "de": "Später übernahm die Stadt Heilbronn dies als offiziellen Namen.",
+        "tr": "بعد كده مدينة هايلبرون اعتمدته كاسم رسمي."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "تحدّي اللهجات المتقدمة (1)",
+    "titleDe": "Gesellschaft & Wissen 1",
+    "topic": "جمل مركبة ومفردات متقدمة بسرعة طبيعية",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_1.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 8400,
+        "de": "Bei Siebmacher ist der Wappenschild waagrecht geteilt in Silber und Schwarz.",
+        "tr": "في موسوعة زيبماخر الدرع مقسوم أفقياً لفضي وأسود."
+      },
+      {
+        "s": 8400,
+        "e": 10500,
+        "de": "Das Attentat war stümperhaft geplant.",
+        "tr": "المحاولة دي كانت متخططة ببدائية شديدة."
+      },
+      {
+        "s": 18900,
+        "e": 26268,
+        "de": "vier Er ist Mitglied des Landesvorstands im \"Team Stronach für Steiermark\".",
+        "tr": "أربعة: هو عضو في مجلس إدارة الحزب الإقليمي في شتايرمارك."
+      },
+      {
+        "s": 26718,
+        "e": 33679,
+        "de": "Dort existiert ein Vulkan, der Kahlberg, der kurz vor dem Ausbruch steht.",
+        "tr": "هناك فيه بركان كالبيرج على وشك الثوران."
+      },
+      {
+        "s": 33679,
+        "e": 39156,
+        "de": "Die Reaktion von weißem Phosphor mit Sauerstoff ist stark exotherm.",
+        "tr": "تفاعل الفوسفور الأبيض مع الأكسجين طارد للحرارة بشكل قوي."
+      },
+      {
+        "s": 39917,
+        "e": 45014,
+        "de": "Drittens, die wichtige Frage der Einwanderung.",
+        "tr": "تالتاً، قضية الهجرة المهمة."
+      },
+      {
+        "s": 48399,
+        "e": 53610,
+        "de": "Dieses Abkommen tritt mit seiner Unterschrift in Kraft.",
+        "tr": "الاتفاقية دي بتدخل حيّز التنفيذ بمجرد توقيعها."
+      },
+      {
+        "s": 54060,
+        "e": 65400,
+        "de": "Prägend für Marianne war die liebevolle, nicht autoritäre Erziehung durch ihre Eltern.",
+        "tr": "اللي شكّل شخصية ماريان كان التربية المحبة وغير المتسلطة من أهلها."
+      },
+      {
+        "s": 65400,
+        "e": 74514,
+        "de": "Es gibt vier Staubblätter.",
+        "tr": "فيه أربع أسدية (في الزهرة)."
+      },
+      {
+        "s": 74514,
+        "e": 75900,
+        "de": "Die bundesdeutsche Anti-Atom-Bewegung erlebte in Brokdorf ihren unaufhaltsamen Aufstieg und ihre größten Niederlagen.",
+        "tr": "الحركة المناهضة للطاقة النووية في ألمانيا شهدت في بروكدورف صعودها الكبير وأكبر هزائمها."
+      },
+      {
+        "s": 75900,
+        "e": 83280,
+        "de": "Ein unbekannter Tatverdächtiger wird in seinem Wagen verfolgt.",
+        "tr": "مشتبه به مجهول بيتطارد في عربيته."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "تحدّي اللهجات المتقدمة (2)",
+    "titleDe": "Gesellschaft & Wissen 2",
+    "topic": "تاريخ، مجتمع، وتفاصيل وصفية متقدمة",
+    "durationSec": 82,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_2.mp3",
+    "speaker": "متطوعو Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 7140,
+        "de": "Joe meldet sich daraufhin freiwillig zur Armee.",
+        "tr": "بعد كده جو اتطوّع للخدمة."
+      },
+      {
+        "s": 7140,
+        "e": 12240,
+        "de": "Das kann nicht gehen.",
+        "tr": "ده مش ممكن ينجح / يمشي."
+      },
+      {
+        "s": 12240,
+        "e": 20400,
+        "de": "Ähnlich gefärbte Ziegen kommen auch im Piemont und im Hochsavoyen der französischen Alpen vor.",
+        "tr": "ماعز بألوان مشابهة موجود كمان في بييمونتي وجبال الألب الفرنسية."
+      },
+      {
+        "s": 20400,
+        "e": 28560,
+        "de": "Sie trugen alle sowjetische Hoheitszeichen, als sie per Bahn im Reich eintrafen.",
+        "tr": "كانوا كلهم شايلين الشارات السوفيتية لما وصلوا بالقطار."
+      },
+      {
+        "s": 29010,
+        "e": 35213,
+        "de": "Güngör ist verheiratet, hat ein Kind und wohnt in Bremen-Osterholz.",
+        "tr": "غونغور متجوز وعنده طفل وساكن في بريمن–أوسترهولتس."
+      },
+      {
+        "s": 35213,
+        "e": 42450,
+        "de": "Johann Carl entstammte der österreichischen Adelsfamilie Khevenhüller.",
+        "tr": "يوهان كارل كان بينتمي لعيلة كيفنهولر النمساوية النبيلة."
+      },
+      {
+        "s": 42450,
+        "e": 49687,
+        "de": "Überdeutlich wird dies bei jeder Form von Gewalt in der Pflege.",
+        "tr": "وده بيبان بوضوح شديد مع أي شكل من أشكال الإيذاء في الرعاية."
+      },
+      {
+        "s": 49687,
+        "e": 55890,
+        "de": "Gewerkschaften und Sozialdemokraten riefen erfolgreich zu großen Demonstrationen auf.",
+        "tr": "النقابات والديمقراطيين الاجتماعيين دعوا بنجاح لمظاهرات كبيرة."
+      },
+      {
+        "s": 56340,
+        "e": 61517,
+        "de": "Eislutscher sind viel leckerer als Eistüten.",
+        "tr": "المصاصات المثلجة أطعم بكتير من بسكوتات الآيس كريم."
+      },
+      {
+        "s": 62552,
+        "e": 67729,
+        "de": "Seit ihrem achten Lebensjahr bekam sie Tanzunterricht.",
+        "tr": "من وهي عندها 8 سنين كانت بتاخد دروس رقص."
+      },
+      {
+        "s": 68764,
+        "e": 73941,
+        "de": "Wenn nicht, dann legt man sie irgendwo hin, wo Platz ist.",
+        "tr": "ولو لأ، فبتتحط في أي مكان فاضي."
+      },
+      {
+        "s": 74976,
+        "e": 82224,
+        "de": "Der Innenraum trägt eine flache Holzdecke, an der Nord- und Westwand sind Emporen angebracht.",
+        "tr": "القاعة من جوه ليها سقف خشب مسطح، وعلى الحيطة الشمالية والغربية فيه شرفات."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "الأخوان جريم: العصيدة الحلوة",
+    "titleDe": "Der süße Brei",
+    "topic": "قصة شعبية ألمانية شهيرة وممتعة",
+    "durationSec": 100,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_103_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15400,
+        "e": 22800,
+        "de": "Es war einmal ein armes, frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen.",
+        "tr": "كان يا ما كان بنت فقيرة وطيبة عايشة مع أمها لوحدهم، وماكانش عندهم أي أكل تاني."
+      },
+      {
+        "s": 22800,
+        "e": 31100,
+        "de": "Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen.",
+        "tr": "راحت البنت خارجة للغابة، فقابلت ست كبيرة كانت عارفة حالها الصعب وأهدتها قدر (حلة) صغيرة."
+      },
+      {
+        "s": 31100,
+        "e": 37000,
+        "de": "Zu dem sollte es sagen: „Töpfchen, koche!“, so kochte es guten, süßen Hirsebrei.",
+        "tr": "وقالت لها تقول له: «يا قدْر، اطبخ!»، فكان بيطبخ عصيدة دخن حلوة ولذيذة."
+      },
+      {
+        "s": 37000,
+        "e": 40700,
+        "de": "Und wenn es sagte: „Töpfchen, steh!“, so hörte es wieder auf zu kochen.",
+        "tr": "ولما تقول: «يا قدْر، قف!»، كان بيبطل طبخ تاني."
+      },
+      {
+        "s": 40700,
+        "e": 49700,
+        "de": "Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, so oft sie wollten.",
+        "tr": "رجعت البنت بالقدْر لأمها، وبكده خلصوا من الفقر والجوع وكانوا ياكلوا عصيدة حلوة وقت ما يحبوا."
+      },
+      {
+        "s": 49700,
+        "e": 58600,
+        "de": "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche!“, da kocht es, und sie isst sich satt.",
+        "tr": "في يوم خرجت البنت، فقالت الأم: «يا قدْر، اطبخ!»، فطبخ وأكلت لحد ما شبعت."
+      },
+      {
+        "s": 58600,
+        "e": 63900,
+        "de": "Nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.",
+        "tr": "بعدها عايزة القدْر يقف، لكنها مش عارفة الكلمة السحرية."
+      },
+      {
+        "s": 63900,
+        "e": 68600,
+        "de": "Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immerzu.",
+        "tr": "ففضل يطبخ، والعصيدة طلعت فوق الحافة ومكملة طبخ على طول."
+      },
+      {
+        "s": 68600,
+        "e": 79900,
+        "de": "Die Küche und das ganze Haus voll, und das zweite Haus, und dann die Straße, als wollte es die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen.",
+        "tr": "اتملى المطبخ والبيت كله، والبيت التاني، وبعدها الشارع كأنه عايز يشبّع العالم كله، ومحدش عارف يتصرف."
+      },
+      {
+        "s": 79900,
+        "e": 89300,
+        "de": "Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh!“, da steht es und hört auf zu kochen.",
+        "tr": "في الآخر، لما فاضل بيت واحد بس، رجعت البنت وقالت بس: «يا قدْر، قف!»، فوقف وبطّل طبخ."
+      },
+      {
+        "s": 89300,
+        "e": 94200,
+        "de": "Und wer wieder in die Stadt wollte, der musste sich durchessen.",
+        "tr": "وأي حد كان عايز يدخل المدينة تاني كان لازم ياكل طريقه وسط العصيدة."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "الأخوان جريم: الابن الجاحد",
+    "titleDe": "Der undankbare Sohn",
+    "topic": "حكاية قصيرة عن برّ الوالدين والجزاء",
+    "durationSec": 73,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_146_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16900,
+        "e": 23900,
+        "de": "Es saß einmal ein Mann mit seiner Frau vor der Haustür, und sie hatten ein gebratenes Huhn vor sich stehen und wollten das zusammen verzehren.",
+        "tr": "قعد راجل ومراته قدام باب البيت، وقدامهم فرخة مشوية كانوا هياكلوها سوا."
+      },
+      {
+        "s": 23900,
+        "e": 31600,
+        "de": "Da sah der Mann, wie sein alter Vater daherkam; geschwind nahm er das Huhn und versteckte es, weil er ihm davon nichts gönnte.",
+        "tr": "شاف الراجل أبوه العجوز جاي، فبسرعة شال الفرخة وخبّاها عشان مش عايز يدّيله منها."
+      },
+      {
+        "s": 31600,
+        "e": 36000,
+        "de": "Der Alte kam, tat einen Trunk und ging fort.",
+        "tr": "جه الأب العجوز، شرب شربة مية ومشي."
+      },
+      {
+        "s": 36000,
+        "e": 45100,
+        "de": "Nun wollte der Sohn das gebratene Huhn wieder auf den Tisch tragen; aber als er danach griff, war es eine große Kröte geworden, die sprang ihm ins Angesicht und saß da und ging nicht wieder weg.",
+        "tr": "حبّ الابن يرجّع الفرخة على السفرة، ولما مسكها اتحولت لضفدعة كبيرة نطّت على وشه وفضلت لازقة وممشيتش."
+      },
+      {
+        "s": 45100,
+        "e": 54500,
+        "de": "Und wenn man sie wegtun wollte, sah sie ihn giftig an, als wollte sie ihm ins Angesicht springen, sodass keiner sie anzurühren getraute.",
+        "tr": "وكل ما حد يحاول يشيلها، تبصله بنظرة مسمومة، فمحدش اتجرأ يلمسها."
+      },
+      {
+        "s": 55500,
+        "e": 59700,
+        "de": "Und die Kröte musste der undankbare Sohn alle Tage füttern, sonst fraß sie ihm aus seinem eigenen Gesichte.",
+        "tr": "واضطر الابن الجاحد يأكل الضفدعة كل يوم، كعقاب له على جحوده."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "الأخوان جريم: المفتاح الذهبي",
+    "titleDe": "Der goldene Schlüssel",
+    "topic": "قصة كلاسيكية قصيرة ومشوّقة",
+    "durationSec": 85,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_201_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15900,
+        "e": 23400,
+        "de": "Zur Winterzeit, als einmal ein tiefer Schnee lag, musste ein armer Junge hinausgehen und Holz auf einem Schlitten holen.",
+        "tr": "في الشتاء لما كان فيه تلج تقيل، اضطر ولد فقير يخرج يجيب حطب على زلاجة."
+      },
+      {
+        "s": 23400,
+        "e": 33500,
+        "de": "Wie er es nun zusammengesucht und aufgeladen hatte, wollte er, weil er so erfroren war, noch nicht nach Haus gehen, sondern erst Feuer anmachen und sich ein bisschen wärmen.",
+        "tr": "ولما جمع الحطب وحمّله، ماكانش عايز يروح البيت وهو متجمّد من البرد، فقرر يولّع نار ويدفّي شوية الأول."
+      },
+      {
+        "s": 33500,
+        "e": 40200,
+        "de": "Da scharrte er den Schnee weg, und wie er so den Erdboden aufräumte, fand er einen kleinen goldenen Schlüssel.",
+        "tr": "فشال التلج من على الأرض، وهو بينضّف التربة لقى مفتاح دهب صغير."
+      },
+      {
+        "s": 40200,
+        "e": 47900,
+        "de": "Nun glaubte er, wo der Schlüssel wäre, müsste auch das Schloss dazu sein, grub in der Erde und fand ein eisernes Kästchen.",
+        "tr": "ففكر إنه طالما فيه مفتاح يبقى لازم يكون فيه قفل، فحفر في الأرض ولقى صندوق حديد صغير."
+      },
+      {
+        "s": 47900,
+        "e": 54300,
+        "de": "„Wenn der Schlüssel nur passt!“, dachte er, „es sind gewiss kostbare Sachen in dem Kästchen.“",
+        "tr": "قال في نفسه: «يا رب المفتاح ييجي على مقاسه! أكيد فيه حاجات ثمينة جوه الصندوق.»"
+      },
+      {
+        "s": 55300,
+        "e": 63900,
+        "de": "Er suchte, aber es war kein Schlüsselloch da; endlich entdeckte er eins, aber so klein, dass man es kaum sehen konnte.",
+        "tr": "دوّر لكن ملاقاش ثقب مفتاح، وفي الآخر اكتشف واحد صغير جداً بالكاد يتشاف."
+      },
+      {
+        "s": 63900,
+        "e": 67400,
+        "de": "Er probierte, und der Schlüssel passte glücklich.",
+        "tr": "جرّب، والمفتاح ناسب القفل لحسن الحظ."
+      },
+      {
+        "s": 67400,
+        "e": 77800,
+        "de": "Da drehte er einmal herum, und nun müssen wir warten, bis er vollends aufgeschlossen und den Deckel aufgemacht hat; dann werden wir erfahren, was für wunderbare Sachen in dem Kästchen lagen.",
+        "tr": "فلفّه لفة واحدة، ودلوقتي لازم نستنى لحد ما يفتح القفل على الآخر ويرفع الغطاء، ساعتها هنعرف إيه الحاجات العجيبة اللي جوه الصندوق."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "الأخوان جريم: الثعلب والإوزّ",
+    "titleDe": "Der Fuchs und die Gänse",
+    "topic": "حكاية ذكية بحوارات ألمانية معبرة",
+    "durationSec": 111,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_086_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16700,
+        "e": 23700,
+        "de": "Der Fuchs kam einmal auf eine Wiese, wo eine Herde schöner fetter Gänse saß; da lachte er und sprach:",
+        "tr": "راح الثعلب مرّة لمرج فيه قطيع إوزّ سمين وجميل، فضحك وقال:"
+      },
+      {
+        "s": 23700,
+        "e": 29700,
+        "de": "„Ich komme ja wie gerufen, ihr sitzt hübsch beisammen, so kann ich eine nach der anderen auffressen.“",
+        "tr": "«أنا جيت في وقتي، قاعدين جنب بعض بشكل حلو، فأقدر آكلكم واحدة ورا التانية.»"
+      },
+      {
+        "s": 29700,
+        "e": 35700,
+        "de": "Die Gänse gackerten vor Schrecken, sprangen auf, fingen an zu jammern und kläglich um ihr Leben zu bitten.",
+        "tr": "الإوزّ صرخ من الخوف ونطّ وبدأ يشتكي ويتوسّل على حياته."
+      },
+      {
+        "s": 35700,
+        "e": 42700,
+        "de": "Der Fuchs aber wollte auf nichts hören und sprach: „Da ist keine Gnade, ihr müsst sterben.“",
+        "tr": "لكن الثعلب مكنش عايز يسمع حاجة وقال: «مفيش رحمة، لازم تموتوا.»"
+      },
+      {
+        "s": 42700,
+        "e": 58700,
+        "de": "Endlich nahm sich eine ein Herz und sagte: „Sollen wir armen Gänse doch einmal unser jung frisch Leben lassen, so erzeige uns eine einzige Gnade und erlaube uns noch ein Gebet, damit wir nicht in unseren Sünden sterben.“",
+        "tr": "في الآخر واحدة اتشجّعت وقالت: «لو لازم نسيب حياتنا، اعملنا معروف واحد واسمحلنا ندعي دعوة أخيرة.»"
+      },
+      {
+        "s": 58700,
+        "e": 64700,
+        "de": "„Hernach wollen wir uns auch in eine Reihe stellen, damit du dir immer die fetteste aussuchen kannst.“",
+        "tr": "«وبعدها هنقف في صف واحد عشان تختار دايماً أسمن واحدة فينا.»"
+      },
+      {
+        "s": 64700,
+        "e": 73700,
+        "de": "„Ja,“ sagte der Fuchs, „das ist billig und ist eine fromme Bitte. Betet, ich will so lange warten.“",
+        "tr": "قال الثعلب: «ماشي، ده طلب معقول ومؤدب. ادعوا، وأنا هستنى.»"
+      },
+      {
+        "s": 74700,
+        "e": 87700,
+        "de": "Also fing die erste ein recht langes Gebet an, immer „Ga! ga!“, und weil sie gar nicht aufhören wollte, wartete die zweite nicht, bis die Reihe an sie kam, sondern fing auch an: „Ga! ga!“",
+        "tr": "فبدأت الأولى دعوة طويلة أوي «غا! غا!» ولما مطلبتش تقف، التانية مستنتش دورها وبدأت هي كمان «غا! غا!»."
+      },
+      {
+        "s": 89700,
+        "e": 101700,
+        "de": "Die dritte und vierte folgte ihr, und bald gackerten sie alle zusammen. Und wenn sie ausgebetet haben, soll das Märchen weitererzählt werden; sie beten aber alleweil noch immer fort.",
+        "tr": "وتبعتها التالتة والرابعة وبسرعة كلهم صرخوا سوا، ولما يخلصوا الدعاء هنكمل القصة، لكنهم لسه بيدعوا لحد دلوقتي!"
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "الأخوان جريم: اختيار العروس",
+    "titleDe": "Die Brautschau",
+    "topic": "قصة طريفة بمفردات تقليدية غنية",
+    "durationSec": 81,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_156_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 12600,
+        "e": 27800,
+        "de": "Es war ein junger Hirt, der wollte gern heiraten und kannte drei Schwestern, davon war eine so schön wie die andere, dass ihm die Wahl schwer wurde und er sich nicht entschließen konnte, einer davon den Vorzug zu geben.",
+        "tr": "كان فيه راعي شاب عايز يتجوز، وكان يعرف تلات أخوات كل واحدة أحلى من التانية، فكان الاختيار صعب عليه ومش قادر يفضل واحدة على التانية."
+      },
+      {
+        "s": 27800,
+        "e": 37800,
+        "de": "Da fragte er seine Mutter um Rat; die sprach: „Lad alle drei ein, und setz ihnen Käse vor, und hab acht, wie sie ihn anschneiden.“",
+        "tr": "فسأل أمه النصيحة، فقالت له: «اعزم التلاتة وحطّ لهم جبنة وراقب إزاي هيقطعوها.»"
+      },
+      {
+        "s": 37800,
+        "e": 43300,
+        "de": "Das tat der Jüngling; die erste aber verschlang den Käse mit der Rinde.",
+        "tr": "عمل الشاب كده؛ لكن الأولى بلعت الجبنة بقشرتها."
+      },
+      {
+        "s": 43300,
+        "e": 53300,
+        "de": "Die zweite schnitt in der Hast die Rinde vom Käse ab, weil sie aber so hastig war, ließ sie noch viel Gutes daran und warf das mit weg.",
+        "tr": "التانية قطعت القشرة بسرعة، وبسبب استعجالها سابت جزء كبير من الجبنة الكويسة ورمته مع القشرة."
+      },
+      {
+        "s": 53300,
+        "e": 59300,
+        "de": "Die dritte schälte ordentlich die Rinde ab, nicht zu viel und nicht zu wenig.",
+        "tr": "التالتة قشّرت القشرة بنظام، لا كتير أوي ولا قليل أوي."
+      },
+      {
+        "s": 59300,
+        "e": 70800,
+        "de": "Der Hirt erzählte das alles seiner Mutter, da sprach sie: „Nimm die dritte zu deiner Frau.“ Das tat er und lebte zufrieden und glücklich mit ihr.",
+        "tr": "حكى الراعي كل ده لأمه، فقالت: «خد التالتة مراتك.» عمل كده وعاش معاها راضي وسعيد."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "الأخوان جريم: سنبلة القمح",
+    "titleDe": "Die Kornähre",
+    "topic": "حكاية أدبية معبرة عن الشكر والنعمة",
+    "durationSec": 92,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_195_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 14400,
+        "e": 21400,
+        "de": "Vorzeiten, als Gott noch selbst auf Erden wandelte, da war die Fruchtbarkeit des Bodens viel größer, als sie jetzt ist.",
+        "tr": "في قديم الزمان كانت خصوبة الأرض أكبر بكتير مما هي عليه دلوقتي."
+      },
+      {
+        "s": 21400,
+        "e": 29400,
+        "de": "Damals trugen die Ähren nicht fünfzig- oder sechzigfältig, sondern vier- bis fünfhundertfältig. Da wuchsen die Körner am Halm von unten bis oben hinauf.",
+        "tr": "ساعتها السنابل كانت بتطرح أربع وميت وخمسميت ضعف، والحبوب كانت بتطلع على الساق من تحت لفوق."
+      },
+      {
+        "s": 29400,
+        "e": 39400,
+        "de": "So lang er war, so lang war auch die Ähre. Aber wie die Menschen sind, im Überfluss achten sie des Segens nicht mehr, werden gleichgültig und leichtsinnig.",
+        "tr": "قد ما الساق طويل كانت السنبلة طويلة، لكن البشر في الوفرة بينسوا قيمة النعمة ويبقوا مهملين."
+      },
+      {
+        "s": 39400,
+        "e": 47400,
+        "de": "Eines Tages ging eine Frau an einem Kornfeld vorbei, und ihr kleines Kind, das neben ihr sprang, fiel in eine Pfütze und beschmutzte sein Kleidchen.",
+        "tr": "في يوم كانت ست معدية جنب حقل قمح، وطفلها الصغير وقع في بركة طين ووسّخ هدومه."
+      },
+      {
+        "s": 47400,
+        "e": 52400,
+        "de": "Da riss die Mutter eine Handvoll der schönen Ähren ab und reinigte ihm damit das Kleid.",
+        "tr": "فقطعت الأم حفنة من السنابل الجميلة ومسحت بيها هدوم الطفل."
+      },
+      {
+        "s": 52400,
+        "e": 63400,
+        "de": "Als der Herr, der eben vorüberkam, das sah, zürnte er und sprach: „Fortan soll der Kornhalm keine Ähre mehr tragen; die Menschen sind der himmlischen Gabe nicht länger wert.“",
+        "tr": "فلما حصل ده، نُهي عن الإسراف وقيل إن الناس مبقوش يستاهلوا النعمة دي لو فضلوا يضيعوها."
+      },
+      {
+        "s": 63400,
+        "e": 75400,
+        "de": "Die Umstehenden, die das hörten, erschraken, fielen auf die Knie und flehten, er möchte noch etwas an dem Halm stehen lassen: wenn sie es selbst auch nicht verdienten, doch der unschuldigen Hühner wegen, die sonst verhungern müssten.",
+        "tr": "الناس اللي حولهم اتخضّوا وتوسلوا يفضل جزء من السنبلة على الأقل عشان الفراخ البريئة متموتش من الجوع."
+      },
+      {
+        "s": 75400,
+        "e": 84400,
+        "de": "Der Herr, der ihr Elend voraussah, erbarmte sich und gewährte die Bitte. Also blieb noch oben die Ähre übrig, wie sie jetzt wächst.",
+        "tr": "فأتت الرحمة واتقبل الرجاء، وبكده فضلت السنبلة الصغيرة فوق بس زي ما بنشوفها النهارده."
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "القهوة والطعام اليومي",
+    "titleDe": "Kaffee & Essen",
+    "topic": "جمل بسيطة لطلب القهوة والحديث عن الأكل",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Einen Kaffee bitte!",
+        "tr": "فنجان قهوة لو سمحت!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103356.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2116041"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ist das Kaffee?",
+        "tr": "هل دي قهوة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/203949.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/203949.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3374025"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Das ist Kaffee.",
+        "tr": "دي قهوة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690194.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690194.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320503"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Mögen Sie Kaffee?",
+        "tr": "حضرتك بتحب القهوة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/165304.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/165304.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2739817"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Will jemand Kaffee?",
+        "tr": "في حد عايز قهوة؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244939"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Wir trinken Kaffee.",
+        "tr": "إحنا بنشرب قهوة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690146.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690146.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320452"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Das harte Brot ist lecker.",
+        "tr": "العيش الناشف لذيذ.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690259.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690259.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320568"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich warte auf das Essen.",
+        "tr": "أنا مستني الأكل.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690354.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690354.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320674"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf das Frühstück.",
+        "tr": "أنا مستني الفطار.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690356.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320676"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du kannst hier nicht essen.",
+        "tr": "ما تقدرش تاكل هنا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745172.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745172.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/954887"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "العائلة والأصدقاء",
+    "titleDe": "Familie & Freunde",
+    "topic": "التعريف بالعائلة والحديث عن الإخوة والأصحاب",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir sind Brüder.",
+        "tr": "إحنا إخوات.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/79548.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/79548.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1789978"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Wir sind Freunde.",
+        "tr": "إحنا أصدقاء.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/194088.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/194088.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3208213"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wo ist mein Vater?",
+        "tr": "بابايا فين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/90239.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/90239.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1959338"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Wer ist dein Vater?",
+        "tr": "مين باباك؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745790.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745790.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6050308"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich will meine Mutter.",
+        "tr": "أنا عايز مامتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746047.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746047.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6643491"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wir alle haben Familie.",
+        "tr": "كلنا عندنا عائلة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698449.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698449.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8328752"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich habe eine Schwester.",
+        "tr": "أنا عندي أخت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745664.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745664.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4391672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Dieser Junge ist mein Sohn.",
+        "tr": "الولد ده ابني.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745689.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745689.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4778190"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Meine Eltern werden sich freuen.",
+        "tr": "بابا وماما هيفرحوا.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694779.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694779.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337548"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich will einen Freund haben.",
+        "tr": "نفسي يكون عندي صديق.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746234.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746234.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7319786"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "الوقت والساعة والأيام",
+    "titleDe": "Uhrzeit & Tage",
+    "topic": "أساسيات الكلام عن اليوم والأمس وبكرة",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Ich mag Uhren.",
+        "tr": "أنا بحب الساعات.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745097.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745097.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/642470"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Es ist Morgen.",
+        "tr": "إحنا الصبح.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104711.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104711.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199020"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Er kommt morgen.",
+        "tr": "هو جاي بكرة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/249367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/249367.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4177363"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich komme morgen.",
+        "tr": "أنا جاي بكرة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/221912.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/221912.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3680762"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Das ist meine Uhr.",
+        "tr": "دي ساعتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745345.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745345.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2051002"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Uhren messen Zeit.",
+        "tr": "الساعات بتقيس الوقت.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695338.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695338.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244906"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Heute ist Mittwoch.",
+        "tr": "النهارده الأربعاء.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104705.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104705.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199005"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Lies das heute Nacht.",
+        "tr": "اقرا ده النهارده بالليل.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695275.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695275.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8243105"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich hab dich gestern gesehen.",
+        "tr": "أنا شفتك إمبارح.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745229.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745229.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1345761"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Jeden Dienstag habe ich frei.",
+        "tr": "كل يوم ثلاثاء أنا فاضي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694795.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694795.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361481"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "المدينة والاتجاهات والسيارة",
+    "titleDe": "Stadt & Unterwegs",
+    "topic": "السؤال عن الطريق والمحطة والتنقل في المدينة",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Biege rechts ab!",
+        "tr": "لف يمين!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103844.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103844.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2146687"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Das ist eine Straße.",
+        "tr": "ده شارع.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690185.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690185.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320494"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich suche den Bahnhof.",
+        "tr": "أنا بدوّر على محطة القطر.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690424.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690424.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320752"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich liebe meine Stadt.",
+        "tr": "أنا بحب مدينتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698735.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698735.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358643"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Kommst du noch mit zum Bahnhof?",
+        "tr": "هتيجي معايا لمحطة القطر؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694935.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694935.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7457212"
+      },
+      {
+        "s": 0,
+        "e": 1980,
+        "de": "Das Buch ist links neben der Tasse.",
+        "tr": "الكتاب على الشمال جنب الكوباية.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694997.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694997.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7581373"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich bin in der Schule.",
+        "tr": "أنا في المدرسة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745996.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745996.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6626012"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich kam mit dem Auto.",
+        "tr": "أنا جيت بالعربية.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644289"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich bin in meinem Auto.",
+        "tr": "أنا جوه عربيتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746119.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746119.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644710"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das ist ein gutes Auto.",
+        "tr": "دي عربية كويسة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746140.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746140.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6645606"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "عند الطبيب والصحة",
+    "titleDe": "Beim Arzt & Gesundheit",
+    "topic": "جمل عملية عن المرض والتعب والزيارة الطبية",
+    "durationSec": 65,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Du bist der Arzt.",
+        "tr": "إنت الدكتور.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746776.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746776.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438033"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie sind der Arzt.",
+        "tr": "حضرتك الدكتور.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746778.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746778.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438035"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ist dein Vater Arzt?",
+        "tr": "باباك دكتور؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/152139.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/152139.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2579963"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich bin seit Montag krank.",
+        "tr": "أنا تعبان من يوم الإثنين.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220871"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Sie muss krank sein.",
+        "tr": "أكيد هي تعبانة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/42207.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/42207.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/657351"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Er sieht gesund aus.",
+        "tr": "شكله بصحة كويسة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69516.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69516.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314719"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Hat sie noch Fieber?",
+        "tr": "لسه عندها سخونية؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745343.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745343.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2037478"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Ich bin nicht gesund.",
+        "tr": "أنا مش بصحة كويسة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694706.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694706.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3513315"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich bin zu müde.",
+        "tr": "أنا تعبان أوي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745615.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3857584"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wo ist der Arzt?",
+        "tr": "الدكتور فين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/240360.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/240360.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3949547"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "التسوق والملابس والروتين",
+    "titleDe": "Einkaufen & Alltag",
+    "topic": "جمل للملابس والفلوس والروتين اليومي",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1332,
+        "de": "Habe ich recht?",
+        "tr": "هل معايا حق؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/88113.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/88113.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1935227"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie hatten recht.",
+        "tr": "حضرتك كنت على حق.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/112580.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/112580.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2244511"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du hattest recht.",
+        "tr": "إنت كنت على حق.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/171939.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/171939.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2911815"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Erledige es morgen!",
+        "tr": "خلّصها بكرة!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/81821.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/81821.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1851644"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Ich zog meine Schuhe aus.",
+        "tr": "أنا قلعت جزمتي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745248.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745248.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1523151"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich brauchte noch mehr Geld.",
+        "tr": "كنت محتاج فلوس أكتر.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745808.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745808.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6323003"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Möchtest du dieses Hemd haben?",
+        "tr": "تحب تاخد القميص ده؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698721.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698721.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358513"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo sind die Schuhe?",
+        "tr": "الجزمة فين؟",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745039.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745039.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/353672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich habe das Frühstück ausgelassen.",
+        "tr": "أنا فوتّ الفطار.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745077.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745077.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450713"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich mag chinesisches Essen.",
+        "tr": "أنا بحب الأكل الصيني.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745134.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745134.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/774160"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "المنزل والغرفة والحديقة",
+    "titleDe": "Haus & Zuhause",
+    "topic": "وصف البيت والغرف والأنشطة اليومية المنزلية",
+    "durationSec": 66,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Zieh die Uhr auf.",
+        "tr": "املى الساعة (كوّكها).",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745298.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745298.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1778990"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Er trinkt Kaffee.",
+        "tr": "هو بيشرب قهوة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690616.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5185153"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Sie trinkt Kaffee.",
+        "tr": "هي بتشرب قهوة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690617.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690617.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5206445"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Er sitzt auf dem Stuhl.",
+        "tr": "هو قاعد على الكرسي.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690561.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690561.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/770125"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich mache nie mein Bett.",
+        "tr": "عمري ما برتّب سريري.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745405.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745405.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2356854"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich klingelte an der Tür.",
+        "tr": "رنيت جرس الباب.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745407.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745407.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2392653"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Ich habe die Fenster geöffnet.",
+        "tr": "أنا فتحت الشبابيك.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746431.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746431.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7466831"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Garten ist voller Blumen.",
+        "tr": "الجنينة مليانة ورد.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695221.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695221.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237723"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich lese oft im Bett.",
+        "tr": "أنا بقرا كتير في السرير.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746707.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746707.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244864"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das kleine Haus ist schön.",
+        "tr": "البيت الصغير جميل.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690255.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690255.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320564"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "الرسائل والانتظار والمواقف",
+    "titleDe": "Nachrichten & Warten",
+    "topic": "جمل مهمة للمراسلة والانتظار والتعبير عن اليوم",
+    "durationSec": 68,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich habe heute geweint.",
+        "tr": "أنا عيّطت النهارده.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746193.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746193.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7150894"
+      },
+      {
+        "s": 0,
+        "e": 2520,
+        "de": "Alle Zufahrtswege zum Bahnhof sind versperrt.",
+        "tr": "كل الطرق المؤدية للمحطة مقفولة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694960.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694960.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7532434"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich warte auf deine Antwort.",
+        "tr": "أنا مستني ردّك.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690586.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690586.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2509816"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Schreiben Sie mir eine Nachricht!",
+        "tr": "ابعتلي رسالة لو سمحت!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746575.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746575.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8060554"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir warten auf den Abflug.",
+        "tr": "إحنا مستنيين الإقلاع.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690361.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690361.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320681"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wir warten auf die Ampel.",
+        "tr": "إحنا مستنيين إشارة المرور.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320686"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf die Antwort.",
+        "tr": "أنا مستني الرد.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690367.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320687"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich will heute nicht gehen.",
+        "tr": "أنا مش عايز أروح النهارده.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695165.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695165.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237540"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Himmel ist heute bewölkt.",
+        "tr": "السما مغيّمة النهارده.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694915.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694915.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432452"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Vielleicht brauche ich Hilfe.",
+        "tr": "ممكن أكون محتاج مساعدة.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746583.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746583.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8072724"
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "الأخوان جريم: دنانير النجوم",
+    "titleDe": "Die Sterntaler",
+    "topic": "حكاية دافئة ومشهورة عن الطيبة والعطاء",
+    "durationSec": 124,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_154_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein kleines Mädchen, dem war Vater und Mutter gestorben, und es war so arm, dass es kein Kämmerchen mehr hatte darin zu wohnen und kein Bettchen mehr darin zu schlafen.",
+        "tr": "كان يا ما كان بنت صغيرة مات أبوها وأمها، وكانت فقيرة لدرجة إن ماعندهاش أوضة تسكن فيها ولا سرير تنام فيه."
+      },
+      {
+        "s": 29000,
+        "e": 40000,
+        "de": "Es war aber gut und fromm. Und weil es so von aller Welt verlassen war, ging es im Vertrauen auf den lieben Gott hinaus ins Feld.",
+        "tr": "لكنها كانت طيبة ومؤمنة. ولأنها وحيدة في الدنيا، خرجت للحقول متوكلة على ربنا."
+      },
+      {
+        "s": 40000,
+        "e": 52000,
+        "de": "Da begegnete ihm ein armer Mann, der sprach: „Ach, gib mir etwas zu essen, ich bin so hungrig.“ Es reichte ihm das ganze Stückchen Brot und sagte: „Gott segne dir’s“, und ging weiter.",
+        "tr": "فقابلت راجل فقير قال لها: «أرجوكي اديني حاجة آكلها، أنا جعان أوي». فأدّته كل قطعة العيش وقالت له: «ربنا يباركلك» ومشيت."
+      },
+      {
+        "s": 52000,
+        "e": 65000,
+        "de": "Da kam ein Kind, das jammerte und sprach: „Es friert mich so an meinem Kopfe, schenk mir etwas, womit ich ihn bedecken kann.“ Da tat es seine Mütze ab und gab sie ihm.",
+        "tr": "بعدين جه طفل بيشتكي ويقول: «راسي سقعانة أوي، اديني حاجة أغطيها». فقلعت طاقيتها وأدتهاله."
+      },
+      {
+        "s": 65000,
+        "e": 77000,
+        "de": "Und als es noch eine Weile gegangen war, kam wieder ein Kind und hatte kein Leibchen an und fror: da gab es ihm seins. Und noch weiter, da bat eins um ein Röcklein, das gab es auch von sich hin.",
+        "tr": "ولما مشيت شوية كمان، جه طفل بردان بدون سترة فأدته سترتها، وبعدين واحد طلب تنورة فأدتها له كمان."
+      },
+      {
+        "s": 77000,
+        "e": 92000,
+        "de": "Endlich gelangte es in einen Wald, und es war schon dunkel geworden, da kam noch eins und bat um ein Hemdlein, und das fromme Mädchen zog das Hemd ab und gab es auch noch hin.",
+        "tr": "في الآخر وصلت لغابة وكانت الدنيا ضلمت، فجه طفل وطلب قميص، والبنت الطيبة قلعته وأدتهوله كمان."
+      },
+      {
+        "s": 92000,
+        "e": 108000,
+        "de": "Und wie es so stand und gar nichts mehr hatte, fielen auf einmal die Sterne vom Himmel, und waren lauter blanke Taler.",
+        "tr": "وهي واقفة ومبقاش معاها حاجة خالص، فجأة النجوم وقعت من السما وكانت كلها دنانير فضية لامعة!"
+      },
+      {
+        "s": 108000,
+        "e": 120000,
+        "de": "Da sammelte es sich die Taler hinein und war reich für sein Lebtag.",
+        "tr": "فجمعت الدنانير كلها وبقت غنية طول عمرها."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "الأخوان جريم: الجد العجوز والحفيد",
+    "titleDe": "Der alte Großvater und der Enkel",
+    "topic": "قصة مؤثرة عن احترام الكبار وحكمة الأطفال",
+    "durationSec": 116,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_078_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.",
+        "tr": "كان يا ما كان راجل عجوز أوي، نظره ضعف وسمعه تقل وركبه كانت بترتعش."
+      },
+      {
+        "s": 29000,
+        "e": 42000,
+        "de": "Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch.",
+        "tr": "ولما يقعد على السفرة وما يقدرش يمسك المعلقة كويس، كان بيوقع الشوربة على مفرش الترابيزة."
+      },
+      {
+        "s": 42000,
+        "e": 56000,
+        "de": "Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der alte Großvater hinter den Ofen in die Ecke setzen.",
+        "tr": "ابنه ومراته اتضايقوا من ده، فخلّوا الجد العجوز يقعد في الركن ورا الدفاية."
+      },
+      {
+        "s": 56000,
+        "e": 69000,
+        "de": "Sie gaben ihm sein Essen in ein irdenes Schüsselchen, und einmal fiel es ihm aus den zittrigen Händen und zerbrach.",
+        "tr": "وأدّوه أكله في طبق فخار صغير، وفي مرة وقع من إيده المرتعشة واتكسر."
+      },
+      {
+        "s": 69000,
+        "e": 81000,
+        "de": "Da kauften sie ihm ein hölzernes Schüsselchen für ein paar Pfennige, daraus musste er essen.",
+        "tr": "فاشتروله طبق خشب رخيص عشان ياكل منه."
+      },
+      {
+        "s": 81000,
+        "e": 95000,
+        "de": "Eines Tages trug der kleine Enkel von vier Jahren kleine Brettlein zusammen. „Ich mache ein Tröglein“, sagte das Kind, „daraus sollen Vater und Mutter essen, wenn ich groß bin.“",
+        "tr": "وفي يوم الحفيد الصغير اللي عنده 4 سنين كان بيجمع خشب صغير، وقال: «بعمل طبق خشب لبابا وماما ياكلوا منه لما أكبر»."
+      },
+      {
+        "s": 95000,
+        "e": 112000,
+        "de": "Da fingen Mann und Frau an zu weinen, holten den alten Großvater sofort an den Tisch und ließen ihn immer mitessen.",
+        "tr": "فالأب والأم بدأوا يعيطوا، وجابوا الجد فوراً على السفرة وخلّوه ياكل معاهم على طول."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "الأخوان جريم: الثعلب والقطة",
+    "titleDe": "Der Fuchs und die Katze",
+    "topic": "حكاية رمزية طريفة عن التواضع مقابل الغرور",
+    "durationSec": 128,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_075_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 28000,
+        "de": "Es trug sich zu, dass die Katze in einem Walde dem Herrn Fuchs begegnete, und sie sprach ihm freundlich zu: „Guten Tag, lieber Herr Fuchs, wie geht’s?“",
+        "tr": "حصل إن القطة قابلت الأستاذ ثعلب في الغابة، وقالتله بلطف: «نهارك سعيد يا أستاذ ثعلب، أخبارك إيه؟»."
+      },
+      {
+        "s": 28000,
+        "e": 44000,
+        "de": "Der Fuchs, alles Hochmutes voll, betrachtete die Katze von Kopf bis zu Füßen und wusste lange nicht, ob er eine Antwort geben sollte.",
+        "tr": "الثعلب المغرور بص للقطة من فوق لتحت واحتار إذا كان يرد عليها أصلاً."
+      },
+      {
+        "s": 44000,
+        "e": 61000,
+        "de": "Endlich sprach er: „Du armseliger Mäusejäger, was unterstehst du dich zu fragen? Wie viele Künste verstehst du denn?“",
+        "tr": "وفي الآخر قالها: «يا صيادة الفيران الغلبانة، إزاي تتجرأي تسأليني؟ إنتي بتعرفي كام حيلة يعني؟»."
+      },
+      {
+        "s": 61000,
+        "e": 77000,
+        "de": "„Ich verstehe nur eine einzige“, antwortete bescheiden die Katze. „Wenn die Hunde hinter mir her sind, kann ich auf einen Baum springen und mich retten.“",
+        "tr": "ردت القطة بتواضع: «أنا بعرف حيلة واحدة بس: لما الكلاب تجري ورايا بنط على الشجرة وأنقذ نفسي»."
+      },
+      {
+        "s": 77000,
+        "e": 94000,
+        "de": "„Ist das alles?“, sagte der Fuchs. „Ich bin Herr über hundert Künste und habe überdies noch einen Sack voll Listen.“",
+        "tr": "قال الثعلب: «بس كده؟ أنا أعرف مية حيلة وفوقهم شوال كامل مليان مكر»."
+      },
+      {
+        "s": 94000,
+        "e": 111000,
+        "de": "Indem kam ein Jäger mit vier Hunden daher. Die Katze sprang behend auf einen Baum und verbarg sich im Laubwerk.",
+        "tr": "وفي اللحظة دي جه صياد معاه أربع كلاب. القطة نطّت بسرعة على شجرة واستخبت وسط الورق."
+      },
+      {
+        "s": 111000,
+        "e": 124000,
+        "de": "Aber die Hunde packten den Fuchs fest. „Ei, Herr Fuchs“, rief die Katze, „ihr bleibt mit euren hundert Künsten stecken!“",
+        "tr": "لكن الكلاب مسكت الثعلب. فنادت القطة: «آه يا أستاذ ثعلب، اتورطت رغم المية حيلة بتوعك!»."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "الأخوان جريم: الكسالى الثلاثة",
+    "titleDe": "Die drei Faulen",
+    "topic": "حكاية ساخرة قصيرة عن الكسل المبالغ فيه",
+    "durationSec": 106,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_151_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 27000,
+        "de": "Ein König hatte drei Söhne, die waren ihm alle gleich lieb, und er wusste nicht, welchen er zum König nach seinem Tode bestimmen sollte.",
+        "tr": "كان في ملك عنده 3 ولاد بيحبهم كلهم زي بعض، ومش عارف مين يخليه ملك بعده."
+      },
+      {
+        "s": 27000,
+        "e": 41000,
+        "de": "Als die Zeit kam, rief er sie vor sein Bett und sprach: „Welcher von euch der faulste ist, der soll nach mir König werden.“",
+        "tr": "ولما جه وقته، ناداهم وقال لهم: «أكتر واحد كسلان فيكم هو اللي هيبقى ملك بعدي»."
+      },
+      {
+        "s": 41000,
+        "e": 56000,
+        "de": "Da sprach der älteste: „Vater, ich bin so faul: wenn ich schlafen will und mir ein Tropfen ins Auge fällt, mag ich es nicht zutun.“",
+        "tr": "قال الأكبر: «يا بابا أنا كسلان لدرجة لما آجي أنام وتنزل نقطة في عيني، بكسل أقفلها»."
+      },
+      {
+        "s": 56000,
+        "e": 72000,
+        "de": "Der zweite sprach: „Wenn ich beim Feuer sitze, lasse ich mir eher die Fersen verbrennen, ehe ich die Beine zurückziehe.“",
+        "tr": "قال التاني: «أنا لما بقعد جنب النار بسيب كعب رجلي يتحرق قبل ما أكسل أسحبه لورا»."
+      },
+      {
+        "s": 72000,
+        "e": 88000,
+        "de": "Der dritte sprach: „Selbst mit einem scharfen Messer in der Hand würde ich mich eher aufhängen lassen, ehe ich den Strick zerschneide.“",
+        "tr": "قال التالت: «حتى لو في إيدي سكينة حامية، أكسل أرفع إيدي وأقطع الحبل»."
+      },
+      {
+        "s": 88000,
+        "e": 102000,
+        "de": "Wie der Vater das hörte, sprach er: „Du hast es am weitesten gebracht und sollst der König sein.“",
+        "tr": "لما الأب سمع كده قاله: «إنت أكتر واحد وصلت للآخر وهتبقى إنت الملك»."
+      }
+    ]
+  }
+]

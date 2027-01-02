@@ -1,0 +1,252 @@
+[
+  {
+    "q": "How can I figure out the gender (der / die / das) of a noun?",
+    "a": "The Golden Rule: Memorize the endings! For example, -ung, -heit, -keit, -schaft, -tion, -ik are always die; -chen, -lein, -ment, -um are always das; and -ling, -ig, -ich, -ismus, days of the week, and seasons are always der.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between Akkusativ and Dativ?",
+    "a": "Akkusativ is the direct object (the thing receiving the action: Ich kaufe den Tisch), while Dativ is the beneficiary or recipient (Ich gebe dem Freund das Buch) or follows specific prepositions and verbs.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When do I use nicht vs. kein?",
+    "a": "Use kein to negate indefinite or article-less nouns (Ich habe kein Auto / Ich trinke keinen Kaffee), and use nicht to negate verbs, adjectives, and definite nouns (Ich arbeite nicht / Das ist nicht mein Buch).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What is the difference between weil, denn, and deshalb?",
+    "a": "All three mean \"because/therefore,\" but the verb position differs: weil sends the verb to the very end of the clause, denn keeps the verb in the normal second position, and deshalb is followed immediately by the verb (Deshalb bleibe ich zu Hause).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When do I use haben vs. sein in the Perfekt past tense?",
+    "a": "We use sein with verbs of motion and changing location (gehen, fahren, fliegen), verbs of changing state (aufwachen, einschlafen, sterben), and with sein/bleiben/werden. The rest of the verbs (the majority) take haben.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between Perfekt and Präteritum?",
+    "a": "In everyday speech, Germans use the Perfekt for almost all verbs except sein (war), haben (hatte), and modal verbs (konnte, musste, wollte), which are used in the Präteritum even when speaking.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "How do I pronounce the letter R correctly in German?",
+    "a": "At the beginning of a word or before a vowel, it is pronounced close to a soft, guttural 'gh' sound in the throat (like rot, richtig). At the end of a word or after a long vowel, it is pronounced very softly, close to a short 'uh' sound (like Mutter → Mutta).",
+    "cat": "Pronunciation"
+  },
+  {
+    "q": "What is the difference in pronouncing ch in ich vs. buch?",
+    "a": "After (a, o, u, au) it is pronounced as a hard, throaty ch (ach-Laut: Buch, machen, auch). After all other vowels and Umlauts (e, i, ä, ö, ü), it is pronounced as a soft, breathy sh-like sound from the middle of the tongue (ich-Laut: ich, Milch, sprechen).",
+    "cat": "Pronunciation"
+  },
+  {
+    "q": "How can I pronounce ü and ö easily?",
+    "a": "For ü: Shape your lips as if saying \"o\", but say \"ee\" with your tongue! For ö: Shape your lips to say \"o\", and say \"ay\" with your tongue.",
+    "cat": "Pronunciation"
+  },
+  {
+    "q": "What is the correct German sentence word order (TeKaMoLo)?",
+    "a": "Adverbs follow this order: Temporal (Time) → Kausal (Reason) → Modal (Manner) → Lokal (Place). Example: Ich fahre heute (T) wegen des Regens (K) schnell (M) nach Hause (L).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When does the verb go in the second position and when does it go to the end?",
+    "a": "In a standard declarative sentence (Hauptsatz), the conjugated verb is always in the 2nd position. In a subordinate clause (Nebensatz) after weil, dass, obwohl, wenn, the conjugated verb moves to the very end.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What are separable verbs (Trennbare Verben)?",
+    "a": "Verbs starting with prefixes like an-, auf-, aus-, ein-, mit-, vor-, zu- (like einkaufen, aufstehen). In the present tense, the prefix moves to the very end of the sentence: Ich stehe um 7 Uhr auf.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What are the inseparable prefixes?",
+    "a": "These 8 prefixes: be-, ge-, er-, ver-, zer-, emp-, ent-, miss- (like verstehen, bezahlen). They are never separable and do not take ge- in the past participle (habe verstanden).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between kennen, wissen, and können?",
+    "a": "kennen = to know a person, place, or thing (Ich kenne Berlin). wissen = to know a fact or piece of information (Ich weiß, wo er wohnt). können = to be able to or to speak a language/have a skill (Ich kann Deutsch).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What is the difference between vor, seit, and für when talking about time?",
+    "a": "vor + Dativ = ago / before (a completed past event: vor zwei Jahren). seit + Dativ = since (ongoing into the present: seit 2023). für + Akkusativ = for a duration (für eine Woche).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between nach, zu, and in with places?",
+    "a": "nach is used with countries and cities that have no article, plus Hause (nach Deutschland, nach Hause). zu is used with people and specific places (zum Arzt, zur Arbeit). in is used with countries that have an article and closed indoor places (in die Schweiz, ins Kino).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "Which prepositions always take the Akkusativ?",
+    "a": "Memorize them with the acronym FUDGO: für, um, durch, gegen, ohne (plus bis and entlang).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "Which prepositions always take the Dativ?",
+    "a": "Memorize them in order: aus, außer, bei, mit, nach, seit, von, zu, gegenüber.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When do two-way prepositions (Wechselpräpositionen) take the Akkusativ and when do they take the Dativ?",
+    "a": "Look at the question: If there is movement and a change of location (Wohin? Where to), use Akkusativ (Ich gehe in den Park). If there is stillness and no movement (Wo? Where), use Dativ (Ich bin im Park).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between stellen/stehen and legen/liegen?",
+    "a": "stellen/legen (to place vertically/horizontally) are movement verbs that take the Akkusativ. stehen/liegen (standing/lying down) are static verbs that take the Dativ.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When should I use the Konjunktiv II?",
+    "a": "For very polite requests (Könnten Sie mir helfen? / Ich hätte gern...), and for hypothetical wishes and imagination (Wenn ich Zeit hätte, würde ich reisen).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "How do I form the passive voice (Passiv)?",
+    "a": "The Rule: conjugated werden + past participle (Partizip II) at the end. Example: Das Auto wird repariert (The car is being repaired).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What is the difference between werden as a future tense helper and in the passive voice?",
+    "a": "With the infinitive (Infinitiv), it creates the future tense: Ich werde lernen. With the past participle (Partizip II), it creates the passive voice: Das Buch wird gelesen.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "How can I successfully study for the DeutschMeister B1 exam?",
+    "a": "Focus on 4 pillars: do reading and listening practice tests daily, memorize Redemittel templates for writing and speaking, and practice describing pictures and talking to the mic for 15 minutes a day.",
+    "cat": "Exams"
+  },
+  {
+    "q": "How is a simulation scored?",
+    "a": "Complete every skill. Select the model and level to see the thresholds. Short practice does not unlock levels. Modell A · A1 ≥ 60/100 · A2 ≥ 45/75 + ≥ 15/25 · B1/B2 ≥ 60/100 × 4. Modell B · A1/A2 ≥ 36/60 · B1/B2 ≥ 135/225 + ≥ 45/75.",
+    "cat": "Exams"
+  },
+  {
+    "q": "What's the difference between als and wenn?",
+    "a": "als is for a one-time event in the past (Als ich Kind war...). sedangkan wenn is for the present/future or a recurring event in the past (Immer wenn es regnete...).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between aber and sondern?",
+    "a": "sondern always follows a negated clause to correct information, meaning 'rather/instead': Das ist nicht rot, sondern blau. aber simply means 'but' for regular contrast.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between sich freuen auf and sich freuen über?",
+    "a": "sich freuen auf + Akk is for excitement about something happening in the future (looking forward to a vacation). sich freuen über + Akk is for happiness about something that already happened or is currently present (happy about a gift).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What is the difference between um ... zu and damit?",
+    "a": "Both mean \"in order to\" / \"so that\". Use um ... zu when the subject is the same in both clauses (Ich lerne, um eine Stelle zu finden). Use damit when the subjects are different (Ich spreche langsam, damit du mich verstehst).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When do I use zu before an infinitive verb?",
+    "a": "After most verbs and adjectives (Ich versuche, pünktlich zu kommen), but **there is no zu** after modal verbs (können, müssen...) or after gehen, fahren, sehen, hören, lassen.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between müssen and sollen?",
+    "a": "müssen = obligation and necessity (must/have to). sollen = advice or a recommendation from someone else or a doctor (supposed to / should: Der Arzt sagt, ich soll viel trinken).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between dürfen and können?",
+    "a": "können = ability and skill (can/to be able to). dürfen = legal or social permission (allowed to: Darf ich hier parken?).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "How do I decline an adjective after a definite article (der/die/das)?",
+    "a": "Super easy: The ending is just -e in 5 specific cases (all Nominativ singular + feminine and neuter Akkusativ), and in all other cases (plural, Dativ, Genitiv, and masculine Akk), it takes -en!",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What is the n-Deklination?",
+    "a": "Some masculine nouns (like der Mensch, der Student, der Kollege, der Kunde, der Herr) take an -n or -en ending in the singular Akkusativ, Dativ, and Genitiv cases.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between sprechen, reden, and sagen?",
+    "a": "sagen = to state a piece of information (Er sagt, dass...). sprechen = to speak a language or speak formally (Ich spreche Deutsch). reden = to chat or talk casually (Wir reden über alles).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What's the difference between sehen, schauen, and gucken?",
+    "a": "sehen = to see (the physical ability of sight). schauen / ansehen = to look at attentively (and gucken is used heavily in everyday casual speech).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What is the difference between viel and viele?",
+    "a": "viel (without e) is used with uncountable nouns (viel Zeit, viel Wasser, viel Geld). viele is used with plural countable nouns (viele Freunde, viele Bücher).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "When should I use the Genitiv?",
+    "a": "To show possession (das Auto meines Vaters) and after important B1/B2 prepositions like wegen, trotz, während, aufgrund, statt.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference between obwohl and trotzdem?",
+    "a": "obwohl is a subordinating conjunction that kicks the verb to the end (Obwohl es regnet, gehe ich raus). trotzdem is an adverb followed immediately by the verb (Es regnet, trotzdem gehe ich raus).",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What is the best tip for memorizing German vocabulary without forgetting it?",
+    "a": "Learn the word with its article and color-coded within a full sentence, review it using the SRS spaced repetition system right before you're about to forget it, and use it out loud in two sentences from your own life.",
+    "cat": "Learning Strategy"
+  },
+  {
+    "q": "What's the difference between hören and zuhören?",
+    "a": "hören = to hear any sound (sometimes unintentionally). zuhören + Dativ = to actively listen and pay close attention to someone (Ich höre dir zu).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What's the difference between bekommen and werden?",
+    "a": "Watch out, this is a famous trap! bekommen means \"to get / to receive,\" not \"to become\"! \"To become\" is werden.",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "How do I read years out loud in German?",
+    "a": "Years before 2000 are split in half by hundreds: 1995 = neunzehnhundertfünfundneunzig. From 2000 onwards, they are read normally: 2026 = zweitausendsechsundzwanzig.",
+    "cat": "Pronunciation"
+  },
+  {
+    "q": "What's the difference between halb acht and 8:30?",
+    "a": "A very famous trap! halb acht means **7:30** (half an hour *before* eight) not 8:30!",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What's the difference between Uhr and Stunde?",
+    "a": "Uhr = o'clock/specific time (Es ist 5 Uhr) or a wristwatch. Stunde = a duration of time (a full hour: Der Kurs dauert zwei Stunden).",
+    "cat": "Vocabulary"
+  },
+  {
+    "q": "What is the pronoun man and how do you conjugate verbs with it?",
+    "a": "man means 'one' / 'people in general', and the verb is always conjugated like er/sie/es: Hier darf man nicht rauchen.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What's the difference in je ... desto?",
+    "a": "Meaning \"the more... the more\" for B1/B2: The first clause with je sends the verb to the end, and the second clause with desto is followed directly by the adjective and then the verb: Je mehr ich übe, desto besser spreche ich.",
+    "cat": "Grammar"
+  },
+  {
+    "q": "What is the best duration for daily shadowing?",
+    "a": "10 to 15 focused minutes a day (working with 5–8 repeating sentences) is way better than a whole hour once a week.",
+    "cat": "Learning Strategy"
+  },
+  {
+    "q": "How do I write a formal complaint (Beschwerde) for B2?",
+    "a": "Start with Sehr geehrte Damen und Herren, state the reason for your complaint, calmly and firmly compare the advertisement to reality, request compensation or a resolution within a specific deadline (14 days), and sign off with Mit freundlichen Grüßen.",
+    "cat": "Exams"
+  },
+  {
+    "q": "When should I say Guten Tag and when should I say Hallo?",
+    "a": "Use Hallo among friends and close colleagues, while Guten Tag / Guten Morgen / Guten Abend are for formal situations, shops, clinics, and exams.",
+    "cat": "Daily Life"
+  }
+]

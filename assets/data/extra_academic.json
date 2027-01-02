@@ -1,0 +1,2240 @@
+{
+  "verbs": [
+    {
+      "inf": "sein",
+      "ar": "يكون",
+      "pr": "ist",
+      "pt": "war",
+      "pf": "ist gewesen",
+      "k2": "wäre",
+      "imp": "Sei!",
+      "ex": "Ich bin gestern müde gewesen."
+    },
+    {
+      "inf": "haben",
+      "ar": "يمتلك",
+      "pr": "hat",
+      "pt": "hatte",
+      "pf": "hat gehabt",
+      "k2": "hätte",
+      "imp": "Hab!",
+      "ex": "Wir hatten viel Erfolg."
+    },
+    {
+      "inf": "werden",
+      "ar": "يصبح / سوف",
+      "pr": "wird",
+      "pt": "wurde",
+      "pf": "ist geworden",
+      "k2": "würde",
+      "imp": "Werde!",
+      "ex": "Er ist Arzt geworden."
+    },
+    {
+      "inf": "gehen",
+      "ar": "يذهب",
+      "pr": "geht",
+      "pt": "ging",
+      "pf": "ist gegangen",
+      "k2": "ginge",
+      "imp": "Geh!",
+      "ex": "Wir sind in den Park gegangen."
+    },
+    {
+      "inf": "kommen",
+      "ar": "يأتي",
+      "pr": "kommt",
+      "pt": "kam",
+      "pf": "ist gekommen",
+      "k2": "käme",
+      "imp": "Komm!",
+      "ex": "Sie ist pünktlich gekommen."
+    },
+    {
+      "inf": "sehen",
+      "ar": "يرى",
+      "pr": "sieht",
+      "pt": "sah",
+      "pf": "hat gesehen",
+      "k2": "sähe",
+      "imp": "Sieh!",
+      "ex": "Ich habe den Film gesehen."
+    },
+    {
+      "inf": "sprechen",
+      "ar": "يتحدث",
+      "pr": "spricht",
+      "pt": "sprach",
+      "pf": "hat gesprochen",
+      "k2": "spräche",
+      "imp": "Sprich!",
+      "ex": "Wir haben lange gesprochen."
+    },
+    {
+      "inf": "essen",
+      "ar": "يأكل",
+      "pr": "isst",
+      "pt": "aß",
+      "pf": "hat gegessen",
+      "k2": "äße",
+      "imp": "Iss!",
+      "ex": "Hast du schon gegessen?"
+    },
+    {
+      "inf": "trinken",
+      "ar": "يشرب",
+      "pr": "trinkt",
+      "pt": "trank",
+      "pf": "hat getrunken",
+      "k2": "tränke",
+      "imp": "Trink!",
+      "ex": "Ich habe einen Tee getrunken."
+    },
+    {
+      "inf": "nehmen",
+      "ar": "يأخذ",
+      "pr": "nimmt",
+      "pt": "nahm",
+      "pf": "hat genommen",
+      "k2": "nähme",
+      "imp": "Nimm!",
+      "ex": "Er hat den Bus genommen."
+    },
+    {
+      "inf": "geben",
+      "ar": "يعطي",
+      "pr": "gibt",
+      "pt": "gab",
+      "pf": "hat gegeben",
+      "k2": "gäbe",
+      "imp": "Gib!",
+      "ex": "Sie hat mir das Buch gegeben."
+    },
+    {
+      "inf": "lesen",
+      "ar": "يقرأ",
+      "pr": "liest",
+      "pt": "las",
+      "pf": "hat gelesen",
+      "k2": "läse",
+      "imp": "Lies!",
+      "ex": "Ich habe den Artikel gelesen."
+    },
+    {
+      "inf": "schreiben",
+      "ar": "يكتب",
+      "pr": "schreibt",
+      "pt": "schrieb",
+      "pf": "hat geschrieben",
+      "k2": "schriebe",
+      "imp": "Schreib!",
+      "ex": "Er hat eine E-Mail geschrieben."
+    },
+    {
+      "inf": "fahren",
+      "ar": "يقود / يسافر",
+      "pr": "fährt",
+      "pt": "fuhr",
+      "pf": "ist gefahren",
+      "k2": "führe",
+      "imp": "Fahr!",
+      "ex": "Wir sind nach München gefahren."
+    },
+    {
+      "inf": "fliegen",
+      "ar": "يطير / يسافر بالطائرة",
+      "pr": "fliegt",
+      "pt": "flog",
+      "pf": "ist geflogen",
+      "k2": "flöge",
+      "imp": "Flieg!",
+      "ex": "Sie ist nach Berlin geflogen."
+    },
+    {
+      "inf": "laufen",
+      "ar": "يجري / يمشي",
+      "pr": "läuft",
+      "pt": "lief",
+      "pf": "ist gelaufen",
+      "k2": "liefe",
+      "imp": "Lauf!",
+      "ex": "Er ist 5 Kilometer gelaufen."
+    },
+    {
+      "inf": "schlafen",
+      "ar": "ينام",
+      "pr": "schläft",
+      "pt": "schlief",
+      "pf": "hat geschlafen",
+      "k2": "schliefe",
+      "imp": "Schlaf!",
+      "ex": "Ich habe sehr gut geschlafen."
+    },
+    {
+      "inf": "finden",
+      "ar": "يجد",
+      "pr": "findet",
+      "pt": "fand",
+      "pf": "hat gefunden",
+      "k2": "fände",
+      "imp": "Find!",
+      "ex": "Ich habe meinen Schlüssel gefunden."
+    },
+    {
+      "inf": "bleiben",
+      "ar": "يبقى",
+      "pr": "bleibt",
+      "pt": "blieb",
+      "pf": "ist geblieben",
+      "k2": "bliebe",
+      "imp": "Bleib!",
+      "ex": "Wir sind zu Hause geblieben."
+    },
+    {
+      "inf": "helfen",
+      "ar": "يساعد (Dat)",
+      "pr": "hilft",
+      "pt": "half",
+      "pf": "hat geholfen",
+      "k2": "hülfe",
+      "imp": "Hilf!",
+      "ex": "Er hat mir sehr geholfen."
+    },
+    {
+      "inf": "treffen",
+      "ar": "يقابل",
+      "pr": "trifft",
+      "pt": "traf",
+      "pf": "hat getroffen",
+      "k2": "träfe",
+      "imp": "Triff!",
+      "ex": "Ich habe meine Freunde getroffen."
+    },
+    {
+      "inf": "wissen",
+      "ar": "يعرف (معلومة)",
+      "pr": "weiß",
+      "pt": "wusste",
+      "pf": "hat gewusst",
+      "k2": "wüsste",
+      "imp": "Wisse!",
+      "ex": "Das habe ich nicht gewusst."
+    },
+    {
+      "inf": "kennen",
+      "ar": "يعرف (شخصاً/مكاناً)",
+      "pr": "kennt",
+      "pt": "kannte",
+      "pf": "hat gekannt",
+      "k2": "kennte",
+      "imp": "Kenne!",
+      "ex": "Ich kenne diese Stadt gut."
+    },
+    {
+      "inf": "denken",
+      "ar": "يفكر",
+      "pr": "denkt",
+      "pt": "dachte",
+      "pf": "hat gedacht",
+      "k2": "dächte",
+      "imp": "Denk!",
+      "ex": "Ich habe an dich gedacht."
+    },
+    {
+      "inf": "bringen",
+      "ar": "يُحضر",
+      "pr": "bringt",
+      "pt": "brachte",
+      "pf": "hat gebracht",
+      "k2": "brächte",
+      "imp": "Bring!",
+      "ex": "Sie hat Kuchen mitgebracht."
+    },
+    {
+      "inf": "vergessen",
+      "ar": "ينسى",
+      "pr": "vergisst",
+      "pt": "vergaß",
+      "pf": "hat vergessen",
+      "k2": "vergäße",
+      "imp": "Vergiss!",
+      "ex": "Ich habe das Wort nicht vergessen."
+    },
+    {
+      "inf": "verstehen",
+      "ar": "يفهم",
+      "pr": "versteht",
+      "pt": "verstand",
+      "pf": "hat verstanden",
+      "k2": "verstände",
+      "imp": "Versteh!",
+      "ex": "Hast du alles verstanden?"
+    },
+    {
+      "inf": "stehen",
+      "ar": "يقف",
+      "pr": "steht",
+      "pt": "stand",
+      "pf": "hat gestanden",
+      "k2": "stände",
+      "imp": "Steh!",
+      "ex": "Der Tisch stand am Fenster."
+    },
+    {
+      "inf": "aufstehen",
+      "ar": "يستيقظ",
+      "pr": "steht auf",
+      "pt": "stand auf",
+      "pf": "ist aufgestanden",
+      "k2": "stände auf",
+      "imp": "Steh auf!",
+      "ex": "Ich bin um 6 Uhr aufgestanden."
+    },
+    {
+      "inf": "liegen",
+      "ar": "يستلقي / يقع",
+      "pr": "liegt",
+      "pt": "lag",
+      "pf": "hat gelegen",
+      "k2": "läge",
+      "imp": "Lieg!",
+      "ex": "Das Buch hat auf dem Tisch gelegen."
+    },
+    {
+      "inf": "sitzen",
+      "ar": "يجلس",
+      "pr": "sitzt",
+      "pt": "saß",
+      "pf": "hat gesessen",
+      "k2": "säße",
+      "imp": "Sitz!",
+      "ex": "Wir haben im Café gesessen."
+    },
+    {
+      "inf": "beginnen",
+      "ar": "يبدأ",
+      "pr": "beginnt",
+      "pt": "begann",
+      "pf": "hat begonnen",
+      "k2": "begänne",
+      "imp": "Beginn!",
+      "ex": "Der Kurs hat im Oktober begonnen."
+    },
+    {
+      "inf": "gewinnen",
+      "ar": "يفوز",
+      "pr": "gewinnt",
+      "pt": "gewann",
+      "pf": "hat gewonnen",
+      "k2": "gewänne",
+      "imp": "Gewinn!",
+      "ex": "Unser Team hat gewonnen."
+    },
+    {
+      "inf": "verlieren",
+      "ar": "يخسر / يضيع",
+      "pr": "verliert",
+      "pt": "verlor",
+      "pf": "hat verloren",
+      "k2": "verlöre",
+      "imp": "Verlier!",
+      "ex": "Er hat seinen Ausweis verloren."
+    },
+    {
+      "inf": "entscheiden",
+      "ar": "يقرر",
+      "pr": "entscheidet",
+      "pt": "entschied",
+      "pf": "hat entschieden",
+      "k2": "entschiede",
+      "imp": "Entscheide!",
+      "ex": "Wir haben uns schnell entschieden."
+    },
+    {
+      "inf": "empfehlen",
+      "ar": "يوصي بـ",
+      "pr": "empfiehlt",
+      "pt": "empfahl",
+      "pf": "hat empfohlen",
+      "k2": "empfähle",
+      "imp": "Empfiehl!",
+      "ex": "Er hat mir diese App empfohlen."
+    },
+    {
+      "inf": "tragen",
+      "ar": "يحمل / يرتدي",
+      "pr": "trägt",
+      "pt": "trug",
+      "pf": "hat getragen",
+      "k2": "trüge",
+      "imp": "Trag!",
+      "ex": "Sie hat einen Mantel getragen."
+    },
+    {
+      "inf": "waschen",
+      "ar": "يغسل",
+      "pr": "wäscht",
+      "pt": "wusch",
+      "pf": "hat gewaschen",
+      "k2": "wüsche",
+      "imp": "Wasch!",
+      "ex": "Ich habe meine Hände gewaschen."
+    },
+    {
+      "inf": "schwimmen",
+      "ar": "يسبح",
+      "pr": "schwimmt",
+      "pt": "schwamm",
+      "pf": "ist geschwommen",
+      "k2": "schwämme",
+      "imp": "Schwimm!",
+      "ex": "Wir sind im Meer geschwommen."
+    },
+    {
+      "inf": "singen",
+      "ar": "يغني",
+      "pr": "singt",
+      "pt": "sang",
+      "pf": "hat gesungen",
+      "k2": "sänge",
+      "imp": "Sing!",
+      "ex": "Sie hat ein schönes Lied gesungen."
+    },
+    {
+      "inf": "rufen",
+      "ar": "ينادي / يتصل",
+      "pr": "ruft",
+      "pt": "rief",
+      "pf": "hat gerufen",
+      "k2": "riefe",
+      "imp": "Ruf!",
+      "ex": "Ich habe dich gestern angerufen."
+    },
+    {
+      "inf": "schließen",
+      "ar": "يغلق",
+      "pr": "schließt",
+      "pt": "schloss",
+      "pf": "hat geschlossen",
+      "k2": "schlösse",
+      "imp": "Schließ!",
+      "ex": "Das Geschäft hat um 20 Uhr geschlossen."
+    },
+    {
+      "inf": "ziehen",
+      "ar": "يسحب / ينتقل",
+      "pr": "zieht",
+      "pt": "zog",
+      "pf": "hat/ist gezogen",
+      "k2": "zöge",
+      "imp": "Zieh!",
+      "ex": "Sie sind nach Hamburg umgezogen."
+    },
+    {
+      "inf": "bieten",
+      "ar": "يقدم / يعرض",
+      "pr": "bietet",
+      "pt": "bot",
+      "pf": "hat geboten",
+      "k2": "böte",
+      "imp": "Biete!",
+      "ex": "Die Firma hat gute Konditionen geboten."
+    },
+    {
+      "inf": "bitten",
+      "ar": "يرجو / يطلب",
+      "pr": "bittet",
+      "pt": "bat",
+      "pf": "hat gebeten",
+      "k2": "bäte",
+      "imp": "Bitte!",
+      "ex": "Er hat mich um Hilfe gebeten."
+    },
+    {
+      "inf": "einladen",
+      "ar": "يدعو",
+      "pr": "lädt ein",
+      "pt": "lud ein",
+      "pf": "hat eingeladen",
+      "k2": "lüde ein",
+      "imp": "Lad ein!",
+      "ex": "Sie hat uns zum Essen eingeladen."
+    },
+    {
+      "inf": "fallen",
+      "ar": "يسقط",
+      "pr": "fällt",
+      "pt": "fiel",
+      "pf": "ist gefallen",
+      "k2": "fiele",
+      "imp": "Fall!",
+      "ex": "Im Herbst sind die Blätter gefallen."
+    },
+    {
+      "inf": "gefallen",
+      "ar": "يعجب (Dat)",
+      "pr": "gefällt",
+      "pt": "gefiel",
+      "pf": "hat gefallen",
+      "k2": "gefiele",
+      "imp": "Gefall!",
+      "ex": "Der Film hat mir sehr gefallen."
+    },
+    {
+      "inf": "halten",
+      "ar": "يمسك / يتوقف",
+      "pr": "hält",
+      "pt": "hielt",
+      "pf": "hat gehalten",
+      "k2": "hielte",
+      "imp": "Halt!",
+      "ex": "Der Zug hat pünktlich gehalten."
+    },
+    {
+      "inf": "lassen",
+      "ar": "يدع / يترك",
+      "pr": "lässt",
+      "pt": "ließ",
+      "pf": "hat gelassen",
+      "k2": "ließe",
+      "imp": "Lass!",
+      "ex": "Das lässt sich leicht lösen."
+    },
+    {
+      "inf": "raten",
+      "ar": "ينصح / يخمن",
+      "pr": "rät",
+      "pt": "riet",
+      "pf": "hat geraten",
+      "k2": "riete",
+      "imp": "Rat!",
+      "ex": "Der Arzt hat mir zur Ruhe geraten."
+    },
+    {
+      "inf": "wachsen",
+      "ar": "ينمو",
+      "pr": "wächst",
+      "pt": "wuchs",
+      "pf": "ist gewachsen",
+      "k2": "wüchse",
+      "imp": "Wachs!",
+      "ex": "Mein Wortschatz ist stark gewachsen."
+    },
+    {
+      "inf": "werfen",
+      "ar": "يرمي",
+      "pr": "wirft",
+      "pt": "warf",
+      "pf": "hat geworfen",
+      "k2": "würfe",
+      "imp": "Wirf!",
+      "ex": "Er hat den Ball weit geworfen."
+    },
+    {
+      "inf": "tun",
+      "ar": "يفعل",
+      "pr": "tut",
+      "pt": "tat",
+      "pf": "hat getan",
+      "k2": "täte",
+      "imp": "Tu!",
+      "ex": "Was hast du heute getan?"
+    },
+    {
+      "inf": "können",
+      "ar": "يستطيع",
+      "pr": "kann",
+      "pt": "konnte",
+      "pf": "hat gekonnt",
+      "k2": "könnte",
+      "imp": "-",
+      "ex": "Ich konnte die Aufgabe lösen."
+    },
+    {
+      "inf": "müssen",
+      "ar": "يجب",
+      "pr": "muss",
+      "pt": "musste",
+      "pf": "hat gemusst",
+      "k2": "müsste",
+      "imp": "-",
+      "ex": "Wir mussten früh losfahren."
+    },
+    {
+      "inf": "wollen",
+      "ar": "يريد",
+      "pr": "will",
+      "pt": "wollte",
+      "pf": "hat gewollt",
+      "k2": "wollte",
+      "imp": "-",
+      "ex": "Er wollte Deutsch lernen."
+    },
+    {
+      "inf": "dürfen",
+      "ar": "يُسمح له",
+      "pr": "darf",
+      "pt": "durfte",
+      "pf": "hat gedurft",
+      "k2": "dürfte",
+      "imp": "-",
+      "ex": "Hier darf man nicht parken."
+    },
+    {
+      "inf": "sollen",
+      "ar": "ينبغي",
+      "pr": "soll",
+      "pt": "sollte",
+      "pf": "hat gesollt",
+      "k2": "sollte",
+      "imp": "-",
+      "ex": "Du solltest mehr schlafen."
+    },
+    {
+      "inf": "mögen",
+      "ar": "يحب",
+      "pr": "mag",
+      "pt": "mochte",
+      "pf": "hat gemocht",
+      "k2": "möchte",
+      "imp": "-",
+      "ex": "Ich möchte einen Kaffee."
+    }
+  ],
+  "arabicTraps": [
+    {
+      "titleAr": "1. نسيان فعل الكينونة (sein) في الجملة الاسمية",
+      "wrongDe": "Ich müde heute.",
+      "rightDe": "Ich bin heute müde.",
+      "whyAr": "في العربية نقول 'أنا متعب' بدون فعل، لكن في الألمانية لا توجد جملة بدون فعل أبداً — يجب وضع sein (bin/bist/ist)."
+    },
+    {
+      "titleAr": "2. وضع الفعل في المركز الأول أو الثالث بدل الثاني (قاعدة V2)",
+      "wrongDe": "Heute ich gehe zur Arbeit.",
+      "rightDe": "Heute gehe ich zur Arbeit.",
+      "whyAr": "إذا بدأت الجملة بظرف زمان أو مكان (Heute)، يجب أن يأتي الفعل فوراً في المركز الثاني ثم الفاعل!"
+    },
+    {
+      "titleAr": "3. الخلط بين kennen و wissen (كلاهما 'يعرف')",
+      "wrongDe": "Ich weiß Berlin gut.",
+      "rightDe": "Ich kenne Berlin gut. / Ich weiß, wo Berlin liegt.",
+      "whyAr": "نستخدم kennen مع الأشخاص والأماكن والكتب، أما wissen فللمعلومات والجمل الكاملة."
+    },
+    {
+      "titleAr": "4. الخلط بين als و wenn (كلاهما 'عندما')",
+      "wrongDe": "Wenn ich ein Kind war, spielte ich viel.",
+      "rightDe": "Als ich ein Kind war, spielte ich viel.",
+      "whyAr": "للحدث الذي وقع مرة واحدة في الماضي نستخدم als، أما للتكرار أو الحاضر/المستقبل فنستخدم wenn."
+    },
+    {
+      "titleAr": "5. نفي الأسماء النكرة بـ nicht بدل kein",
+      "wrongDe": "Ich habe nicht Zeit.",
+      "rightDe": "Ich habe keine Zeit.",
+      "whyAr": "في العربية ننفي بـ 'لا/مش' دائماً، لكن في الألمانية الأسماء النكرة أو بدون أداة تُنفى بـ kein/keine/keinen."
+    },
+    {
+      "titleAr": "6. ترجمة 'أذهب إلى الطبيب / إلى العمل' حرفياً بـ nach",
+      "wrongDe": "Ich gehe nach dem Arzt.",
+      "rightDe": "Ich gehe zum Arzt / zur Arbeit.",
+      "whyAr": "nach تُستخدم للمدن والدول و nach Hause فقط؛ أما للأشخاص والأماكن داخل المدينة فنستخدم zu (+Dativ)."
+    },
+    {
+      "titleAr": "7. نسيان إرسال الفعل للنهاية بعد weil و dass",
+      "wrongDe": "Ich lerne Deutsch, weil ich will in Berlin arbeiten.",
+      "rightDe": "Ich lerne Deutsch, weil ich in Berlin arbeiten will.",
+      "whyAr": "الروابط weil, dass, wenn, obwohl ترمي الفعل المصرف إلى آخر الجملة تماماً."
+    },
+    {
+      "titleAr": "8. الخلط بين seit و vor في الزمن",
+      "wrongDe": "Ich lerne Deutsch vor zwei Jahren.",
+      "rightDe": "Ich lerne seit zwei Jahren Deutsch.",
+      "whyAr": "seit لحدث بدأ في الماضي وما زال مستمراً حتى الآن، أما vor فلحدث انتهى في الماضي (قبل سنتين)."
+    },
+    {
+      "titleAr": "9. قراءة الساعة halb acht خطأً",
+      "wrongDe": "halb acht = 8:30",
+      "rightDe": "halb acht = 7:30",
+      "whyAr": "في الألمانية halb acht تعني 'نصف ساعة في الطريق إلى الثامنة' أي السابعة والنصف!"
+    },
+    {
+      "titleAr": "10. استخدام doppelte Verneinung مع weder...noch",
+      "wrongDe": "Ich habe weder kein Geld noch keine Zeit.",
+      "rightDe": "Ich habe weder Geld noch Zeit.",
+      "whyAr": "الرابط weder...noch يحمل معنى النفي بذاته، فلا تضع kein أو nicht معه أبداً."
+    },
+    {
+      "titleAr": "11. الخلط بين stellen/stehen و legen/liegen",
+      "wrongDe": "Das Buch legt auf dem Tisch.",
+      "rightDe": "Das Buch liegt auf dem Tisch.",
+      "whyAr": "legen/stellen للحركة (تضع الشيء بنفسك + Akk)، أما liegen/stehen فللثبات (الشيء موضوع بالفعل + Dat)."
+    },
+    {
+      "titleAr": "12. استخدام geworden بدل worden في Passiv Perfekt",
+      "wrongDe": "Das Haus ist gebaut geworden.",
+      "rightDe": "Das Haus ist gebaut worden.",
+      "whyAr": "في المبني للمجهول في الماضي التام نستخدم worden دائماً بدون المقطع ge-."
+    }
+  ],
+  "placementTest": [
+    {
+      "level": "A1",
+      "q": "Ich ___ aus Ägypten und wohne in Kairo.",
+      "opts": [
+        "komme",
+        "kommst",
+        "kommt",
+        "kommen"
+      ],
+      "ans": "komme"
+    },
+    {
+      "level": "A1",
+      "q": "Ich trinke morgens ___ Kaffee (der Kaffee).",
+      "opts": [
+        "einen",
+        "ein",
+        "eine",
+        "der"
+      ],
+      "ans": "einen"
+    },
+    {
+      "level": "A1",
+      "q": "Der Kurs beginnt ___ Montag ___ 9 Uhr.",
+      "opts": [
+        "am ... um",
+        "im ... am",
+        "um ... im",
+        "in ... auf"
+      ],
+      "ans": "am ... um"
+    },
+    {
+      "level": "A2",
+      "q": "Gestern ___ ich mit dem Zug nach Berlin gefahren.",
+      "opts": [
+        "bin",
+        "habe",
+        "war",
+        "hatte"
+      ],
+      "ans": "bin"
+    },
+    {
+      "level": "A2",
+      "q": "Ich hole das Medikament aus ___ Apotheke (die Apotheke).",
+      "opts": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "ans": "der"
+    },
+    {
+      "level": "A2",
+      "q": "Ich lerne Deutsch, weil ___.",
+      "opts": [
+        "ich in Deutschland arbeiten möchte",
+        "ich möchte in Deutschland arbeiten",
+        "möchte ich arbeiten",
+        "arbeiten ich möchte"
+      ],
+      "ans": "ich in Deutschland arbeiten möchte"
+    },
+    {
+      "level": "B1",
+      "q": "Wenn ich mehr Zeit ___, ___ ich öfter reisen.",
+      "opts": [
+        "hätte ... würde",
+        "habe ... werde",
+        "hatte ... wollte",
+        "wäre ... würde"
+      ],
+      "ans": "hätte ... würde"
+    },
+    {
+      "level": "B1",
+      "q": "Das sind die Kollegen, ___ ich sehr vertraue.",
+      "opts": [
+        "denen",
+        "die",
+        "den",
+        "dem"
+      ],
+      "ans": "denen"
+    },
+    {
+      "level": "B1",
+      "q": "Nachdem er gefrühstückt ___, ging er ins Büro.",
+      "opts": [
+        "hatte",
+        "habe",
+        "war",
+        "ist"
+      ],
+      "ans": "hatte"
+    },
+    {
+      "level": "B2",
+      "q": "___ des starken Regens fand das Open-Air-Konzert statt.",
+      "opts": [
+        "Trotz",
+        "Obwohl",
+        "Weil",
+        "Während"
+      ],
+      "ans": "Trotz"
+    },
+    {
+      "level": "B2",
+      "q": "Dieses komplexe Problem ___ sich schrittweise lösen.",
+      "opts": [
+        "lässt",
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "ans": "lässt"
+    },
+    {
+      "level": "B2",
+      "q": "Der Sprecher betonte, die Lage ___ derzeit stabil.",
+      "opts": [
+        "sei",
+        "ist",
+        "war",
+        "wäre"
+      ],
+      "ans": "sei"
+    }
+  ],
+  "cheatSheet": [
+    {
+      "titleAr": "جدول الحالات الأربع (Nominativ / Akkusativ / Dativ / Genitiv)",
+      "rows": [
+        [
+          "الحالة",
+          "مذكر (der)",
+          "مؤنث (die)",
+          "محايد (das)",
+          "جمع (die)"
+        ],
+        [
+          "Nominativ (فاعل)",
+          "der / ein",
+          "die / eine",
+          "das / ein",
+          "die / -"
+        ],
+        [
+          "Akkusativ (مفعول به)",
+          "den / einen",
+          "die / eine",
+          "das / ein",
+          "die / -"
+        ],
+        [
+          "Dativ (مجرور)",
+          "dem / einem",
+          "der / einer",
+          "dem / einem",
+          "den (+n)"
+        ],
+        [
+          "Genitiv (مضاف إليه)",
+          "des (+s/es)",
+          "der",
+          "des (+s/es)",
+          "der"
+        ]
+      ]
+    },
+    {
+      "titleAr": "الضمائر الشخصية في الحالات الثلاث",
+      "rows": [
+        [
+          "Nominativ",
+          "Akkusativ",
+          "Dativ",
+          "المعنى"
+        ],
+        [
+          "ich",
+          "mich",
+          "mir",
+          "أنا"
+        ],
+        [
+          "du",
+          "dich",
+          "dir",
+          "أنت"
+        ],
+        [
+          "er / es",
+          "ihn / es",
+          "ihm",
+          "هو / محايد"
+        ],
+        [
+          "sie (هي)",
+          "sie",
+          "ihr",
+          "هي"
+        ],
+        [
+          "wir",
+          "uns",
+          "uns",
+          "نحن"
+        ],
+        [
+          "ihr",
+          "euch",
+          "euch",
+          "أنتم"
+        ],
+        [
+          "sie / Sie",
+          "sie / Sie",
+          "ihnen / Ihnen",
+          "هم / حضرتك"
+        ]
+      ]
+    },
+    {
+      "titleAr": "حروف الجر الثابتة حسب الحالة",
+      "rows": [
+        [
+          "الحالة",
+          "حروف الجر",
+          "ملاحظة سريعة"
+        ],
+        [
+          "Akkusativ دائماً",
+          "durch, für, gegen, ohne, um",
+          "احفظها: FUDGO"
+        ],
+        [
+          "Dativ دائماً",
+          "aus, bei, mit, nach, seit, von, zu, gegenüber",
+          "دائماً Dativ!"
+        ],
+        [
+          "ذات الحالتين (Wechsel)",
+          "in, an, auf, neben, hinter, über, unter, vor, zwischen",
+          "Wohin? Akk | Wo? Dat"
+        ],
+        [
+          "Genitiv (B1/B2)",
+          "wegen, trotz, während, aufgrund, innerhalb",
+          "للأسلوب الرسمي والاسمي"
+        ]
+      ]
+    }
+  ],
+  "mockExams": [
+    {
+      "level": "A1",
+      "titleAr": "محاكي امتحان DeutschMeister A1",
+      "lesenText": "Hallo Anna! Ich bin jetzt in Berlin. Meine neue Wohnung ist klein, aber sehr hell. Sie hat zwei Zimmer und einen Balkon. Am Montag beginnt mein Deutschkurs um 9 Uhr. Am Wochenende möchte ich das Museum besuchen. Viele Grüße, Tarek.",
+      "lesenQ": {
+        "q": "متى يبدأ كورس الألماني الخاص بطارق؟",
+        "opts": [
+          "يوم الإثنين الساعة 9",
+          "يوم السبت الساعة 10",
+          "يوم الأحد مساءً",
+          "يوم الجمعة الساعة 8"
+        ],
+        "ans": "يوم الإثنين الساعة 9"
+      },
+      "hoerenText": "Achtung, eine Durchsage: Der ICE 542 nach München fährt heute nicht von Gleis 4, sondern von Gleis 8 ab. Die Abfahrt ist pünktlich um 14 Uhr 20.",
+      "hoerenQ": {
+        "q": "من أي رصيف سينطلق القطار المتجه إلى ميونخ؟",
+        "opts": [
+          "رصيف 8",
+          "رصيف 4",
+          "رصيف 2",
+          "رصيف 14"
+        ],
+        "ans": "رصيف 8"
+      },
+      "schreibenPromptAr": "اكتب إيميلاً قصيراً (30-40 كلمة بالألمانية) لصديقك الألماني Lukas: أخبره باسمك وبلدك، وادعُه لشرب القهوة يوم السبت الساعة 5 مساءً.",
+      "sprechenPromptAr": "عرّف بنفسك بالألمانية في 4 جمل (الاسم، العمر، البلد، المهنة، والهواية) باستخدام الميكروفون أو اسمع نموذج المحادثة:",
+      "examDialogue": [
+        {
+          "speaker": "Prüfer",
+          "de": "Guten Tag! Bitte stellen Sie sich kurz vor.",
+          "ar": "مرحباً! قدّم نفسك باختصار من فضلك."
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Guten Tag! Mein Name ist Mahmoud. Ich komme aus Ägypten und lerne Deutsch.",
+          "ar": "مرحباً! اسمي محمود. أنا من مصر وأتعلم الألمانية."
+        },
+        {
+          "speaker": "Prüfer",
+          "de": "Was machen Sie gern in Ihrer Freizeit?",
+          "ar": "ماذا تحب أن تفعل في وقت فراغك؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "In meiner Freizeit lese ich gern und mache Sport.",
+          "ar": "في وقت فراغي أحب القراءة وممارسة الرياضة."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "titleAr": "محاكي امتحان DeutschMeister A2",
+      "lesenText": "Liebe Kundinnen und Kunden, wegen Renovierungsarbeiten bleibt unsere Filiale am Donnerstag geschlossen. Ab Freitag um 8 Uhr sind wir wieder für Sie da. Online-Bestellungen werden wie gewohnt geliefert.",
+      "lesenQ": {
+        "q": "لماذا سيكون الفرع مغلقاً يوم الخميس؟",
+        "opts": [
+          "بسبب أعمال التجديد والترميم",
+          "بسبب عطلة رسمية",
+          "لعدم وجود موظفين",
+          "بسبب عطل في الإنترنت"
+        ],
+        "ans": "بسبب أعمال التجديد والترميم"
+      },
+      "hoerenText": "Hallo Sara, hier ist Jonas. Tut mir leid, ich kann heute Abend nicht ins Kino kommen, weil ich starke Kopfschmerzen habe. Können wir den Film am Sonntag sehen? Ruf mich bitte zurück!",
+      "hoerenQ": {
+        "q": "لماذا اعتذر يوناس عن الذهاب للسينما؟",
+        "opts": [
+          "لأن لديه صداعاً شديداً",
+          "لأن القطار تأخر",
+          "لأنه يعمل ساعات إضافية",
+          "لأنه نسي التذكرة"
+        ],
+        "ans": "لأن لديه صداعاً شديداً"
+      },
+      "schreibenPromptAr": "اكتب رسالة قصيرة (45-60 كلمة بالألمانية) لزميلك في العمل: اعتذر عن حضور الاجتماع غداً لأنك مريض، واقترح موعداً جديداً الأسبوع القادم.",
+      "sprechenPromptAr": "تحدث بالألمانية عن عطلة نهاية الأسبوع الماضية (استخدم Perfekt: ماذا فعلت وأين ذهبت؟):",
+      "examDialogue": [
+        {
+          "speaker": "Prüfer",
+          "de": "Erzählen Sie bitte: Wie war Ihr letztes Wochenende?",
+          "ar": "أخبرنا من فضلك: كيف كانت عطلة نهاية الأسبوع الماضية؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Am Samstag bin ich mit meiner Familie an den Park gefahren und wir haben zusammen gegessen.",
+          "ar": "يوم السبت ذهبت مع عائلتي للحديقة وأكلنا معاً."
+        },
+        {
+          "speaker": "Prüfer",
+          "de": "Und was haben Sie am Sonntag gemacht?",
+          "ar": "وماذا فعلت يوم الأحد؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Am Sonntag habe ich mich ausgeruht und ein Buch gelesen.",
+          "ar": "يوم الأحد استرحت وقرأت كتاباً."
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "titleAr": "محاكي امتحان DeutschMeister B1",
+      "lesenText": "Immer mehr Unternehmen bieten ihren Mitarbeitern Homeoffice an. Einerseits sparen die Beschäftigten viel Pendelzeit und können Arbeit und Familie besser verbinden. Andererseits klagen manche darüber, dass der persönliche Austausch im Team fehlt. Experten empfehlen deshalb hybride Modelle.",
+      "lesenQ": {
+        "q": "بماذا ينصح الخبراء في نهاية النص؟",
+        "opts": [
+          "النماذج الهجينة (مزيج بين المكتب والمنزل)",
+          "العمل من المكتب فقط",
+          "إلغاء العمل الجماعي",
+          "زيادة ساعات العمل"
+        ],
+        "ans": "النماذج الهجينة (مزيج بين المكتب والمنزل)"
+      },
+      "hoerenText": "Guten Tag, Frau Weber. Hier spricht die Sprachschule Zentrum. Sie haben sich für den B1-Intensivkurs angemeldet. Da der Kurs sehr beliebt ist, beginnen wir bereits am 5. Mai statt am 10. Mai. Bitte bestätigen Sie uns kurz per E-Mail, ob dieser Termin für Sie passt.",
+      "hoerenQ": {
+        "q": "متى سيبدأ كورس B1 المكثف بعد التعديل؟",
+        "opts": [
+          "5 مايو",
+          "10 مايو",
+          "15 مايو",
+          "1 مايو"
+        ],
+        "ans": "5 مايو"
+      },
+      "schreibenPromptAr": "اكتب رداً رسمياً أو تعليقاً في منتدى (80-100 كلمة بالألمانية) حول موضوع: هل التعلم عبر التطبيقات أفضل من الكورسات التقليدية؟ اذكر رأيك وميزة وعيباً ومثالاً.",
+      "sprechenPromptAr": "تدرّب على جزء العرض (Präsentation B1): تحدث لمدة دقيقة بالألمانية عن موضوع (Smartphones im Alltag — المزايا والعيوب ورأيك الشخصي):",
+      "examDialogue": [
+        {
+          "speaker": "Prüfer",
+          "de": "Vielen Dank für Ihre Präsentation! Welche Rolle spielt das Handy in Ihrem persönlichen Alltag?",
+          "ar": "شكراً على عرضك! ما الدور الذي يلعبه الهاتف في يومك الشخصي؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Ich nutze es täglich zum Deutschlernen, obwohl ich abends bewusst Pausen mache.",
+          "ar": "أستخدمه يومياً لتعلم الألمانية، بالرغم من أنني آخذ فترات راحة واعية مساءً."
+        },
+        {
+          "speaker": "Prüfer",
+          "de": "Würden Sie ein ganzes Wochenende offline bleiben?",
+          "ar": "هل يمكنك البقاء عطلة نهاية أسبوع كاملة بدون إنترنت؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Ja, das wäre sicher entspannend, damit man mehr Zeit für die Familie hat.",
+          "ar": "نعم، سيكون ذلك مريحاً بالتأكيد ليكون لدينا وقت أكبر للعائلة."
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "titleAr": "محاكي امتحان DeutschMeister B2",
+      "lesenText": "Aufgrund des demografischen Wandels stehen zahlreiche Branchen vor einem wachsenden Fachkräftemangel. Zwar lassen sich einzelne Abläufe durch künstliche Intelligenz automatisieren, jedoch sind gezielte Weiterbildungsprogramme und schnellere Anerkennungsverfahren für internationale Abschlüsse unerlässlich.",
+      "lesenQ": {
+        "q": "ما الحلان اللذان يراهما النص لا غنى عنهما بجانب الأتمتة؟",
+        "opts": [
+          "برامج التدريب المستمر وتسريع معادلة الشهادات الدولية",
+          "تقليل عدد الجامعات",
+          "منع العمل عن بُعد",
+          "الاستغناء عن الذكاء الاصطناعي"
+        ],
+        "ans": "برامج التدريب المستمر وتسريع معادلة الشهادات الدولية"
+      },
+      "hoerenText": "In einer aktuellen Studie wurde untersucht, wie sich regelmäßiger Sport auf die kognitive Leistung auswirkt. Die leitende Forscherin betonte, bereits zwanzig Minuten zügiges Gehen pro Tag reichten aus, um Konzentration und Gedächtnis nachhaltig zu stärken.",
+      "hoerenQ": {
+        "q": "كم دقيقة من المشي السريع يومياً تكفي لتقوية التركيز والذاكرة حسب الباحثة؟",
+        "opts": [
+          "20 دقيقة",
+          "60 دقيقة",
+          "5 دقائق",
+          "90 دقيقة"
+        ],
+        "ans": "20 دقيقة"
+      },
+      "schreibenPromptAr": "اكتب مقالاً منظماً (120-150 كلمة بالألمانية بمستوى B2) حول: 'الذكاء الاصطناعي في التعليم — فرص وتحديات'. استخدم روابط B2 مثل einerseits...andererseits و aufgrund و darüber hinaus.",
+      "sprechenPromptAr": "ناقش بمستوى B2: هل ينبغي جعل المواصلات العامة مجانية في المدن الكبرى؟ قدّم حجتين مؤيدتين واعتراضاً واحداً وخلاصة:",
+      "examDialogue": [
+        {
+          "speaker": "Prüfer",
+          "de": "Welche Argumente sprechen Ihrer Meinung nach für kostenlosen Nahverkehr?",
+          "ar": "ما الحجج التي تؤيد المواصلات المجانية في رأيك؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Einerseits ließe sich der CO2-Ausstoß deutlich senken, andererseits würden Familien finanziell entlastet.",
+          "ar": "من جهة يمكن خفض الانبعاثات بوضوح، ومن جهة أخرى سيخف العبء المالي عن الأسر."
+        },
+        {
+          "speaker": "Prüfer",
+          "de": "Wie könnte man die hohen Kosten finanzieren?",
+          "ar": "كيف يمكن تمويل التكاليف المرتفعة؟"
+        },
+        {
+          "speaker": "Kandidat",
+          "de": "Meiner Einschätzung nach müsste die Finanzierung durch eine Mischung aus Steuermitteln und Parkgebühren erfolgen.",
+          "ar": "في تقديري ينبغي أن يتم التمويل عبر مزيج من الضرائب ورسوم ركن السيارات."
+        }
+      ]
+    }
+  ],
+  "verbsWithPrepositions": [
+    {
+      "verb": "warten",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "ينتظر",
+      "level": "A2",
+      "questionWord": "Worauf? / Auf wen?",
+      "exDe": "Ich warte schon seit zehn Minuten auf den Bus.",
+      "exAr": "أنا أنتظر الحافلة منذ عشر دقائق."
+    },
+    {
+      "verb": "denken",
+      "prep": "an",
+      "caseType": "Akk",
+      "ar": "يفكر في",
+      "level": "A2",
+      "questionWord": "Woran? / An wen?",
+      "exDe": "Ich denke oft an meine Familie.",
+      "exAr": "أفكر كثيراً في عائلتي."
+    },
+    {
+      "verb": "sich freuen",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يتطلع بسعادة إلى (مستقبل)",
+      "level": "A2",
+      "questionWord": "Worauf?",
+      "exDe": "Wir freuen uns sehr auf den Urlaub.",
+      "exAr": "نحن متشوقون جداً للعطلة."
+    },
+    {
+      "verb": "sich freuen",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يفرح بـ (حاضر/ماضي)",
+      "level": "A2",
+      "questionWord": "Worüber?",
+      "exDe": "Sie freut sich über das schöne Geschenk.",
+      "exAr": "هي فرحة بالهدية الجميلة."
+    },
+    {
+      "verb": "sich interessieren",
+      "prep": "für",
+      "caseType": "Akk",
+      "ar": "يهتم بـ",
+      "level": "A2",
+      "questionWord": "Wofür?",
+      "exDe": "Er interessiert sich für deutsche Geschichte.",
+      "exAr": "هو مهتم بالتاريخ الألماني."
+    },
+    {
+      "verb": "sprechen",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "يتحدث مع",
+      "level": "A2",
+      "questionWord": "Mit wem?",
+      "exDe": "Ich spreche morgen mit meinem Chef.",
+      "exAr": "سأتحدث غداً مع مديري."
+    },
+    {
+      "verb": "sprechen",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يتحدث عن",
+      "level": "A2",
+      "questionWord": "Worüber?",
+      "exDe": "Wir sprechen heute über das neue Projekt.",
+      "exAr": "نتحدث اليوم عن المشروع الجديد."
+    },
+    {
+      "verb": "fragen",
+      "prep": "nach",
+      "caseType": "Dat",
+      "ar": "يسأل عن",
+      "level": "A2",
+      "questionWord": "Wonach?",
+      "exDe": "Der Tourist fragt nach dem Weg zum Bahnhof.",
+      "exAr": "السائح يسأل عن الطريق للمحطة."
+    },
+    {
+      "verb": "danken",
+      "prep": "für",
+      "caseType": "Akk",
+      "ar": "يشكر على",
+      "level": "A2",
+      "questionWord": "Wofür?",
+      "exDe": "Ich danke dir herzlich für deine Hilfe.",
+      "exAr": "أشكرك من قلبي على مساعدتك."
+    },
+    {
+      "verb": "sich entschuldigen",
+      "prep": "für",
+      "caseType": "Akk",
+      "ar": "يعتذر عن",
+      "level": "A2",
+      "questionWord": "Wofür?",
+      "exDe": "Er entschuldigt sich für die Verspätung.",
+      "exAr": "هو يعتذر عن التأخير."
+    },
+    {
+      "verb": "sich bedanken",
+      "prep": "bei",
+      "caseType": "Dat",
+      "ar": "يشكر (شخصاً)",
+      "level": "A2",
+      "questionWord": "Bei wem?",
+      "exDe": "Ich bedanke mich bei meiner Lehrerin.",
+      "exAr": "أشكر معلمتي."
+    },
+    {
+      "verb": "helfen",
+      "prep": "bei",
+      "caseType": "Dat",
+      "ar": "يساعد في",
+      "level": "A2",
+      "questionWord": "Wobei?",
+      "exDe": "Kannst du mir bei den Hausaufgaben helfen?",
+      "exAr": "هل يمكنك مساعدتي في الواجب المنزلي؟"
+    },
+    {
+      "verb": "anfangen",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "يبدأ بـ",
+      "level": "A2",
+      "questionWord": "Womit?",
+      "exDe": "Wann fängst du mit dem Deutschkurs an?",
+      "exAr": "متى تبدأ كورس الألماني؟"
+    },
+    {
+      "verb": "aufhören",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "يتوقف عن",
+      "level": "A2",
+      "questionWord": "Womit?",
+      "exDe": "Er möchte endlich mit dem Rauchen aufhören.",
+      "exAr": "يريد أخيراً أن يتوقف عن التدخين."
+    },
+    {
+      "verb": "einladen",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "يدعو إلى",
+      "level": "A2",
+      "questionWord": "Wozu?",
+      "exDe": "Ich lade dich herzlich zu meiner Party ein.",
+      "exAr": "أدعوك بحرارة إلى حفلتي."
+    },
+    {
+      "verb": "passen",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "يناسب / يليق بـ",
+      "level": "A2",
+      "questionWord": "Wozu?",
+      "exDe": "Diese Schuhe passen perfekt zu deinem Mantel.",
+      "exAr": "هذا الحذاء يليق تماماً بمعطفك."
+    },
+    {
+      "verb": "gehören",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "ينتمي إلى",
+      "level": "A2",
+      "questionWord": "Wozu?",
+      "exDe": "Fleiß gehört zum Erfolg unbedingt dazu.",
+      "exAr": "الاجتهاد جزء لا يتجزأ من النجاح."
+    },
+    {
+      "verb": "träumen",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يحلم بـ",
+      "level": "A2",
+      "questionWord": "Wovon?",
+      "exDe": "Viele Menschen träumen von einem eigenen Haus.",
+      "exAr": "كثير من الناس يحلمون بمنزل خاص."
+    },
+    {
+      "verb": "erzählen",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يحكي عن",
+      "level": "A2",
+      "questionWord": "Wovon?",
+      "exDe": "Oma erzählt gern von ihrer Kindheit.",
+      "exAr": "الجدة تحب أن تحكي عن طفولتها."
+    },
+    {
+      "verb": "teilnehmen",
+      "prep": "an",
+      "caseType": "Dat",
+      "ar": "يشارك في",
+      "level": "B1",
+      "questionWord": "Woran?",
+      "exDe": "Ich nehme nächste Woche an einem Seminar teil.",
+      "exAr": "سأشارك الأسبوع القادم في ندوة."
+    },
+    {
+      "verb": "sich bewerben",
+      "prep": "um",
+      "caseType": "Akk",
+      "ar": "يتقدم لوظيفة/منحة",
+      "level": "B1",
+      "questionWord": "Worum?",
+      "exDe": "Sie bewirbt sich um eine Stelle im Krankenhaus.",
+      "exAr": "هي تتقدم لوظيفة في المستشفى."
+    },
+    {
+      "verb": "sich kümmern",
+      "prep": "um",
+      "caseType": "Akk",
+      "ar": "يعتني بـ / يهتم بـ",
+      "level": "B1",
+      "questionWord": "Worum? / Um wen?",
+      "exDe": "Wer kümmert sich um die Kinder?",
+      "exAr": "من يعتني بالأطفال؟"
+    },
+    {
+      "verb": "sich ärgern",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "ينزعج / يغضب من",
+      "level": "B1",
+      "questionWord": "Worüber?",
+      "exDe": "Ich ärgere mich oft über den starken Verkehr.",
+      "exAr": "أنزعج كثيراً من الازدحام المروري الشديد."
+    },
+    {
+      "verb": "sich beschweren",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يشتكي من",
+      "level": "B1",
+      "questionWord": "Worüber?",
+      "exDe": "Die Gäste beschweren sich über den Lärm.",
+      "exAr": "النزلاء يشتكون من الضوضاء."
+    },
+    {
+      "verb": "sich erinnern",
+      "prep": "an",
+      "caseType": "Akk",
+      "ar": "يتذكر",
+      "level": "B1",
+      "questionWord": "Woran?",
+      "exDe": "Erinnerst du dich noch an unseren ersten Tag?",
+      "exAr": "هل ما زلت تتذكر يومنا الأول؟"
+    },
+    {
+      "verb": "sich gewöhnen",
+      "prep": "an",
+      "caseType": "Akk",
+      "ar": "يعتاد على",
+      "level": "B1",
+      "questionWord": "Woran?",
+      "exDe": "Man gewöhnt sich schnell an das kalte Wetter.",
+      "exAr": "يعتاد المرء سريعاً على الطقس البارد."
+    },
+    {
+      "verb": "achten",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "ينتبه إلى / يحرص على",
+      "level": "B1",
+      "questionWord": "Worauf?",
+      "exDe": "Achten Sie bitte auf Ihre Gesundheit!",
+      "exAr": "احرص من فضلك على صحتك!"
+    },
+    {
+      "verb": "aufpassen",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يراقب / ينتبه لـ",
+      "level": "B1",
+      "questionWord": "Auf wen? / Worauf?",
+      "exDe": "Kannst du kurz auf meinen Koffer aufpassen?",
+      "exAr": "هل يمكنك مراقبة حقيبتي للحظة؟"
+    },
+    {
+      "verb": "sich verlassen",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يعتمد على / يثق بـ",
+      "level": "B1",
+      "questionWord": "Auf wen? / Worauf?",
+      "exDe": "Auf meine Freunde kann ich mich immer verlassen.",
+      "exAr": "يمكنني دائماً الاعتماد على أصدقائي."
+    },
+    {
+      "verb": "sich vorbereiten",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يستعد لـ",
+      "level": "B1",
+      "questionWord": "Worauf?",
+      "exDe": "Ich bereite mich intensiv auf die B1-Prüfung vor.",
+      "exAr": "أستعد بشكل مكثف لامتحان B1."
+    },
+    {
+      "verb": "hoffen",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يأمل في",
+      "level": "B1",
+      "questionWord": "Worauf?",
+      "exDe": "Alle hoffen auf eine schnelle Lösung.",
+      "exAr": "الجميع يأمل في حل سريع."
+    },
+    {
+      "verb": "reagieren",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يتفاعل / يرد على",
+      "level": "B1",
+      "questionWord": "Worauf?",
+      "exDe": "Wie hat dein Chef auf den Vorschlag reagiert?",
+      "exAr": "كيف كان رد فعل مديرك على الاقتراح؟"
+    },
+    {
+      "verb": "verzichten",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يستغني عن",
+      "level": "B1",
+      "questionWord": "Worauf?",
+      "exDe": "Ich kann morgens nicht auf Kaffee verzichten.",
+      "exAr": "لا أستطيع الاستغناء عن القهوة صباحاً."
+    },
+    {
+      "verb": "bitten",
+      "prep": "um",
+      "caseType": "Akk",
+      "ar": "يطلب / يلتمس",
+      "level": "B1",
+      "questionWord": "Worum?",
+      "exDe": "Ich bitte Sie um eine kurze Rückmeldung.",
+      "exAr": "أرجو منك رداً سريعاً."
+    },
+    {
+      "verb": "sich streiten",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يتشاجر حول",
+      "level": "B1",
+      "questionWord": "Worüber?",
+      "exDe": "Die Nachbarn streiten sich über den Parkplatz.",
+      "exAr": "الجيران يتشاجرون حول موقف السيارة."
+    },
+    {
+      "verb": "diskutieren",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يناقش حول",
+      "level": "B1",
+      "questionWord": "Worüber?",
+      "exDe": "Wir diskutieren im Kurs über Umweltschutz.",
+      "exAr": "نناقش في الكورس حماية البيئة."
+    },
+    {
+      "verb": "sich informieren",
+      "prep": "über",
+      "caseType": "Akk",
+      "ar": "يستعلم عن",
+      "level": "B1",
+      "questionWord": "Worüber?",
+      "exDe": "Ich informiere mich online über die Kurse.",
+      "exAr": "أستعلم عبر الإنترنت عن الكورسات."
+    },
+    {
+      "verb": "sich entscheiden",
+      "prep": "für",
+      "caseType": "Akk",
+      "ar": "يقرر لصالح / يختار",
+      "level": "B1",
+      "questionWord": "Wofür?",
+      "exDe": "Wir haben uns für die kleinere Wohnung entschieden.",
+      "exAr": "قررنا اختيار الشقة الأصغر."
+    },
+    {
+      "verb": "sorgen",
+      "prep": "für",
+      "caseType": "Akk",
+      "ar": "يوفر / يتكفل بـ",
+      "level": "B1",
+      "questionWord": "Wofür?",
+      "exDe": "Eltern sorgen für ihre Kinder.",
+      "exAr": "الآباء يتكفلون بأبنائهم."
+    },
+    {
+      "verb": "abhängen",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يعتمد على / يتوقف على",
+      "level": "B1",
+      "questionWord": "Wovon?",
+      "exDe": "Das hängt ganz vom Wetter ab.",
+      "exAr": "هذا يتوقف تماماً على الطقس."
+    },
+    {
+      "verb": "ausgehen",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يفترض / ينطلق من",
+      "level": "B2",
+      "questionWord": "Wovon?",
+      "exDe": "Wir gehen davon aus, dass alles klappt.",
+      "exAr": "نحن نفترض أن كل شيء سينجح."
+    },
+    {
+      "verb": "sich beschäftigen",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "ينشغل بـ / يدرس",
+      "level": "B1",
+      "questionWord": "Womit?",
+      "exDe": "Sie beschäftigt sich intensiv mit künstlicher Intelligenz.",
+      "exAr": "هي منشغلة بعمق بالذكاء الاصطناعي."
+    },
+    {
+      "verb": "vergleichen",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "يقارن بـ",
+      "level": "B1",
+      "questionWord": "Womit?",
+      "exDe": "Man kann Berlin kaum mit einem Dorf vergleichen.",
+      "exAr": "لا يمكن مقارنة برلين بقرية."
+    },
+    {
+      "verb": "rechnen",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "يتوقع / يحسب حساب",
+      "level": "B2",
+      "questionWord": "Womit?",
+      "exDe": "Im Berufsverkehr muss man mit Stau rechnen.",
+      "exAr": "في وقت الذروة يجب توقع الزحام."
+    },
+    {
+      "verb": "zufrieden sein",
+      "prep": "mit",
+      "caseType": "Dat",
+      "ar": "راضٍ عن",
+      "level": "B1",
+      "questionWord": "Womit?",
+      "exDe": "Ich bin mit meinem Fortschritt sehr zufrieden.",
+      "exAr": "أنا راضٍ جداً عن تقدمي."
+    },
+    {
+      "verb": "bestehen",
+      "prep": "aus",
+      "caseType": "Dat",
+      "ar": "يتكون من",
+      "level": "B1",
+      "questionWord": "Woraus?",
+      "exDe": "Die Prüfung besteht aus vier Teilen.",
+      "exAr": "الامتحان يتكون من أربعة أجزاء."
+    },
+    {
+      "verb": "bestehen",
+      "prep": "auf",
+      "caseType": "Dat",
+      "ar": "يُصرّ على",
+      "level": "B2",
+      "questionWord": "Worauf?",
+      "exDe": "Der Kunde besteht auf einer schriftlichen Bestätigung.",
+      "exAr": "العميل يصر على تأكيد كتابي."
+    },
+    {
+      "verb": "leiden",
+      "prep": "an",
+      "caseType": "Dat",
+      "ar": "يعاني من (مرض)",
+      "level": "B2",
+      "questionWord": "Woran?",
+      "exDe": "Viele Patienten leiden an Rückenschmerzen.",
+      "exAr": "كثير من المرضى يعانون من آلام الظهر."
+    },
+    {
+      "verb": "leiden",
+      "prep": "unter",
+      "caseType": "Dat",
+      "ar": "يعاني من (ظروف/ضغط)",
+      "level": "B2",
+      "questionWord": "Worunter?",
+      "exDe": "Er leidet stark unter dem Zeitdruck.",
+      "exAr": "هو يعاني بشدة من ضغط الوقت."
+    },
+    {
+      "verb": "zweifeln",
+      "prep": "an",
+      "caseType": "Dat",
+      "ar": "يشك في",
+      "level": "B2",
+      "questionWord": "Woran?",
+      "exDe": "Niemand zweifelt an deiner Kompetenz.",
+      "exAr": "لا أحد يشك في كفاءتك."
+    },
+    {
+      "verb": "scheitern",
+      "prep": "an",
+      "caseType": "Dat",
+      "ar": "يفشل بسبب",
+      "level": "B2",
+      "questionWord": "Woran?",
+      "exDe": "Das Projekt scheiterte an den hohen Kosten.",
+      "exAr": "فشل المشروع بسبب التكاليف المرتفعة."
+    },
+    {
+      "verb": "beitragen",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "يساهم في",
+      "level": "B2",
+      "questionWord": "Wozu?",
+      "exDe": "Sport trägt wesentlich zur Gesundheit bei.",
+      "exAr": "الرياضة تساهم بشكل كبير في الصحة."
+    },
+    {
+      "verb": "führen",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "يؤدي إلى",
+      "level": "B2",
+      "questionWord": "Wozu?",
+      "exDe": "Schlafmangel führt oft zu Konzentrationsproblemen.",
+      "exAr": "قلة النوم تؤدي غالباً لمشاكل التركيز."
+    },
+    {
+      "verb": "neigen",
+      "prep": "zu",
+      "caseType": "Dat",
+      "ar": "يميل إلى",
+      "level": "B2",
+      "questionWord": "Wozu?",
+      "exDe": "In Stresssituationen neigt er zu Ungeduld.",
+      "exAr": "في مواقف التوتر يميل إلى نفاد الصبر."
+    },
+    {
+      "verb": "warnen",
+      "prep": "vor",
+      "caseType": "Dat",
+      "ar": "يحذر من",
+      "level": "B2",
+      "questionWord": "Wovor?",
+      "exDe": "Experten warnen vor Betrug im Internet.",
+      "exAr": "الخبراء يحذرون من الاحتيال على الإنترنت."
+    },
+    {
+      "verb": "sich fürchten",
+      "prep": "vor",
+      "caseType": "Dat",
+      "ar": "يخاف من",
+      "level": "B2",
+      "questionWord": "Wovor?",
+      "exDe": "Manche Menschen fürchten sich vor Prüfungen.",
+      "exAr": "بعض الناس يخافون من الامتحانات."
+    },
+    {
+      "verb": "schützen",
+      "prep": "vor",
+      "caseType": "Dat",
+      "ar": "يحمي من",
+      "level": "B2",
+      "questionWord": "Wovor?",
+      "exDe": "Eine Impfung schützt vor schweren Krankheiten.",
+      "exAr": "التطعيم يحمي من الأمراض الخطيرة."
+    },
+    {
+      "verb": "sich unterscheiden",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يختلف عن",
+      "level": "B2",
+      "questionWord": "Wovon?",
+      "exDe": "B2 unterscheidet sich deutlich von A2.",
+      "exAr": "مستوى B2 يختلف بوضوح عن A2."
+    },
+    {
+      "verb": "überzeugen",
+      "prep": "von",
+      "caseType": "Dat",
+      "ar": "يقنع بـ",
+      "level": "B2",
+      "questionWord": "Wovon?",
+      "exDe": "Sein Vortrag hat alle Zuhörer von der Idee überzeugt.",
+      "exAr": "محاضرته أقنعت كل المستمعين بالفكرة."
+    },
+    {
+      "verb": "hinweisen",
+      "prep": "auf",
+      "caseType": "Akk",
+      "ar": "يشير إلى / ينبّه على",
+      "level": "B2",
+      "questionWord": "Worauf?",
+      "exDe": "Ich möchte ausdrücklich auf diese Regel hinweisen.",
+      "exAr": "أود أن أشير صراحة إلى هذه القاعدة."
+    }
+  ],
+  "schreibenTasks": [
+    {
+      "id": "sch_a1_1",
+      "level": "A1",
+      "typeDe": "Persönliche E-Mail",
+      "titleAr": "دعوة صديق لعيد ميلادك",
+      "promptDe": "Schreiben Sie eine E-Mail an Ihren Freund Lukas (ca. 30–40 Wörter): Laden Sie ihn zu Ihrer Geburtstagsparty ein. Schreiben Sie: Wann? Wo? Was soll er mitbringen?",
+      "promptAr": "اكتب إيميل لصديقك لوكاس (30–40 كلمة) تدعوه لحفلة عيد ميلادك: متى؟ أين؟ وماذا يحضر معه؟",
+      "minWords": 30,
+      "pointsDe": [
+        "Wann ist die Party?",
+        "Wo findet sie statt?",
+        "Was soll Lukas mitbringen?"
+      ],
+      "redemittel": [
+        {
+          "de": "Lieber Lukas, wie geht es dir?",
+          "ar": "عزيزي لوكاس، كيف حالك؟"
+        },
+        {
+          "de": "Ich möchte dich herzlich zu meiner Party einladen.",
+          "ar": "أود دعوتك بحرارة لحفلتي."
+        },
+        {
+          "de": "Die Party beginnt am Samstag um 18 Uhr bei mir zu Hause.",
+          "ar": "الحفلة تبدأ السبت الساعة 6 في بيتي."
+        },
+        {
+          "de": "Kannst du bitte etwas zu trinken mitbringen?",
+          "ar": "هل يمكنك إحضار شيء للشرب من فضلك؟"
+        },
+        {
+          "de": "Viele Grüße, ...",
+          "ar": "تحياتي الحارة، ..."
+        }
+      ],
+      "sampleDe": "Lieber Lukas,\nwie geht es dir? Am Samstag habe ich Geburtstag und möchte dich herzlich einladen. Die Party beginnt um 18 Uhr bei mir zu Hause. Kannst du bitte einen Kuchen mitbringen? Ich freue mich sehr auf dich!\nViele Grüße,\nMahmoud"
+    },
+    {
+      "id": "sch_a1_2",
+      "level": "A1",
+      "typeDe": "Formelle E-Mail",
+      "titleAr": "استفسار عن كورس ألماني",
+      "promptDe": "Schreiben Sie an eine Sprachschule (ca. 35 Wörter): Sie möchten einen Deutschkurs machen. Fragen Sie nach Preis, Beginn und Uhrzeit.",
+      "promptAr": "اكتب لمدرسة لغات تستفسر عن كورس ألماني: السعر، موعد البداية، والتوقيت.",
+      "minWords": 30,
+      "pointsDe": [
+        "Grund der E-Mail",
+        "Preis des Kurses",
+        "Beginn und Uhrzeit"
+      ],
+      "redemittel": [
+        {
+          "de": "Sehr geehrte Damen und Herren,",
+          "ar": "السيدات والسادة المحترمون،"
+        },
+        {
+          "de": "ich möchte gern einen Deutschkurs besuchen.",
+          "ar": "أود الالتحاق بكورس لغة ألمانية."
+        },
+        {
+          "de": "Wie viel kostet der Kurs und wann beginnt er?",
+          "ar": "كم سعر الكورس ومتى يبدأ؟"
+        },
+        {
+          "de": "Mit freundlichen Grüßen,",
+          "ar": "مع أطيب التحيات،"
+        }
+      ],
+      "sampleDe": "Sehr geehrte Damen und Herren,\nich wohne neu in Berlin und möchte gern einen A1-Deutschkurs machen. Wann beginnt der nächste Kurs und um wie viel Uhr findet er statt? Wie viel kostet der Kurs bitte?\nMit freundlichen Grüßen,\nMahmoud"
+    },
+    {
+      "id": "sch_a2_1",
+      "level": "A2",
+      "typeDe": "Entschuldigung / Termin ändern",
+      "titleAr": "تأجيل موعد طبيب أو مقابلة",
+      "promptDe": "Sie haben morgen einen Termin bei Dr. Weber, können aber nicht kommen (ca. 50–60 Wörter). Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin.",
+      "promptAr": "لديك موعد غداً عند د. فيبر ولا تستطيع الحضور (50–60 كلمة). اعتذر، اذكر السبب، واطلب موعداً جديداً.",
+      "minWords": 50,
+      "pointsDe": [
+        "Entschuldigung",
+        "Grund für die Absage",
+        "Vorschlag für einen neuen Termin"
+      ],
+      "redemittel": [
+        {
+          "de": "Leider muss ich meinen Termin am ... absagen.",
+          "ar": "للأسف يجب أن ألغي موعدي يوم ..."
+        },
+        {
+          "de": "Der Grund ist, dass ich beruflich verreisen muss.",
+          "ar": "السبب هو أنني مضطر للسفر للعمل."
+        },
+        {
+          "de": "Könnten wir bitte einen neuen Termin vereinbaren?",
+          "ar": "هل يمكننا تحديد موعد جديد من فضلك؟"
+        },
+        {
+          "de": "Am Donnerstag ab 15 Uhr hätte ich gut Zeit.",
+          "ar": "يوم الخميس من الساعة 3 عصراً سيكون مناسباً لي."
+        }
+      ],
+      "sampleDe": "Sehr geehrtes Praxisteam,\nleider muss ich meinen Termin bei Herrn Dr. Weber morgen um 10 Uhr absagen. Ich habe kurzfristig eine wichtige Dienstreise bekommen und bin nicht in der Stadt. Es tut mir sehr leid! Könnten wir bitte einen neuen Termin für nächste Woche vereinbaren? Am Donnerstag ab 15 Uhr passt es mir sehr gut.\nMit freundlichen Grüßen,\nMahmoud"
+    },
+    {
+      "id": "sch_a2_2",
+      "level": "A2",
+      "typeDe": "SMS / E-Mail an Freunde",
+      "titleAr": "وصف شقتك الجديدة لصديق",
+      "promptDe": "Sie sind in eine neue Wohnung umgezogen (ca. 55 Wörter). Schreiben Sie Ihrer Freundin Sara: Wie ist die Wohnung? Wie ist die Lage? Laden Sie sie ein.",
+      "promptAr": "انتقلت لشقة جديدة (55 كلمة). اكتب لصديقتك سارة: صف الشقة والموقع وادعُها للزيارة.",
+      "minWords": 50,
+      "pointsDe": [
+        "Beschreibung der Wohnung",
+        "Lage und Verkehr",
+        "Einladung zum Besuch"
+      ],
+      "redemittel": [
+        {
+          "de": "Endlich bin ich in meine neue Wohnung umgezogen!",
+          "ar": "أخيراً انتقلت لشقتي الجديدة!"
+        },
+        {
+          "de": "Sie hat drei helle Zimmer und einen schönen Balkon.",
+          "ar": "بها ثلاث غرف مضيئة وبلكونة جميلة."
+        },
+        {
+          "de": "Die U-Bahn ist nur fünf Minuten entfernt.",
+          "ar": "المترو يبعد خمس دقائق فقط."
+        },
+        {
+          "de": "Hast du nächstes Wochenende Zeit, mich zu besuchen?",
+          "ar": "هل لديك وقت الويك إند القادم لزيارتي؟"
+        }
+      ],
+      "sampleDe": "Liebe Sara,\nendlich bin ich in meine neue Wohnung umgezogen! Sie hat zwei helle Zimmer, eine moderne Küche und einen kleinen Balkon. Die Lage ist super, weil die U-Bahn und ein Supermarkt ganz in der Nähe sind. Hast du am Sonntag Zeit? Ich möchte dich gern zum Kaffee einladen!\nLiebe Grüße,\nMahmoud"
+    },
+    {
+      "id": "sch_b1_1",
+      "level": "B1",
+      "typeDe": "Forumsbeitrag (Meinung)",
+      "titleAr": "مقال رأي في منتدى: التعلم أونلاين vs الكورس التقليدي",
+      "promptDe": "Schreiben Sie einen Forumsbeitrag (80–100 Wörter) zum Thema „Online-Kurse statt Präsenzunterricht“: Äußern Sie Ihre Meinung, nennen Sie Vor- und Nachteile und schildern Sie Ihre eigene Erfahrung.",
+      "promptAr": "اكتب مشاركة في منتدى (80–100 كلمة) حول التعلم أونلاين مقابل الحضور الفعلي: رأيك، المزايا والعيوب، وتجربتك الشخصية.",
+      "minWords": 80,
+      "pointsDe": [
+        "Eigene Meinung klar äußern",
+        "Vorteile und Nachteile nennen",
+        "Eigene Erfahrung schildern",
+        "Fazit ziehen"
+      ],
+      "redemittel": [
+        {
+          "de": "Meiner Meinung nach ist dieses Thema sehr aktuell.",
+          "ar": "في رأيي هذا الموضوع حديث ومهم جداً."
+        },
+        {
+          "de": "Einerseits spart man viel Zeit, andererseits fehlt der persönliche Kontakt.",
+          "ar": "من ناحية نوفر وقتاً كثيراً، ومن ناحية أخرى ينقصنا التواصل الشخصي."
+        },
+        {
+          "de": "Aus eigener Erfahrung kann ich sagen, dass ...",
+          "ar": "من تجربتي الشخصية أستطيع القول إن ..."
+        },
+        {
+          "de": "Zusammenfassend finde ich eine Kombination aus beidem ideal.",
+          "ar": "خلاصة القول أرى أن الدمج بين الاثنين مثالي."
+        }
+      ],
+      "sampleDe": "Meiner Meinung nach sind Online-Kurse heute eine wunderbare Ergänzung zum klassischen Unterricht. Einerseits bieten sie enorme Flexibilität, weil man jederzeit und von überall aus lernen kann und keine Zeit im Verkehr verliert. Andererseits fehlt manchen Lernenden die direkte persönliche Kommunikation in einer Gruppe, was manchmal die Motivation senkt. Aus eigener Erfahrung kann ich sagen, dass ich mit Lern-Apps und Online-Übungen sehr große Fortschritte gemacht habe. Zusammenfassend denke ich, dass eine Kombination aus Online-Lernen und echtem Sprechtraining die beste Lösung ist."
+    },
+    {
+      "id": "sch_b1_2",
+      "level": "B1",
+      "typeDe": "Halbformelle E-Mail",
+      "titleAr": "الاعتذار عن عدم حضور اجتماع في العمل",
+      "promptDe": "Sie können morgen nicht an der Teambesprechung teilnehmen (ca. 80 Wörter). Schreiben Sie an Ihre Kollegin Frau Klein: Erklären Sie den Grund, bitten Sie um das Protokoll und schlagen Sie vor, wie Sie Ihre Aufgaben übergeben.",
+      "promptAr": "لن تستطيع حضور اجتماع الفريق غداً (80 كلمة). اكتب لزميلتك فراو كلاين: السبب، طلب محضر الاجتماع، وكيفية تسليم مهامك.",
+      "minWords": 80,
+      "pointsDe": [
+        "Entschuldigung & Grund",
+        "Bitte um das Protokoll",
+        "Übergabe Ihrer Aufgaben"
+      ],
+      "redemittel": [
+        {
+          "de": "Es tut mir sehr leid, aber ich kann morgen leider nicht teilnehmen.",
+          "ar": "أعتذر بشدة، لكنني للأسف لا أستطيع المشاركة غداً."
+        },
+        {
+          "de": "Wäre es möglich, dass Sie mir anschließend das Protokoll schicken?",
+          "ar": "هل من الممكن إرسال محضر الاجتماع لي بعد ذلك؟"
+        },
+        {
+          "de": "Meine aktuellen Unterlagen habe ich bereits hochgeladen.",
+          "ar": "لقد رفعت بالفعل مستنداتي الحالية."
+        }
+      ],
+      "sampleDe": "Liebe Frau Klein,\nes tut mir sehr leid, aber ich kann morgen leider nicht an unserer Teambesprechung teilnehmen, da ich einen dringenden Termin bei der Behörde habe, den ich nicht verschieben konnte. Wäre es Ihnen möglich, mir nach dem Meeting kurz das Protokoll per E-Mail zuzusenden? Damit nichts liegen bleibt, habe ich alle aktuellen Zahlen bereits im gemeinsamen Ordner gespeichert. Bei Rückfragen bin ich ab 14 Uhr telefonisch erreichbar. Vielen Dank für Ihr Verständnis!\nHerzliche Grüße,\nMahmoud"
+    },
+    {
+      "id": "sch_b2_1",
+      "level": "B2",
+      "typeDe": "Formelle Beschwerde",
+      "titleAr": "رسالة شكوى رسمية (Beschwerde) عن دورة تدريبية",
+      "promptDe": "Sie haben einen teuren Intensivkurs gebucht, aber die Gruppen waren zu groß und versprochene Materialien fehlten (ca. 150 Wörter). Schreiben Sie eine formelle Beschwerde an die Kursleitung und fordern Sie eine Lösung bzw. Teilerstattung.",
+      "promptAr": "حجزت كورساً مكثفاً باهظ الثمن لكن المجموعات كانت مزدحمة والمواد الموعودة غير موجودة (150 كلمة). اكتب شكوى رسمية واطلب حلاً أو استرداداً جزئياً.",
+      "minWords": 130,
+      "pointsDe": [
+        "Sachliche Darstellung der Mängel",
+        "Vergleich mit der Anzeige",
+        "Konkrete Forderung & Frist",
+        "Höflicher, bestimmter Ton"
+      ],
+      "redemittel": [
+        {
+          "de": "Hiermit möchte ich mich ausdrücklich über ... beschweren.",
+          "ar": "أود بموجب هذه الرسالة التقدم بشكوى صريحة بشأن ..."
+        },
+        {
+          "de": "Entgegen Ihrer ausdrücklichen Zusage in der Anzeige ...",
+          "ar": "على عكس وعدكم الصريح في الإعلان ..."
+        },
+        {
+          "de": "Dies entspricht in keiner Weise den vereinbarten Leistungen.",
+          "ar": "هذا لا يتوافق بأي شكل مع الخدمات المتفق عليها."
+        },
+        {
+          "de": "Daher erwarte ich eine angemessene Teilerstattung innerhalb von 14 Tagen.",
+          "ar": "لذلك أنتظر استرداداً جزئياً مناسباً خلال 14 يوماً."
+        },
+        {
+          "de": "Sollte ich bis zum ... keine Rückmeldung erhalten, behalte ich mir weitere Schritte vor.",
+          "ar": "إذا لم أتلق رداً حتى تاريخ ... أحتفظ بحقي في اتخاذ خطوات إضافية."
+        }
+      ],
+      "sampleDe": "Sehr geehrte Damen und Herren,\nhiermit möchte ich mich ausdrücklich über den von mir gebuchten B2-Intensivkurs (Kursnummer 402) beschweren. In Ihrer Anzeige hatten Sie ausdrücklich kleine Lerngruppen mit maximal acht Teilnehmenden sowie umfangreiche Prüfungsunterlagen zugesichert.\n\nTatsächlich saßen jedoch achtzehn Personen im Kursraum, wodurch individuelles Sprechtraining kaum möglich war. Darüber hinaus wurden die angekündigten Übungsbücher erst in der dritten Woche ausgehändigt. Dies entspricht in keiner Weise der vertraglich vereinbarten Qualität.\n\nDa der Kurs meine Erwartungen nicht erfüllt hat, bitte ich Sie um eine verbindliche Stellungnahme sowie eine angemessene Teilerstattung von 30 Prozent der Kursgebühr innerhalb von 14 Tagen. Über eine rasche und kulante Lösung wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen,\nMahmoud Abdelbaset"
+    },
+    {
+      "id": "sch_b2_2",
+      "level": "B2",
+      "typeDe": "Erörterung / Forumsbeitrag",
+      "titleAr": "مقال تحليلي B2: تأثير الذكاء الاصطناعي على سوق العمل",
+      "promptDe": "Verfassen Sie einen strukturierten Forumsbeitrag (ca. 150 Wörter) zum Thema „Künstliche Intelligenz im Berufsalltag“: Diskutieren Sie Chancen, Risiken und notwendige Regeln.",
+      "promptAr": "اكتب مقالاً منظماً (150 كلمة) عن الذكاء الاصطناعي في العمل اليومي: ناقش الفرص والمخاطر والقواعد الضرورية.",
+      "minWords": 130,
+      "pointsDe": [
+        "Einleitung zum Thema",
+        "Chancen & Effizienzgewinne",
+        "Risiken & ethische Fragen",
+        "Eigene Position & Ausblick"
+      ],
+      "redemittel": [
+        {
+          "de": "Kaum ein Thema wird derzeit so kontrovers diskutiert wie ...",
+          "ar": "نادراً ما يُناقش موضوع بهذه الحدة حالياً مثل ..."
+        },
+        {
+          "de": "Ein wesentlicher Vorteil besteht darin, dass ...",
+          "ar": "تتمثل ميزة جوهرية في أن ..."
+        },
+        {
+          "de": "Demgegenüber stehen jedoch ernstzunehmende Bedenken hinsichtlich ...",
+          "ar": "في المقابل توجد مخاوف جدية تتعلق بـ ..."
+        },
+        {
+          "de": "Abschließend lässt sich festhalten, dass ...",
+          "ar": "في الختام يمكن التأكيد على أن ..."
+        }
+      ],
+      "sampleDe": "Kaum eine technologische Entwicklung verändert unseren Berufsalltag derzeit so rasant wie die künstliche Intelligenz. Ein wesentlicher Vorteil besteht darin, dass monotone Routineaufgaben automatisiert werden können, wodurch Fachkräfte mehr Zeit für kreative und zwischenmenschliche Tätigkeiten gewinnen. Besonders im Gesundheits- und Bildungsbereich eröffnet dies enorme Chancen.\n\nDemgegenüber stehen jedoch ernstzunehmende Risiken, insbesondere im Hinblick auf Datenschutz, Arbeitsplatzverlust und mangelnde Transparenz bei automatisierten Entscheidungen. Ohne klare gesetzliche Leitplanken besteht die Gefahr, dass wirtschaftliche Effizienz über soziale Verantwortung gestellt wird.\n\nAbschließend lässt sich festhalten, dass künstliche Intelligenz den Menschen unterstützen, aber nicht ersetzen sollte. Entscheidend sind gezielte Weiterbildungsprogramme, damit möglichst viele Beschäftigte von diesem Wandel profitieren können."
+    }
+  ],
+  "diktatSentences": [
+    {
+      "id": "dik_1",
+      "level": "A1",
+      "de": "Ich heiße Mahmoud und wohne in Kairo.",
+      "ar": "اسمي محمود وأسكن في القاهرة.",
+      "focusAr": "حرف ß + كابيتال الأسماء"
+    },
+    {
+      "id": "dik_2",
+      "level": "A1",
+      "de": "Möchten Sie einen heißen Kaffee oder Tee?",
+      "ar": "هل تريد قهوة ساخنة أم شاياً؟",
+      "focusAr": "ö و ß في جملة استفهام"
+    },
+    {
+      "id": "dik_3",
+      "level": "A1",
+      "de": "Meine Wohnung hat eine große Küche.",
+      "ar": "شقتي بها مطبخ كبير.",
+      "focusAr": "ß و ü + كابيتال الأسماء"
+    },
+    {
+      "id": "dik_4",
+      "level": "A1",
+      "de": "Der Zug nach München fährt um acht Uhr ab.",
+      "ar": "القطار إلى ميونخ ينطلق الساعة الثامنة.",
+      "focusAr": "ü و ä + فعل منفصل"
+    },
+    {
+      "id": "dik_5",
+      "level": "A1",
+      "de": "Ich kaufe Äpfel, Brötchen und Käse im Supermarkt.",
+      "ar": "أشتري تفاحاً وخبزاً وجبناً من السوبرماركت.",
+      "focusAr": "Ä و ö و ä"
+    },
+    {
+      "id": "dik_6",
+      "level": "A1",
+      "de": "Das Wetter ist heute schön und sonnig.",
+      "ar": "الطقس اليوم جميل ومشمس.",
+      "focusAr": "ö في الصفة"
+    },
+    {
+      "id": "dik_7",
+      "level": "A1",
+      "de": "Wir fahren am Samstag mit der Straßenbahn.",
+      "ar": "نذهب يوم السبت بالترام.",
+      "focusAr": "ß في كلمة مركبة"
+    },
+    {
+      "id": "dik_8",
+      "level": "A1",
+      "de": "Mein Bruder lernt täglich neue Wörter.",
+      "ar": "أخي يتعلم يومياً كلمات جديدة.",
+      "focusAr": "ä و ö"
+    },
+    {
+      "id": "dik_9",
+      "level": "A2",
+      "de": "Ich habe gestern ein schönes Buch über Deutschland gelesen.",
+      "ar": "قرأت أمس كتاباً جميلاً عن ألمانيا.",
+      "focusAr": "الماضي التام Perfekt + ö و ü"
+    },
+    {
+      "id": "dik_10",
+      "level": "A2",
+      "de": "Könntest du bitte das Fenster öffnen?",
+      "ar": "هل يمكنك من فضلك فتح النافذة؟",
+      "focusAr": "ö مرتين + Konjunktiv II"
+    },
+    {
+      "id": "dik_11",
+      "level": "A2",
+      "de": "Weil ich müde bin, bleibe ich heute zu Hause.",
+      "ar": "لأنني متعب، سأبقى اليوم في المنزل.",
+      "focusAr": "جملة لأن (weil) + ü"
+    },
+    {
+      "id": "dik_12",
+      "level": "A2",
+      "de": "Er freut sich sehr über das große Geschenk.",
+      "ar": "هو فرح جداً بالهدية الكبيرة.",
+      "focusAr": "فعل منعكس + ü و ß"
+    },
+    {
+      "id": "dik_13",
+      "level": "A2",
+      "de": "Im Krankenhaus müssen Ärzte und Pflegekräfte genau arbeiten.",
+      "ar": "في المستشفى يجب على الأطباء والممرضين العمل بدقة.",
+      "focusAr": "ü و Ä و ä"
+    },
+    {
+      "id": "dik_14",
+      "level": "A2",
+      "de": "Nächste Woche habe ich einen wichtigen Termin beim Arzt.",
+      "ar": "الأسبوع القادم لدي موعد مهم عند الطبيب.",
+      "focusAr": "Ä/ä + المفعول به"
+    },
+    {
+      "id": "dik_15",
+      "level": "A2",
+      "de": "Auf der Straße gibt es heute viel Verkehr.",
+      "ar": "في الشارع يوجد اليوم ازدحام مروري شديد.",
+      "focusAr": "ß + كابيتال الأسماء"
+    },
+    {
+      "id": "dik_16",
+      "level": "A2",
+      "de": "Wir möchten im Sommer eine Reise durch Österreich machen.",
+      "ar": "نود في الصيف القيام برحلة عبر النمسا.",
+      "focusAr": "ö و Ö"
+    },
+    {
+      "id": "dik_17",
+      "level": "B1",
+      "de": "Obwohl es stark regnete, gingen wir spazieren.",
+      "ar": "رغم أنها كانت تمطر بغزارة، ذهبنا للتنزه.",
+      "focusAr": "جملة obwohl + الماضي Präteritum"
+    },
+    {
+      "id": "dik_18",
+      "level": "B1",
+      "de": "Ich bereite mich gründlich auf die mündliche Prüfung vor.",
+      "ar": "أستعد بعمق للامتحان الشفهي.",
+      "focusAr": "ü ثلاث مرات + فعل منفصل"
+    },
+    {
+      "id": "dik_19",
+      "level": "B1",
+      "de": "Wenn ich mehr Zeit hätte, würde ich noch mehr Bücher lesen.",
+      "ar": "لو كان لدي وقت أكثر لقرأت كتباً أكثر.",
+      "focusAr": "Konjunktiv II + ä و ü"
+    },
+    {
+      "id": "dik_20",
+      "level": "B1",
+      "de": "Die meisten Beschäftigten wünschen sich flexible Arbeitszeiten.",
+      "ar": "معظم العاملين يتمنون ساعات عمل مرنة.",
+      "focusAr": "ä و ü + الجمع"
+    },
+    {
+      "id": "dik_21",
+      "level": "B1",
+      "de": "Je regelmäßiger man übt, desto flüssiger spricht man Deutsch.",
+      "ar": "كلما تدرب المرء بانتظام أكبر، تحدث الألمانية بطلاقة أكثر.",
+      "focusAr": "je ... desto + ü"
+    },
+    {
+      "id": "dik_22",
+      "level": "B1",
+      "de": "Wir haben uns entschlossen, eine größere Wohnung zu mieten.",
+      "ar": "قررنا استئجار شقة أكبر.",
+      "focusAr": "ö و ß + zu + المصدر"
+    },
+    {
+      "id": "dik_23",
+      "level": "B1",
+      "de": "Anstatt fernzusehen, höre ich abends deutsche Hörbücher.",
+      "ar": "بدلاً من مشاهدة التلفاز، أستمع مساءً لكتب صوتية ألمانية.",
+      "focusAr": "anstatt ... zu + ö و ü"
+    },
+    {
+      "id": "dik_24",
+      "level": "B1",
+      "de": "Das Gespräch mit der Ärztin war äußerst hilfreich.",
+      "ar": "المحادثة مع الطبيبة كانت مفيدة للغاية.",
+      "focusAr": "ä و Ä و äu و ß"
+    },
+    {
+      "id": "dik_25",
+      "level": "B2",
+      "de": "Trotz der hohen Anforderungen gelang es ihm, die Prüfung hervorragend zu bestehen.",
+      "ar": "رغم المتطلبات العالية، نجح في اجتياز الامتحان بامتياز.",
+      "focusAr": "Trotz + Genitiv + ü"
+    },
+    {
+      "id": "dik_26",
+      "level": "B2",
+      "de": "Eine ausgewogene Ernährung trägt maßgeblich zur körperlichen Gesundheit bei.",
+      "ar": "التغذية المتوازنة تساهم بشكل كبير في الصحة البدنية.",
+      "focusAr": "ä و ß و ö"
+    },
+    {
+      "id": "dik_27",
+      "level": "B2",
+      "de": "In der öffentlichen Diskussion werden häufig Vor- und Nachteile abgewogen.",
+      "ar": "في النقاش العام غالباً ما تُوزن المزايا والعيوب.",
+      "focusAr": "ö و äu + المبني للمجهول"
+    },
+    {
+      "id": "dik_28",
+      "level": "B2",
+      "de": "Sollte sich die Lage verschärfen, müssen unverzüglich Maßnahmen ergriffen werden.",
+      "ar": "إذا تفاقم الوضع، يجب اتخاذ إجراءات فورية.",
+      "focusAr": "جملة شرطية بدون wenn + ä و ü و ß"
+    },
+    {
+      "id": "dik_29",
+      "level": "B2",
+      "de": "Die Einführung digitaler Lösungen erfordert eine gründliche Einarbeitung.",
+      "ar": "إدخال الحلول الرقمية يتطلب تدريباً عميقاً.",
+      "focusAr": "ü و ö"
+    },
+    {
+      "id": "dik_30",
+      "level": "B2",
+      "de": "Wäre das Angebot früher eingetroffen, hätten wir es sofort angenommen.",
+      "ar": "لو وصل العرض مبكراً لقبلناه فوراً.",
+      "focusAr": "Konjunktiv II في الماضي + ä"
+    },
+    {
+      "id": "dik_31",
+      "level": "B2",
+      "de": "Künstliche Intelligenz beeinflusst zunehmend unsere alltäglichen Arbeitsabläufe.",
+      "ar": "الذكاء الاصطناعي يؤثر بشكل متزايد على إجراءات عملنا اليومية.",
+      "focusAr": "Ü/ü و ä و äu"
+    },
+    {
+      "id": "dik_32",
+      "level": "B2",
+      "de": "Aufgrund der äußeren Umstände wurde die Veranstaltung kurzfristig verschoben.",
+      "ar": "بسبب الظروف الخارجية تم تأجيل الفعالية في وقت قصير.",
+      "focusAr": "Aufgrund + Genitiv + äu و ä"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "q": "Comment deviner le genre (der / die / das) d'un mot allemand ?",
+    "a": "La règle d'or : apprends les terminaisons ! Par exemple, -ung, -heit, -keit, -schaft, -tion, -ik sont toujours die ; -chen, -lein, -ment, -um sont toujours das ; et -ling, -ig, -ich, -ismus ainsi que les jours de la semaine et les saisons sont toujours der.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre l'Akkusativ et le Dativ ?",
+    "a": "L'Akkusativ est le complément d'objet direct (ce qui subit l'action : Ich kaufe den Tisch), tandis que le Dativ désigne le bénéficiaire ou le destinataire (Ich gebe dem Freund das Buch) ou s'utilise après certains verbes et prépositions.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand faut-il employer nicht et quand faut-il employer kein ?",
+    "a": "Utilise kein pour nier les noms indéfinis ou sans article (Ich habe kein Auto / Ich trinke keinen Kaffee), et utilise nicht pour nier les verbes, les adjectifs et les noms définis (Ich arbeite nicht / Das ist nicht mein Buch).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre weil, denn et deshalb ?",
+    "a": "Les trois signifient \"car / parce que / c'est pourquoi\", mais la place du verbe change : weil rejette le verbe à la fin, denn laisse le verbe en deuxième position normalement, et deshalb est immédiatement suivi du verbe (Deshalb bleibe ich zu Hause).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand utilise-t-on haben et quand utilise-t-on sein au prétérit composé (Perfekt) ?",
+    "a": "On utilise sein avec les verbes de mouvement impliquant un changement de lieu (gehen, fahren, fliegen), les verbes de changement d'état (aufwachen, einschlafen, sterben) ainsi qu'avec sein, bleiben et werden. Tous les autres verbes (la grande majorité) prennent haben.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre le Perfekt et le Präteritum ?",
+    "a": "À l'oral au quotidien, les Allemands utilisent le Perfekt pour presque tous les verbes, à l'exception de sein (war), haben (hatte) et des verbes modaux (konnte, musste, wollte) qui s'utilisent au Präteritum, même à l'oral.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Comment bien prononcer la lettre R en allemand ?",
+    "a": "Au début d'un mot ou avant une voyelle, il se prononce un peu comme un r français guttural ou légèrement roulé du fond de la gorge (comme rot, richtig). À la fin d'un mot ou après une voyelle longue, il se prononce de façon très atténuée, proche d'un a bref (comme Mutter → Mutta).",
+    "cat": "La prononciation"
+  },
+  {
+    "q": "Quelle est la différence de prononciation du ch dans ich et buch ?",
+    "a": "Après (a, o, u, au), il se prononce comme une javanaise / un son râclé (ach-Laut : Buch, machen, auch). Après les autres voyelles et les Umlauts (e, i, ä, ö, ü), il se prononce de façon plus douce et aérienne sur le milieu de la langue (ich-Laut : ich, Milch, sprechen).",
+    "cat": "La prononciation"
+  },
+  {
+    "q": "Comment prononcer facilement ü et ö ?",
+    "a": "Pour ü : arrondis tes lèvres comme pour dire \"ou\" (u) mais prononce \"i\" avec ta langue ! Pour ö : arrondis tes lèvres pour dire \"ou\" (u) et prononce \"é\" (e) avec ta langue.",
+    "cat": "La prononciation"
+  },
+  {
+    "q": "Quel est l'ordre correct des mots dans une phrase allemande (TeKaMoLo) ?",
+    "a": "Les compléments circonstanciels suivent l'ordre : Temporal (Temps) → Kausal (Cause) → Modal (Manière) → Lokal (Lieu). Exemple : Ich fahre heute (T) wegen des Regens (K) schnell (M) nach Hause (L).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Où se place le verbe : en deuxième position ou à la fin ?",
+    "a": "Dans une phrase affirmative classique (Hauptsatz), le verbe conjugué est toujours en 2e position. Dans une proposition subordonnée (Nebensatz) après weil, dass, obwohl, wenn, le verbe conjugué se déplace tout à la fin.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Que sont les verbes séparables (Trennbare Verben) ?",
+    "a": "Les verbes à particule séparable commencent par an-, auf-, aus-, ein-, mit-, vor-, zu- (comme einkaufen, aufstehen). Au présent, la particule se place tout à la fin de la phrase : Ich stehe um 7 Uhr auf.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quels sont les préfixes qui ne se séparent jamais ?",
+    "a": "Ces 8 préfixes : be-, ge-, er-, ver-, zer-, emp-, ent-, miss- (comme verstehen, bezahlen). Ils ne se séparent jamais et ne prennent pas de ge- au participe passé (habe verstanden).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre kennen, wissen et können ?",
+    "a": "kennen = connaître une personne, un lieu ou une chose (Ich kenne Berlin). wissen = savoir une information ou un fait (Ich weiß, wo er wohnt). können = pouvoir, être capable de ou maîtriser une langue/compétence (Ich kann Deutsch).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre vor, seit et für pour exprimer le temps ?",
+    "a": "vor + Dativ = avant / il y a (action révolue dans le passé : vor zwei Jahren). seit + Dativ = depuis (et qui continue dans le présent : seit 2023). für + Akkusativ = pendant / pour une durée (für eine Woche).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre nach, zu et in pour exprimer les lieux ?",
+    "a": "nach s'utilise avec les pays et les villes sans article ainsi qu'avec Hause (nach Deutschland, nach Hause). zu avec les personnes et certains lieux (zum Arzt, zur Arbeit). in avec les pays dotés d'un article et les lieux fermés (in die Schweiz, ins Kino).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelles sont les prépositions qui prennent toujours l'Akkusativ ?",
+    "a": "Mémorise-les avec le moyen mnémotechnique FUDGO : für, um, durch, gegen, ohne (ainsi que bis et entlang).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelles sont les prépositions qui prennent toujours le Dativ ?",
+    "a": "Mémorise-les dans l'ordre : aus, außer, bei, mit, nach, seit, von, zu, gegenüber.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand est-ce que les prépositions mixtes (Wechselpräpositionen) prennent l'Akkusativ et quand prennent-elles le Dativ ?",
+    "a": "Observe la question : s'il y a un mouvement et un changement de lieu (Wohin ? / Où ? vers où), utilise l'Akkusativ (Ich gehe in den Park). S'il y a immobilité et fixité (Wo ? / Où ?), utilise le Dativ (Ich bin im Park).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre stellen/stehen et legen/liegen ?",
+    "a": "stellen / legen (poser à la verticale / à l'horizontale) sont des verbes de mouvement suivis de l'Akkusativ. En revanche, stehen / liegen (être debout / être couché) sont des verbes de position (statique) suivis du Dativ.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand doit-on utiliser le subjonctif II (Konjunktiv II) ?",
+    "a": "Pour faire une demande très polie (Könnten Sie mir helfen ? / Ich hätte gern...), ainsi que pour exprimer le souhait et l'irréel (Wenn ich Zeit hätte, würde ich reisen).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Comment faire une phrase à la voix passive (Passiv) ?",
+    "a": "La règle : werden (conjugué) + participe passé (Partizip II) à la fin. Exemple : Das Auto wird repariert (La voiture est réparée).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre werden comme auxiliaire du futur et pour le passif ?",
+    "a": "Avec l'infinitif (Infinitiv), cela forme le futur : Ich werde lernen. Avec le participe passé (Partizip II), cela forme le passif : Das Buch wird gelesen.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Comment réussir brillamment son examen DeutschMeister B1 ?",
+    "a": "Concentre-toi sur 4 piliers : fais des exercices de lecture et d'écoute au quotidien, apprends des structures types (Redemittel) pour l'écrit et l'oral, et entraîne-toi 15 minutes par jour à décrire des images et à parler dans le micro.",
+    "cat": "Examens"
+  },
+  {
+    "q": "Comment évaluer une simulation ?",
+    "a": "Terminez toutes les compétences. Choisissez le modèle et le niveau pour voir les seuils. Un exercice court ne débloque pas de niveau. Modell A · A1 ≥ 60/100 · A2 ≥ 45/75 + ≥ 15/25 · B1/B2 ≥ 60/100 × 4. Modell B · A1/A2 ≥ 36/60 · B1/B2 ≥ 135/225 + ≥ 45/75.",
+    "cat": "Examens"
+  },
+  {
+    "q": "Quelle est la différence entre als et wenn ?",
+    "a": "als pour un événement unique dans le passé (Als ich Kind war...). Quant à wenn, il s'utilise pour le présent, le futur ou une action répétée dans le passé (Immer wenn es regnete...).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre aber et sondern ?",
+    "a": "sondern s'emploie toujours après une phrase négative pour rectifier l'information au sens de \"mais plutôt\" : Das ist nicht rot, sondern blau. Quant à aber, il signifie \"mais\" pour une opposition classique.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre sich freuen auf et sich freuen über ?",
+    "a": "sich freuen auf + Akk pour la joie liée à un événement futur (auf die Rente / sur les vacances). sich freuen über + Akk pour la joie liée à un événement passé ou présent (über das Geschenk / pour le cadeau).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre um ... zu et damit ?",
+    "a": "Les deux signifient \"afin de\" ou \"pour\". Utilise um ... zu quand il y a le même sujet dans les deux propositions (Ich lerne, um eine Stelle zu finden). Et utilise damit quand les sujets sont différents (Ich spreche langsam, damit du mich verstehst).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand place-t-on zu devant un verbe à l'infinitif ?",
+    "a": "Après la plupart des verbes et adjectifs (Ich versuche, pünktlich zu kommen), mais **pas de zu** après les verbes modaux (können, müssen...) ni après gehen, fahren, sehen, hören, lassen.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre müssen et sollen ?",
+    "a": "müssen = obligation et nécessité (devoir). sollen = conseil ou recommandation d'une tierce personne ou d'un médecin (falloir / il est recommandé de : Der Arzt sagt, ich soll viel trinken).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre dürfen et können ?",
+    "a": "können = capacité et compétence (pouvoir). dürfen = permission et autorisation légale ou polie (avoir le droit de : Darf ich hier parken?).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Comment décliner un adjectif après un article défini (der/die/das) ?",
+    "a": "C'est très simple : la terminaison est simplement -e dans 5 cas (le Nominatif singulier complet + le Féminin et le Neutre à l'Akkusativ), et dans tous les autres cas (le Pluriel, le Dativ, le Genitiv et le Masculin à l'Akkusativ), on ajoute -en !",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Qu'est-ce que la déclinaison en n (n-Deklination) ?",
+    "a": "Certains noms masculins (comme der Mensch, der Student, der Kollege, der Kunde, der Herr) prennent un -n ou un -en à la fin au singulier à l'Akkusativ, au Dativ et au Genitiv.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre sprechen, reden et sagen ?",
+    "a": "sagen = dire une information (Er sagt, dass...). sprechen = parler une langue ou s'exprimer formellement (Ich spreche Deutsch). reden = discuter ou parler de manière familière (Wir reden über alles).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre sehen, schauen et gucken ?",
+    "a": "sehen = voir (la capacité visuelle). schauen / ansehen = regarder fixement (on utilise aussi très souvent gucken au quotidien dans la rue).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre viel et viele ?",
+    "a": "viel (sans e) s'utilise avec les noms indénombrables (viel Zeit, viel Wasser, viel Geld). Quant à viele, il s'emploie avec les noms dénombrables au pluriel (viele Freunde, viele Bücher).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quand doit-on utiliser le génitif (Genitiv) ?",
+    "a": "Pour exprimer la possession (das Auto meines Vaters) et après des prépositions importantes des niveaux B1/B2 telles que wegen, trotz, während, aufgrund, statt.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre obwohl et trotzdem ?",
+    "a": "obwohl est une conjonction de subordination qui rejette le verbe à la fin (Obwohl es regnet, gehe ich raus). Quant à trotzdem, c'est un adverbe suivi directement du verbe (Es regnet, trotzdem gehe ich raus).",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quel est le meilleur conseil pour mémoriser le vocabulaire allemand sans l'oublier ?",
+    "a": "Apprends chaque mot avec son genre (article) et sa couleur dans une phrase complète, révise-le avec le système de répétition espérée (SRS) juste avant de l'oublier, et utilise-le à voix haute dans deux phrases de ton quotidien.",
+    "cat": "Stratégie d'apprentissage"
+  },
+  {
+    "q": "Quelle est la différence entre hören et zuhören ?",
+    "a": "hören = entendre un son (parfois sans le vouloir). zuhören + Dativ = écouter attentivement quelqu'un (Ich höre dir zu).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre bekommen et werden ?",
+    "a": "Attention, c'est un piège classique ! bekommen signifie \"recevoir / obtenir\" et non \"devenir\" ! Pour dire \"devenir\", c'emploie werden.",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Comment lire les années en allemand ?",
+    "a": "Les années avant 2000 se divisent en deux parties par centaines : 1995 = neunzehnhundertfünfundneunzig. Et à partir de 2000, elles se lisent normalement : 2026 = zweitausendsechsundzwanzig.",
+    "cat": "La prononciation"
+  },
+  {
+    "q": "Quelle est la différence entre halb acht et 8:30 ?",
+    "a": "Un piège très fréquent ! halb acht signifie **7 h 30** (une demi-heure avant huit heures) et non 8 h 30 !",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Quelle est la différence entre Uhr et Stunde ?",
+    "a": "Uhr = l'heure comme point précis (Es ist 5 Uhr) ou une montre. Stunde = une durée (une heure entière : Der Kurs dauert zwei Stunden).",
+    "cat": "Vocabulaire"
+  },
+  {
+    "q": "Qu'est-ce que le pronom man et comment s'accorde le verbe avec lui ?",
+    "a": "man signifie \"on\" et le verbe se conjugue toujours avec lui comme er/sie/es : Hier darf man nicht rauchen.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la différence entre je ... desto ?",
+    "a": "Signifie \"plus... plus\" (pour le B1/B2) : la première proposition avec je rejette le verbe à la fin, et la seconde avec desto est immédiatement suivie de l'adjectif puis du verbe : Je mehr ich übe, desto besser spreche ich.",
+    "cat": "Grammaire"
+  },
+  {
+    "q": "Quelle est la durée idéale pour faire du shadowing quotidiennement ?",
+    "a": "10 à 15 minutes par jour avec de la concentration (sur 5 à 8 phrases répétées) c'est largement mieux qu'une heure entière une fois par semaine.",
+    "cat": "Stratégie d'apprentissage"
+  },
+  {
+    "q": "Comment rédiger une réclamation formelle (Beschwerde) au niveau B2 ?",
+    "a": "Commence par Sehr geehrte Damen und Herren, expose le motif de ta réclamation en comparant l'annonce à la réalité sur un ton calme mais ferme, exige ensuite un dédommagement ou une solution dans un délai précis (14 jours), et termine par Mit freundlichen Grüßen.",
+    "cat": "Examens"
+  },
+  {
+    "q": "Quand faut-il dire Guten Tag et quand dire Hallo ?",
+    "a": "Hallo s'utilise entre amis et collègues proches, tandis que Guten Tag / Guten Morgen / Guten Abend s'emploient dans les situations formelles, les magasins, les cabinets médicaux et les examens.",
+    "cat": "Vie quotidienne"
+  }
+]

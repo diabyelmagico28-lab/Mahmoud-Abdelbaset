@@ -1,0 +1,1338 @@
+{
+  "compoundWords": [
+    {
+      "word": "Krankenversicherungskarte",
+      "art": "die",
+      "ar": "بطاقة التأمين الصحي",
+      "parts": [
+        [
+          "Kranken",
+          "مرضى"
+        ],
+        [
+          "Versicherung",
+          "تأمين"
+        ],
+        [
+          "Karte",
+          "بطاقة (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Arbeitsunfähigkeitsbescheinigung",
+      "art": "die",
+      "ar": "شهادة عدم القدرة على العمل (إجازة مرضية)",
+      "parts": [
+        [
+          "Arbeit",
+          "عمل"
+        ],
+        [
+          "Unfähigkeit",
+          "عدم قدرة"
+        ],
+        [
+          "Bescheinigung",
+          "شهادة (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Aufenthaltsgenehmigung",
+      "art": "die",
+      "ar": "تصريح الإقامة",
+      "parts": [
+        [
+          "Aufenthalt",
+          "إقامة"
+        ],
+        [
+          "Genehmigung",
+          "تصريح/موافقة (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Geschwindigkeitsbegrenzung",
+      "art": "die",
+      "ar": "حد السرعة القصوى",
+      "parts": [
+        [
+          "Geschwindigkeit",
+          "سرعة"
+        ],
+        [
+          "Begrenzung",
+          "تحديد/حد (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Führerscheinprüfung",
+      "art": "die",
+      "ar": "امتحان رخصة القيادة",
+      "parts": [
+        [
+          "Führer",
+          "سائق"
+        ],
+        [
+          "Schein",
+          "رخصة"
+        ],
+        [
+          "Prüfung",
+          "امتحان (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Mietvertragsverlängerung",
+      "art": "die",
+      "ar": "تجديد عقد الإيجار",
+      "parts": [
+        [
+          "Miete",
+          "إيجار"
+        ],
+        [
+          "Vertrag",
+          "عقد"
+        ],
+        [
+          "Verlängerung",
+          "تمديد (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Lebensmittelgeschäft",
+      "art": "das",
+      "ar": "محل مواد غذائية (سوبرماركت)",
+      "parts": [
+        [
+          "Leben",
+          "حياة"
+        ],
+        [
+          "Mittel",
+          "وسائل/مواد"
+        ],
+        [
+          "Geschäft",
+          "محل (das)"
+        ]
+      ]
+    },
+    {
+      "word": "Hauptbahnhof",
+      "art": "der",
+      "ar": "محطة القطار الرئيسية",
+      "parts": [
+        [
+          "Haupt",
+          "رئيسي"
+        ],
+        [
+          "Bahn",
+          "قطار/سكة"
+        ],
+        [
+          "Hof",
+          "ساحة/محطة (der)"
+        ]
+      ]
+    },
+    {
+      "word": "Krankenhausaufenthalt",
+      "art": "der",
+      "ar": "الإقامة في المستشفى",
+      "parts": [
+        [
+          "Kranken",
+          "مرضى"
+        ],
+        [
+          "Haus",
+          "بيت"
+        ],
+        [
+          "Aufenthalt",
+          "إقامة (der)"
+        ]
+      ]
+    },
+    {
+      "word": "Wohnungsbesichtigung",
+      "art": "die",
+      "ar": "معاينة الشقة",
+      "parts": [
+        [
+          "Wohnung",
+          "شقة"
+        ],
+        [
+          "Besichtigung",
+          "معاينة (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Vorstellungsgespräch",
+      "art": "das",
+      "ar": "مقابلة عمل",
+      "parts": [
+        [
+          "Vorstellung",
+          "تقديم النفس"
+        ],
+        [
+          "Gespräch",
+          "محادثة/مقابلة (das)"
+        ]
+      ]
+    },
+    {
+      "word": "Sprachkursanmeldung",
+      "art": "die",
+      "ar": "التسجيل في كورس اللغة",
+      "parts": [
+        [
+          "Sprache",
+          "لغة"
+        ],
+        [
+          "Kurs",
+          "دورة"
+        ],
+        [
+          "Anmeldung",
+          "تسجيل (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Bankkontonummer",
+      "art": "die",
+      "ar": "رقم الحساب البنكي",
+      "parts": [
+        [
+          "Bank",
+          "بنك"
+        ],
+        [
+          "Konto",
+          "حساب"
+        ],
+        [
+          "Nummer",
+          "رقم (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Steuererklärung",
+      "art": "die",
+      "ar": "الإقرار الضريبي",
+      "parts": [
+        [
+          "Steuer",
+          "ضريبة"
+        ],
+        [
+          "Erklärung",
+          "إقرار/توضيح (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Nebenkostenabrechnung",
+      "art": "die",
+      "ar": "فاتورة المصاريف الجانبية للشقة",
+      "parts": [
+        [
+          "Neben",
+          "جانبي"
+        ],
+        [
+          "Kosten",
+          "تكاليف"
+        ],
+        [
+          "Abrechnung",
+          "تصفية حساب (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Fahrkartenautomat",
+      "art": "der",
+      "ar": "ماكينة تذاكر المواصلات",
+      "parts": [
+        [
+          "Fahrt",
+          "رحلة"
+        ],
+        [
+          "Karte",
+          "تذكرة"
+        ],
+        [
+          "Automat",
+          "ماكينة (der)"
+        ]
+      ]
+    },
+    {
+      "word": "Geburtsurkunde",
+      "art": "die",
+      "ar": "شهادة الميلاد",
+      "parts": [
+        [
+          "Geburt",
+          "ميلاد"
+        ],
+        [
+          "Urkunde",
+          "وثيقة رسمية (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Einwohnermeldeamt",
+      "art": "das",
+      "ar": "مكتب تسجيل السكان",
+      "parts": [
+        [
+          "Einwohner",
+          "سكان"
+        ],
+        [
+          "Melde",
+          "تسجيل"
+        ],
+        [
+          "Amt",
+          "مكتب/مصلحة (das)"
+        ]
+      ]
+    },
+    {
+      "word": "Berufserfahrung",
+      "art": "die",
+      "ar": "الخبرة المهنية",
+      "parts": [
+        [
+          "Beruf",
+          "مهنة"
+        ],
+        [
+          "Erfahrung",
+          "خبرة (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Wochenendausflug",
+      "art": "der",
+      "ar": "رحلة عطلة نهاية الأسبوع",
+      "parts": [
+        [
+          "Woche",
+          "أسبوع"
+        ],
+        [
+          "Ende",
+          "نهاية"
+        ],
+        [
+          "Ausflug",
+          "نزهة/رحلة (der)"
+        ]
+      ]
+    },
+    {
+      "word": "Kundenserviceabteilung",
+      "art": "die",
+      "ar": "قسم خدمة العملاء",
+      "parts": [
+        [
+          "Kunde",
+          "عميل"
+        ],
+        [
+          "Service",
+          "خدمة"
+        ],
+        [
+          "Abteilung",
+          "قسم (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Stromverbrauchszähler",
+      "art": "der",
+      "ar": "عدّاد استهلاك الكهرباء",
+      "parts": [
+        [
+          "Strom",
+          "كهرباء"
+        ],
+        [
+          "Verbrauch",
+          "استهلاك"
+        ],
+        [
+          "Zähler",
+          "عدّاد (der)"
+        ]
+      ]
+    },
+    {
+      "word": "Kindertagesstätte",
+      "art": "die",
+      "ar": "حضانة الأطفال (Kita)",
+      "parts": [
+        [
+          "Kinder",
+          "أطفال"
+        ],
+        [
+          "Tag",
+          "يوم"
+        ],
+        [
+          "Stätte",
+          "مكان/دار (die)"
+        ]
+      ]
+    },
+    {
+      "word": "Hausaufgabenheft",
+      "art": "das",
+      "ar": "كراسة الواجبات المنزلية",
+      "parts": [
+        [
+          "Haus",
+          "منزل"
+        ],
+        [
+          "Aufgaben",
+          "واجبات"
+        ],
+        [
+          "Heft",
+          "كراسة (das)"
+        ]
+      ]
+    },
+    {
+      "word": "Flughafensicherheitskontrolle",
+      "art": "die",
+      "ar": "التفتيش الأمني في المطار",
+      "parts": [
+        [
+          "Flughafen",
+          "مطار"
+        ],
+        [
+          "Sicherheit",
+          "أمن"
+        ],
+        [
+          "Kontrolle",
+          "تفتيش (die)"
+        ]
+      ]
+    }
+  ],
+  "satzbau": [
+    {
+      "level": "A1",
+      "rule": "قاعدة V2 (الفعل رقم 2)",
+      "ar": "اليوم أذهب إلى العمل.",
+      "tokens": [
+        "Heute",
+        "gehe",
+        "ich",
+        "zur",
+        "Arbeit."
+      ]
+    },
+    {
+      "level": "A1",
+      "rule": "قوس الجملة (Modalverb)",
+      "ar": "أريد أن أتعلم الألمانية.",
+      "tokens": [
+        "Ich",
+        "möchte",
+        "gerne",
+        "Deutsch",
+        "lernen."
+      ]
+    },
+    {
+      "level": "A1",
+      "rule": "ترتيب النفي (nicht)",
+      "ar": "هو لا يعمل اليوم.",
+      "tokens": [
+        "Er",
+        "arbeitet",
+        "heute",
+        "leider",
+        "nicht."
+      ]
+    },
+    {
+      "level": "A1",
+      "rule": "السؤال بالفعل (Ja/Nein)",
+      "ar": "هل لديك وقت غداً؟",
+      "tokens": [
+        "Hast",
+        "du",
+        "morgen",
+        "Abend",
+        "Zeit?"
+      ]
+    },
+    {
+      "level": "A1",
+      "rule": "أداة الاستفهام + الفعل رقم 2",
+      "ar": "متى يصل القطار إلى برلين؟",
+      "tokens": [
+        "Wann",
+        "kommt",
+        "der",
+        "Zug",
+        "an?"
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "الماضي التام (Perfekt Satzklammer)",
+      "ar": "أمس اشتريت كتاباً جديداً.",
+      "tokens": [
+        "Gestern",
+        "habe",
+        "ich",
+        "ein",
+        "Buch",
+        "gekauft."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "جملة جانبية مع weil (الفعل في الآخر)",
+      "ar": "أتعلم الألمانية لأنني أعمل هنا.",
+      "tokens": [
+        "Ich",
+        "lerne",
+        "Deutsch,",
+        "weil",
+        "ich",
+        "hier",
+        "arbeite."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "TeKaMoLo (زمان ← مكان)",
+      "ar": "أسافر غداً بالقطار إلى ميونخ.",
+      "tokens": [
+        "Ich",
+        "fahre",
+        "morgen",
+        "mit",
+        "dem",
+        "Zug",
+        "nach",
+        "München."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "Dativ قبل Akkusativ",
+      "ar": "أعطي صديقي هدية.",
+      "tokens": [
+        "Ich",
+        "schenke",
+        "meinem",
+        "Freund",
+        "ein",
+        "Geschenk."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "فعل منفصل (Trennbares Verb)",
+      "ar": "الفيلم يبدأ الساعة الثامنة.",
+      "tokens": [
+        "Der",
+        "Film",
+        "fängt",
+        "um",
+        "acht",
+        "Uhr",
+        "an."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "جملة جانبية مع dass",
+      "ar": "أعتقد أن الطقس سيكون جميلاً.",
+      "tokens": [
+        "Ich",
+        "glaube,",
+        "dass",
+        "das",
+        "Wetter",
+        "schön",
+        "wird."
+      ]
+    },
+    {
+      "level": "A2",
+      "rule": "الضمير قبل الاسم",
+      "ar": "أعطيه إياه غداً.",
+      "tokens": [
+        "Ich",
+        "gebe",
+        "es",
+        "ihm",
+        "morgen",
+        "zurück."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "TeKaMoLo كامل (زمان-سبب-كيفية-مكان)",
+      "ar": "أذهب اليوم بسبب المطر بالسيارة إلى المكتب.",
+      "tokens": [
+        "Ich",
+        "fahre",
+        "heute",
+        "wegen",
+        "des",
+        "Regens",
+        "mit",
+        "dem",
+        "Auto",
+        "ins",
+        "Büro."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "جملة شرطية في البداية (Wenn..., V...)",
+      "ar": "إذا كان لدي وقت، سأزورك.",
+      "tokens": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "habe,",
+        "besuche",
+        "ich",
+        "dich."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "obwohl (رغم أن)",
+      "ar": "ذهب للعمل رغم أنه مريض.",
+      "tokens": [
+        "Obwohl",
+        "er",
+        "krank",
+        "war,",
+        "ging",
+        "er",
+        "zur",
+        "Arbeit."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "المبني للمجهول (Passiv)",
+      "ar": "يتم بناء مستشفى جديد هنا.",
+      "tokens": [
+        "Hier",
+        "wird",
+        "ein",
+        "neues",
+        "Krankenhaus",
+        "gebaut."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "um ... zu (لكي)",
+      "ar": "أوفر المال لكي أشتري سيارة.",
+      "tokens": [
+        "Ich",
+        "spare",
+        "Geld,",
+        "um",
+        "ein",
+        "Auto",
+        "zu",
+        "kaufen."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "جملة وصل (Relativsatz)",
+      "ar": "الرجل الذي ساعدني طبيب.",
+      "tokens": [
+        "Der",
+        "Mann,",
+        "der",
+        "mir",
+        "geholfen",
+        "hat,",
+        "ist",
+        "Arzt."
+      ]
+    },
+    {
+      "level": "B1",
+      "rule": "Konjunktiv II (تمنّي مؤدب)",
+      "ar": "أود لو أسكن في شقة أكبر.",
+      "tokens": [
+        "Ich",
+        "würde",
+        "gerne",
+        "in",
+        "einer",
+        "größeren",
+        "Wohnung",
+        "wohnen."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "Je ... desto ...",
+      "ar": "كلما تمرنت أكثر، تحدثت أفضل.",
+      "tokens": [
+        "Je",
+        "mehr",
+        "man",
+        "übt,",
+        "desto",
+        "besser",
+        "spricht",
+        "man."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "تقديم المفعول للتأكيد",
+      "ar": "هذا القرار لن أنساه أبداً.",
+      "tokens": [
+        "Diese",
+        "Entscheidung",
+        "werde",
+        "ich",
+        "niemals",
+        "vergessen."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "nicht nur ... sondern auch",
+      "ar": "هو لا يتحدث الألمانية فقط بل الإنجليزية أيضاً.",
+      "tokens": [
+        "Er",
+        "spricht",
+        "nicht",
+        "nur",
+        "Deutsch,",
+        "sondern",
+        "auch",
+        "Englisch."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "Passiv مع Modalverb",
+      "ar": "يجب تقديم الطلب قبل يوم الجمعة.",
+      "tokens": [
+        "Der",
+        "Antrag",
+        "muss",
+        "bis",
+        "Freitag",
+        "eingereicht",
+        "werden."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "trotz + Genitiv",
+      "ar": "رغم الصعوبات نجحنا في الامتحان.",
+      "tokens": [
+        "Trotz",
+        "der",
+        "Schwierigkeiten",
+        "haben",
+        "wir",
+        "die",
+        "Prüfung",
+        "bestanden."
+      ]
+    },
+    {
+      "level": "B2",
+      "rule": "indem (عن طريق أن)",
+      "ar": "تحسّن نطقك عن طريق الاستماع يومياً.",
+      "tokens": [
+        "Man",
+        "verbessert",
+        "die",
+        "Aussprache,",
+        "indem",
+        "man",
+        "täglich",
+        "zuhört."
+      ]
+    }
+  ],
+  "confusablePairs": [
+    {
+      "pair": "kennen ↔ wissen",
+      "ruleAr": "kennen للأشخاص والأماكن والأشياء (أعرف أحمد/برلين). wissen للمعلومات والحقائق والجمل (أعرف أن...).",
+      "q": "Ich ___ den neuen Arzt sehr gut.",
+      "opts": [
+        "kenne",
+        "weiß"
+      ],
+      "ans": "kenne"
+    },
+    {
+      "pair": "stellen ↔ stehen",
+      "ruleAr": "stellen = يضع شيئاً واقفاً (حركة + Akk). stehen = واقف في مكانه (ثبات + Dat).",
+      "q": "Die Flasche ___ auf dem Tisch.",
+      "opts": [
+        "stellt",
+        "steht"
+      ],
+      "ans": "steht"
+    },
+    {
+      "pair": "legen ↔ liegen",
+      "ruleAr": "legen = يضع شيئاً نائماً/أفقياً (حركة + Akk). liegen = مستلقٍ في مكانه (ثبات + Dat).",
+      "q": "Ich ___ das Buch auf den Tisch.",
+      "opts": [
+        "lege",
+        "liege"
+      ],
+      "ans": "lege"
+    },
+    {
+      "pair": "seit ↔ vor",
+      "ruleAr": "seit = منذ وما زال مستمراً حتى الآن (مضارع). vor = قبل وقت وانتهى في الماضي.",
+      "q": "Ich wohne ___ zwei Jahren in Berlin.",
+      "opts": [
+        "seit",
+        "vor"
+      ],
+      "ans": "seit"
+    },
+    {
+      "pair": "wenn ↔ als ↔ wann",
+      "ruleAr": "als لمرة واحدة في الماضي. wenn للحاضر/المستقبل/المتكرر. wann للسؤال عن الوقت.",
+      "q": "___ ich ein Kind war, lebte ich in Kairo.",
+      "opts": [
+        "Als",
+        "Wenn",
+        "Wann"
+      ],
+      "ans": "Als"
+    },
+    {
+      "pair": "aber ↔ sondern",
+      "ruleAr": "sondern تأتي فقط بعد جملة منفية للتصحيح (ليس كذا بل كذا). aber للاستدراك العادي (لكن).",
+      "q": "Er trinkt keinen Kaffee, ___ Tee.",
+      "opts": [
+        "aber",
+        "sondern"
+      ],
+      "ans": "sondern"
+    },
+    {
+      "pair": "lernen ↔ studieren",
+      "ruleAr": "studieren للدراسة الجامعية فقط. lernen لتعلم لغة أو مهارة أو مذاكرة درس.",
+      "q": "Ich ___ jeden Tag Deutsch.",
+      "opts": [
+        "lerne",
+        "studiere"
+      ],
+      "ans": "lerne"
+    },
+    {
+      "pair": "hören ↔ zuhören",
+      "ruleAr": "hören = يسمع (صوت/موسيقى). zuhören = يُنصت بتركيز لشخص (+ Dativ).",
+      "q": "Bitte ___ dem Lehrer aufmerksam ___!",
+      "opts": [
+        "hör ... zu",
+        "höre ... an"
+      ],
+      "ans": "hör ... zu"
+    },
+    {
+      "pair": "sehen ↔ aussehen",
+      "ruleAr": "sehen = يرى. aussehen = يبدو شكله/مظهره.",
+      "q": "Du ___ heute sehr müde ___.",
+      "opts": [
+        "siehst ... aus",
+        "siehst ... an"
+      ],
+      "ans": "siehst ... aus"
+    },
+    {
+      "pair": "sprechen ↔ sagen ↔ reden",
+      "ruleAr": "sprechen = يتحدث لغة أو مع شخص. sagen = يقول كلاماً محدداً. reden = يدردش.",
+      "q": "Kannst du mir bitte die Wahrheit ___?",
+      "opts": [
+        "sagen",
+        "sprechen"
+      ],
+      "ans": "sagen"
+    },
+    {
+      "pair": "bis ↔ nach ↔ zu",
+      "ruleAr": "nach للدول والمدن وnach Hause. zu للأشخاص والأماكن داخل المدينة (zum Arzt). bis = حتى.",
+      "q": "Ich gehe heute Nachmittag ___ Arzt.",
+      "opts": [
+        "zum",
+        "nach"
+      ],
+      "ans": "zum"
+    },
+    {
+      "pair": "in ↔ auf ↔ an",
+      "ruleAr": "in داخل مكان مغلق، auf فوق سطح/أرض مفتوحة، an ملاصق لحافة/شاطئ/محطة.",
+      "q": "Das Bild hängt ___ der Wand.",
+      "opts": [
+        "an",
+        "auf"
+      ],
+      "ans": "an"
+    },
+    {
+      "pair": "machen ↔ tun",
+      "ruleAr": "machen للأعمال والأنشطة العملية (Hausaufgaben, Sport). tun في تعبيرات ثابتة (weh tun, leid tun).",
+      "q": "Mein Kopf ___ mir heute sehr weh.",
+      "opts": [
+        "tut",
+        "macht"
+      ],
+      "ans": "tut"
+    },
+    {
+      "pair": "bekommen ↔ werden",
+      "ruleAr": "فخ إنجليزي! bekommen = يحصل على (get) وليس يصبح! werden = يصبح (become).",
+      "q": "Ich möchte später Arzt ___.",
+      "opts": [
+        "werden",
+        "bekommen"
+      ],
+      "ans": "werden"
+    },
+    {
+      "pair": "bringen ↔ mitnehmen",
+      "ruleAr": "bringen = يُحضر شيئاً لمكان آخر أو لشخص. mitnehmen = يأخذ شيئاً معه وهو خارج.",
+      "q": "Kannst du mir bitte ein Glas Wasser ___?",
+      "opts": [
+        "bringen",
+        "mitnehmen"
+      ],
+      "ans": "bringen"
+    },
+    {
+      "pair": "suchen ↔ finden",
+      "ruleAr": "suchen = يبحث عن (لا تستخدم für معها!). finden = يجد.",
+      "q": "Ich ___ seit einer Woche eine Wohnung.",
+      "opts": [
+        "suche",
+        "finde"
+      ],
+      "ans": "suche"
+    },
+    {
+      "pair": "vergessen ↔ verlieren",
+      "ruleAr": "vergessen = ينسى (في عقله أو نسي إحضاره). verlieren = يضيّع شيئاً أو يخسر مباراة.",
+      "q": "Oh nein, ich habe meinen Schlüssel ___!",
+      "opts": [
+        "verloren",
+        "vergessen"
+      ],
+      "ans": "verloren"
+    },
+    {
+      "pair": "fragen ↔ bitten",
+      "ruleAr": "fragen = يسأل سؤالاً. bitten (um) = يطلب طلباً بأدب.",
+      "q": "Darf ich Sie um Hilfe ___?",
+      "opts": [
+        "bitten",
+        "fragen"
+      ],
+      "ans": "bitten"
+    },
+    {
+      "pair": "kosten ↔ bezahlen",
+      "ruleAr": "kosten للسلعة (يكلف). bezahlen للشخص (يدفع).",
+      "q": "Wie viel ___ dieses Buch?",
+      "opts": [
+        "kostet",
+        "bezahlt"
+      ],
+      "ans": "kostet"
+    },
+    {
+      "pair": "allein ↔ einsam",
+      "ruleAr": "allein = بمفرده (حقيقة محايدة). einsam = يشعر بالوحدة (شعور حزين).",
+      "q": "Ich wohne ___, aber ich fühle mich nicht ___.",
+      "opts": [
+        "allein / einsam",
+        "einsam / allein"
+      ],
+      "ans": "allein / einsam"
+    }
+  ],
+  "redemittelPanic": {
+    "كسب وقت للتفكير": [
+      {
+        "de": "Das ist eine sehr gute Frage, lassen Sie mich kurz überlegen.",
+        "ar": "ده سؤال ممتاز جداً، اسمحلي أفكر لحظة."
+      },
+      {
+        "de": "Moment mal, wie sage ich das am besten auf Deutsch?",
+        "ar": "لحظة واحدة، أقولها إزاي بأفضل شكل بالألماني؟"
+      },
+      {
+        "de": "Ehrlich gesagt habe ich darüber noch nicht genau nachgedacht.",
+        "ar": "بصراحة مفكرتش في الموضوع ده بدقة قبل كده."
+      },
+      {
+        "de": "Also, wenn ich so darüber nachdenke, würde ich sagen, dass...",
+        "ar": "طيب، لما أفكر في الموضوع ده، هقول إن..."
+      },
+      {
+        "de": "Einerseits stimmt das, andererseits muss man beachten, dass...",
+        "ar": "من ناحية ده صح، ومن ناحية تانية لازم نراعي إن..."
+      },
+      {
+        "de": "Das hängt ganz von der Situation ab.",
+        "ar": "ده بيعتمد تماماً على الموقف."
+      },
+      {
+        "de": "Mir fällt das genaue Wort gerade nicht ein, ich meine...",
+        "ar": "الكلمة الدقيقة مش جاية في بالي حالياً، أقصد..."
+      },
+      {
+        "de": "Kurz gesagt: Es geht darum, dass...",
+        "ar": "باختصار: الموضوع بيدور حوالين إن..."
+      },
+      {
+        "de": "Ich würde das folgendermaßen erklären...",
+        "ar": "ممكن أشرح ده بالشكل التالي..."
+      },
+      {
+        "de": "Gute Frage! Spontan fällt mir dazu ein, dass...",
+        "ar": "سؤال حلو! أول حاجة جت في بالي هي إن..."
+      },
+      {
+        "de": "Lass mich kurz meine Gedanken ordnen.",
+        "ar": "سيبني أرتب أفكاري ثانية."
+      },
+      {
+        "de": "Grundsätzlich denke ich, dass...",
+        "ar": "بشكل مبدئي أعتقد إن..."
+      },
+      {
+        "de": "Um ganz ehrlich zu sein...",
+        "ar": "عشان أكون صريح تماماً..."
+      }
+    ],
+    "الاعتراض بأدب": [
+      {
+        "de": "Da bin ich leider anderer Meinung.",
+        "ar": "للأسف لي رأي مختلف في النقطة دي."
+      },
+      {
+        "de": "Ich verstehe deinen Punkt, aber ich sehe das etwas anders.",
+        "ar": "فاهم نقطتك، لكن شايف الموضوع بشكل مختلف شوية."
+      },
+      {
+        "de": "Das stimmt zwar zum Teil, jedoch darf man nicht vergessen, dass...",
+        "ar": "ده صحيح جزئياً، لكن مينفعش ننسى إن..."
+      },
+      {
+        "de": "Da hast du recht, aber hast du auch bedacht, dass...?",
+        "ar": "عندك حق، لكن هل أخدت في بالك إن...؟"
+      },
+      {
+        "de": "Ich bin mir da nicht ganz sicher, ob das wirklich funktioniert.",
+        "ar": "مش متأكد تماماً هل ده هينفع فعلاً ولا لأ."
+      },
+      {
+        "de": "Das klingt gut, aber ich befürchte, es könnte zu teuer sein.",
+        "ar": "الفكرة حلوة، لكن خايف تكون غالية زيادة."
+      },
+      {
+        "de": "Gegen diesen Vorschlag spricht meiner Meinung nach, dass...",
+        "ar": "اللي ضد الاقتراح ده في رأيي هو إن..."
+      },
+      {
+        "de": "Ich sehe das eher kritisch.",
+        "ar": "ببص للموضوع ده بنظرة نقدية شوية."
+      },
+      {
+        "de": "Da muss ich dir leider widersprechen.",
+        "ar": "للأسف مضطر أختلف معاك هنا."
+      },
+      {
+        "de": "Das wäre für mich nicht die beste Lösung.",
+        "ar": "ده مش هيكون أفضل حل بالنسبة لي."
+      },
+      {
+        "de": "Ich hätte da einen kleinen Einwand.",
+        "ar": "عندي اعتراض بسيط هنا."
+      },
+      {
+        "de": "Könnte das nicht problematisch werden?",
+        "ar": "مش ممكن ده يعمل مشكلة؟"
+      },
+      {
+        "de": "Im Prinzip ja, aber in der Praxis ist es schwierig.",
+        "ar": "من حيث المبدأ أيوه، لكن عملياً صعب."
+      }
+    ],
+    "تقديم اقتراح وبديل": [
+      {
+        "de": "Ich schlage vor, dass wir zuerst... besprechen.",
+        "ar": "بقترح إننا نناقش الأول..."
+      },
+      {
+        "de": "Wie wäre es, wenn wir stattdessen... machen?",
+        "ar": "إيه رأيك لو عملنا بدل كده...؟"
+      },
+      {
+        "de": "Hättest du Lust, am Samstag...?",
+        "ar": "عندك مزاج يوم السبت نعمل...؟"
+      },
+      {
+        "de": "Wir könnten doch einfach... organisieren.",
+        "ar": "ممكن ببساطة ننظم..."
+      },
+      {
+        "de": "Eine gute Alternative wäre...",
+        "ar": "البديل الكويس هيكون..."
+      },
+      {
+        "de": "Was hältst du von der Idee, dass wir...?",
+        "ar": "إيه رأيك في فكرة إننا...؟"
+      },
+      {
+        "de": "Lass uns einen Kompromiss finden!",
+        "ar": "يلا نلاقي حل وسط!"
+      },
+      {
+        "de": "Ich kann mich gerne um... kümmern, wenn du... übernimmst.",
+        "ar": "ممكن أتولى أنا... لو إنت تمسك..."
+      },
+      {
+        "de": "Wollen wir uns darauf einigen, dass...?",
+        "ar": "نتفق على إن...؟"
+      },
+      {
+        "de": "Das passt mir perfekt! Wann treffen wir uns?",
+        "ar": "ده مناسبني جداً! نتقابل إمتى؟"
+      },
+      {
+        "de": "Am besten machen wir eine kleine Liste.",
+        "ar": "أحسن حاجة نعمل قائمة صغيرة."
+      },
+      {
+        "de": "Könnten wir den Termin vielleicht um eine Stunde verschieben?",
+        "ar": "ممكن نأجل الموعد ساعة؟"
+      },
+      {
+        "de": "Super Idee, da bin ich sofort dabei!",
+        "ar": "فكرة رائعة، أنا معاك فوراً!"
+      }
+    ],
+    "بدء وختم العرض (Vortrag)": [
+      {
+        "de": "Hallo zusammen! Heute möchte ich über das Thema «...» sprechen.",
+        "ar": "أهلاً بكم جميعاً! النهارده حابب أتكلم عن موضوع..."
+      },
+      {
+        "de": "Mein Vortrag besteht aus folgenden Teilen: Zuerst..., dann..., zum Schluss...",
+        "ar": "عرضي بيتكون من الأجزاء التالية: أولاً...، ثم...، وأخيراً..."
+      },
+      {
+        "de": "Ich habe dieses Thema gewählt, weil es mich persönlich sehr interessiert.",
+        "ar": "اخترت الموضوع ده لأنه يهمني شخصياً جداً."
+      },
+      {
+        "de": "Zunächst möchte ich von meinen eigenen Erfahrungen berichten.",
+        "ar": "في البداية حابب أحكي عن تجاربي الشخصية."
+      },
+      {
+        "de": "Kommen wir nun zur Situation in meinem Heimatland Ägypten.",
+        "ar": "ننتقل الآن للوضع في بلدي مصر."
+      },
+      {
+        "de": "Jetzt möchte ich die Vor- und Nachteile näher beleuchten.",
+        "ar": "دلوقتي حابب أوضح المميزات والعيوب أكتر."
+      },
+      {
+        "de": "Ein großer Vorteil ist zweifellos, dass...",
+        "ar": "من أكبر المميزات بلا شك إن..."
+      },
+      {
+        "de": "Als Nachteil sehe ich allerdings, dass...",
+        "ar": "لكن بشوف كعيب إن..."
+      },
+      {
+        "de": "Zusammenfassend lässt sich sagen, dass...",
+        "ar": "وختاماً يمكن القول إن..."
+      },
+      {
+        "de": "Damit komme ich zum Ende meines Vortrags.",
+        "ar": "وبكده أكون وصلت لنهاية عرضي."
+      },
+      {
+        "de": "Vielen Dank für Ihre Aufmerksamkeit!",
+        "ar": "شكراً جزيلاً لحسن استماعكم!"
+      },
+      {
+        "de": "Wenn Sie noch Fragen haben, beantworte ich sie sehr gerne.",
+        "ar": "لو عندكم أي أسئلة يسعدني جداً أجاوب عليها."
+      },
+      {
+        "de": "Vielen Dank für deinen interessanten Vortrag!",
+        "ar": "شكراً جزيلاً على عرضك الشيق!"
+      }
+    ],
+    "إبداء الرأي والمقارنة": [
+      {
+        "de": "Meiner Meinung nach spielt... eine sehr wichtige Rolle.",
+        "ar": "في رأيي بيلعب... دور مهم جداً."
+      },
+      {
+        "de": "Ich bin fest davon überzeugt, dass...",
+        "ar": "أنا مقتنع تماماً إن..."
+      },
+      {
+        "de": "Aus meiner Sicht ist es entscheidend, dass...",
+        "ar": "من وجهة نظري الحاسم هو إن..."
+      },
+      {
+        "de": "Im Vergleich zu früher hat sich vieles verändert.",
+        "ar": "بالمقارنة بزمان، حاجات كتير اتغيرت."
+      },
+      {
+        "de": "Bei uns in Ägypten ist es üblich, dass...",
+        "ar": "عندنا في مصر من المعتاد إن..."
+      },
+      {
+        "de": "In Deutschland dagegen legt man großen Wert auf...",
+        "ar": "أما في ألمانيا في المقابل بيهتموا جداً بـ..."
+      },
+      {
+        "de": "Ich persönlich bevorzuge..., weil...",
+        "ar": "أنا شخصياً بفضّل... لأن..."
+      },
+      {
+        "de": "Ein gutes Beispiel dafür ist...",
+        "ar": "مثال كويس على ده هو..."
+      },
+      {
+        "de": "Es ist offensichtlich, dass...",
+        "ar": "من الواضح إن..."
+      },
+      {
+        "de": "Für mich steht fest, dass...",
+        "ar": "بالنسبة لي المؤكد هو إن..."
+      },
+      {
+        "de": "Man sollte beide Seiten der Medaille betrachten.",
+        "ar": "لازم نبص للوجهين بتوع العملة."
+      },
+      {
+        "de": "Das Wichtigste dabei ist...",
+        "ar": "أهم حاجة في الموضوع ده هي..."
+      },
+      {
+        "de": "Ich finde es besonders positiv, dass...",
+        "ar": "بشوف إنه إيجابي جداً إن..."
+      },
+      {
+        "de": "Trotzdem darf man die Risiken nicht unterschätzen.",
+        "ar": "ومع ذلك مينفعش نقلل من المخاطر."
+      }
+    ],
+    "الاستفسار وطلب التوضيح": [
+      {
+        "de": "Entschuldigung, könnten Sie die Frage bitte noch einmal wiederholen?",
+        "ar": "معذرة، ممكن حضرتك تعيد السؤال مرة تانية؟"
+      },
+      {
+        "de": "Könnten Sie bitte etwas langsamer sprechen?",
+        "ar": "ممكن تتكلم أبطأ شوية لو سمحت؟"
+      },
+      {
+        "de": "Habe ich das richtig verstanden, dass Sie... meinen?",
+        "ar": "هل فهمت صح إن حضرتك تقصد...؟"
+      },
+      {
+        "de": "Was genau meinst du mit diesem Punkt?",
+        "ar": "تقصد إيه بالظبط بالنقطة دي؟"
+      },
+      {
+        "de": "Darf ich dazu noch eine kurze Frage stellen?",
+        "ar": "ممكن أسأل سؤال قصير بخصوص ده؟"
+      },
+      {
+        "de": "Könntest du mir ein konkretes Beispiel nennen?",
+        "ar": "ممكن تديني مثال محدد؟"
+      },
+      {
+        "de": "Wie siehst du das eigentlich?",
+        "ar": "إنت شايف الموضوع ده إزاي بالمناسبة؟"
+      },
+      {
+        "de": "Welche Erfahrungen hast du damit gemacht?",
+        "ar": "إيه تجاربك مع الموضوع ده؟"
+      },
+      {
+        "de": "Verstehe ich dich richtig?",
+        "ar": "أنا فاهمك صح؟"
+      },
+      {
+        "de": "Können wir das kurz klären?",
+        "ar": "ممكن نوضح النقطة دي سريعاً؟"
+      },
+      {
+        "de": "Gibt es dazu noch weitere Informationen?",
+        "ar": "هل فيه معلومات إضافية بخصوص ده؟"
+      },
+      {
+        "de": "Wie hoch wären ungefähr die Kosten?",
+        "ar": "التكلفة هتكون حوالي كام تقريباً؟"
+      },
+      {
+        "de": "Wann genau findet das statt?",
+        "ar": "ده هيحصل إمتى بالظبط؟"
+      },
+      {
+        "de": "Danke für die Erklärung, jetzt ist es mir klar!",
+        "ar": "شكراً على التوضيح، دلوقتي الصورة وضحتلي!"
+      }
+    ]
+  }
+}

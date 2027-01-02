@@ -1,0 +1,3352 @@
+[
+  {
+    "id": "tat_a1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Selamlaşma ve Günlük İfadeler",
+    "titleDe": "Alltag & kurze Sätze",
+    "topic": "Günlük konuşma için kısa cümleler",
+    "durationSec": 66,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich wohne hier.",
+        "tr": "Ben burada yaşıyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34465.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34465.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/444985"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte beeil dich!",
+        "tr": "Lütfen acele et!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34977.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34977.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/454208"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wie geht es euch?",
+        "tr": "Nasılsınız?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745154.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745154.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/901351"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Kannst du kommen?",
+        "tr": "Gelebilir misin?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69353.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69353.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1313789"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Komm bitte wieder.",
+        "tr": "Lütfen tekrar gel.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69539.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314890"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte sag es mir.",
+        "tr": "Lütfen bana söyle.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69487.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314661"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Bitte schau mich an.",
+        "tr": "Lütfen bana bak.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/46383.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/46383.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/876440"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Was ist mit morgen?",
+        "tr": "Yarına ne dersin?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70615.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1341999"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wie war deine Nacht?",
+        "tr": "Gecen nasıl geçti?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70616.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1342000"
+      },
+      {
+        "s": 0,
+        "e": 1260,
+        "de": "Ich wohne in der Stadt.",
+        "tr": "Şehirde yaşıyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690564.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690564.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/931308"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich wohne auf dem Land.",
+        "tr": "Kırsalda yaşıyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690565.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690565.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/942314"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich komme nach Hause.",
+        "tr": "Eve geliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745442.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745442.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2661004"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Ev, Yemek ve Zaman",
+    "titleDe": "Zuhause, Essen & Zeit",
+    "topic": "Ev, yemek ve zaman hakkında basit cümleler",
+    "durationSec": 67,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Sie essen Äpfel.",
+        "tr": "Elma yiyorlar.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34744.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34744.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450538"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich esse einen Apfel.",
+        "tr": "Bir elma yiyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690556.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690556.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/451361"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Räum den Tisch ab.",
+        "tr": "Masayı topla.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34846.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34846.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/452677"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Lies dieses Buch.",
+        "tr": "Bu kitabı oku.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/35258.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/35258.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/458605"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Dieses Buch ist neu.",
+        "tr": "Bu kitap yeni.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/40357.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/40357.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/586952"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Das ist meine Küche.",
+        "tr": "Bu benim mutfağım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745091.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745091.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/613643"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wessen Zimmer ist das?",
+        "tr": "Bu kimin odası?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745081.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745081.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/516039"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Der Kaffee ist bitter.",
+        "tr": "Kahve acı.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690570.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690570.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1133943"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Das Essen ist kalt.",
+        "tr": "Yemek soğuk.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69526.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69526.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314800"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Die Uhr geht falsch.",
+        "tr": "Saat yanlış çalışıyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/44127.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/44127.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/722071"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich habe morgen Nachmittag Zeit.",
+        "tr": "Yarın öğleden sonra vaktim var.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/633604"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Ich hatte Hunger.",
+        "tr": "Acıkmıştım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/45807.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/45807.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/837344"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Ulaşım, Alışveriş ve Seyahat",
+    "titleDe": "Reisen, Bus & Einkaufen",
+    "topic": "Otobüs/tren yolculuğu ve alışveriş soruları",
+    "durationSec": 71,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Er kam mit dem Bus.",
+        "tr": "Otobüsle geldi.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69435.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69435.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314530"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ist das Frühstück im Preis enthalten?",
+        "tr": "Kahvaltı fiyata dahil mi?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745057.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745057.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/370210"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo kann ich es kaufen?",
+        "tr": "Nereden satın alabilirim?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745280.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745280.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1693831"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Verzeihung, was kosten diese hier?",
+        "tr": "Affedersiniz, bunların fiyatı ne?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745619.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745619.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3868186"
+      },
+      {
+        "s": 0,
+        "e": 1908,
+        "de": "Wie soll ich die Rückfahrt bezahlen?",
+        "tr": "Dönüş biletini nasıl ödeyeyim?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694859.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694859.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361701"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Lass uns zusammen zum Bahnhof gehen.",
+        "tr": "Tren istasyonuna birlikte gidelim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694909.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694909.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432430"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Wie oft kommt der Bus?",
+        "tr": "Otobüs ne sıklıkla geliyor?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695037.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695037.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220735"
+      },
+      {
+        "s": 0,
+        "e": 2916,
+        "de": "Hast du schonmal dein Gepäck am Flughafen verloren?",
+        "tr": "Havalimanında bagajını hiç kaybettin mi?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746670.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746670.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220880"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Dieses Zimmer ist zu klein.",
+        "tr": "Bu oda çok küçük.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8332795"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wo ist mein Ticket?",
+        "tr": "Biletim nerede?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698527.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698527.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333048"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Ich bin mit dem Zug gekommen.",
+        "tr": "Trenle geldim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698539.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8334945"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Von welchem Flughafen fliege ich ab?",
+        "tr": "Hangi havalimanından uçuyorum?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708173.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708173.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8360801"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Duygular, Sağlık ve Rutin",
+    "titleDe": "Gefühle, Gesundheit & Alltag",
+    "topic": "Duyguları ve günlük etkinlikleri ifade etme",
+    "durationSec": 72,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Warum bist du so traurig?",
+        "tr": "Neden bu kadar üzgünsün?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/518625"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ich habe ihn gestern getroffen.",
+        "tr": "Onunla dün karşılaştım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745087.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745087.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/562115"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich gehe nach dem Abendessen raus.",
+        "tr": "Akşam yemeğinden sonra dışarı çıkıyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745141.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745141.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/790176"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Iss deine Suppe, bevor sie kalt wird.",
+        "tr": "Çorbanı soğumadan iç.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745184.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745184.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1071851"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Nach dem Aufstehen bin ich schwimmen gegangen.",
+        "tr": "Kalktıktan sonra yüzmeye gittim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745208.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745208.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1248072"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Hab keine Angst, Fehler zu machen.",
+        "tr": "Hata yapmaktan korkma.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745219.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745219.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1334417"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Das hier ist ein Krankenhaus.",
+        "tr": "Burası bir hastane.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745250.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745250.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1537613"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Hab keine Angst, Neues auszuprobieren.",
+        "tr": "Yeni şeyler denemekten korkma.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745320.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745320.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1913829"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ich würde jetzt gern schlafen gehen.",
+        "tr": "Şimdi uyumak isterdim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745344.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745344.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2044318"
+      },
+      {
+        "s": 0,
+        "e": 1764,
+        "de": "Wer hat diesen Kuchen gebacken?",
+        "tr": "Bu keki kim yaptı?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745464.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745464.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2876648"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Ich bin mit meinem Hund spazieren gegangen.",
+        "tr": "Köpeğimle yürüyüşe çıktım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746171.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746171.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6945812"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Ich habe den ganzen Tag geschlafen.",
+        "tr": "Bütün gün uyudum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746218.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746218.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7289977"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "İş, Planlar ve Fikirler",
+    "titleDe": "Arbeit, Pläne & Meinungen",
+    "topic": "Fikir, sebep ve gelecek planlarını paylaşma",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 2700,
+        "de": "Würde es Sie stören, wenn ich den Fernseher leiser stelle?",
+        "tr": "Televizyonu kıssam rahatsız olur musunuz?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745181.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745181.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1030891"
+      },
+      {
+        "s": 0,
+        "e": 2340,
+        "de": "Bist du der Meinung, dass Englisch schwer ist?",
+        "tr": "İngilizcenin zor olduğunu düşünüyor musun?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745302.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745302.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1786259"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fürchte, dass Ihr Plan nicht funktionieren wird.",
+        "tr": "Korkarım planınız işe yaramayacak.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745829.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745829.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6487372"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich habe da drei Monate lang gearbeitet.",
+        "tr": "Orada üç ay çalıştım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745835.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745835.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6569366"
+      },
+      {
+        "s": 0,
+        "e": 2592,
+        "de": "Ich hab mich gefragt, was deine Meinung geändert hat.",
+        "tr": "Fikrini neyin değiştirdiğini merak ettim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746249.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746249.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337546"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fuhr nach Hause, weil es schon spät war.",
+        "tr": "Geç olduğu için eve döndüm.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746263.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746263.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7345222"
+      },
+      {
+        "s": 0,
+        "e": 2196,
+        "de": "Ich wäre dir dankbar, wenn du das tätest.",
+        "tr": "Bunu yaparsan sana minnettar olurum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746339.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746339.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7421859"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Es stört mich nicht, wenn du hier bleibst.",
+        "tr": "Burada kalman beni rahatsız etmez.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694929.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694929.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432510"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "Sosyal Hayat ve Yardımlaşma",
+    "titleDe": "Gespräche & Miteinander",
+    "topic": "İnsanlarla iletişim, yardım ve buluşmalar",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3060,
+        "de": "Erfolg wird nicht notwendigerweise am Geld gemessen.",
+        "tr": "Başarı her zaman parayla ölçülmez.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7706429"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Hast du die Lösung zu dem Problem gefunden.",
+        "tr": "Sorunun çözümünü buldun mu?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695083.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695083.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220876"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Stört es dich, wenn ich mit dir gehe?",
+        "tr": "Seninle gelirsem rahatsız olur musun?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695222.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695222.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237726"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Wo waren Sie im Frühling im Urlaub?",
+        "tr": "İlkbaharda tatilde neredeydiniz?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708129.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708129.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333284"
+      },
+      {
+        "s": 0,
+        "e": 2664,
+        "de": "Wenn du nicht zur Party gehen willst, musst du nicht.",
+        "tr": "Partiye gitmek istemiyorsan gitmek zorunda değilsin.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745245.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745245.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1516383"
+      },
+      {
+        "s": 0,
+        "e": 2556,
+        "de": "Ich werde mich nach meiner Rückkehr mit ihm treffen.",
+        "tr": "Döndükten sonra onunla buluşacağım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745387.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745387.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2251871"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich werde dir helfen, solang ich lebe.",
+        "tr": "Yaşadığım sürece sana yardım edeceğim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745487.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3028187"
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Gerçek Alman Sesleri — Günlük Karışım (1)",
+    "titleDe": "Alltagssätze von Muttersprachlern 1",
+    "topic": "Doğal Alman aksanlarıyla dinleme pratiği",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_1.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5105,
+        "de": "Kettenbriefe leite ich aus Prinzip nicht weiter.",
+        "tr": "İlke gereği zincir mesajları iletmem."
+      },
+      {
+        "s": 5105,
+        "e": 14293,
+        "de": "Plaaz besitzt einen Bahnhof an den Bahnstrecken Rostock–Neustrelitz und Plaaz–Güstrow.",
+        "tr": "Plaaz, Rostock–Neustrelitz ve Plaaz–Güstrow hatlarında bir tren istasyonuna sahiptir."
+      },
+      {
+        "s": 14293,
+        "e": 19398,
+        "de": "Des Deutschen Volkes Edelstein.",
+        "tr": "Alman halkının mücevheri."
+      },
+      {
+        "s": 19398,
+        "e": 25524,
+        "de": "Das war im September letzten Jahres.",
+        "tr": "Bu geçen yılın eylül ayındaydı."
+      },
+      {
+        "s": 25974,
+        "e": 28074,
+        "de": "Ach du Schreck!",
+        "tr": "Eyvah, korktum!"
+      },
+      {
+        "s": 28074,
+        "e": 30174,
+        "de": "Hilf mir mal.",
+        "tr": "Bana bir el at."
+      },
+      {
+        "s": 30174,
+        "e": 34374,
+        "de": "Der Strahl wird in kleinste Partikel zerstäubt.",
+        "tr": "Akış en küçük parçacıklara ayrıştırılır."
+      },
+      {
+        "s": 37524,
+        "e": 43824,
+        "de": "Vor der Kirche befindet sich ein Taufstein, in den Menschendarstellungen und Symbole eingearbeitet sind.",
+        "tr": "Kilisenin önünde insan figürleri ve semboller işlenmiş bir vaftiz taşı bulunur."
+      },
+      {
+        "s": 45924,
+        "e": 50286,
+        "de": "Eine entsprechende Satzung besteht beispielsweise in Lüneburg.",
+        "tr": "Benzer bir tüzük örneğin Lüneburg'da mevcuttur."
+      },
+      {
+        "s": 50736,
+        "e": 56796,
+        "de": "Dieser Anblick zog zahlreiche Neugierige an.",
+        "tr": "Bu manzara pek çok meraklıyı çekti."
+      },
+      {
+        "s": 56796,
+        "e": 62857,
+        "de": "In diesen drei Action-Filmen werden Themen des modernen organisierten Verbrechens behandelt.",
+        "tr": "Bu üç aksiyon filmi modern organize suç konularını işliyor."
+      },
+      {
+        "s": 64877,
+        "e": 70937,
+        "de": "Fördern bedeutet natürlich auch immer eine gewisse finanzielle Unterstützung.",
+        "tr": "Desteklemek elbette her zaman belirli bir mali katkı da demektir."
+      },
+      {
+        "s": 70937,
+        "e": 74978,
+        "de": "Was hat sich darüber hinaus verändert?",
+        "tr": "Bunun dışında neler değişti?"
+      },
+      {
+        "s": 76998,
+        "e": 80028,
+        "de": "Karim eröffnet.",
+        "tr": "Karim açılışı yapıyor."
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Gerçek Alman Sesleri — Günlük Karışım (2)",
+    "titleDe": "Alltagssätze von Muttersprachlern 2",
+    "topic": "Alman gönüllülerin seslendirdiği farklı konular",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_2.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5189,
+        "de": "Wie lange ist der letzte Ölwechsel her?",
+        "tr": "Son yağ değişimi ne kadar önce yapıldı?"
+      },
+      {
+        "s": 5189,
+        "e": 8302,
+        "de": "Keine Ahnung.",
+        "tr": "Hiçbir fikrim yok."
+      },
+      {
+        "s": 8302,
+        "e": 16603,
+        "de": "Auch die am Platz liegende Kindertagesstätte trägt den Namen der beiden Kinder.",
+        "tr": "Meydandaki kreş de iki çocuğun adını taşıyor."
+      },
+      {
+        "s": 16603,
+        "e": 21792,
+        "de": "Zwei Softball-Spieler versuchen, einen Ball zu fangen.",
+        "tr": "İki softbol oyuncusu bir topu yakalamaya çalışıyor."
+      },
+      {
+        "s": 22242,
+        "e": 26307,
+        "de": "Dieses Maß wird in Zoll angegeben.",
+        "tr": "Bu ölçü inç cinsinden verilir."
+      },
+      {
+        "s": 30372,
+        "e": 35454,
+        "de": "Aus den Prozessakten der Hexenverfolgung sind keine authentischen Rezepte bekannt.",
+        "tr": "O tarihsel dava kayıtlarından özgün tarifler bilinmiyor."
+      },
+      {
+        "s": 37486,
+        "e": 42568,
+        "de": "Ein großer Teil der Conciergerie wird heute für die Pariser Gerichte genutzt.",
+        "tr": "Conciergerie'nin büyük bölümü bugün Paris mahkemeleri için kullanılıyor."
+      },
+      {
+        "s": 45616,
+        "e": 48665,
+        "de": "Weshalb möchtest du nach Bergheim?",
+        "tr": "Neden Bergheim'a gitmek istiyorsun?"
+      },
+      {
+        "s": 49681,
+        "e": 51714,
+        "de": "Auflage des Wettbewerbes.",
+        "tr": "Yarışmanın baskısı / dönemi."
+      },
+      {
+        "s": 52164,
+        "e": 56364,
+        "de": "Alle Mitgliedstaaten profitieren direkt oder indirekt.",
+        "tr": "Tüm üye devletler doğrudan veya dolaylı olarak yararlanır."
+      },
+      {
+        "s": 57414,
+        "e": 62664,
+        "de": "Der Pfarrhof war von da an von Weltgeistlichen bewohnt.",
+        "tr": "O tarihten sonra papaz evi din adamlarınca mesken tutuldu."
+      },
+      {
+        "s": 63714,
+        "e": 66864,
+        "de": "Konstantinopel war die Hauptstadt des Byzantinischen Reichs.",
+        "tr": "Konstantinopolis, Bizans İmparatorluğu'nun başkentiydi."
+      },
+      {
+        "s": 67914,
+        "e": 71064,
+        "de": "Sie muss Folge leisten.",
+        "tr": "Uymak / itaat etmek zorunda."
+      },
+      {
+        "s": 72114,
+        "e": 79680,
+        "de": "Sie gehört der Verbandsgemeinde Südeifel an und liegt am Naturschutzgebiet Ourschleife-Falkenstein.",
+        "tr": "Südeifel bölgesine bağlıdır ve Ourschleife-Falkenstein doğa koruma alanının yanında yer alır."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Gerçek Almanca — Toplum ve Yaşam (1)",
+    "titleDe": "Stimmen & Akzente 1",
+    "topic": "Doğal aksanlarla orta düzey cümleler",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_1.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4200,
+        "de": "Macht euch nur darüber lustig.",
+        "tr": "İstediğiniz kadar dalga geçin."
+      },
+      {
+        "s": 5250,
+        "e": 9450,
+        "de": "Abschließend möchte ich Ihnen gerne etwas sehr Wichtiges mitteilen.",
+        "tr": "Son olarak size çok önemli bir şey söylemek istiyorum."
+      },
+      {
+        "s": 10500,
+        "e": 16800,
+        "de": "Inhaltlich gesehen hat die Kommission noch eine Bringschuld.",
+        "tr": "İçerik açısından komisyonun hâlâ yerine getirmesi gereken bir borcu var."
+      },
+      {
+        "s": 19950,
+        "e": 25524,
+        "de": "Dieses Rittergut wird heute für private Wohnzwecke genutzt.",
+        "tr": "Bu eski malikane bugün özel konut olarak kullanılıyor."
+      },
+      {
+        "s": 25974,
+        "e": 33037,
+        "de": "Seine ersten vier Lebensjahre verbrachte er in seinem Geburtsort.",
+        "tr": "Hayatının ilk dört yılını doğduğu yerde geçirdi."
+      },
+      {
+        "s": 33037,
+        "e": 39091,
+        "de": "Außerdem gibt es ein Röhrenwerk und Betriebe der Bauwirtschaft.",
+        "tr": "Ayrıca bir boru fabrikası ve inşaat sektörü işletmeleri vardır."
+      },
+      {
+        "s": 39091,
+        "e": 44136,
+        "de": "Die Romane erschienen im Kelter Verlag.",
+        "tr": "Romanlar Kelter Yayınevi'nden çıktı."
+      },
+      {
+        "s": 44136,
+        "e": 50190,
+        "de": "Er ist verheiratet und hat fünf Kinder.",
+        "tr": "Evli ve beş çocuğu var."
+      },
+      {
+        "s": 50640,
+        "e": 57821,
+        "de": "Nach nur ein paar gespielten Partien zog sich die Mannschaft aber vom Spielbetrieb zurück.",
+        "tr": "Sadece birkaç maç oynadıktan sonra takım ligden çekildi."
+      },
+      {
+        "s": 57821,
+        "e": 61924,
+        "de": "Ein Wal ist gestrandet.",
+        "tr": "Bir balina karaya vurdu."
+      },
+      {
+        "s": 61924,
+        "e": 67053,
+        "de": "Die Strichfarbe ist weiß.",
+        "tr": "Çizgi rengi beyazdır."
+      },
+      {
+        "s": 67053,
+        "e": 71156,
+        "de": "Soweit zu dieser Sache!",
+        "tr": "Bu konu hakkında bu kadar!"
+      },
+      {
+        "s": 71156,
+        "e": 80388,
+        "de": "Es ist bedauerlich, wie viele Kinder beim Laternenumzug nur noch LED-Laternen tragen dürfen.",
+        "tr": "Fener alayında pek çok çocuğun yalnızca LED fener taşıyabilmesi üzücü."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Gerçek Almanca — Toplum ve Yaşam (2)",
+    "titleDe": "Stimmen & Akzente 2",
+    "topic": "Ritim ve doğal kelime bağlantısı çalışması",
+    "durationSec": 81,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_2.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4945,
+        "de": "In geübter Hand sind die Risiken gering.",
+        "tr": "Deneyimli ellerde riskler düşüktür."
+      },
+      {
+        "s": 4945,
+        "e": 10879,
+        "de": "Außerdem wurde das Armaturenbrett komplett neu gestaltet.",
+        "tr": "Ayrıca gösterge paneli tamamen yeniden tasarlandı."
+      },
+      {
+        "s": 10879,
+        "e": 16812,
+        "de": "In Deutschland ist seine Verbreitung auf die Nordhälfte beschränkt.",
+        "tr": "Almanya'da yayılışı kuzey yarısıyla sınırlıdır."
+      },
+      {
+        "s": 16812,
+        "e": 21757,
+        "de": "Was nicht passt, wird passend gemacht.",
+        "tr": "Uymayanı uydururuz (Alman deyimi)."
+      },
+      {
+        "s": 21757,
+        "e": 28680,
+        "de": "Wegen Verstoßes gegen die Lizenzauflagen wurden dem Verein vier Punkte abgezogen.",
+        "tr": "Lisans şartlarını ihlal ettiği için kulüpten dört puan silindi."
+      },
+      {
+        "s": 29130,
+        "e": 33330,
+        "de": "Insgesamt ist der Sound etwas zu basslastig.",
+        "tr": "Genel olarak ses biraz fazla bas ağırlıklı."
+      },
+      {
+        "s": 35430,
+        "e": 38580,
+        "de": "Wie ist die derzeitige Verkehrssituation?",
+        "tr": "Mevcut trafik durumu nasıl?"
+      },
+      {
+        "s": 40680,
+        "e": 44880,
+        "de": "Sein Vermögen vermachte er der Kirche zur Stiftung einer Vikarie.",
+        "tr": "Servetini bir kilise vakfı kurulması için bağışladı."
+      },
+      {
+        "s": 46980,
+        "e": 54390,
+        "de": "Vielleicht können Sie uns diese Frage am Ende der Aussprache beantworten.",
+        "tr": "Belki bu soruyu tartışmanın sonunda yanıtlayabilirsiniz."
+      },
+      {
+        "s": 54840,
+        "e": 62945,
+        "de": "Der schmale Anbau im Westen hatte ein Giebeldach.",
+        "tr": "Batıdaki dar ek binanın beşik çatısı vardı."
+      },
+      {
+        "s": 62945,
+        "e": 69023,
+        "de": "Hast du dein Ticket nach Görlitz schon gebucht?",
+        "tr": "Görlitz biletini şimdiden aldın mı?"
+      },
+      {
+        "s": 69023,
+        "e": 75102,
+        "de": "Da wird Rebecca sich aber freuen!",
+        "tr": "Rebecca buna çok sevinecek!"
+      },
+      {
+        "s": 75102,
+        "e": 81180,
+        "de": "Es entstand dadurch das Gefühl, dass die Gerechtigkeit niemals siegen könne.",
+        "tr": "Bu, adaletin asla kazanamayacağı hissini doğurdu."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Kültür, Bilim ve Medya (1)",
+    "titleDe": "Flüssiges Deutsch 1",
+    "topic": "Ana dili konuşmacılarından çeşitli alıntılar",
+    "durationSec": 85,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_1.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3150,
+        "de": "Wie blöd muss man sein?",
+        "tr": "İnsan ne kadar saf olabilir?"
+      },
+      {
+        "s": 4200,
+        "e": 9450,
+        "de": "Ein Merkmal des Filmes ist, dass keiner der Charaktere beim Namen genannt wird.",
+        "tr": "Filmin bir özelliği karakterlerin hiçbirinin adıyla anılmamasıdır."
+      },
+      {
+        "s": 11550,
+        "e": 14700,
+        "de": "Ich werde Ihnen das sofort beweisen.",
+        "tr": "Bunu size hemen kanıtlayacağım."
+      },
+      {
+        "s": 15750,
+        "e": 18900,
+        "de": "Hast du noch eine Ersatzpatrone?",
+        "tr": "Yedek kartuşun var mı?"
+      },
+      {
+        "s": 21000,
+        "e": 23100,
+        "de": "Der einzige Unterschied ist die Dicke der Bauform.",
+        "tr": "Tek fark tasarımın kalınlığıdır."
+      },
+      {
+        "s": 24150,
+        "e": 28404,
+        "de": "Die unabhängige Jury kann sich dabei auch gegen die Vergabe eines Prädikats entscheiden.",
+        "tr": "Bağımsız jüri bir ödül vermeme kararı da alabilir."
+      },
+      {
+        "s": 28854,
+        "e": 35005,
+        "de": "Meine Lieblingsfarbe ist schwarz, sagte Lola.",
+        "tr": "En sevdiğim renk siyah, dedi Lola."
+      },
+      {
+        "s": 35005,
+        "e": 45256,
+        "de": "Nach dem Verlust dieser Funktion beschäftigten sich die Einwohner hauptsächlich mit Landwirtschaft.",
+        "tr": "Bu işlevi kaybettikten sonra sakinler ağırlıklı olarak tarımla uğraştı."
+      },
+      {
+        "s": 45256,
+        "e": 51407,
+        "de": "Sie wurde nach der Stadt Boise in Idaho benannt.",
+        "tr": "Adını Idaho'daki Boise şehrinden aldı."
+      },
+      {
+        "s": 51407,
+        "e": 57558,
+        "de": "Er arbeitete anschließend am Brookhaven National Laboratory.",
+        "tr": "Ardından Brookhaven Ulusal Laboratuvarı'nda çalıştı."
+      },
+      {
+        "s": 58008,
+        "e": 63783,
+        "de": "Als Forscher hat er die Entwicklung der Psychiatrie stark beeinflusst.",
+        "tr": "Bir araştırmacı olarak psikiyatrinin gelişimini derinden etkiledi."
+      },
+      {
+        "s": 63783,
+        "e": 70083,
+        "de": "Wir werden in diese Debatte nicht erneut eintreten.",
+        "tr": "Bu tartışmaya yeniden girmeyeceğiz."
+      },
+      {
+        "s": 70083,
+        "e": 74808,
+        "de": "Auch Todesfälle in bislang unbestimmter Zahl sind vorgefallen.",
+        "tr": "Henüz sayısı belirlenemeyen can kayıpları da yaşandı."
+      },
+      {
+        "s": 74808,
+        "e": 79533,
+        "de": "Im Winter wird Rugby Union gespielt, im Sommer Cricket.",
+        "tr": "Kışın ragbi, yazın kriket oynanır."
+      },
+      {
+        "s": 79533,
+        "e": 85356,
+        "de": "Er errang den ersten Platz in seiner Hubraumklasse.",
+        "tr": "Kendi motor hacmi sınıfında birinciliği kazandı."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Kültür, Bilim ve Medya (2)",
+    "titleDe": "Flüssiges Deutsch 2",
+    "topic": "Dinleme akıcılığı için haber ve edebi cümleler",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_2.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3053,
+        "de": "Der Datenschutz ist gewährleistet.",
+        "tr": "Veri koruması güvence altındadır."
+      },
+      {
+        "s": 4071,
+        "e": 12213,
+        "de": "Die Frühjahrstagung des Rates hat das unter Beweis gestellt.",
+        "tr": "Konseyin bahar toplantısı bunu kanıtladı."
+      },
+      {
+        "s": 14249,
+        "e": 18320,
+        "de": "Aus dieser Ehe stammt die Schauspielerin und Sängerin Laura Schneiderhan.",
+        "tr": "Oyuncu ve şarkıcı Laura Schneiderhan bu evlilikten doğmuştur."
+      },
+      {
+        "s": 18320,
+        "e": 27480,
+        "de": "Laut Clamp dienen diese beiden Manga dazu, das gesamte Clamp-Universum zu verbinden.",
+        "tr": "Clamp'e göre bu iki manga tüm Clamp evrenini birbirine bağlamaya yarıyor."
+      },
+      {
+        "s": 27930,
+        "e": 34219,
+        "de": "„Dann kann er jetzt vergnügt sein und schnell laufen“, sagte Tante Dahlia lebhaft.",
+        "tr": "\"O zaman artık neşelenip hızlı koşabilir,\" dedi Dahlia Hala neşeyle."
+      },
+      {
+        "s": 34219,
+        "e": 36315,
+        "de": "Müller, geboren.",
+        "tr": "Müller doğumlu."
+      },
+      {
+        "s": 37363,
+        "e": 41556,
+        "de": "Sie liegt im Osten des Landes, an der Grenze zu Tansania.",
+        "tr": "Ülkenin doğusunda, Tanzanya sınırında yer alır."
+      },
+      {
+        "s": 42604,
+        "e": 49941,
+        "de": "Zu seinen weiteren Aufgaben gehört die Abnahme von neu eingekauften oder geleasten Flugzeugen.",
+        "tr": "Diğer görevleri arasında yeni alınan veya kiralanan uçakların teslim kabulü bulunur."
+      },
+      {
+        "s": 50989,
+        "e": 55182,
+        "de": "Der Standesbeamte war ein komischer Vogel.",
+        "tr": "Nikah memuru tuhaf bir tipti."
+      },
+      {
+        "s": 55632,
+        "e": 61564,
+        "de": "Polnische Armee sich westlich der Weichsel Brückenköpfe erkämpften.",
+        "tr": "Polonya ordusu Vistül nehrinin batısında köprübaşları elde etti."
+      },
+      {
+        "s": 63542,
+        "e": 67497,
+        "de": "Sie sind heute noch in Kraft.",
+        "tr": "Bugün hâlâ yürürlüktedirler."
+      },
+      {
+        "s": 67497,
+        "e": 74418,
+        "de": "Der Tunnel ist der längste dieser Eisenbahnstrecke und bildet mit den zweithöchsten Punkt.",
+        "tr": "Tünel bu demiryolu hattının en uzunudur ve ikinci en yüksek noktasını oluşturur."
+      },
+      {
+        "s": 78372,
+        "e": 83316,
+        "de": "Später übernahm die Stadt Heilbronn dies als offiziellen Namen.",
+        "tr": "Daha sonra Heilbronn şehri bunu resmi ad olarak benimsedi."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "İleri Düzey Aksan Meydan Okuması (1)",
+    "titleDe": "Gesellschaft & Wissen 1",
+    "topic": "Doğal hızda karmaşık yapılar ve ileri kelimeler",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_1.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 8400,
+        "de": "Bei Siebmacher ist der Wappenschild waagrecht geteilt in Silber und Schwarz.",
+        "tr": "Siebmacher'de arma kalkanı yatay olarak gümüş ve siyah renge bölünmüştür."
+      },
+      {
+        "s": 8400,
+        "e": 10500,
+        "de": "Das Attentat war stümperhaft geplant.",
+        "tr": "Girişim acemice planlanmıştı."
+      },
+      {
+        "s": 18900,
+        "e": 26268,
+        "de": "vier Er ist Mitglied des Landesvorstands im \"Team Stronach für Steiermark\".",
+        "tr": "Dört: Steiermark için Team Stronach eyalet yönetim kurulu üyesidir."
+      },
+      {
+        "s": 26718,
+        "e": 33679,
+        "de": "Dort existiert ein Vulkan, der Kahlberg, der kurz vor dem Ausbruch steht.",
+        "tr": "Orada patlamak üzere olan Kahlberg yanardağı bulunur."
+      },
+      {
+        "s": 33679,
+        "e": 39156,
+        "de": "Die Reaktion von weißem Phosphor mit Sauerstoff ist stark exotherm.",
+        "tr": "Beyaz fosforun oksijenle tepkimesi güçlü şekilde ekzotermiktir."
+      },
+      {
+        "s": 39917,
+        "e": 45014,
+        "de": "Drittens, die wichtige Frage der Einwanderung.",
+        "tr": "Üçüncüsü, önemli göç meselesi."
+      },
+      {
+        "s": 48399,
+        "e": 53610,
+        "de": "Dieses Abkommen tritt mit seiner Unterschrift in Kraft.",
+        "tr": "Bu anlaşma imzalandığında yürürlüğe girer."
+      },
+      {
+        "s": 54060,
+        "e": 65400,
+        "de": "Prägend für Marianne war die liebevolle, nicht autoritäre Erziehung durch ihre Eltern.",
+        "tr": "Marianne için belirleyici olan, ailesinin sevgi dolu ve otoriter olmayan eğitimiydi."
+      },
+      {
+        "s": 65400,
+        "e": 74514,
+        "de": "Es gibt vier Staubblätter.",
+        "tr": "Dört erkek organ vardır."
+      },
+      {
+        "s": 74514,
+        "e": 75900,
+        "de": "Die bundesdeutsche Anti-Atom-Bewegung erlebte in Brokdorf ihren unaufhaltsamen Aufstieg und ihre größten Niederlagen.",
+        "tr": "Alman nükleer karşıtı hareketi Brokdorf'ta hem yükselişini hem de en büyük yenilgilerini yaşadı."
+      },
+      {
+        "s": 75900,
+        "e": 83280,
+        "de": "Ein unbekannter Tatverdächtiger wird in seinem Wagen verfolgt.",
+        "tr": "Kimliği belirsiz bir şüpheli aracında takip ediliyor."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "İleri Düzey Aksan Meydan Okuması (2)",
+    "titleDe": "Gesellschaft & Wissen 2",
+    "topic": "Tarih, toplum ve doğal hızda betimleyici Almanca",
+    "durationSec": 82,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_2.mp3",
+    "speaker": "Mozilla Common Voice Gönüllüleri",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 7140,
+        "de": "Joe meldet sich daraufhin freiwillig zur Armee.",
+        "tr": "Bunun üzerine Joe gönüllü olarak askere yazılır."
+      },
+      {
+        "s": 7140,
+        "e": 12240,
+        "de": "Das kann nicht gehen.",
+        "tr": "Bu yürüyemez / olamaz."
+      },
+      {
+        "s": 12240,
+        "e": 20400,
+        "de": "Ähnlich gefärbte Ziegen kommen auch im Piemont und im Hochsavoyen der französischen Alpen vor.",
+        "tr": "Benzer renkli keçiler Piyemonte ve Fransız Alplerindeki Yukarı Savoy'da da görülür."
+      },
+      {
+        "s": 20400,
+        "e": 28560,
+        "de": "Sie trugen alle sowjetische Hoheitszeichen, als sie per Bahn im Reich eintrafen.",
+        "tr": "Trenle ulaştıklarında hepsi Sovyet amblemleri taşıyordu."
+      },
+      {
+        "s": 29010,
+        "e": 35213,
+        "de": "Güngör ist verheiratet, hat ein Kind und wohnt in Bremen-Osterholz.",
+        "tr": "Güngör evlidir, bir çocuğu vardır ve Bremen-Osterholz'ta yaşamaktadır."
+      },
+      {
+        "s": 35213,
+        "e": 42450,
+        "de": "Johann Carl entstammte der österreichischen Adelsfamilie Khevenhüller.",
+        "tr": "Johann Carl, Avusturyalı soylu Khevenhüller ailesindendi."
+      },
+      {
+        "s": 42450,
+        "e": 49687,
+        "de": "Überdeutlich wird dies bei jeder Form von Gewalt in der Pflege.",
+        "tr": "Bu durum bakımdaki her türlü olumsuz davranışta açıkça görülür."
+      },
+      {
+        "s": 49687,
+        "e": 55890,
+        "de": "Gewerkschaften und Sozialdemokraten riefen erfolgreich zu großen Demonstrationen auf.",
+        "tr": "Sendikalar ve Sosyal Demokratlar büyük gösteriler için başarıyla çağrıda bulundu."
+      },
+      {
+        "s": 56340,
+        "e": 61517,
+        "de": "Eislutscher sind viel leckerer als Eistüten.",
+        "tr": "Buzlu dondurmalar külah dondurmalardan çok daha lezzetli."
+      },
+      {
+        "s": 62552,
+        "e": 67729,
+        "de": "Seit ihrem achten Lebensjahr bekam sie Tanzunterricht.",
+        "tr": "Sekiz yaşından beri dans dersi alıyordu."
+      },
+      {
+        "s": 68764,
+        "e": 73941,
+        "de": "Wenn nicht, dann legt man sie irgendwo hin, wo Platz ist.",
+        "tr": "Değilse yer olan herhangi bir yere konur."
+      },
+      {
+        "s": 74976,
+        "e": 82224,
+        "de": "Der Innenraum trägt eine flache Holzdecke, an der Nord- und Westwand sind Emporen angebracht.",
+        "tr": "İç mekân düz ahşap tavanlıdır; kuzey ve batı duvarlarında galeriler yer alır."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm Kardeşler: Tatlı Lapa",
+    "titleDe": "Der süße Brei",
+    "topic": "Ünlü ve keyifli bir Alman halk masalı",
+    "durationSec": 100,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_103_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15400,
+        "e": 22800,
+        "de": "Es war einmal ein armes, frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen.",
+        "tr": "Bir varmış bir yokmuş, annesiyle yalnız yaşayan fakir, iyi kalpli bir kız varmış ve yiyecek hiçbir şeyleri kalmamış."
+      },
+      {
+        "s": 22800,
+        "e": 31100,
+        "de": "Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen.",
+        "tr": "Bunun üzerine çocuk ormana gitmiş ve onun sıkıntısını bilen yaşlı bir kadınla karşılaşmış; kadın ona küçük bir tencere hediye etmiş."
+      },
+      {
+        "s": 31100,
+        "e": 37000,
+        "de": "Zu dem sollte es sagen: „Töpfchen, koche!“, so kochte es guten, süßen Hirsebrei.",
+        "tr": "Ona \"Tencere, pişir!\" dediğinde güzel, tatlı darı lapası pişiriyormuş."
+      },
+      {
+        "s": 37000,
+        "e": 40700,
+        "de": "Und wenn es sagte: „Töpfchen, steh!“, so hörte es wieder auf zu kochen.",
+        "tr": "Ve \"Tencere, dur!\" dediğinde tekrar pişirmeyi bırakıyormuş."
+      },
+      {
+        "s": 40700,
+        "e": 49700,
+        "de": "Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, so oft sie wollten.",
+        "tr": "Kız tencereyi annesine eve götürmüş; artık yoksulluktan ve açlıktan kurtulup istedikleri kadar tatlı lapa yemişler."
+      },
+      {
+        "s": 49700,
+        "e": 58600,
+        "de": "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche!“, da kocht es, und sie isst sich satt.",
+        "tr": "Bir gün kız dışarı çıkmışken annesi \"Tencere, pişir!\" demiş; tencere pişirmiş ve kadın doyana kadar yemiş."
+      },
+      {
+        "s": 58600,
+        "e": 63900,
+        "de": "Nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.",
+        "tr": "Sonra tencerenin durmasını istemiş ama sihirli kelimeyi bilmiyormuş."
+      },
+      {
+        "s": 63900,
+        "e": 68600,
+        "de": "Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immerzu.",
+        "tr": "Tencere pişirmeye devam etmiş, lapa kenarlardan taşıp durmadan kaynamış."
+      },
+      {
+        "s": 68600,
+        "e": 79900,
+        "de": "Die Küche und das ganze Haus voll, und das zweite Haus, und dann die Straße, als wollte es die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen.",
+        "tr": "Mutfak ve tüm ev, sonra yan ev, ardından sokak dolmuş; sanki bütün dünyayı doyuracakmış gibi olmuş ve kimse ne yapacağını bilememiş."
+      },
+      {
+        "s": 79900,
+        "e": 89300,
+        "de": "Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh!“, da steht es und hört auf zu kochen.",
+        "tr": "Sonunda geriye sadece tek bir ev kalmışken çocuk eve gelip \"Tencere, dur!\" demiş; tencere durmuş ve pişirmeyi bırakmış."
+      },
+      {
+        "s": 89300,
+        "e": 94200,
+        "de": "Und wer wieder in die Stadt wollte, der musste sich durchessen.",
+        "tr": "Ve şehre tekrar girmek isteyen herkes yiyerek kendine yol açmak zorunda kalmış."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm Kardeşler: Nankör Oğul",
+    "titleDe": "Der undankbare Sohn",
+    "topic": "Anne babaya saygı ve nankörlük üzerine kısa masal",
+    "durationSec": 73,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_146_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16900,
+        "e": 23900,
+        "de": "Es saß einmal ein Mann mit seiner Frau vor der Haustür, und sie hatten ein gebratenes Huhn vor sich stehen und wollten das zusammen verzehren.",
+        "tr": "Bir zamanlar bir adam karısıyla kapının önünde oturuyormuş; önlerinde birlikte yemek istedikleri kızarmış bir tavuk varmış."
+      },
+      {
+        "s": 23900,
+        "e": 31600,
+        "de": "Da sah der Mann, wie sein alter Vater daherkam; geschwind nahm er das Huhn und versteckte es, weil er ihm davon nichts gönnte.",
+        "tr": "Derken adam yaşlı babasının geldiğini görmüş; ona vermek istemediği için hemen tavuğu alıp saklamış."
+      },
+      {
+        "s": 31600,
+        "e": 36000,
+        "de": "Der Alte kam, tat einen Trunk und ging fort.",
+        "tr": "Yaşlı adam gelmiş, bir yudum su içip gitmiş."
+      },
+      {
+        "s": 36000,
+        "e": 45100,
+        "de": "Nun wollte der Sohn das gebratene Huhn wieder auf den Tisch tragen; aber als er danach griff, war es eine große Kröte geworden, die sprang ihm ins Angesicht und saß da und ging nicht wieder weg.",
+        "tr": "Oğul tavuğu tekrar masaya getirmek istemiş ama uzandığında dev bir kurbağaya dönüşmüş; yüzüne sıçrayıp orada kalmış."
+      },
+      {
+        "s": 45100,
+        "e": 54500,
+        "de": "Und wenn man sie wegtun wollte, sah sie ihn giftig an, als wollte sie ihm ins Angesicht springen, sodass keiner sie anzurühren getraute.",
+        "tr": "Birisi onu uzaklaştırmak istediğinde zehirli gibi baktığından kimse dokunmaya cesaret edememiş."
+      },
+      {
+        "s": 55500,
+        "e": 59700,
+        "de": "Und die Kröte musste der undankbare Sohn alle Tage füttern, sonst fraß sie ihm aus seinem eigenen Gesichte.",
+        "tr": "Ve nankör oğul her gün o kurbağayı beslemek zorunda kalmış."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm Kardeşler: Altın Anahtar",
+    "titleDe": "Der goldene Schlüssel",
+    "topic": "Kısa ve merak uyandıran klasik bir masal",
+    "durationSec": 85,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_201_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15900,
+        "e": 23400,
+        "de": "Zur Winterzeit, als einmal ein tiefer Schnee lag, musste ein armer Junge hinausgehen und Holz auf einem Schlitten holen.",
+        "tr": "Kışın yerler kalın karla kaplıyken fakir bir çocuk kızakla odun getirmek için dışarı çıkmak zorunda kalmış."
+      },
+      {
+        "s": 23400,
+        "e": 33500,
+        "de": "Wie er es nun zusammengesucht und aufgeladen hatte, wollte er, weil er so erfroren war, noch nicht nach Haus gehen, sondern erst Feuer anmachen und sich ein bisschen wärmen.",
+        "tr": "Odunları toplayıp yüklediğinde çok üşüdüğü için hemen eve gitmek yerine önce ateş yakıp biraz ısınmak istemiş."
+      },
+      {
+        "s": 33500,
+        "e": 40200,
+        "de": "Da scharrte er den Schnee weg, und wie er so den Erdboden aufräumte, fand er einen kleinen goldenen Schlüssel.",
+        "tr": "Karı kenara sıyırıp toprağı temizlerken küçük bir altın anahtar bulmuş."
+      },
+      {
+        "s": 40200,
+        "e": 47900,
+        "de": "Nun glaubte er, wo der Schlüssel wäre, müsste auch das Schloss dazu sein, grub in der Erde und fand ein eisernes Kästchen.",
+        "tr": "Anahtarın olduğu yerde kilidinin de olması gerektiğini düşünüp toprağı kazmış ve demir bir kutucuk bulmuş."
+      },
+      {
+        "s": 47900,
+        "e": 54300,
+        "de": "„Wenn der Schlüssel nur passt!“, dachte er, „es sind gewiss kostbare Sachen in dem Kästchen.“",
+        "tr": "\"Keşke anahtar uysa!\" diye düşünmüş, \"Kutunun içinde kesin değerli şeyler vardır.\""
+      },
+      {
+        "s": 55300,
+        "e": 63900,
+        "de": "Er suchte, aber es war kein Schlüsselloch da; endlich entdeckte er eins, aber so klein, dass man es kaum sehen konnte.",
+        "tr": "Aramış ama anahtar deliği yokmuş; sonunda zar zor görülebilecek kadar küçük bir delik bulmuş."
+      },
+      {
+        "s": 63900,
+        "e": 67400,
+        "de": "Er probierte, und der Schlüssel passte glücklich.",
+        "tr": "Denemiş ve anahtar şansına uymuş."
+      },
+      {
+        "s": 67400,
+        "e": 77800,
+        "de": "Da drehte er einmal herum, und nun müssen wir warten, bis er vollends aufgeschlossen und den Deckel aufgemacht hat; dann werden wir erfahren, was für wunderbare Sachen in dem Kästchen lagen.",
+        "tr": "Anahtarı bir kez çevirmiş; şimdi kilidi tamamen açıp kapağı kaldırana kadar beklemeliyiz ki kutunun içindeki harika şeyleri öğrenebilelim."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm Kardeşler: Tilki ve Kazlar",
+    "titleDe": "Der Fuchs und die Gänse",
+    "topic": "Anlamlı diyaloglarla dolu zeki bir masal",
+    "durationSec": 111,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_086_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16700,
+        "e": 23700,
+        "de": "Der Fuchs kam einmal auf eine Wiese, wo eine Herde schöner fetter Gänse saß; da lachte er und sprach:",
+        "tr": "Tilki bir gün güzel, şişman kaz sürüsünün oturduğu bir çayıra gelmiş; gülüp demiş ki:"
+      },
+      {
+        "s": 23700,
+        "e": 29700,
+        "de": "„Ich komme ja wie gerufen, ihr sitzt hübsch beisammen, so kann ich eine nach der anderen auffressen.“",
+        "tr": "\"Tam zamanında geldim, ne güzel yan yana oturuyorsunuz; hepinizi birer birer yiyebilirim.\""
+      },
+      {
+        "s": 29700,
+        "e": 35700,
+        "de": "Die Gänse gackerten vor Schrecken, sprangen auf, fingen an zu jammern und kläglich um ihr Leben zu bitten.",
+        "tr": "Kazlar korkuyla gıdaklamış, fırlamış, ağlaşıp hayatları için yalvarmaya başlamışlar."
+      },
+      {
+        "s": 35700,
+        "e": 42700,
+        "de": "Der Fuchs aber wollte auf nichts hören und sprach: „Da ist keine Gnade, ihr müsst sterben.“",
+        "tr": "Ama tilki hiçbir şeyi dinlemek istemeyip \"Merhamet yok, öleceksiniz.\" demiş."
+      },
+      {
+        "s": 42700,
+        "e": 58700,
+        "de": "Endlich nahm sich eine ein Herz und sagte: „Sollen wir armen Gänse doch einmal unser jung frisch Leben lassen, so erzeige uns eine einzige Gnade und erlaube uns noch ein Gebet, damit wir nicht in unseren Sünden sterben.“",
+        "tr": "Sonunda biri cesaretini toplayıp \"Canımızı vereceksek bize tek bir iyilik yap, son bir dua etmemize izin ver.\" demiş."
+      },
+      {
+        "s": 58700,
+        "e": 64700,
+        "de": "„Hernach wollen wir uns auch in eine Reihe stellen, damit du dir immer die fetteste aussuchen kannst.“",
+        "tr": "\"Sonrasında bir sıraya diziliriz, böylece hep en şişmanımızı seçebilirsin.\""
+      },
+      {
+        "s": 64700,
+        "e": 73700,
+        "de": "„Ja,“ sagte der Fuchs, „das ist billig und ist eine fromme Bitte. Betet, ich will so lange warten.“",
+        "tr": "\"Tamam,\" demiş tilki, \"bu adil ve güzel bir dilek. Dua edin, o zamana kadar beklerim.\""
+      },
+      {
+        "s": 74700,
+        "e": 87700,
+        "de": "Also fing die erste ein recht langes Gebet an, immer „Ga! ga!“, und weil sie gar nicht aufhören wollte, wartete die zweite nicht, bis die Reihe an sie kam, sondern fing auch an: „Ga! ga!“",
+        "tr": "İlki \"Ga! ga!\" diye çok uzun bir duaya başlamış; hiç durmak istemeyince ikincisi sırasını beklemeden o da \"Ga! ga!\" diye başlamış."
+      },
+      {
+        "s": 89700,
+        "e": 101700,
+        "de": "Die dritte und vierte folgte ihr, und bald gackerten sie alle zusammen. Und wenn sie ausgebetet haben, soll das Märchen weitererzählt werden; sie beten aber alleweil noch immer fort.",
+        "tr": "Üçüncüsü ve dördüncüsü de katılmış, az sonra hepsi birlikte gıdaklamış. Duaları bitince masal devam edecek; ama hâlâ dua ediyorlar!"
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm Kardeşler: Gelin Seçimi",
+    "titleDe": "Die Brautschau",
+    "topic": "Zengin sözcük dağarcıklı nükteli bir öykü",
+    "durationSec": 81,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_156_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 12600,
+        "e": 27800,
+        "de": "Es war ein junger Hirt, der wollte gern heiraten und kannte drei Schwestern, davon war eine so schön wie die andere, dass ihm die Wahl schwer wurde und er sich nicht entschließen konnte, einer davon den Vorzug zu geben.",
+        "tr": "Evlenmek isteyen genç bir çoban varmış; biri diğerinden güzel üç kız kardeş tanıyormuş, bu yüzden seçim yapmakta çok zorlanmış."
+      },
+      {
+        "s": 27800,
+        "e": 37800,
+        "de": "Da fragte er seine Mutter um Rat; die sprach: „Lad alle drei ein, und setz ihnen Käse vor, und hab acht, wie sie ihn anschneiden.“",
+        "tr": "Annesine akıl danışmış; annesi \"Üçünü de davet et, önlerine peynir koy ve nasıl kestiklerine dikkat et.\" demiş."
+      },
+      {
+        "s": 37800,
+        "e": 43300,
+        "de": "Das tat der Jüngling; die erste aber verschlang den Käse mit der Rinde.",
+        "tr": "Genç öyle yapmış; ilki peyniri kabuğuyla birlikte yutmuş."
+      },
+      {
+        "s": 43300,
+        "e": 53300,
+        "de": "Die zweite schnitt in der Hast die Rinde vom Käse ab, weil sie aber so hastig war, ließ sie noch viel Gutes daran und warf das mit weg.",
+        "tr": "İkincisi aceleyle kabuğu kesmiş, ama çok telaşlı olduğundan üzerinde bir sürü güzel peynir bırakıp çöpe atmış."
+      },
+      {
+        "s": 53300,
+        "e": 59300,
+        "de": "Die dritte schälte ordentlich die Rinde ab, nicht zu viel und nicht zu wenig.",
+        "tr": "Üçüncüsü kabuğu düzgünce soymuş; ne çok fazla ne çok az."
+      },
+      {
+        "s": 59300,
+        "e": 70800,
+        "de": "Der Hirt erzählte das alles seiner Mutter, da sprach sie: „Nimm die dritte zu deiner Frau.“ Das tat er und lebte zufrieden und glücklich mit ihr.",
+        "tr": "Çoban bunları annesine anlatmış; annesi \"Üçüncüsüyle evlen.\" demiş. O da öyle yapıp onunla mutlu ve huzurlu yaşamış."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm Kardeşler: Buğday Başağı",
+    "titleDe": "Die Kornähre",
+    "topic": "Şükür ve bereket üzerine anlamlı edebi masal",
+    "durationSec": 92,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_195_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 14400,
+        "e": 21400,
+        "de": "Vorzeiten, als Gott noch selbst auf Erden wandelte, da war die Fruchtbarkeit des Bodens viel größer, als sie jetzt ist.",
+        "tr": "Çok eski zamanlarda toprağın bereketi bugünkünden çok daha fazlaymış."
+      },
+      {
+        "s": 21400,
+        "e": 29400,
+        "de": "Damals trugen die Ähren nicht fünfzig- oder sechzigfältig, sondern vier- bis fünfhundertfältig. Da wuchsen die Körner am Halm von unten bis oben hinauf.",
+        "tr": "O zamanlar başaklar elli ya da altmış değil, dört yüz beş yüz kat ürün verirmiş; taneler saptan en tepeye kadar uzarmış."
+      },
+      {
+        "s": 29400,
+        "e": 39400,
+        "de": "So lang er war, so lang war auch die Ähre. Aber wie die Menschen sind, im Überfluss achten sie des Segens nicht mehr, werden gleichgültig und leichtsinnig.",
+        "tr": "Sap ne kadar uzunsa başak da o kadar uzunmuş. Ama insanlar bolluk içinde nimetin kıymetini bilmez, vurdumduymaz olurmuş."
+      },
+      {
+        "s": 39400,
+        "e": 47400,
+        "de": "Eines Tages ging eine Frau an einem Kornfeld vorbei, und ihr kleines Kind, das neben ihr sprang, fiel in eine Pfütze und beschmutzte sein Kleidchen.",
+        "tr": "Bir gün bir kadın buğday tarlasının yanından geçerken yanında koşan küçük çocuğu su birikintisine düşüp elbisesini kirletmiş."
+      },
+      {
+        "s": 47400,
+        "e": 52400,
+        "de": "Da riss die Mutter eine Handvoll der schönen Ähren ab und reinigte ihm damit das Kleid.",
+        "tr": "Anne güzel başaklardan bir avuç koparıp çocuğun elbisesini onlarla temizlemiş."
+      },
+      {
+        "s": 52400,
+        "e": 63400,
+        "de": "Als der Herr, der eben vorüberkam, das sah, zürnte er und sprach: „Fortan soll der Kornhalm keine Ähre mehr tragen; die Menschen sind der himmlischen Gabe nicht länger wert.“",
+        "tr": "Bu savurganlık görülünce, insanların bu nimete artık değer vermediği söylenmiş ve başakların artık ürün vermemesi hükmolunmuş."
+      },
+      {
+        "s": 63400,
+        "e": 75400,
+        "de": "Die Umstehenden, die das hörten, erschraken, fielen auf die Knie und flehten, er möchte noch etwas an dem Halm stehen lassen: wenn sie es selbst auch nicht verdienten, doch der unschuldigen Hühner wegen, die sonst verhungern müssten.",
+        "tr": "Etraftakiler korku içinde diz çöküp en azından aç kalacak masum tavuklar hatırına sapta biraz başak bırakılmasını dilemişler."
+      },
+      {
+        "s": 75400,
+        "e": 84400,
+        "de": "Der Herr, der ihr Elend voraussah, erbarmte sich und gewährte die Bitte. Also blieb noch oben die Ähre übrig, wie sie jetzt wächst.",
+        "tr": "Bunun üzerine merhamet edilip dilekleri kabul edilmiş; böylece yalnızca en üstteki başak bugünkü gibi kalmış."
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Kahve ve Günlük Yemekler",
+    "titleDe": "Kaffee & Essen",
+    "topic": "Kahve ve yemek için basit cümleler",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Einen Kaffee bitte!",
+        "tr": "Bir kahve lütfen!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103356.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2116041"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ist das Kaffee?",
+        "tr": "Bu kahve mi?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/203949.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/203949.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3374025"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Das ist Kaffee.",
+        "tr": "Bu kahve.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690194.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690194.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320503"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Mögen Sie Kaffee?",
+        "tr": "Kahve sever misiniz?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/165304.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/165304.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2739817"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Will jemand Kaffee?",
+        "tr": "Kahve isteyen var mı?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244939"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Wir trinken Kaffee.",
+        "tr": "Biz kahve içiyoruz.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690146.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690146.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320452"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Das harte Brot ist lecker.",
+        "tr": "Sert ekmek lezzetli.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690259.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690259.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320568"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich warte auf das Essen.",
+        "tr": "Yemeği bekliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690354.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690354.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320674"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf das Frühstück.",
+        "tr": "Kahvaltıyı bekliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690356.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320676"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du kannst hier nicht essen.",
+        "tr": "Burada yemek yiyemezsin.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745172.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745172.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/954887"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Aile ve Arkadaşlar",
+    "titleDe": "Familie & Freunde",
+    "topic": "Aile, kardeşler ve arkadaşlar hakkında konuşma",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir sind Brüder.",
+        "tr": "Biz kardeşiz.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/79548.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/79548.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1789978"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Wir sind Freunde.",
+        "tr": "Biz arkadaşız.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/194088.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/194088.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3208213"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wo ist mein Vater?",
+        "tr": "Babam nerede?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/90239.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/90239.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1959338"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Wer ist dein Vater?",
+        "tr": "Baban kim?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745790.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745790.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6050308"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich will meine Mutter.",
+        "tr": "Annemi istiyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746047.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746047.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6643491"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wir alle haben Familie.",
+        "tr": "Hepimizin bir ailesi var.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698449.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698449.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8328752"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich habe eine Schwester.",
+        "tr": "Bir kız kardeşim var.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745664.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745664.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4391672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Dieser Junge ist mein Sohn.",
+        "tr": "Bu çocuk benim oğlum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745689.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745689.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4778190"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Meine Eltern werden sich freuen.",
+        "tr": "Ailem çok sevinecek.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694779.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694779.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337548"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich will einen Freund haben.",
+        "tr": "Bir arkadaşım olsun istiyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746234.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746234.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7319786"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Saat ve Günler",
+    "titleDe": "Uhrzeit & Tage",
+    "topic": "Bugün, dün ve yarın hakkında temel ifadeler",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Ich mag Uhren.",
+        "tr": "Saatleri severim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745097.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745097.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/642470"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Es ist Morgen.",
+        "tr": "Sabah oldu.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104711.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104711.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199020"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Er kommt morgen.",
+        "tr": "O yarın geliyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/249367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/249367.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4177363"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich komme morgen.",
+        "tr": "Yarın geliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/221912.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/221912.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3680762"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Das ist meine Uhr.",
+        "tr": "Bu benim saatim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745345.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745345.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2051002"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Uhren messen Zeit.",
+        "tr": "Saatler zamanı ölçer.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695338.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695338.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244906"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Heute ist Mittwoch.",
+        "tr": "Bugün Çarşamba.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104705.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104705.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199005"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Lies das heute Nacht.",
+        "tr": "Bunu bu gece oku.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695275.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695275.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8243105"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich hab dich gestern gesehen.",
+        "tr": "Seni dün gördüm.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745229.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745229.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1345761"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Jeden Dienstag habe ich frei.",
+        "tr": "Her salı boşum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694795.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694795.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361481"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Şehir, Yönler ve Araba",
+    "titleDe": "Stadt & Unterwegs",
+    "topic": "İstasyon, sokaklar ve şehirde ulaşım",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Biege rechts ab!",
+        "tr": "Sağa dön!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103844.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103844.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2146687"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Das ist eine Straße.",
+        "tr": "Bu bir sokak.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690185.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690185.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320494"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich suche den Bahnhof.",
+        "tr": "Tren istasyonunu arıyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690424.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690424.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320752"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich liebe meine Stadt.",
+        "tr": "Şehrimi seviyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698735.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698735.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358643"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Kommst du noch mit zum Bahnhof?",
+        "tr": "Benimle istasyona geliyor musun?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694935.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694935.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7457212"
+      },
+      {
+        "s": 0,
+        "e": 1980,
+        "de": "Das Buch ist links neben der Tasse.",
+        "tr": "Kitap fincanın solunda.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694997.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694997.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7581373"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich bin in der Schule.",
+        "tr": "Okuldayım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745996.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745996.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6626012"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich kam mit dem Auto.",
+        "tr": "Arabayla geldim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644289"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich bin in meinem Auto.",
+        "tr": "Arabamın içindeyim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746119.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746119.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644710"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das ist ein gutes Auto.",
+        "tr": "Bu iyi bir araba.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746140.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746140.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6645606"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Doktorda ve Sağlık",
+    "titleDe": "Beim Arzt & Gesundheit",
+    "topic": "Hastalık, yorgunluk ve doktor için pratik cümleler",
+    "durationSec": 65,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Du bist der Arzt.",
+        "tr": "Sen doktorsun.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746776.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746776.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438033"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie sind der Arzt.",
+        "tr": "Siz doktorsunuz.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746778.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746778.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438035"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ist dein Vater Arzt?",
+        "tr": "Baban doktor mu?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/152139.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/152139.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2579963"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich bin seit Montag krank.",
+        "tr": "Pazartesiden beri hastayım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220871"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Sie muss krank sein.",
+        "tr": "Hasta olmalı.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/42207.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/42207.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/657351"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Er sieht gesund aus.",
+        "tr": "Sağlıklı görünüyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69516.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69516.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314719"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Hat sie noch Fieber?",
+        "tr": "Hâlâ ateşi var mı?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745343.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745343.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2037478"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Ich bin nicht gesund.",
+        "tr": "Sağlıklı değilim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694706.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694706.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3513315"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich bin zu müde.",
+        "tr": "Çok yorgunum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745615.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3857584"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wo ist der Arzt?",
+        "tr": "Doktor nerede?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/240360.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/240360.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3949547"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Alışveriş, Kıyafet ve Rutin",
+    "titleDe": "Einkaufen & Alltag",
+    "topic": "Kıyafet, para ve günlük alışkanlıklar için cümleler",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1332,
+        "de": "Habe ich recht?",
+        "tr": "Haklı mıyım?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/88113.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/88113.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1935227"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie hatten recht.",
+        "tr": "Haklıydınız.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/112580.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/112580.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2244511"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du hattest recht.",
+        "tr": "Haklıydın.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/171939.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/171939.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2911815"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Erledige es morgen!",
+        "tr": "Yarın hallet!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/81821.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/81821.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1851644"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Ich zog meine Schuhe aus.",
+        "tr": "Ayakkabılarımı çıkardım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745248.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745248.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1523151"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich brauchte noch mehr Geld.",
+        "tr": "Daha fazla paraya ihtiyacım vardı.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745808.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745808.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6323003"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Möchtest du dieses Hemd haben?",
+        "tr": "Bu gömleği ister misin?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698721.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698721.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358513"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo sind die Schuhe?",
+        "tr": "Ayakkabılar nerede?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745039.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745039.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/353672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich habe das Frühstück ausgelassen.",
+        "tr": "Kahvaltıyı atladım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745077.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745077.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450713"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich mag chinesisches Essen.",
+        "tr": "Çin yemeklerini severim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745134.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745134.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/774160"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Ev, Oda ve Bahçe",
+    "titleDe": "Haus & Zuhause",
+    "topic": "Odaları, eşyaları ve ev alışkanlıklarını anlatma",
+    "durationSec": 66,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Zieh die Uhr auf.",
+        "tr": "Saati kur.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745298.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745298.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1778990"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Er trinkt Kaffee.",
+        "tr": "O kahve içiyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690616.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5185153"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Sie trinkt Kaffee.",
+        "tr": "O kahve içiyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690617.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690617.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5206445"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Er sitzt auf dem Stuhl.",
+        "tr": "Sandalyede oturuyor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690561.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690561.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/770125"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich mache nie mein Bett.",
+        "tr": "Yatağımı hiç toplamam.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745405.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745405.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2356854"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich klingelte an der Tür.",
+        "tr": "Kapının zilini çaldım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745407.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745407.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2392653"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Ich habe die Fenster geöffnet.",
+        "tr": "Pencereleri açtım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746431.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746431.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7466831"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Garten ist voller Blumen.",
+        "tr": "Bahçe çiçeklerle dolu.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695221.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695221.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237723"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich lese oft im Bett.",
+        "tr": "Yatakta sık sık okurum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746707.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746707.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244864"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das kleine Haus ist schön.",
+        "tr": "Küçük ev güzel.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690255.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690255.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320564"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Mesajlar, Bekleme ve Hava",
+    "titleDe": "Nachrichten & Warten",
+    "topic": "Mesajlaşma ve bekleme için önemli cümleler",
+    "durationSec": 68,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich habe heute geweint.",
+        "tr": "Bugün ağladım.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746193.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746193.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7150894"
+      },
+      {
+        "s": 0,
+        "e": 2520,
+        "de": "Alle Zufahrtswege zum Bahnhof sind versperrt.",
+        "tr": "İstasyona giden tüm yollar kapalı.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694960.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694960.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7532434"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich warte auf deine Antwort.",
+        "tr": "Cevabını bekliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690586.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690586.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2509816"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Schreiben Sie mir eine Nachricht!",
+        "tr": "Bana bir mesaj yazın!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746575.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746575.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8060554"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir warten auf den Abflug.",
+        "tr": "Kalkışı bekliyoruz.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690361.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690361.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320681"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wir warten auf die Ampel.",
+        "tr": "Trafik ışığını bekliyoruz.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320686"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf die Antwort.",
+        "tr": "Cevabı bekliyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690367.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320687"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich will heute nicht gehen.",
+        "tr": "Bugün gitmek istemiyorum.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695165.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695165.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237540"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Himmel ist heute bewölkt.",
+        "tr": "Bugün gökyüzü bulutlu.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694915.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694915.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432452"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Vielleicht brauche ich Hilfe.",
+        "tr": "Belki yardıma ihtiyacım vardır.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746583.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746583.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8072724"
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm: Yıldız Paraları",
+    "titleDe": "Die Sterntaler",
+    "topic": "İyilik ve cömertlik üzerine ünlü masal",
+    "durationSec": 124,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_154_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein kleines Mädchen, dem war Vater und Mutter gestorben, und es war so arm, dass es kein Kämmerchen mehr hatte darin zu wohnen und kein Bettchen mehr darin zu schlafen.",
+        "tr": "Bir zamanlar anne ve babası ölmüş, yaşayacak odası ve uyuyacak yatağı bile kalmamış çok fakir bir kız vardı."
+      },
+      {
+        "s": 29000,
+        "e": 40000,
+        "de": "Es war aber gut und fromm. Und weil es so von aller Welt verlassen war, ging es im Vertrauen auf den lieben Gott hinaus ins Feld.",
+        "tr": "Ama iyi kalpli ve inançlıydı. Herkes tarafından terk edildiği için Tanrı'ya güvenerek kırlara çıktı."
+      },
+      {
+        "s": 40000,
+        "e": 52000,
+        "de": "Da begegnete ihm ein armer Mann, der sprach: „Ach, gib mir etwas zu essen, ich bin so hungrig.“ Es reichte ihm das ganze Stückchen Brot und sagte: „Gott segne dir’s“, und ging weiter.",
+        "tr": "Yolda aç bir adamla karşılaştı: \"Lütfen bana yiyecek bir şey ver\" dedi. Kız tüm ekmeğini verip yoluna devam etti."
+      },
+      {
+        "s": 52000,
+        "e": 65000,
+        "de": "Da kam ein Kind, das jammerte und sprach: „Es friert mich so an meinem Kopfe, schenk mir etwas, womit ich ihn bedecken kann.“ Da tat es seine Mütze ab und gab sie ihm.",
+        "tr": "Sonra başı üşüyen bir çocuk geldi ve bir şeyler istedi. Kız şapkasını çıkarıp ona verdi."
+      },
+      {
+        "s": 65000,
+        "e": 77000,
+        "de": "Und als es noch eine Weile gegangen war, kam wieder ein Kind und hatte kein Leibchen an und fror: da gab es ihm seins. Und noch weiter, da bat eins um ein Röcklein, das gab es auch von sich hin.",
+        "tr": "Biraz daha yürüyünce yeleksiz bir çocuk gördü, kendi yeleğini verdi; ardından bir başkasına eteğini de verdi."
+      },
+      {
+        "s": 77000,
+        "e": 92000,
+        "de": "Endlich gelangte es in einen Wald, und es war schon dunkel geworden, da kam noch eins und bat um ein Hemdlein, und das fromme Mädchen zog das Hemd ab und gab es auch noch hin.",
+        "tr": "Sonunda gece vakti bir ormana ulaştı. Başka bir çocuk gömlek isteyince iyi kalpli kız kendi gömleğini de verdi."
+      },
+      {
+        "s": 92000,
+        "e": 108000,
+        "de": "Und wie es so stand und gar nichts mehr hatte, fielen auf einmal die Sterne vom Himmel, und waren lauter blanke Taler.",
+        "tr": "Hiçbir şeyi kalmamışken birden gökyüzünden yıldızlar yağmaya başladı ve hepsi parlak gümüş paralara dönüştü."
+      },
+      {
+        "s": 108000,
+        "e": 120000,
+        "de": "Da sammelte es sich die Taler hinein und war reich für sein Lebtag.",
+        "tr": "Paraları topladı ve ömrü boyunca zengin yaşadı."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm: Yaşlı Dede ve Torun",
+    "titleDe": "Der alte Großvater und der Enkel",
+    "topic": "Yaşlılara saygı üzerine dokunaklı bir öykü",
+    "durationSec": 116,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_078_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.",
+        "tr": "Bir zamanlar gözleri zayıflamış, kulakları ağır işiten ve dizleri titreyen çok yaşlı bir adam vardı."
+      },
+      {
+        "s": 29000,
+        "e": 42000,
+        "de": "Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch.",
+        "tr": "Sofrada kaşığı zar zor tutarken çorbayı masa örtüsüne dökerdi."
+      },
+      {
+        "s": 42000,
+        "e": 56000,
+        "de": "Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der alte Großvater hinter den Ofen in die Ecke setzen.",
+        "tr": "Oğlu ve gelini bundan rahatsız oldu ve yaşlı dedeyi sobanın arkasındaki köşeye oturttular."
+      },
+      {
+        "s": 56000,
+        "e": 69000,
+        "de": "Sie gaben ihm sein Essen in ein irdenes Schüsselchen, und einmal fiel es ihm aus den zittrigen Händen und zerbrach.",
+        "tr": "Ona yemeğini toprak bir kâsede verdiler; bir gün titreyen ellerinden düşüp kırıldı."
+      },
+      {
+        "s": 69000,
+        "e": 81000,
+        "de": "Da kauften sie ihm ein hölzernes Schüsselchen für ein paar Pfennige, daraus musste er essen.",
+        "tr": "Bunun üzerine ona birkaç kuruşa tahta bir kâse aldılar."
+      },
+      {
+        "s": 81000,
+        "e": 95000,
+        "de": "Eines Tages trug der kleine Enkel von vier Jahren kleine Brettlein zusammen. „Ich mache ein Tröglein“, sagte das Kind, „daraus sollen Vater und Mutter essen, wenn ich groß bin.“",
+        "tr": "Bir gün dört yaşındaki torun tahta parçaları topladı: \"Büyüyünce annemle babam yesin diye küçük bir tekne yapıyorum\" dedi."
+      },
+      {
+        "s": 95000,
+        "e": 112000,
+        "de": "Da fingen Mann und Frau an zu weinen, holten den alten Großvater sofort an den Tisch und ließen ihn immer mitessen.",
+        "tr": "Karı koca ağlamaya başladı, dedeyi hemen sofraya getirdi ve her zaman birlikte yemek yediler."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm: Tilki ile Kedi",
+    "titleDe": "Der Fuchs und die Katze",
+    "topic": "Kibir ile alçakgönüllülüğü anlatan bilge masal",
+    "durationSec": 128,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_075_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 28000,
+        "de": "Es trug sich zu, dass die Katze in einem Walde dem Herrn Fuchs begegnete, und sie sprach ihm freundlich zu: „Guten Tag, lieber Herr Fuchs, wie geht’s?“",
+        "tr": "Bir gün kedi ormanda Tilki Bey ile karşılaştı ve nazikçe sordu: \"İyi günler Tilki Bey, nasılsınız?\""
+      },
+      {
+        "s": 28000,
+        "e": 44000,
+        "de": "Der Fuchs, alles Hochmutes voll, betrachtete die Katze von Kopf bis zu Füßen und wusste lange nicht, ob er eine Antwort geben sollte.",
+        "tr": "Kibirli tilki kediyi tepeden tırnağa süzdü ve cevap verip vermemekte tereddüt etti."
+      },
+      {
+        "s": 44000,
+        "e": 61000,
+        "de": "Endlich sprach er: „Du armseliger Mäusejäger, was unterstehst du dich zu fragen? Wie viele Künste verstehst du denn?“",
+        "tr": "Sonunda \"Zavallı fare avcısı, kaç tane hünerin var ki?\" dedi."
+      },
+      {
+        "s": 61000,
+        "e": 77000,
+        "de": "„Ich verstehe nur eine einzige“, antwortete bescheiden die Katze. „Wenn die Hunde hinter mir her sind, kann ich auf einen Baum springen und mich retten.“",
+        "tr": "Kedi alçakgönüllülükle \"Sadece bir tane: köpekler kovalarsa ağaca tırmanırım\" dedi."
+      },
+      {
+        "s": 77000,
+        "e": 94000,
+        "de": "„Ist das alles?“, sagte der Fuchs. „Ich bin Herr über hundert Künste und habe überdies noch einen Sack voll Listen.“",
+        "tr": "\"Hepsi bu mu?\" dedi tilki. \"Ben yüz hüner bilirim, üstelik bir çuval dolusu kurnazlığım var.\""
+      },
+      {
+        "s": 94000,
+        "e": 111000,
+        "de": "Indem kam ein Jäger mit vier Hunden daher. Die Katze sprang behend auf einen Baum und verbarg sich im Laubwerk.",
+        "tr": "Tam o sırada dört köpekle bir avcı geldi. Kedi çevikçe ağaca çıkıp yaprakların arasına saklandı."
+      },
+      {
+        "s": 111000,
+        "e": 124000,
+        "de": "Aber die Hunde packten den Fuchs fest. „Ei, Herr Fuchs“, rief die Katze, „ihr bleibt mit euren hundert Künsten stecken!“",
+        "tr": "Ama köpekler tilkiyi yakaladı. Kedi seslendi: \"Eyvah Tilki Bey, yüz hünerinle sıkışıp kaldın!\""
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm: Üç Tembel",
+    "titleDe": "Die drei Faulen",
+    "topic": "Aşırı tembellik üzerine eğlenceli masal",
+    "durationSec": 106,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_151_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 27000,
+        "de": "Ein König hatte drei Söhne, die waren ihm alle gleich lieb, und er wusste nicht, welchen er zum König nach seinem Tode bestimmen sollte.",
+        "tr": "Bir kralın eşit derecede sevdiği üç oğlu vardı ve kendisinden sonra kimin kral olacağını bilemiyordu."
+      },
+      {
+        "s": 27000,
+        "e": 41000,
+        "de": "Als die Zeit kam, rief er sie vor sein Bett und sprach: „Welcher von euch der faulste ist, der soll nach mir König werden.“",
+        "tr": "Zamanı gelince onları yanına çağırdı: \"Hanginiz en tembelse benden sonra kral o olacak\" dedi."
+      },
+      {
+        "s": 41000,
+        "e": 56000,
+        "de": "Da sprach der älteste: „Vater, ich bin so faul: wenn ich schlafen will und mir ein Tropfen ins Auge fällt, mag ich es nicht zutun.“",
+        "tr": "En büyüğü \"Uyumak isterken gözüme damla düşse gözümü kapatmaya üşenirim\" dedi."
+      },
+      {
+        "s": 56000,
+        "e": 72000,
+        "de": "Der zweite sprach: „Wenn ich beim Feuer sitze, lasse ich mir eher die Fersen verbrennen, ehe ich die Beine zurückziehe.“",
+        "tr": "İkincisi \"Ateşin yanında otururken ayaklarımı çekmektense topuklarımın yanmasına razı olurum\" dedi."
+      },
+      {
+        "s": 72000,
+        "e": 88000,
+        "de": "Der dritte sprach: „Selbst mit einem scharfen Messer in der Hand würde ich mich eher aufhängen lassen, ehe ich den Strick zerschneide.“",
+        "tr": "Üçüncüsü \"Elimde keskin bıçak olsa bile elimi kaldırıp ipi kesmeye üşenirim\" dedi."
+      },
+      {
+        "s": 88000,
+        "e": 102000,
+        "de": "Wie der Vater das hörte, sprach er: „Du hast es am weitesten gebracht und sollst der König sein.“",
+        "tr": "Babası bunu duyunca \"En ileri sen gittin, kral sen olacaksın\" dedi."
+      }
+    ]
+  }
+]

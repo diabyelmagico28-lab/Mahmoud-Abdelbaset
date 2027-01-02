@@ -1,0 +1,4994 @@
+{
+  "sprachbausteine": [
+    {
+      "id": "sb_A1_1",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #1: Einladung zum Kaffee",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Einladung zum Kaffee». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_2",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #2: Meine neue Wohnung",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Meine neue Wohnung». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_3",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #3: Am Wochenende im Park",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Am Wochenende im Park». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_4",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #4: Einkaufen im Supermarkt",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Einkaufen im Supermarkt». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_5",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #5: Mein Deutschkurs",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Mein Deutschkurs». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_6",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #6: Geburtstagsparty",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Geburtstagsparty». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_7",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #7: Reise nach Berlin",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Reise nach Berlin». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_8",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #8: Termin beim Arzt",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Termin beim Arzt». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_9",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #9: Hobbys und Sport",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Hobbys und Sport». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A1_10",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Sprachbausteine #10: Familie und Alltag",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Familie und Alltag». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_1",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #1: Termin verschieben",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Termin verschieben». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_2",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #2: Urlaub an der Nordsee",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Urlaub an der Nordsee». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_3",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #3: Umzug in die Stadt",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Umzug in die Stadt». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_4",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #4: Einladung zur Hochzeit",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Einladung zur Hochzeit». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_5",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #5: Krankmeldung im Büro",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Krankmeldung im Büro». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_6",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #6: Neues Fitnessstudio",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Neues Fitnessstudio». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_7",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #7: Wohnungssuche online",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Wohnungssuche online». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_8",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #8: Ausflug am Sonntag",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Ausflug am Sonntag». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_9",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #9: Fahrrad reparieren",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Fahrrad reparieren». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_A2_10",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Sprachbausteine #10: Sprachcafé besuchen",
+      "text": "Hallo Alex,\nich schreibe dir heute zum Thema «Sprachcafé besuchen». [1] Samstag habe ich endlich Zeit und möchte dich treffen. Wir können [2] 15 Uhr ins Café gehen, [3] dort gibt es leckeren Kuchen. Ich bringe auch [4] Fotos von letzter Woche mit. Hast du Lust, [5] mir spazieren zu gehen? Bitte gib mir bis Freitag [6]!\nViele Grüße,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "Am",
+            "Im",
+            "Um"
+          ],
+          "ans": "Am",
+          "exp": "أيام الأسبوع تأخذ Am."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "um",
+            "am",
+            "im"
+          ],
+          "ans": "um",
+          "exp": "الساعات تأخذ دائماً um."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "ans": "denn",
+          "exp": "الفعل في المركز الثاني بعد الرابط ← denn."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "viele",
+            "viel",
+            "vielen"
+          ],
+          "ans": "viele",
+          "exp": "مع الاسم الجمع المعدود (Fotos) نستخدم viele."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "mit",
+            "bei",
+            "zu"
+          ],
+          "ans": "mit",
+          "exp": "مع الضمير الشخصي (معي) ← mit mir."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Bescheid",
+            "Wort",
+            "Frage"
+          ],
+          "ans": "Bescheid",
+          "exp": "التعبير الثابت: Bescheid geben."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_1",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #1: Sommerfest im Garten",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Sommerfest im Garten» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_2",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #2: Homeoffice Erfahrungen",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Homeoffice Erfahrungen» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_3",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #3: Online-Kurs Bewertung",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Online-Kurs Bewertung» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_4",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #4: Beschwerde über Lieferung",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Beschwerde über Lieferung» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_5",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #5: Freiwillige Hilfe im Park",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Freiwillige Hilfe im Park» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_6",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #6: Praktikum im Krankenhaus",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Praktikum im Krankenhaus» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_7",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #7: Nachbarschaftsfest",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Nachbarschaftsfest» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_8",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #8: Verkehr und Umwelt",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Verkehr und Umwelt» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_9",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #9: Sprachprüfung B1 Tipps",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Sprachprüfung B1 Tipps» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B1_10",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Sprachbausteine #10: Reisebericht aus Wien",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Reisebericht aus Wien» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_1",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #1: Bewerbung um Praktikum",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Bewerbung um Praktikum» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_2",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #2: Digitalisierung im Beruf",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Digitalisierung im Beruf» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_3",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #3: Formelle Kursbeschwerde",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Formelle Kursbeschwerde» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_4",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #4: Nachhaltige Mobilität",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Nachhaltige Mobilität» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_5",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #5: Künstliche Intelligenz",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Künstliche Intelligenz» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_6",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #6: Fortbildung beantragen",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Fortbildung beantragen» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_7",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #7: Teamkonflikt lösen",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Teamkonflikt lösen» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_8",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #8: Wissenschaftlicher Vortrag",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Wissenschaftlicher Vortrag» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_9",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #9: Wohnungsmarkt in Städten",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Wohnungsmarkt in Städten» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    },
+    {
+      "id": "sb_B2_10",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Sprachbausteine #10: Gesundheit am Arbeitsplatz",
+      "text": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihren Beitrag zum Thema «Gesundheit am Arbeitsplatz» gelesen. Ich möchte mich hiermit [1] weitere Details erkundigen, [2] dieses Thema für meine berufliche Zukunft sehr wichtig ist. Einerseits bietet das Konzept enorme Chancen, [3] müssen klare Qualitätsstandards eingehalten werden. Ich verfüge bereits [4] praktische Erfahrung und möchte diese gezielt [5]. Für eine kurze Rückmeldung stehe ich Ihnen jederzeit zur [6].\nMit freundlichen Grüßen,\nMahmoud",
+      "gaps": [
+        {
+          "num": "1",
+          "opts": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "ans": "über",
+          "exp": "sich erkundigen über / nach — وهنا über + Akkusativ."
+        },
+        {
+          "num": "2",
+          "opts": [
+            "weil",
+            "denn",
+            "deshalb"
+          ],
+          "ans": "weil",
+          "exp": "الفعل ist في آخر الجملة ← رابط فرعي weil."
+        },
+        {
+          "num": "3",
+          "opts": [
+            "andererseits",
+            "obwohl",
+            "damit"
+          ],
+          "ans": "andererseits",
+          "exp": "الزوج المتلازم: einerseits ... andererseits."
+        },
+        {
+          "num": "4",
+          "opts": [
+            "über",
+            "mit",
+            "von"
+          ],
+          "ans": "über",
+          "exp": "verfügen über + Akkusativ (يمتلك)."
+        },
+        {
+          "num": "5",
+          "opts": [
+            "einsetzen",
+            "machen",
+            "gehen"
+          ],
+          "ans": "einsetzen",
+          "exp": "Erfahrung gezielt einsetzen (يوظف الخبرة بذكاء)."
+        },
+        {
+          "num": "6",
+          "opts": [
+            "Verfügung",
+            "Entscheidung",
+            "Lösung"
+          ],
+          "ans": "Verfügung",
+          "exp": "التعبير الرسمي الثابت: zur Verfügung stehen."
+        }
+      ]
+    }
+  ],
+  "zuordnung": [
+    {
+      "id": "zuo_A1_1",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Zuordnung #1: Freizeit & Kurse",
+      "ads": [
+        {
+          "code": "A",
+          "title": "FitnessClub 24/7",
+          "desc": "Rund um die Uhr geöffnet, Sauna, Studententarif 19€/Monat."
+        },
+        {
+          "code": "B",
+          "title": "Sprachcafé International",
+          "desc": "Dienstags 18 Uhr locker Deutsch sprechen bei Kaffee. Eintritt frei!"
+        },
+        {
+          "code": "C",
+          "title": "Fahrrad-Werkstatt",
+          "desc": "Reparatur in 24h und gebrauchte Räder mit Garantie."
+        },
+        {
+          "code": "D",
+          "title": "Musikschule Klang",
+          "desc": "Gitarre & Klavier für Kinder 5–12 Jahre. Kostenlose Probestunde."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Karim sucht eine kostenlose Gruppe zum Deutschsprechen abends.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Lena arbeitet im Schichtdienst und will nachts trainieren.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Herr Weber sucht Gitarrenunterricht für seine Tochter (8).",
+          "ans": "D"
+        },
+        {
+          "person": "4. Jonas braucht ein günstiges gebrauchtes Fahrrad.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A1_2",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Zuordnung #2: Wohnen & Service",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Möbel-Express",
+          "desc": "Gebrauchte Sofas, Tische und Schränke mit Lieferung am selben Tag."
+        },
+        {
+          "code": "B",
+          "title": "Umzugshelfer Profi",
+          "desc": "Zuverlässiges Team mit Transporter für Wohnungswechsel am Wochenende."
+        },
+        {
+          "code": "C",
+          "title": "WG-Börse Studenten",
+          "desc": "Möblierte Zimmer in Uni-Nähe ab 350€ warm inklusive WLAN."
+        },
+        {
+          "code": "D",
+          "title": "Hausmeister-Service",
+          "desc": "Schnelle Hilfe bei tropfenden Wasserhähnen, Schlössern und Lampen."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Sara zieht am Samstag um und braucht einen Transporter.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Tarek studiert neu in Berlin und sucht ein günstiges WG-Zimmer.",
+          "ans": "C"
+        },
+        {
+          "person": "3. Der Wasserhahn in Monas Küche ist kaputt.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Ali möchte günstig ein gebrauchtes Sofa liefern lassen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A1_3",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Zuordnung #3: Reisen & Urlaub",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Alpen-Wandertour",
+          "desc": "Geführte Bergwanderungen in Bayern inkl. Hüttenübernachtung."
+        },
+        {
+          "code": "B",
+          "title": "Ostsee-Familienhotel",
+          "desc": "Direkt am Strand mit Kinderbetreuung und Hallenbad."
+        },
+        {
+          "code": "C",
+          "title": "Städtereise Wien",
+          "desc": "3 Tage Kultur, Museen und Konzerttickets im Zentrum."
+        },
+        {
+          "code": "D",
+          "title": "Sprachreise München",
+          "desc": "Intensivkurs am Vormittag plus Stadtführungen am Nachmittag."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Familie Hassan sucht Strandurlaub mit Betreuung für kleine Kinder.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Rami liebt Berge und möchte in einer Hütte übernachten.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Nadia möchte Deutsch lernen und gleichzeitig München entdecken.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Herr Klein interessiert sich für Museen und klassische Musik.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A1_4",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Zuordnung #4: Beruf & Weiterbildung",
+      "ads": [
+        {
+          "code": "A",
+          "title": "IT-Bootcamp Abendkurs",
+          "desc": "Programmieren lernen neben dem Beruf, 2 Abende pro Woche."
+        },
+        {
+          "code": "B",
+          "title": "Bewerbungscoaching",
+          "desc": "Lebenslauf-Check und Training für Vorstellungsgespräche auf Deutsch."
+        },
+        {
+          "code": "C",
+          "title": "Pflege-Anerkennungskurs",
+          "desc": "Spezielle Vorbereitung auf die Fachsprachprüfung im Krankenhaus."
+        },
+        {
+          "code": "D",
+          "title": "B2-Intensivkurs Online",
+          "desc": "Täglich live im virtuellen Klassenzimmer mit Prüfungssimulation."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Mahmoud ist Pflegekraft und bereitet sich auf die Fachsprachprüfung vor.",
+          "ans": "C"
+        },
+        {
+          "person": "2. Youssef arbeitet tagsüber und will abends IT lernen.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Salma hat nächste Woche ein Vorstellungsgespräch und braucht Training.",
+          "ans": "B"
+        },
+        {
+          "person": "4. Omar möchte flexibel von zu Hause für B2 lernen.",
+          "ans": "D"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A1_5",
+      "level": "A1",
+      "title": "DeutschMeister A1 — Zuordnung #5: Gesundheit & Alltag",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Bio-Lieferservice",
+          "desc": "Frisches Gemüse und Obst aus der Region jede Woche vor die Haustür."
+        },
+        {
+          "code": "B",
+          "title": "Zahnarztpraxis Zentrum",
+          "desc": "Professionelle Zahnreinigung und Termine auch samstags."
+        },
+        {
+          "code": "C",
+          "title": "Yoga im Park",
+          "desc": "Jeden Sonntag um 10 Uhr entspannte Übungen an der frischen Luft."
+        },
+        {
+          "code": "D",
+          "title": "Apotheke am Bahnhof",
+          "desc": "Täglich bis 22 Uhr geöffnet, Beratung auf Deutsch und Englisch."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Hadeer braucht abends um 21 Uhr noch ein Medikament.",
+          "ans": "D"
+        },
+        {
+          "person": "2. Sami arbeitet montags bis freitags und braucht einen Zahnarzt am Wochenende.",
+          "ans": "B"
+        },
+        {
+          "person": "3. Leila möchte sonntags draußen Sport zur Entspannung machen.",
+          "ans": "C"
+        },
+        {
+          "person": "4. Familie Weber möchte frisches Bio-Gemüse geliefert bekommen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A2_1",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Zuordnung #1: Freizeit & Kurse",
+      "ads": [
+        {
+          "code": "A",
+          "title": "FitnessClub 24/7",
+          "desc": "Rund um die Uhr geöffnet, Sauna, Studententarif 19€/Monat."
+        },
+        {
+          "code": "B",
+          "title": "Sprachcafé International",
+          "desc": "Dienstags 18 Uhr locker Deutsch sprechen bei Kaffee. Eintritt frei!"
+        },
+        {
+          "code": "C",
+          "title": "Fahrrad-Werkstatt",
+          "desc": "Reparatur in 24h und gebrauchte Räder mit Garantie."
+        },
+        {
+          "code": "D",
+          "title": "Musikschule Klang",
+          "desc": "Gitarre & Klavier für Kinder 5–12 Jahre. Kostenlose Probestunde."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Karim sucht eine kostenlose Gruppe zum Deutschsprechen abends.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Lena arbeitet im Schichtdienst und will nachts trainieren.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Herr Weber sucht Gitarrenunterricht für seine Tochter (8).",
+          "ans": "D"
+        },
+        {
+          "person": "4. Jonas braucht ein günstiges gebrauchtes Fahrrad.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A2_2",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Zuordnung #2: Wohnen & Service",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Möbel-Express",
+          "desc": "Gebrauchte Sofas, Tische und Schränke mit Lieferung am selben Tag."
+        },
+        {
+          "code": "B",
+          "title": "Umzugshelfer Profi",
+          "desc": "Zuverlässiges Team mit Transporter für Wohnungswechsel am Wochenende."
+        },
+        {
+          "code": "C",
+          "title": "WG-Börse Studenten",
+          "desc": "Möblierte Zimmer in Uni-Nähe ab 350€ warm inklusive WLAN."
+        },
+        {
+          "code": "D",
+          "title": "Hausmeister-Service",
+          "desc": "Schnelle Hilfe bei tropfenden Wasserhähnen, Schlössern und Lampen."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Sara zieht am Samstag um und braucht einen Transporter.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Tarek studiert neu in Berlin und sucht ein günstiges WG-Zimmer.",
+          "ans": "C"
+        },
+        {
+          "person": "3. Der Wasserhahn in Monas Küche ist kaputt.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Ali möchte günstig ein gebrauchtes Sofa liefern lassen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A2_3",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Zuordnung #3: Reisen & Urlaub",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Alpen-Wandertour",
+          "desc": "Geführte Bergwanderungen in Bayern inkl. Hüttenübernachtung."
+        },
+        {
+          "code": "B",
+          "title": "Ostsee-Familienhotel",
+          "desc": "Direkt am Strand mit Kinderbetreuung und Hallenbad."
+        },
+        {
+          "code": "C",
+          "title": "Städtereise Wien",
+          "desc": "3 Tage Kultur, Museen und Konzerttickets im Zentrum."
+        },
+        {
+          "code": "D",
+          "title": "Sprachreise München",
+          "desc": "Intensivkurs am Vormittag plus Stadtführungen am Nachmittag."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Familie Hassan sucht Strandurlaub mit Betreuung für kleine Kinder.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Rami liebt Berge und möchte in einer Hütte übernachten.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Nadia möchte Deutsch lernen und gleichzeitig München entdecken.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Herr Klein interessiert sich für Museen und klassische Musik.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A2_4",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Zuordnung #4: Beruf & Weiterbildung",
+      "ads": [
+        {
+          "code": "A",
+          "title": "IT-Bootcamp Abendkurs",
+          "desc": "Programmieren lernen neben dem Beruf, 2 Abende pro Woche."
+        },
+        {
+          "code": "B",
+          "title": "Bewerbungscoaching",
+          "desc": "Lebenslauf-Check und Training für Vorstellungsgespräche auf Deutsch."
+        },
+        {
+          "code": "C",
+          "title": "Pflege-Anerkennungskurs",
+          "desc": "Spezielle Vorbereitung auf die Fachsprachprüfung im Krankenhaus."
+        },
+        {
+          "code": "D",
+          "title": "B2-Intensivkurs Online",
+          "desc": "Täglich live im virtuellen Klassenzimmer mit Prüfungssimulation."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Mahmoud ist Pflegekraft und bereitet sich auf die Fachsprachprüfung vor.",
+          "ans": "C"
+        },
+        {
+          "person": "2. Youssef arbeitet tagsüber und will abends IT lernen.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Salma hat nächste Woche ein Vorstellungsgespräch und braucht Training.",
+          "ans": "B"
+        },
+        {
+          "person": "4. Omar möchte flexibel von zu Hause für B2 lernen.",
+          "ans": "D"
+        }
+      ]
+    },
+    {
+      "id": "zuo_A2_5",
+      "level": "A2",
+      "title": "DeutschMeister A2 — Zuordnung #5: Gesundheit & Alltag",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Bio-Lieferservice",
+          "desc": "Frisches Gemüse und Obst aus der Region jede Woche vor die Haustür."
+        },
+        {
+          "code": "B",
+          "title": "Zahnarztpraxis Zentrum",
+          "desc": "Professionelle Zahnreinigung und Termine auch samstags."
+        },
+        {
+          "code": "C",
+          "title": "Yoga im Park",
+          "desc": "Jeden Sonntag um 10 Uhr entspannte Übungen an der frischen Luft."
+        },
+        {
+          "code": "D",
+          "title": "Apotheke am Bahnhof",
+          "desc": "Täglich bis 22 Uhr geöffnet, Beratung auf Deutsch und Englisch."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Hadeer braucht abends um 21 Uhr noch ein Medikament.",
+          "ans": "D"
+        },
+        {
+          "person": "2. Sami arbeitet montags bis freitags und braucht einen Zahnarzt am Wochenende.",
+          "ans": "B"
+        },
+        {
+          "person": "3. Leila möchte sonntags draußen Sport zur Entspannung machen.",
+          "ans": "C"
+        },
+        {
+          "person": "4. Familie Weber möchte frisches Bio-Gemüse geliefert bekommen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B1_1",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Zuordnung #1: Freizeit & Kurse",
+      "ads": [
+        {
+          "code": "A",
+          "title": "FitnessClub 24/7",
+          "desc": "Rund um die Uhr geöffnet, Sauna, Studententarif 19€/Monat."
+        },
+        {
+          "code": "B",
+          "title": "Sprachcafé International",
+          "desc": "Dienstags 18 Uhr locker Deutsch sprechen bei Kaffee. Eintritt frei!"
+        },
+        {
+          "code": "C",
+          "title": "Fahrrad-Werkstatt",
+          "desc": "Reparatur in 24h und gebrauchte Räder mit Garantie."
+        },
+        {
+          "code": "D",
+          "title": "Musikschule Klang",
+          "desc": "Gitarre & Klavier für Kinder 5–12 Jahre. Kostenlose Probestunde."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Karim sucht eine kostenlose Gruppe zum Deutschsprechen abends.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Lena arbeitet im Schichtdienst und will nachts trainieren.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Herr Weber sucht Gitarrenunterricht für seine Tochter (8).",
+          "ans": "D"
+        },
+        {
+          "person": "4. Jonas braucht ein günstiges gebrauchtes Fahrrad.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B1_2",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Zuordnung #2: Wohnen & Service",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Möbel-Express",
+          "desc": "Gebrauchte Sofas, Tische und Schränke mit Lieferung am selben Tag."
+        },
+        {
+          "code": "B",
+          "title": "Umzugshelfer Profi",
+          "desc": "Zuverlässiges Team mit Transporter für Wohnungswechsel am Wochenende."
+        },
+        {
+          "code": "C",
+          "title": "WG-Börse Studenten",
+          "desc": "Möblierte Zimmer in Uni-Nähe ab 350€ warm inklusive WLAN."
+        },
+        {
+          "code": "D",
+          "title": "Hausmeister-Service",
+          "desc": "Schnelle Hilfe bei tropfenden Wasserhähnen, Schlössern und Lampen."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Sara zieht am Samstag um und braucht einen Transporter.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Tarek studiert neu in Berlin und sucht ein günstiges WG-Zimmer.",
+          "ans": "C"
+        },
+        {
+          "person": "3. Der Wasserhahn in Monas Küche ist kaputt.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Ali möchte günstig ein gebrauchtes Sofa liefern lassen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B1_3",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Zuordnung #3: Reisen & Urlaub",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Alpen-Wandertour",
+          "desc": "Geführte Bergwanderungen in Bayern inkl. Hüttenübernachtung."
+        },
+        {
+          "code": "B",
+          "title": "Ostsee-Familienhotel",
+          "desc": "Direkt am Strand mit Kinderbetreuung und Hallenbad."
+        },
+        {
+          "code": "C",
+          "title": "Städtereise Wien",
+          "desc": "3 Tage Kultur, Museen und Konzerttickets im Zentrum."
+        },
+        {
+          "code": "D",
+          "title": "Sprachreise München",
+          "desc": "Intensivkurs am Vormittag plus Stadtführungen am Nachmittag."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Familie Hassan sucht Strandurlaub mit Betreuung für kleine Kinder.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Rami liebt Berge und möchte in einer Hütte übernachten.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Nadia möchte Deutsch lernen und gleichzeitig München entdecken.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Herr Klein interessiert sich für Museen und klassische Musik.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B1_4",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Zuordnung #4: Beruf & Weiterbildung",
+      "ads": [
+        {
+          "code": "A",
+          "title": "IT-Bootcamp Abendkurs",
+          "desc": "Programmieren lernen neben dem Beruf, 2 Abende pro Woche."
+        },
+        {
+          "code": "B",
+          "title": "Bewerbungscoaching",
+          "desc": "Lebenslauf-Check und Training für Vorstellungsgespräche auf Deutsch."
+        },
+        {
+          "code": "C",
+          "title": "Pflege-Anerkennungskurs",
+          "desc": "Spezielle Vorbereitung auf die Fachsprachprüfung im Krankenhaus."
+        },
+        {
+          "code": "D",
+          "title": "B2-Intensivkurs Online",
+          "desc": "Täglich live im virtuellen Klassenzimmer mit Prüfungssimulation."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Mahmoud ist Pflegekraft und bereitet sich auf die Fachsprachprüfung vor.",
+          "ans": "C"
+        },
+        {
+          "person": "2. Youssef arbeitet tagsüber und will abends IT lernen.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Salma hat nächste Woche ein Vorstellungsgespräch und braucht Training.",
+          "ans": "B"
+        },
+        {
+          "person": "4. Omar möchte flexibel von zu Hause für B2 lernen.",
+          "ans": "D"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B1_5",
+      "level": "B1",
+      "title": "DeutschMeister B1 — Zuordnung #5: Gesundheit & Alltag",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Bio-Lieferservice",
+          "desc": "Frisches Gemüse und Obst aus der Region jede Woche vor die Haustür."
+        },
+        {
+          "code": "B",
+          "title": "Zahnarztpraxis Zentrum",
+          "desc": "Professionelle Zahnreinigung und Termine auch samstags."
+        },
+        {
+          "code": "C",
+          "title": "Yoga im Park",
+          "desc": "Jeden Sonntag um 10 Uhr entspannte Übungen an der frischen Luft."
+        },
+        {
+          "code": "D",
+          "title": "Apotheke am Bahnhof",
+          "desc": "Täglich bis 22 Uhr geöffnet, Beratung auf Deutsch und Englisch."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Hadeer braucht abends um 21 Uhr noch ein Medikament.",
+          "ans": "D"
+        },
+        {
+          "person": "2. Sami arbeitet montags bis freitags und braucht einen Zahnarzt am Wochenende.",
+          "ans": "B"
+        },
+        {
+          "person": "3. Leila möchte sonntags draußen Sport zur Entspannung machen.",
+          "ans": "C"
+        },
+        {
+          "person": "4. Familie Weber möchte frisches Bio-Gemüse geliefert bekommen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B2_1",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Zuordnung #1: Freizeit & Kurse",
+      "ads": [
+        {
+          "code": "A",
+          "title": "FitnessClub 24/7",
+          "desc": "Rund um die Uhr geöffnet, Sauna, Studententarif 19€/Monat."
+        },
+        {
+          "code": "B",
+          "title": "Sprachcafé International",
+          "desc": "Dienstags 18 Uhr locker Deutsch sprechen bei Kaffee. Eintritt frei!"
+        },
+        {
+          "code": "C",
+          "title": "Fahrrad-Werkstatt",
+          "desc": "Reparatur in 24h und gebrauchte Räder mit Garantie."
+        },
+        {
+          "code": "D",
+          "title": "Musikschule Klang",
+          "desc": "Gitarre & Klavier für Kinder 5–12 Jahre. Kostenlose Probestunde."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Karim sucht eine kostenlose Gruppe zum Deutschsprechen abends.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Lena arbeitet im Schichtdienst und will nachts trainieren.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Herr Weber sucht Gitarrenunterricht für seine Tochter (8).",
+          "ans": "D"
+        },
+        {
+          "person": "4. Jonas braucht ein günstiges gebrauchtes Fahrrad.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B2_2",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Zuordnung #2: Wohnen & Service",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Möbel-Express",
+          "desc": "Gebrauchte Sofas, Tische und Schränke mit Lieferung am selben Tag."
+        },
+        {
+          "code": "B",
+          "title": "Umzugshelfer Profi",
+          "desc": "Zuverlässiges Team mit Transporter für Wohnungswechsel am Wochenende."
+        },
+        {
+          "code": "C",
+          "title": "WG-Börse Studenten",
+          "desc": "Möblierte Zimmer in Uni-Nähe ab 350€ warm inklusive WLAN."
+        },
+        {
+          "code": "D",
+          "title": "Hausmeister-Service",
+          "desc": "Schnelle Hilfe bei tropfenden Wasserhähnen, Schlössern und Lampen."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Sara zieht am Samstag um und braucht einen Transporter.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Tarek studiert neu in Berlin und sucht ein günstiges WG-Zimmer.",
+          "ans": "C"
+        },
+        {
+          "person": "3. Der Wasserhahn in Monas Küche ist kaputt.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Ali möchte günstig ein gebrauchtes Sofa liefern lassen.",
+          "ans": "A"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B2_3",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Zuordnung #3: Reisen & Urlaub",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Alpen-Wandertour",
+          "desc": "Geführte Bergwanderungen in Bayern inkl. Hüttenübernachtung."
+        },
+        {
+          "code": "B",
+          "title": "Ostsee-Familienhotel",
+          "desc": "Direkt am Strand mit Kinderbetreuung und Hallenbad."
+        },
+        {
+          "code": "C",
+          "title": "Städtereise Wien",
+          "desc": "3 Tage Kultur, Museen und Konzerttickets im Zentrum."
+        },
+        {
+          "code": "D",
+          "title": "Sprachreise München",
+          "desc": "Intensivkurs am Vormittag plus Stadtführungen am Nachmittag."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Familie Hassan sucht Strandurlaub mit Betreuung für kleine Kinder.",
+          "ans": "B"
+        },
+        {
+          "person": "2. Rami liebt Berge und möchte in einer Hütte übernachten.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Nadia möchte Deutsch lernen und gleichzeitig München entdecken.",
+          "ans": "D"
+        },
+        {
+          "person": "4. Herr Klein interessiert sich für Museen und klassische Musik.",
+          "ans": "C"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B2_4",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Zuordnung #4: Beruf & Weiterbildung",
+      "ads": [
+        {
+          "code": "A",
+          "title": "IT-Bootcamp Abendkurs",
+          "desc": "Programmieren lernen neben dem Beruf, 2 Abende pro Woche."
+        },
+        {
+          "code": "B",
+          "title": "Bewerbungscoaching",
+          "desc": "Lebenslauf-Check und Training für Vorstellungsgespräche auf Deutsch."
+        },
+        {
+          "code": "C",
+          "title": "Pflege-Anerkennungskurs",
+          "desc": "Spezielle Vorbereitung auf die Fachsprachprüfung im Krankenhaus."
+        },
+        {
+          "code": "D",
+          "title": "B2-Intensivkurs Online",
+          "desc": "Täglich live im virtuellen Klassenzimmer mit Prüfungssimulation."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Mahmoud ist Pflegekraft und bereitet sich auf die Fachsprachprüfung vor.",
+          "ans": "C"
+        },
+        {
+          "person": "2. Youssef arbeitet tagsüber und will abends IT lernen.",
+          "ans": "A"
+        },
+        {
+          "person": "3. Salma hat nächste Woche ein Vorstellungsgespräch und braucht Training.",
+          "ans": "B"
+        },
+        {
+          "person": "4. Omar möchte flexibel von zu Hause für B2 lernen.",
+          "ans": "D"
+        }
+      ]
+    },
+    {
+      "id": "zuo_B2_5",
+      "level": "B2",
+      "title": "DeutschMeister B2 — Zuordnung #5: Gesundheit & Alltag",
+      "ads": [
+        {
+          "code": "A",
+          "title": "Bio-Lieferservice",
+          "desc": "Frisches Gemüse und Obst aus der Region jede Woche vor die Haustür."
+        },
+        {
+          "code": "B",
+          "title": "Zahnarztpraxis Zentrum",
+          "desc": "Professionelle Zahnreinigung und Termine auch samstags."
+        },
+        {
+          "code": "C",
+          "title": "Yoga im Park",
+          "desc": "Jeden Sonntag um 10 Uhr entspannte Übungen an der frischen Luft."
+        },
+        {
+          "code": "D",
+          "title": "Apotheke am Bahnhof",
+          "desc": "Täglich bis 22 Uhr geöffnet, Beratung auf Deutsch und Englisch."
+        }
+      ],
+      "people": [
+        {
+          "person": "1. Hadeer braucht abends um 21 Uhr noch ein Medikament.",
+          "ans": "D"
+        },
+        {
+          "person": "2. Sami arbeitet montags bis freitags und braucht einen Zahnarzt am Wochenende.",
+          "ans": "B"
+        },
+        {
+          "person": "3. Leila möchte sonntags draußen Sport zur Entspannung machen.",
+          "ans": "C"
+        },
+        {
+          "person": "4. Familie Weber möchte frisches Bio-Gemüse geliefert bekommen.",
+          "ans": "A"
+        }
+      ]
+    }
+  ],
+  "examTraps": [
+    {
+      "trap": "immer / nie / alle / ausschließlich",
+      "whyAr": "في أسئلة Richtig / Falsch: الكلمات المطلقة دي (دائماً / أبداً / فقط) غالباً بتكون فخ وإجابتها Falsch إلا لو النص قالها بنفس القوة!"
+    },
+    {
+      "trap": "kaum / selten / fast nie",
+      "whyAr": "kaum معناها (بالكاد / تقريباً لا) — ناس كتير بتتلخبط وتفتكرها إيجابية وهي شبه نفي!"
+    },
+    {
+      "trap": "bis zu / mindestens / höchstens",
+      "whyAr": "ركز في الأرقام: mindestens (على الأقل ≥) عكس höchstens / bis zu (بحد أقصى ≤)."
+    },
+    {
+      "trap": "المرادفات بدل الكلمة الحرفية",
+      "whyAr": "في B1 و B2 الإجابة الصح نادراً ما تستخدم نفس كلمة النص — بتستخدم مرادفها (مثلاً kostenlos في النص ← gratis أو ohne Gebühr في السؤال)."
+    },
+    {
+      "trap": "تغيير الرأي في منتصف التسجيل الصوتي",
+      "whyAr": "في الـ Hören المتحدث بيقول موعد أو سعر وبعدين يقول (Ach nein, lieber doch am Freitag!) — استنى آخر الجملة قبل ما تختار!"
+    },
+    {
+      "trap": "nur / bloß / lediglich",
+      "whyAr": "كلمات حصر معناها (فقط) — لو النص ذكر سببين والسؤال قال 'فقط سبب واحد' فالإجابة Falsch!"
+    },
+    {
+      "trap": "nicht mehr vs. noch nicht",
+      "whyAr": "nicht mehr = لم يعد (كان موجوداً وانتهى). noch nicht = ليس بعد (لم يبدأ بعد)."
+    },
+    {
+      "trap": "erst vs. schon",
+      "whyAr": "erst = للتو / فقط (أقل من المتوقع). schon = بالفعل (أكثر من المتوقع)."
+    },
+    {
+      "trap": "stattdessen / anstatt",
+      "whyAr": "تدل على استبدال خطة بخطة أخرى — ركّز على ما حدث فعلاً وليس ما كان مخططاً."
+    },
+    {
+      "trap": "eigentlich ... aber",
+      "whyAr": "في الاستماع: كلمة eigentlich تمهّد لتغيير الرأي بعد aber!"
+    },
+    {
+      "trap": "weder ... noch",
+      "whyAr": "معناها (لا هذا ولا ذاك) — نفي مزدوج يغيّر معنى الجملة بالكامل."
+    },
+    {
+      "trap": "sowohl ... als auch",
+      "whyAr": "معناها (كلاهما معاً) — انتبه لو السؤال اختار واحداً فقط!"
+    },
+    {
+      "trap": "entweder ... oder",
+      "whyAr": "معناها (إما هذا أو ذاك) — اختيار واحد فقط وليس الاثنين."
+    },
+    {
+      "trap": "trotz / obwohl",
+      "whyAr": "يقدمان تناقضاً غير متوقع — اقرأ الجزء الثاني من الجملة بتركيز."
+    },
+    {
+      "trap": "außer / ausgenommen",
+      "whyAr": "استثناء من القاعدة (ما عدا) — فخ شهير في إعلانات المواعيد والأسعار."
+    },
+    {
+      "trap": "kostenlos vs. ermäßigt",
+      "whyAr": "kostenlos = مجاني 0€. ermäßigt = مخفّض (ليس مجانياً!)."
+    },
+    {
+      "trap": "Anmeldung erforderlich",
+      "whyAr": "معناها (التسجيل المسبق إلزامي) — يعني لا يمكنك الذهاب فجأة بدون حجز."
+    },
+    {
+      "trap": "halb neun = 08:30",
+      "whyAr": "انتبه للساعات الألمانية: halb + الساعة القادمة!"
+    },
+    {
+      "trap": "Viertel vor vs. Viertel nach",
+      "whyAr": "Viertel vor 5 = 4:45، أما Viertel nach 5 = 5:15."
+    },
+    {
+      "trap": "vorgestern vs. übermorgen",
+      "whyAr": "vorgestern = أول أمس، übermorgen = بعد غد."
+    },
+    {
+      "trap": "derzeit / momentan / zurzeit",
+      "whyAr": "تدل على الوضع الحالي المؤقت فقط وليس الدائم."
+    },
+    {
+      "trap": "künftig / zukünftig",
+      "whyAr": "تدل على المستقبل فقط — لو السؤال سأل عن الحاضر فانتبه!"
+    },
+    {
+      "trap": "ehemalig / früher",
+      "whyAr": "تدل على الماضي السابق الذي لم يعد قائماً."
+    },
+    {
+      "trap": "pflicht / freiwillig",
+      "whyAr": "Pflicht = إجباري، freiwillig = اختياري/تطوعي."
+    },
+    {
+      "trap": "mindestens vs. maximal",
+      "whyAr": "mindestens = الحد الأدنى، maximal = الحد الأقصى."
+    },
+    {
+      "trap": "absagen vs. verschieben",
+      "whyAr": "absagen = إلغاء نهائي، verschieben = تأجيل لموعد آخر."
+    },
+    {
+      "trap": "leihen vs. kaufen",
+      "whyAr": "leihen = يستعير/يؤجر مؤقتاً، kaufen = يشتري."
+    },
+    {
+      "trap": "Präfixe (ab-, an-, um-, aus-)",
+      "whyAr": "حرف واحد في بداية الفعل يغيّر المعنى كلياً: umsteigen (يبدّل قطار) ≠ aussteigen (ينزل)."
+    },
+    {
+      "trap": "إيميل Schreiben بدون تحية أو خاتمة",
+      "whyAr": "في تدريب الكتابة تنقص درجات Kohärenz فوراً لو نسيت التحية والخاتمة المناسبة (Du vs. Sie)!"
+    },
+    {
+      "trap": "نسيان نقطة من نقاط الـ Schreiben",
+      "whyAr": "لو السؤال فيه 3 نقاط وكتبت 2 بس، بتخسر ثلث درجة المحتوى (Aufgabenerfüllung) مهما كانت لغتك ممتازة!"
+    }
+  ],
+  "germanyLife": {
+    "behoerden": [
+      {
+        "de": "die Anmeldung (Einwohnermeldeamt)",
+        "ar": "تسجيل السكن (إلزامي خلال 14 يوم من الوصول)",
+        "ex": "Ich möchte meinen Wohnsitz anmelden."
+      },
+      {
+        "de": "die Ausländerbehörde",
+        "ar": "مصلحة الأجانب (لتجديد الإقامة والفيزا)",
+        "ex": "Ich habe einen Termin zur Verlängerung meines Aufenthaltstitels."
+      },
+      {
+        "de": "die Krankenkasse (gesetzlich / privat)",
+        "ar": "التأمين الصحي (حكومي زي TK/AOK أو خاص)",
+        "ex": "Könnten Sie mir bitte eine Mitgliedsbescheinigung zuschicken?"
+      },
+      {
+        "de": "die Steuer-ID (Steueridentifikationsnummer)",
+        "ar": "الرقم الضريبي (مطلوب للعمل وفتح الحساب)",
+        "ex": "Meine Steuer-ID habe ich per Post erhalten."
+      },
+      {
+        "de": "das Finanzamt",
+        "ar": "مصلحة الضرائب (للإقرار الضريبي السنوي)",
+        "ex": "Ich reiche meine Steuererklärung online ein."
+      },
+      {
+        "de": "die Anerkennung (Berufsanerkennung)",
+        "ar": "معادلة الشهادة المهنية في ألمانيا",
+        "ex": "Ich habe alle Unterlagen für die Anerkennung eingereicht."
+      },
+      {
+        "de": "die Meldebescheinigung",
+        "ar": "شهادة إثبات السكن (تُطلب في البنك والعمل)",
+        "ex": "Ich benötige eine aktuelle Meldebescheinigung."
+      },
+      {
+        "de": "die Wohnungsgeberbestätigung",
+        "ar": "إقرار المؤجر بالسكن (إلزامي لعمل Anmeldung)",
+        "ex": "Mein Vermieter hat die Wohnungsgeberbestätigung unterschrieben."
+      },
+      {
+        "de": "der Aufenthaltstitel (eAT)",
+        "ar": "بطاقة الإقامة الإلكترونية في ألمانيا",
+        "ex": "Mein Aufenthaltstitel läuft in drei Monaten ab."
+      },
+      {
+        "de": "die Fiktionsbescheinigung",
+        "ar": "شهادة الإقامة المؤقتة لحين صدور البطاقة الجديدة",
+        "ex": "Bis die neue Karte fertig ist, bekomme ich eine Fiktionsbescheinigung."
+      },
+      {
+        "de": "die Blaue Karte EU",
+        "ar": "البطاقة الزرقاء الأوروبية لأصحاب المؤهلات العليا",
+        "ex": "Mit meinem Arbeitsvertrag erfülle ich die Voraussetzungen für die Blaue Karte."
+      },
+      {
+        "de": "die Arbeitserlaubnis",
+        "ar": "تصريح العمل الرسمي",
+        "ex": "Ist in meinem Visum eine uneingeschränkte Arbeitserlaubnis enthalten?"
+      },
+      {
+        "de": "die Sozialversicherungsnummer",
+        "ar": "رقم التأمين الاجتماعي (يصدر من Rentenversicherung)",
+        "ex": "Mein Arbeitgeber braucht meine Sozialversicherungsnummer."
+      },
+      {
+        "de": "die Rentenversicherung",
+        "ar": "التأمين التقاعدي الحكومي",
+        "ex": "Jeden Monat zahle ich Beiträge in die Rentenversicherung ein."
+      },
+      {
+        "de": "die Arbeitslosenversicherung",
+        "ar": "التأمين ضد البطالة",
+        "ex": "Die Arbeitslosenversicherung schützt bei Jobverlust."
+      },
+      {
+        "de": "die Pflegeversicherung",
+        "ar": "تأمين الرعاية الصحية والتمريضية",
+        "ex": "Die Pflegeversicherung ist in Deutschland gesetzlich vorgeschrieben."
+      },
+      {
+        "de": "die Familienkasse / das Kindergeld",
+        "ar": "مكتب إعانة الأطفال (Kindergeld شهرياً)",
+        "ex": "Wir haben den Antrag auf Kindergeld bei der Familienkasse gestellt."
+      },
+      {
+        "de": "das Elterngeld",
+        "ar": "إعانة الوالدين بعد الولادة",
+        "ex": "Nach der Geburt beantragen viele Eltern Elterngeld."
+      },
+      {
+        "de": "die Geburtsurkunde",
+        "ar": "شهادة الميلاد الرسمية",
+        "ex": "Für die Anmeldung des Babys brauchen wir die Geburtsurkunde."
+      },
+      {
+        "de": "die Heiratsurkunde (beglaubigt)",
+        "ar": "قسيمة الزواج المصدّقة والمترجمة",
+        "ex": "Die Heiratsurkunde muss von einem vereidigten Übersetzer übersetzt werden."
+      },
+      {
+        "de": "die Beglaubigung",
+        "ar": "التصديق الرسمي على صورة طبق الأصل",
+        "ex": "Wo kann ich eine amtliche Beglaubigung bekommen?"
+      },
+      {
+        "de": "die Apostille",
+        "ar": "ختم الأبوستيل الدولي للمستندات",
+        "ex": "Für ausländische Urkunden wird oft eine Apostille verlangt."
+      },
+      {
+        "de": "das Führungszeugnis",
+        "ar": "فيش وتشبيه / صحيفة الحالة الجنائية الألمانية",
+        "ex": "Für die Arbeit im Krankenhaus brauche ich ein erweitertes Führungszeugnis."
+      },
+      {
+        "de": "die Steuerklasse (I–VI)",
+        "ar": "الشريحة الضريبية (أعزب 1، متزوج 3/5 أو 4/4)",
+        "ex": "Nach der Heirat können wir unsere Steuerklasse ändern."
+      },
+      {
+        "de": "die Lohnsteuerbescheinigung",
+        "ar": "شهادة الضرائب السنوية من جهة العمل",
+        "ex": "Im Februar erhalte ich meine Lohnsteuerbescheinigung."
+      },
+      {
+        "de": "der Rundfunkbeitrag (GEZ)",
+        "ar": "رسوم التلفزيون والراديو العامة لكل شقة",
+        "ex": "Jeder Haushalt in Deutschland zahlt den Rundfunkbeitrag."
+      },
+      {
+        "de": "die Agentur für Arbeit",
+        "ar": "مكتب العمل والتوظيف الاتحادي",
+        "ex": "Bei drohender Arbeitslosigkeit meldet man sich bei der Agentur für Arbeit."
+      },
+      {
+        "de": "das Jobcenter",
+        "ar": "مركز التوظيف والدعم الاجتماعي",
+        "ex": "Das Jobcenter unterstützt auch bei Sprach- und Integrationskursen."
+      },
+      {
+        "de": "das BAMF (Integrationskurs)",
+        "ar": "المكتب الاتحادي للهجرة واللاجئين وكورس الاندماج",
+        "ex": "Das BAMF fördert Deutsch- und Orientierungskurse."
+      },
+      {
+        "de": "der Einbürgerungstest",
+        "ar": "اختبار الجنسية الألمانية (33 سؤالاً)",
+        "ex": "Ich bereite mich auf den Einbürgerungstest vor."
+      },
+      {
+        "de": "der Führerschein umschreiben",
+        "ar": "تحويل رخصة القيادة الأجنبية للألمانية",
+        "ex": "Ich möchte meinen ausländischen Führerschein umschreiben lassen."
+      },
+      {
+        "de": "die Kfz-Zulassungsstelle",
+        "ar": "مصلحة ترخيص السيارات",
+        "ex": "Für das neue Auto brauche ich einen Termin bei der Zulassungsstelle."
+      },
+      {
+        "de": "der TÜV (Hauptuntersuchung)",
+        "ar": "الفحص الفني الدوري الإلزامي للسيارة كل سنتين",
+        "ex": "Mein Auto muss nächsten Monat zum TÜV."
+      },
+      {
+        "de": "die Haftpflichtversicherung",
+        "ar": "تأمين المسؤولية الشخصية (مهم جداً في ألمانيا)",
+        "ex": "Eine private Haftpflichtversicherung schützt vor hohen Schadensersatzkosten."
+      },
+      {
+        "de": "die Hausratversicherung",
+        "ar": "التأمين على أثاث ومحتويات الشقة",
+        "ex": "Die Hausratversicherung deckt Schäden durch Wasser oder Einbruch ab."
+      },
+      {
+        "de": "der Widerspruch einlegen",
+        "ar": "تقديم تظلم رسمي ضد قرار حكومي",
+        "ex": "Gegen diesen Bescheid kann man innerhalb eines Monats Widerspruch einlegen."
+      },
+      {
+        "de": "die Frist verlängern",
+        "ar": "تمديد المهلة الرسمية",
+        "ex": "Ich bitte höflich darum, die Frist um zwei Wochen zu verlängern."
+      },
+      {
+        "de": "die Vollmacht",
+        "ar": "توكيل رسمي لشخص آخر لإنهاء معاملة",
+        "ex": "Mit einer schriftlichen Vollmacht darf mein Partner das Paket abholen."
+      },
+      {
+        "de": "der Personalausweis",
+        "ar": "بطاقة الهوية الشخصية الألمانية",
+        "ex": "Bitte bringen Sie Ihren gültigen Personalausweis mit."
+      },
+      {
+        "de": "die Abmeldung",
+        "ar": "إلغاء تسجيل السكن عند مغادرة ألمانيا",
+        "ex": "Vor einem Umzug ins Ausland ist die Abmeldung beim Bürgeramt nötig."
+      },
+      {
+        "de": "die Einschreibung (Immatrikulation)",
+        "ar": "القيد والتسجيل الرسمي في الجامعة",
+        "ex": "Die Immatrikulation erfolgt nach Vorlage der Sprachnachweise."
+      },
+      {
+        "de": "das Sperrkonto",
+        "ar": "الحساب البنكي المغلق للطلاب والباحثين عن عمل",
+        "ex": "Für das Visum wird häufig ein Sperrkonto verlangt."
+      },
+      {
+        "de": "die Krankenversicherungskarte (eGK)",
+        "ar": "بطاقة التأمين الصحي الإلكترونية",
+        "ex": "Ohne eGK muss man beim Arzt oft eine Ersatzbescheinigung nachreichen."
+      },
+      {
+        "de": "der Bescheid",
+        "ar": "القرار الرسمي المكتوب من الجهة الحكومية",
+        "ex": "Wir warten noch auf den schriftlichen Bescheid vom Amt."
+      },
+      {
+        "de": "die Bearbeitungszeit",
+        "ar": "مدة معالجة الطلب",
+        "ex": "Wie lange beträgt die aktuelle Bearbeitungszeit?"
+      },
+      {
+        "de": "die Unterlagen vollständig einreichen",
+        "ar": "تقديم جميع المستندات كاملة",
+        "ex": "Bitte reichen Sie alle Unterlagen vollständig als PDF ein."
+      },
+      {
+        "de": "die Aktenzeichen / Vorgangsnummer",
+        "ar": "رقم الملف أو المعاملة",
+        "ex": "Geben Sie bei jeder E-Mail unbedingt Ihr Aktenzeichen an."
+      },
+      {
+        "de": "der Nachsendeauftrag (Post)",
+        "ar": "خدمة تحويل البريد للعنوان الجديد بعد النقل",
+        "ex": "Nach dem Umzug lohnt sich ein Nachsendeauftrag bei der Post."
+      },
+      {
+        "de": "die Gebühr überweisen",
+        "ar": "تحويل الرسوم الحكومية",
+        "ex": "Die Bearbeitungsgebühr wird direkt vor Ort oder per Überweisung bezahlt."
+      },
+      {
+        "de": "die Datenschutz-Einwilligung",
+        "ar": "موافقة حماية البيانات (DSGVO)",
+        "ex": "In Deutschland wird Datenschutz streng beachtet."
+      },
+      {
+        "de": "der Standesamt-Termin",
+        "ar": "موعد مكتب الأحوال المدنية (الزواج/المواليد)",
+        "ex": "Für die Eheschließung vereinbart man einen Termin beim Standesamt."
+      },
+      {
+        "de": "die Gleichwertigkeitsprüfung",
+        "ar": "فحص تكافؤ الشهادة المهنية",
+        "ex": "Die Behörde führt eine Gleichwertigkeitsprüfung meiner Ausbildung durch."
+      },
+      {
+        "de": "der Defizitbescheid",
+        "ar": "قرار تحديد النواقص المطلوبة لمعادلة الشهادة",
+        "ex": "Mit dem Defizitbescheid kann ich einen Anpassungslehrgang beginnen."
+      },
+      {
+        "de": "die Berufserlaubnis",
+        "ar": "ترخيص مزاولة المهنة المؤقت",
+        "ex": "Während der Anerkennung arbeitet man oft mit einer Berufserlaubnis."
+      },
+      {
+        "de": "die Approbation",
+        "ar": "ترخيص مزاولة الطب الدائم في ألمانيا",
+        "ex": "Ärztinnen und Ärzte benötigen für die volle Zulassung die Approbation."
+      },
+      {
+        "de": "das Zeugnis anerkennen lassen",
+        "ar": "معادلة الشهادة الدراسية",
+        "ex": "Wo kann ich mein Hochschulzeugnis anerkennen lassen?"
+      }
+    ],
+    "arzt": [
+      {
+        "de": "Ich habe starke Kopfschmerzen und Fieber.",
+        "ar": "عندي صداع شديد وسخونية.",
+        "ex": "Seit gestern Abend habe ich 39 Grad Fieber."
+      },
+      {
+        "de": "Ich brauche eine Krankschreibung (AU) für meinen Arbeitgeber.",
+        "ar": "أحتاج إجازة مرضية رسمية لجهة عملي.",
+        "ex": "Könnten Sie mich bitte für drei Tage krankschreiben?"
+      },
+      {
+        "de": "Haben Sie ein Rezept vom Arzt?",
+        "ar": "هل لديك روشتة من الطبيب؟ (في الصيدلية)",
+        "ex": "Hier ist mein E-Rezept auf der Gesundheitskarte."
+      },
+      {
+        "de": "Wie oft muss ich diese Tabletten einnehmen?",
+        "ar": "كم مرة يجب أن آخذ هذه الأقراص؟",
+        "ex": "Nehmen Sie morgens und abends je eine Tablette nach dem Essen."
+      },
+      {
+        "de": "Der Notruf in Deutschland ist 112.",
+        "ar": "رقم الطوارئ والإسعاف في ألمانيا 112 (والشرطة 110).",
+        "ex": "Im Notfall rufen Sie sofort 112 an!"
+      },
+      {
+        "de": "der Hausarzt / die Hausärztin",
+        "ar": "طبيب الأسرة (أول محطة قبل الأخصائي)",
+        "ex": "Ich suche einen neuen Hausarzt in meiner Nähe."
+      },
+      {
+        "de": "der Facharzt / die Überweisung",
+        "ar": "الطبيب الأخصائي / خطاب التحويل من طبيب الأسرة",
+        "ex": "Mein Hausarzt hat mir eine Überweisung zum Orthopäden gegeben."
+      },
+      {
+        "de": "die Sprechstunde / Akutsprechstunde",
+        "ar": "ساعات العيادة / ساعات الحالات الطارئة بدون موعد",
+        "ex": "Wann ist Ihre tägliche Akutsprechstunde?"
+      },
+      {
+        "de": "Ich habe Halsschmerzen und Husten.",
+        "ar": "عندي ألم في الحلق وكحة.",
+        "ex": "Seit drei Tagen habe ich starken trockenen Husten."
+      },
+      {
+        "de": "Mir ist schwindelig und übel.",
+        "ar": "أشعر بدوار وغثيان.",
+        "ex": "Heute Morgen war mir beim Aufstehen plötzlich schwindelig."
+      },
+      {
+        "de": "Ich habe eine Allergie gegen Penicillin.",
+        "ar": "عندي حساسية ضد البنسلين.",
+        "ex": "Bitte notieren Sie meine Penicillin-Allergie in der Akte."
+      },
+      {
+        "de": "die Blutabnahme (nüchtern)",
+        "ar": "سحب عينة دم (صائم)",
+        "ex": "Muss ich morgen zur Blutabnahme nüchtern kommen?"
+      },
+      {
+        "de": "der Blutdruck messen",
+        "ar": "قياس ضغط الدم",
+        "ex": "Die Pflegekraft misst regelmäßig meinen Blutdruck."
+      },
+      {
+        "de": "die Impfung / der Impfpass",
+        "ar": "التطعيم / دفتر التطعيمات",
+        "ex": "Bringen Sie bitte Ihren gelben Impfpass zum Termin mit."
+      },
+      {
+        "de": "das Antibiotikum bis zum Ende nehmen",
+        "ar": "أخذ المضاد الحيوي حتى آخر قرص",
+        "ex": "Man sollte Antibiotika niemals vorzeitig absetzen."
+      },
+      {
+        "de": "die Nebenwirkungen / der Beipackzettel",
+        "ar": "الآثار الجانبية / النشرة الداخلية للدواء",
+        "ex": "Lesen Sie vor der Einnahme bitte den Beipackzettel."
+      },
+      {
+        "de": "rezeptfrei vs. rezeptpflichtig",
+        "ar": "دواء بدون روشتة مقابل دواء بروشتة إلزامية",
+        "ex": "Ist diese Salbe rezeptfrei erhältlich?"
+      },
+      {
+        "de": "die Notaufnahme (Krankenhaus)",
+        "ar": "قسم الطوارئ في المستشفى",
+        "ex": "Bei starken Brustschmerzen sofort in die Notaufnahme!"
+      },
+      {
+        "de": "der ärztliche Bereitschaftsdienst (116 117)",
+        "ar": "خدمة الأطباء المناوبين خارج أوقات العمل (116117)",
+        "ex": "Am Wochenende hilft bei nicht lebensbedrohlichen Beschwerden die 116 117."
+      },
+      {
+        "de": "die Apotheken-Notdienst",
+        "ar": "الصيدلية المناوبة ليلاً وفي الأعياد",
+        "ex": "Welche Apotheke hat heute Nacht Notdienst?"
+      },
+      {
+        "de": "die Zuzahlung",
+        "ar": "المبلغ الرمزي المدفوع على الدواء مع التأمين (5–10€)",
+        "ex": "Die gesetzliche Zuzahlung beträgt meist fünf Euro."
+      },
+      {
+        "de": "die Physiotherapie / Krankengymnastik",
+        "ar": "العلاج الطبيعي",
+        "ex": "Der Arzt hat mir sechs Sitzungen Physiotherapie verschrieben."
+      },
+      {
+        "de": "die Röntgenaufnahme / das MRT",
+        "ar": "الأشعة السينية / الرنين المغناطيسي",
+        "ex": "Für das Knie brauchen wir eine MRT-Untersuchung."
+      },
+      {
+        "de": "die Vorsorgeuntersuchung",
+        "ar": "الفحص الوقائي الدوري (مجاني مع التأمين)",
+        "ex": "Regelmäßige Vorsorgeuntersuchungen erkennen Krankheiten früh."
+      },
+      {
+        "de": "die Kinderärztin / U-Untersuchungen",
+        "ar": "طبيبة الأطفال / فحوصات نمو الأطفال الدورية",
+        "ex": "Nächste Woche hat unsere Tochter ihre U5-Untersuchung."
+      },
+      {
+        "de": "die Zahnreinigung (PZR)",
+        "ar": "تنظيف الأسنان الاحترافي",
+        "ex": "Viele Krankenkassen bezuschussen die professionelle Zahnreinigung."
+      },
+      {
+        "de": "die Füllung / die Krone",
+        "ar": "حشو الأسنان / طربوش السن",
+        "ex": "Der Zahn braucht leider eine kleine Füllung."
+      },
+      {
+        "de": "die Magenschmerzen / Durchfall",
+        "ar": "ألم في المعدة / إسهال",
+        "ex": "Bei Magenschmerzen hilft oft warmer Kamillentee."
+      },
+      {
+        "de": "die Erkältung vs. die Grippe",
+        "ar": "نزلة برد عادية مقابل الإنفلونزا القوية",
+        "ex": "Es ist zum Glück nur eine leichte Erkältung."
+      },
+      {
+        "de": "der Verband / das Pflaster",
+        "ar": "الرباط الطبي / لاصق الجروح",
+        "ex": "Bitte wechseln Sie den Verband einmal täglich."
+      },
+      {
+        "de": "die Salbe dreimal täglich auftragen",
+        "ar": "دهان المرهم ثلاث مرات يومياً",
+        "ex": "Tragen Sie die Salbe dünn auf die betroffene Stelle auf."
+      },
+      {
+        "de": "die Dosierung (Tropfen / Kapseln)",
+        "ar": "الجرعة (نقط / كبسولات)",
+        "ex": "Wie hoch ist die empfohlene Dosierung für Erwachsene?"
+      },
+      {
+        "de": "die Entzündung / die Schwellung",
+        "ar": "الالتهاب / التورم",
+        "ex": "Kühlen hilft gut gegen die Schwellung am Knöchel."
+      },
+      {
+        "de": "der Facharzttermin (Terminservice)",
+        "ar": "حجز موعد أخصائي سريع عبر 116 117",
+        "ex": "Mit einem Vermittlungscode bekommt man schneller einen Facharzttermin."
+      },
+      {
+        "de": "die Patientenakte / der Arztbrief",
+        "ar": "ملف المريض / التقرير الطبي",
+        "ex": "Geben Sie den Arztbrief aus dem Krankenhaus bitte Ihrem Hausarzt."
+      }
+    ],
+    "wohnung": [
+      {
+        "de": "die Kaltmiete vs. Warmmiete",
+        "ar": "الإيجار بدون فواتير مقابل الإيجار شاملاً التدفئة والخدمات",
+        "ex": "Die Kaltmiete beträgt 650 Euro, warm sind es 820 Euro."
+      },
+      {
+        "de": "die Kaution",
+        "ar": "التأمين المسترد (بحد أقصى 3 شهور Kaltmiete)",
+        "ex": "Die Kaution wird nach dem Auszug zurückgezahlt."
+      },
+      {
+        "de": "die Nebenkosten (NK)",
+        "ar": "المصاريف الجانبية (مياه، نظافة، تدفئة)",
+        "ex": "Einmal im Jahr kommt die Nebenkostenabrechnung."
+      },
+      {
+        "de": "die SCHUFA-Auskunft",
+        "ar": "تقرير الجدارة الائتمانية (أساسي لاستئجار شقة)",
+        "ex": "Der Vermieter verlangt eine aktuelle SCHUFA-Auskunft."
+      },
+      {
+        "de": "die WG (Wohngemeinschaft)",
+        "ar": "سكن مشترك (غرفة خاصة ومطبخ وحمام مشترك)",
+        "ex": "Für Studierende ist ein WG-Zimmer oft viel günstiger."
+      },
+      {
+        "de": "die Wohnungsbesichtigung",
+        "ar": "معاينة الشقة قبل الاستئجار",
+        "ex": "Morgen um 17 Uhr habe ich eine Wohnungsbesichtigung."
+      },
+      {
+        "de": "die Mieterselbstauskunft",
+        "ar": "استمارة بيانات المستأجر (الدخل والوظيفة)",
+        "ex": "Bitte füllen Sie die Mieterselbstauskunft vollständig aus."
+      },
+      {
+        "de": "die Gehaltsabrechnungen (letzte 3 Monate)",
+        "ar": "مفردات المرتب لآخر 3 شهور",
+        "ex": "Vermieter verlangen meist die letzten drei Gehaltsabrechnungen."
+      },
+      {
+        "de": "die Mietschuldenfreiheitsbescheinigung",
+        "ar": "شهادة خلو طرف من إيجارات سابقة",
+        "ex": "Mein alter Vermieter stellt mir diese Bescheinigung aus."
+      },
+      {
+        "de": "der Mietvertrag (unbefristet / befristet)",
+        "ar": "عقد الإيجار (مفتوح المدة / محدد المدة)",
+        "ex": "Lesen Sie den Mietvertrag vor der Unterschrift genau durch."
+      },
+      {
+        "de": "die Kündigungsfrist (3 Monate)",
+        "ar": "مهلة الإخطار لإلغاء العقد (عادة 3 شهور)",
+        "ex": "Die gesetzliche Kündigungsfrist für Mieter beträgt drei Monate."
+      },
+      {
+        "de": "das Übergabeprotokoll",
+        "ar": "محضر استلام وتسليم الشقة (مهم جداً لحفظ التأمين!)",
+        "ex": "Notieren Sie jeden kleinen Kratzer im Übergabeprotokoll."
+      },
+      {
+        "de": "der Stromanbieter / Gasvertrag",
+        "ar": "شركة الكهرباء / عقد الغاز (تختاره بنفسك)",
+        "ex": "Nach dem Einzug melde ich meinen eigenen Stromtarif an."
+      },
+      {
+        "de": "der Internetanschluss (DSL / Glasfaser)",
+        "ar": "اشتراك الإنترنت المنزلي",
+        "ex": "Der Techniker kommt nächste Woche für den Internetanschluss."
+      },
+      {
+        "de": "die Hausordnung / Ruhezeiten",
+        "ar": "قواعد العمارة وساعات الهدوء (22:00–07:00 والأحد)",
+        "ex": "Am Sonntag darf man keinen lauten Bohrer benutzen."
+      },
+      {
+        "de": "die Einbauküche (EBK)",
+        "ar": "مطبخ مجهز جاهز داخل الشقة",
+        "ex": "Viele Wohnungen in Deutschland werden ohne Einbauküche vermietet."
+      },
+      {
+        "de": "der Dachboden / der Keller",
+        "ar": "العلّية / المخزن السفلي (البدروم)",
+        "ex": "Zur Wohnung gehört ein trockener Kellerraum."
+      },
+      {
+        "de": "die Zentralheizung / Fußbodenheizung",
+        "ar": "التدفئة المركزية / التدفئة الأرضية",
+        "ex": "Im Winter ist eine gut funktionierende Heizung unverzichtbar."
+      },
+      {
+        "de": "der Zählerstand (Strom / Wasser / Heizung)",
+        "ar": "قراءة العدادات عند الاستلام",
+        "ex": "Fotografieren Sie alle Zählerstände am Tag der Schlüsselübergabe."
+      },
+      {
+        "de": "die Mietminderung bei Mängeln",
+        "ar": "تخفيض الإيجار قانونياً عند وجود عيب خطير (كالعفن)",
+        "ex": "Bei Schimmel muss man den Vermieter sofort schriftlich informieren."
+      },
+      {
+        "de": "der Nachmieter",
+        "ar": "المستأجر البديل",
+        "ex": "Wenn man früher ausziehen möchte, sucht man oft einen Nachmieter."
+      },
+      {
+        "de": "die Untermiete (Erlaubnis nötig)",
+        "ar": "الإيجار من الباطن (يتطلب موافقة المالك)",
+        "ex": "Ohne Erlaubnis des Vermieters darf man nicht untervermieten."
+      },
+      {
+        "de": "die Maklerprovision",
+        "ar": "عمولة السمسار",
+        "ex": "Bei Mietwohnungen gilt meist das Bestellerprinzip."
+      },
+      {
+        "de": "der Balkon / die Terrasse",
+        "ar": "البلكونة / التراس",
+        "ex": "Die Wohnung hat einen sonnigen Südbalkon."
+      },
+      {
+        "de": "die Warmwasserversorgung",
+        "ar": "توفير المياه الساخنة",
+        "ex": "Wird das Wasser über Durchlauferhitzer oder zentral erwärmt?"
+      }
+    ],
+    "interview": [
+      {
+        "qDe": "Erzählen Sie bitte kurz etwas über sich!",
+        "qAr": "احكي لنا باختصار عن نفسك!",
+        "tipAr": "اذكر دراستك، خبرتك العملية، وليه اخترت ألمانيا والوظيفة دي في 60 ثانية.",
+        "sampleDe": "Mein Name ist Mahmoud. Ich habe mehrjährige Erfahrung in meinem Beruf und lerne intensiv Deutsch, um mein Fachwissen hier im Team erfolgreich einzubringen."
+      },
+      {
+        "qDe": "Warum möchten Sie gerade bei uns arbeiten?",
+        "qAr": "لماذا تريد العمل في شركتنا تحديداً؟",
+        "tipAr": "اربط بين سمعة المكان وقيمه وبين مهاراتك الشخصية.",
+        "sampleDe": "Ihr guter Ruf für hohe Qualität und ein kollegiales Arbeitsklima hat mich sofort überzeugt. Ich sehe hier tolle Möglichkeiten, mich fachlich weiterzuentwickeln."
+      },
+      {
+        "qDe": "Was sind Ihre größten Stärken und Schwächen?",
+        "qAr": "ما هي أكبر نقاط قوتك وضعفك؟",
+        "tipAr": "اذكر 2 قوة حقيقية مع مثال، ونقطة ضعف حقيقية بتشتغل على تحسينها.",
+        "sampleDe": "Zu meinen Stärken zählen Zuverlässigkeit und ruhiges Arbeiten unter Druck. Meine Schwäche war manchmal zu viel Perfektionismus, aber ich achte heute besser auf Prioritäten."
+      },
+      {
+        "qDe": "Wie gehen Sie mit Stress oder Konflikten im Team um?",
+        "qAr": "كيف تتعامل مع ضغط العمل أو الخلافات؟",
+        "tipAr": "أظهر هدوءاً واحترافية وحلاً عملياً للمشاكل.",
+        "sampleDe": "Bei Stress strukturiere ich zuerst meine Aufgaben nach Dringlichkeit. Konflikte löse ich immer durch ein offenes, respektvolles Gespräch auf Augenhöhe."
+      },
+      {
+        "qDe": "Welche Gehaltsvorstellungen haben Sie?",
+        "qAr": "ما هي توقعاتك للراتب؟",
+        "tipAr": "اذكر نطاقاً منطقياً للسوق الألماني أو أشر لـ Tarifvertrag.",
+        "sampleDe": "Ich orientiere mich am branchenüblichen Tarifvertrag sowie an meiner Qualifikation und Erfahrung. Über ein faires Angebot freue ich mich sehr."
+      },
+      {
+        "qDe": "Warum sind Sie nach Deutschland gekommen?",
+        "qAr": "لماذا جئت إلى ألمانيا؟",
+        "tipAr": "أظهر شغفاً مهنياً وثقافياً واستقراراً طويل المدى.",
+        "sampleDe": "Deutschland bietet hervorragende berufliche Perspektiven und hohe Qualitätsstandards. Ich schätze die klare Struktur und möchte langfristig hier arbeiten."
+      },
+      {
+        "qDe": "Wo sehen Sie sich in fünf Jahren?",
+        "qAr": "أين ترى نفسك بعد 5 سنوات؟",
+        "tipAr": "اربط طموحك بالنمو داخل نفس الشركة/المستشفى.",
+        "sampleDe": "In fünf Jahren möchte ich fest im Team verankert sein, mich fachlich spezialisiert haben und mehr Verantwortung übernehmen."
+      },
+      {
+        "qDe": "Arbeiten Sie lieber im Team oder selbstständig?",
+        "qAr": "هل تفضل العمل الجماعي أم الفردي؟",
+        "tipAr": "أجب بأنك مرن وتجيد الاثنين حسب طبيعة المهمة.",
+        "sampleDe": "Ich schätze beides: Komplexe Aufgaben löse ich gern im Austausch mit dem Team, kann aber Routineaufgaben ebenso zuverlässig eigenständig erledigen."
+      },
+      {
+        "qDe": "Wie schätzen Sie Ihre aktuellen Deutschkenntnisse ein?",
+        "qAr": "كيف تقيّم مستواك الحالي في الألمانية؟",
+        "tipAr": "كن صادقاً وواثقاً وأظهر أنك تتطور يومياً.",
+        "sampleDe": "Ich spreche sicher im beruflichen Alltag und verbessere meine Fachsprache jeden Tag aktiv durch gezieltes Training und Gespräche."
+      },
+      {
+        "qDe": "Wann könnten Sie frühestens bei uns anfangen?",
+        "qAr": "متى يمكنك البدء معنا في أقرب وقت؟",
+        "tipAr": "اذكر موعداً واضحاً أو مهلة إخطارك الحالية.",
+        "sampleDe": "Nach Abschluss der Formalitäten kann ich ab dem Ersten des nächsten Monats flexibel starten."
+      },
+      {
+        "qDe": "Haben Sie Erfahrung mit Schichtdienst oder Wochenendarbeit?",
+        "qAr": "هل لديك خبرة بالعمل بنظام الورديات؟",
+        "tipAr": "مهم جداً للتمريض والفنادق — أظهر التزاماً ومرونة.",
+        "sampleDe": "Ja, ich bin mit wechselnden Schichten vertraut und organisiere meinen Alltag so, dass ich in jeder Schicht voll konzentriert bin."
+      },
+      {
+        "qDe": "Was wissen Sie über unser Unternehmen?",
+        "qAr": "ماذا تعرف عن شركتنا؟",
+        "tipAr": "اذكر معلومة حقيقية عن خدماتهم وسمعتهم.",
+        "sampleDe": "Ich habe mich auf Ihrer Webseite informiert und bin beeindruckt von Ihrer modernen Ausstattung und Ihrem Fokus auf Mitarbeiterentwicklung."
+      },
+      {
+        "qDe": "Wie reagieren Sie, wenn Sie einen Fehler machen?",
+        "qAr": "كيف تتصرف عندما ترتكب خطأ؟",
+        "tipAr": "الألمان يقدّرون الصراحة الفورية وتحمل المسؤولية.",
+        "sampleDe": "Ich kommuniziere Fehler sofort offen, korrigiere sie schnellstmöglich und überlege, wie ich sie künftig sicher vermeiden kann."
+      },
+      {
+        "qDe": "Warum haben Sie Ihren letzten Arbeitsplatz verlassen?",
+        "qAr": "لماذا تركت عملك السابق؟",
+        "tipAr": "لا تذم مديرك السابق أبداً — ركز على التطور المهني.",
+        "sampleDe": "Ich habe dort viel gelernt, suche nun aber eine neue Herausforderung, bei der ich meine Fähigkeiten noch stärker einbringen kann."
+      },
+      {
+        "qDe": "Welche Fragen haben Sie an uns?",
+        "qAr": "ما هي أسئلتك لنا في نهاية المقابلة؟",
+        "tipAr": "اسأل دائماً سؤالين ذكيين عن التدريب الأولي (Einarbeitung) والفريق!",
+        "sampleDe": "Wie läuft die Einarbeitung in den ersten Wochen ab und wie groß ist das Team, mit dem ich zusammenarbeiten werde?"
+      }
+    ],
+    "kollokationen": [
+      {
+        "de": "einen Termin vereinbaren / absagen",
+        "ar": "يحجز موعداً / يلغي موعداً (مش machen!)"
+      },
+      {
+        "de": "eine Prüfung bestehen / durchfallen",
+        "ar": "ينجح في امتحان / يرسب فيه"
+      },
+      {
+        "de": "ein Foto machen / aufnehmen",
+        "ar": "يلتقط صورة"
+      },
+      {
+        "de": "Erfahrungen sammeln",
+        "ar": "يكتسب خبرات"
+      },
+      {
+        "de": "eine Entscheidung treffen",
+        "ar": "يتخذ قراراً"
+      },
+      {
+        "de": "Bescheid sagen / geben",
+        "ar": "يُخبر / يبلّغ"
+      },
+      {
+        "de": "Sport treiben",
+        "ar": "يمارس الرياضة"
+      },
+      {
+        "de": "Rücksicht nehmen",
+        "ar": "يراعي الآخرين"
+      },
+      {
+        "de": "eine E-Mail verfassen / beantworten",
+        "ar": "يكتب إيميلاً / يرد على إيميل"
+      },
+      {
+        "de": "einen Vertrag abschließen / kündigen",
+        "ar": "يبرم عقداً / يلغي عقداً"
+      },
+      {
+        "de": "eine Frist einhalten / verpassen",
+        "ar": "يلتزم بالمهلة / يفوّت المهلة"
+      },
+      {
+        "de": "ein Konto eröffnen / überziehen",
+        "ar": "يفتح حساباً بنكياً / يسحب على المكشوف"
+      },
+      {
+        "de": "einen Kredit aufnehmen / zurückzahlen",
+        "ar": "يأخذ قرضاً / يسدده"
+      },
+      {
+        "de": "eine Wohnung besichtigen / mieten",
+        "ar": "يعاين شقة / يستأجرها"
+      },
+      {
+        "de": "einen Fehler korrigieren / vermeiden",
+        "ar": "يصحح خطأ / يتجنبه"
+      },
+      {
+        "de": "ein Gespräch führen",
+        "ar": "يجري محادثة / حواراً"
+      },
+      {
+        "de": "eine Rede / einen Vortrag halten",
+        "ar": "يلقي خطاباً / عرضاً تقديمياً"
+      },
+      {
+        "de": "einen Kurs besuchen / absolvieren",
+        "ar": "يحضر كورساً / يتمّه"
+      },
+      {
+        "de": "ein Ziel erreichen / verfolgen",
+        "ar": "يحقق هدفاً / يسعى إليه"
+      },
+      {
+        "de": "ein Problem lösen / ansprechen",
+        "ar": "يحل مشكلة / يطرحها للنقاش"
+      },
+      {
+        "de": "einen Rat geben / befolgen",
+        "ar": "يعطي نصيحة / يتبعها"
+      },
+      {
+        "de": "eine Auskunft erteilen / einholen",
+        "ar": "يقدم معلومة / يستعلم عنها"
+      },
+      {
+        "de": "einen Antrag ausfüllen / einreichen",
+        "ar": "يملأ طلباً / يقدمه"
+      },
+      {
+        "de": "eine Beschwerde einreichen",
+        "ar": "يقدم شكوى رسمية"
+      },
+      {
+        "de": "ein Kompliment machen",
+        "ar": "يجامل شخصاً"
+      },
+      {
+        "de": "einen Kompromiss eingehen / finden",
+        "ar": "يصل لحل وسط"
+      },
+      {
+        "de": "eine Pause einlegen / machen",
+        "ar": "يأخذ استراحة"
+      },
+      {
+        "de": "einen Spaziergang machen",
+        "ar": "يتمشى في نزهة"
+      },
+      {
+        "de": "einen Tisch reservieren",
+        "ar": "يحجز طاولة في مطعم"
+      },
+      {
+        "de": "die Rechnung begleichen / bezahlen",
+        "ar": "يسدد الفاتورة"
+      },
+      {
+        "de": "einen Beruf ausüben",
+        "ar": "يمارس مهنة"
+      },
+      {
+        "de": "eine Stelle antreten",
+        "ar": "يتسلم وظيفة جديدة"
+      },
+      {
+        "de": "Überstunden machen / abbauen",
+        "ar": "يعمل ساعات إضافية / يأخذ بدلاً عنها"
+      },
+      {
+        "de": "Urlaub beantragen / genehmigen",
+        "ar": "يطلب إجازة / يوافق عليها"
+      },
+      {
+        "de": "ein Risiko eingehen",
+        "ar": "يخاطر"
+      },
+      {
+        "de": "Erfolg haben",
+        "ar": "يحقق نجاحاً"
+      },
+      {
+        "de": "Fortschritte machen",
+        "ar": "يحرز تقدماً"
+      },
+      {
+        "de": "Geduld haben / verlieren",
+        "ar": "يتحلى بالصبر / يفقد صبره"
+      },
+      {
+        "de": "Interesse wecken / zeigen",
+        "ar": "يثير الاهتمام / يُظهر اهتماماً"
+      },
+      {
+        "de": "Vertrauen aufbauen / gewinnen",
+        "ar": "يبني ثقة / يكسب ثقة"
+      },
+      {
+        "de": "einen Eindruck hinterlassen",
+        "ar": "يترك انطباعاً"
+      },
+      {
+        "de": "Maßnahmen ergreifen",
+        "ar": "يتخذ إجراءات"
+      },
+      {
+        "de": "Zeit verschwenden / sparen",
+        "ar": "يضيع الوقت / يوفر الوقت"
+      },
+      {
+        "de": "Geld anlegen / sparen",
+        "ar": "يستثمر المال / يدخره"
+      },
+      {
+        "de": "die Wahrheit sagen / verschweigen",
+        "ar": "يقول الحقيقة / يخفيها"
+      },
+      {
+        "de": "eine Nachricht hinterlassen",
+        "ar": "يترك رسالة صوتية أو مكتوبة"
+      },
+      {
+        "de": "Kontakt aufnehmen / pflegen",
+        "ar": "يتواصل / يحافظ على التواصل"
+      },
+      {
+        "de": "Verantwortung tragen",
+        "ar": "يتحمل المسؤولية"
+      }
+    ],
+    "falseFriends": [
+      {
+        "de": "bekommen",
+        "wrongAr": "ليس يصبح (become)!",
+        "rightAr": "معناها الحقيقي: يحصل على / يستلم"
+      },
+      {
+        "de": "aktuell",
+        "wrongAr": "ليس فعلياً (actually)!",
+        "rightAr": "معناها الحقيقي: حالي / راهن"
+      },
+      {
+        "de": "das Gift",
+        "wrongAr": "ليس هدية (gift)!",
+        "rightAr": "معناها الحقيقي: سُمّ! (هدية = das Geschenk)"
+      },
+      {
+        "de": "das Gymnasium",
+        "wrongAr": "ليس جيم رياضي!",
+        "rightAr": "معناها الحقيقي: المدرسة الثانوية العامة"
+      },
+      {
+        "de": "der Chef",
+        "wrongAr": "ليس طباخ (chef)!",
+        "rightAr": "معناها الحقيقي: المدير (طباخ = der Koch)"
+      },
+      {
+        "de": "das Handy",
+        "wrongAr": "ليس يدوي!",
+        "rightAr": "معناها الحقيقي: الهاتف المحمول"
+      },
+      {
+        "de": "sympathisch",
+        "wrongAr": "ليس متعاطف!",
+        "rightAr": "معناها الحقيقي: لطيف ومحبوب"
+      },
+      {
+        "de": "eventuell",
+        "wrongAr": "ليس في النهاية (eventually)!",
+        "rightAr": "معناها الحقيقي: ربما / احتمالاً"
+      },
+      {
+        "de": "die Fabrik",
+        "wrongAr": "ليس قماش (fabric)!",
+        "rightAr": "المعنى الحقيقي: مصنع"
+      },
+      {
+        "de": "fast",
+        "wrongAr": "ليس سريع (fast)!",
+        "rightAr": "المعنى الحقيقي: تقريباً"
+      },
+      {
+        "de": "der Rat",
+        "wrongAr": "ليس فأر (rat)!",
+        "rightAr": "المعنى الحقيقي: نصيحة أو مجلس"
+      },
+      {
+        "de": "die Wand",
+        "wrongAr": "ليس عصا سحرية!",
+        "rightAr": "المعنى الحقيقي: حائط"
+      },
+      {
+        "de": "wer",
+        "wrongAr": "ليس أين (where)!",
+        "rightAr": "المعنى الحقيقي: مَن؟ (أين = wo)"
+      },
+      {
+        "de": "wo",
+        "wrongAr": "ليس مَن (who)!",
+        "rightAr": "المعنى الحقيقي: أين؟"
+      },
+      {
+        "de": "der Brief",
+        "wrongAr": "ليس مختصر (brief)!",
+        "rightAr": "المعنى الحقيقي: خطاب / رسالة بريدية"
+      },
+      {
+        "de": "die Mappe",
+        "wrongAr": "ليس خريطة (map)!",
+        "rightAr": "المعنى الحقيقي: حافظة ملفات (خريطة = die Karte)"
+      },
+      {
+        "de": "das Rezept",
+        "wrongAr": "ليس إيصال (receipt) فقط!",
+        "rightAr": "المعنى الحقيقي: وصفة طبخ أو روشتة طبية (إيصال = die Quittung)"
+      },
+      {
+        "de": "die Art",
+        "wrongAr": "ليس فن (art)!",
+        "rightAr": "المعنى الحقيقي: نوع / أسلوب (فن = die Kunst)"
+      },
+      {
+        "de": "brav",
+        "wrongAr": "ليس شجاع (brave)!",
+        "rightAr": "المعنى الحقيقي: مطيع / مهذب (للأطفال)"
+      },
+      {
+        "de": "sensibel",
+        "wrongAr": "ليس منطقي (sensible)!",
+        "rightAr": "المعنى الحقيقي: حساس عاطفياً (منطقي = vernünftig)"
+      },
+      {
+        "de": "die Kaution",
+        "wrongAr": "ليس حذر (caution)!",
+        "rightAr": "المعنى الحقيقي: مبلغ التأمين المسترد للشقة"
+      },
+      {
+        "de": "der Smoking",
+        "wrongAr": "ليس التدخين!",
+        "rightAr": "المعنى الحقيقي: بدلة سهرة رسمية (Tuxedo)"
+      },
+      {
+        "de": "die Hose",
+        "wrongAr": "ليس خرطوم ماء!",
+        "rightAr": "المعنى الحقيقي: بنطلون"
+      },
+      {
+        "de": "die Mist",
+        "wrongAr": "ليس ضباب (mist)!",
+        "rightAr": "المعنى الحقيقي: روث / يا للأسف (كلمة تعجب عامية)!"
+      },
+      {
+        "de": "der Rock",
+        "wrongAr": "ليس صخرة (rock)!",
+        "rightAr": "المعنى الحقيقي: تنورة / جيبة"
+      },
+      {
+        "de": "bald",
+        "wrongAr": "ليس أصلع (bald)!",
+        "rightAr": "المعنى الحقيقي: قريباً"
+      },
+      {
+        "de": "die Billion",
+        "wrongAr": "ليس مليار (billion)!",
+        "rightAr": "المعنى الحقيقي: تريليون (مليار = die Milliarde)"
+      },
+      {
+        "de": "das Lokal",
+        "wrongAr": "ليس محلي فقط!",
+        "rightAr": "المعنى الحقيقي: مطعم أو مقهى محلي"
+      }
+    ],
+    "duSie": [
+      {
+        "du": "Kannst du mir kurz helfen?",
+        "sie": "Könnten Sie mir bitte kurz helfen?",
+        "ar": "ممكن تساعدني ثانية؟"
+      },
+      {
+        "du": "Wie heißt du und woher kommst du?",
+        "sie": "Wie heißen Sie und woher kommen Sie?",
+        "ar": "اسمك إيه ومنين؟"
+      },
+      {
+        "du": "Gib mir bitte Bescheid!",
+        "sie": "Bitte geben Sie mir kurz Bescheid.",
+        "ar": "بلّغني من فضلك."
+      },
+      {
+        "du": "Tut mir leid, ich komme später.",
+        "sie": "Es tut mir sehr leid, ich werde mich leider verspäten.",
+        "ar": "آسف، هتأخر شوية."
+      },
+      {
+        "du": "Komm bitte rein!",
+        "sie": "Kommen Sie bitte herein!",
+        "ar": "تفضل بالدخول!"
+      },
+      {
+        "du": "Setz dich hin!",
+        "sie": "Nehmen Sie bitte Platz!",
+        "ar": "تفضل بالجلوس!"
+      },
+      {
+        "du": "Hast du morgen Zeit?",
+        "sie": "Hätten Sie morgen Zeit?",
+        "ar": "هل لديك وقت غداً؟"
+      },
+      {
+        "du": "Schick mir mal die Datei!",
+        "sie": "Könnten Sie mir bitte die Datei zusenden?",
+        "ar": "أرسل لي الملف من فضلك."
+      },
+      {
+        "du": "Was meinst du dazu?",
+        "sie": "Wie ist Ihre Einschätzung dazu?",
+        "ar": "ما رأيك في هذا الأمر؟"
+      },
+      {
+        "du": "Ich danke dir vielmals!",
+        "sie": "Ich danke Ihnen herzlich!",
+        "ar": "أشكرك جزيل الشكر!"
+      },
+      {
+        "du": "Mach dir keine Sorgen!",
+        "sie": "Bitte machen Sie sich keine Sorgen!",
+        "ar": "لا تقلق أبداً!"
+      },
+      {
+        "du": "Ruf mich an, wenn du fertig bist.",
+        "sie": "Bitte rufen Sie mich an, sobald Sie Zeit haben.",
+        "ar": "اتصل بي عندما تنتهي."
+      },
+      {
+        "du": "Warte mal kurz!",
+        "sie": "Einen kleinen Moment bitte!",
+        "ar": "انتظر لحظة من فضلك!"
+      },
+      {
+        "du": "Sag mir, falls etwas fehlt.",
+        "sie": "Bitte informieren Sie mich, falls Unterlagen fehlen.",
+        "ar": "أخبرني لو كان هناك شيء ناقص."
+      },
+      {
+        "du": "Wie war dein Wochenende?",
+        "sie": "Hatten Sie ein angenehmes Wochenende?",
+        "ar": "كيف كانت عطلة نهاية الأسبوع؟"
+      },
+      {
+        "du": "Alles Gute zum Geburtstag!",
+        "sie": "Herzlichen Glückwunsch zum Geburtstag!",
+        "ar": "عيد ميلاد سعيد!"
+      }
+    ],
+    "wortfamilien": [
+      {
+        "root": "fahren (يسافر/يقود)",
+        "family": "der Fahrer (سائق) • die Fahrt (رحلة) • das Fahrzeug (مركبة) • die Erfahrung (خبرة) • gefährlich (خطير)"
+      },
+      {
+        "root": "sprechen (يتحدث)",
+        "family": "die Sprache (لغة) • das Gespräch (محادثة) • versprechen (يعد) • besprechen (يناقش) • aussprechen (ينطق)"
+      },
+      {
+        "root": "arbeiten (يعمل)",
+        "family": "die Arbeit (عمل) • der Arbeitgeber (صاحب العمل) • der Mitarbeiter (زميل/موظف) • bearbeiten (يعالج) • arbeitslos (عاطل)"
+      },
+      {
+        "root": "lernen / kennen",
+        "family": "kennenlernen (يتعرف على) • die Kenntnis (معرفة) • bekannt (معروف) • anerkennen (يعترف/يعادل شهادة)"
+      },
+      {
+        "root": "wohnen (يسكن)",
+        "family": "die Wohnung (شقة) • der Bewohner (ساكن) • der Mitbewohner (زميل سكن) • das Wohnzimmer (غرفة المعيشة) • gewöhnen (يعتاد)"
+      },
+      {
+        "root": "schreiben (يكتب)",
+        "family": "der Briefschreiber • die Beschreibung (وصف) • unterschreiben (يوقّع) • die Unterschrift (توقيع) • verschreiben (يصف دواء)"
+      },
+      {
+        "root": "nehmen (يأخذ)",
+        "family": "annehmen (يقبل) • abnehmen (ينقص وزنه/يستلم) • teilnehmen (يشارك) • die Teilnahme (مشاركة) • übernehmen (يتولى) • angenehm (مريح)"
+      },
+      {
+        "root": "stehen (يقف)",
+        "family": "verstehen (يفهم) • das Verständnis (فهم) • bestehen (ينجح/يتكون) • entstehen (ينشأ) • aufstehen (يستيقظ) • der Zustand (الحالة)"
+      },
+      {
+        "root": "kommen (يأتي)",
+        "family": "ankommen (يصل) • die Ankunft (الوصول) • bekommen (يستلم) • willkommen (أهلاً) • das Einkommen (الدخل)"
+      },
+      {
+        "root": "stellen (يضع)",
+        "family": "bestellen (يطلب) • die Bestellung (طلب) • vorstellen (يقدّم/يتخيل) • die Vorstellung (مقابلة/عرض) • einstellen (يوظف/يضبط)"
+      },
+      {
+        "root": "tragen (يحمل)",
+        "family": "der Vertrag (عقد) • der Beitrag (مساهمة) • der Vortrag (محاضرة) • beantragen (يقدم طلباً) • vertragen (يتحمل)"
+      },
+      {
+        "root": "ziehen (يسحب)",
+        "family": "umziehen (ينتقل لسكن) • der Umzug (النقل) • einziehen (يسكن جديداً) • ausziehen (يغادر السكن) • anziehen (يرتدي) • die Beziehung (علاقة)"
+      },
+      {
+        "root": "geben (يعطي)",
+        "family": "aufgeben (يستسلم/يرسل طرداً) • abgeben (يسلم) • die Aufgabe (مهمة) • das Ergebnis (النتيجة) • vergeben (يسامح)"
+      },
+      {
+        "root": "machen (يفعل)",
+        "family": "aufmachen (يفتح) • zumachen (يغلق) • mitmachen (يشارك) • ausmachen (يطفئ/يتفق) • abmachen (يتفق على موعد)"
+      }
+    ],
+    "redewendungen": [
+      {
+        "de": "Ich verstehe nur Bahnhof!",
+        "ar": "مش فاهم أي حاجة خالص! (حرفياً: بفهم محطة القطار بس)"
+      },
+      {
+        "de": "Ich drücke dir die Daumen!",
+        "ar": "بدعيلك بالتوفيق! (بمسكلك الإبهامين)"
+      },
+      {
+        "de": "Das ist nicht mein Bier.",
+        "ar": "ده مش شغلي / مليش دعوة بيه."
+      },
+      {
+        "de": "Übung macht den Meister!",
+        "ar": "الممارسة تصنع المحترف!"
+      },
+      {
+        "de": "Alles hat ein Ende, nur die Wurst hat zwei.",
+        "ar": "كل شيء له نهاية (مثل ألماني شهير ومرح)."
+      },
+      {
+        "de": "Tomaten auf den Augen haben",
+        "ar": "مش شايف اللي قدام عينه بوضوح!"
+      },
+      {
+        "de": "Aller Anfang ist schwer.",
+        "ar": "كل بداية صعبة (مثل تشجيعي للتعلم)."
+      },
+      {
+        "de": "Morgenstund hat Gold im Mund.",
+        "ar": "البركة في البكور (الصباح الباكر فيه ذهب)."
+      },
+      {
+        "de": "Schwein haben!",
+        "ar": "محظوظ جداً! (تعبير ألماني شائع للمحظوظ)."
+      },
+      {
+        "de": "Das geht weg wie warme Semmeln.",
+        "ar": "يتباع بسرعة الصاروخ (زي العيش السخن)."
+      },
+      {
+        "de": "Zwei Fliegen mit einer Klappe schlagen.",
+        "ar": "يضرب عصفورين بحجر واحد."
+      },
+      {
+        "de": "Auf dem Holzweg sein.",
+        "ar": "على الطريق الغلط / مخطئ في ظنه."
+      },
+      {
+        "de": "Die Kirche im Dorf lassen.",
+        "ar": "خليك واقعي وبلاش مبالغة!"
+      },
+      {
+        "de": "Ins kalte Wasser springen.",
+        "ar": "يخوض تجربة جديدة صعبة فوراً بدون تردد."
+      },
+      {
+        "de": "Etwas auf die lange Bank schieben.",
+        "ar": "يؤجّل ويسوّف في المهام."
+      },
+      {
+        "de": "Den Nagel auf den Kopf treffen.",
+        "ar": "أصاب كبد الحقيقة بالظبط!"
+      },
+      {
+        "de": "Das ist ein Tropfen auf den heißen Stein.",
+        "ar": "نقطة في بحر (قليل جداً مقارنة بالمطلوب)."
+      },
+      {
+        "de": "Einen kühlen Kopf bewahren.",
+        "ar": "يحافظ على هدوئه وأعصابه وقت الضغط."
+      },
+      {
+        "de": "Das liegt auf der Hand.",
+        "ar": "هذا أمر واضح وبديهي جداً."
+      },
+      {
+        "de": "In den sauren Apfel beißen.",
+        "ar": "يضطر يعمل حاجة صعبة أو غير ممتعة عشان يخلص منها."
+      },
+      {
+        "de": "Auf Nummer sicher gehen.",
+        "ar": "يأخذ احتياطه بالكامل ويمشي في المضمون."
+      },
+      {
+        "de": "Jemandem unter die Arme greifen.",
+        "ar": "يساعد شخصاً ويقف بجانبه."
+      }
+    ]
+  }
+}

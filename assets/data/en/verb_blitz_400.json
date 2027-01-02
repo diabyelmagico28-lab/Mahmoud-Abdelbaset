@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "vb_A1_1",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "to be",
+    "sent": "Ich ___ heute sehr glücklich.",
+    "opts": [
+      "schreibe",
+      "warten",
+      "bin",
+      "macht"
+    ],
+    "ans": "bin",
+    "ar": "I am very happy today."
+  },
+  {
+    "id": "vb_A1_2",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "to own",
+    "sent": "Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "helfen",
+      "geben",
+      "haben",
+      "geht"
+    ],
+    "ans": "haben",
+    "ar": "We have a small apartment in Berlin."
+  },
+  {
+    "id": "vb_A1_3",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "to go",
+    "sent": "Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "kommst",
+      "warten",
+      "geht",
+      "finde"
+    ],
+    "ans": "geht",
+    "ar": "He goes to work every morning at 8 o'clock."
+  },
+  {
+    "id": "vb_A1_4",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "to come",
+    "sent": "Woher ___ du ursprünglich?",
+    "opts": [
+      "geht",
+      "antworten",
+      "liest",
+      "kommst"
+    ],
+    "ans": "kommst",
+    "ar": "Where are you originally from?"
+  },
+  {
+    "id": "vb_A1_5",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "to live",
+    "sent": "Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "suchen",
+      "schreibe",
+      "wohnt",
+      "kommst"
+    ],
+    "ans": "wohnt",
+    "ar": "My sister has been living in Munich for a year."
+  },
+  {
+    "id": "vb_A1_6",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "to learn",
+    "sent": "Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "brauche",
+      "lerne",
+      "Sprechen",
+      "finde"
+    ],
+    "ans": "lerne",
+    "ar": "I study German for twenty minutes every day."
+  },
+  {
+    "id": "vb_A1_7",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "to speak",
+    "sent": "___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "geben",
+      "kostet",
+      "höre"
+    ],
+    "ans": "Sprechen",
+    "ar": "Do you speak English as well, or only German?"
+  },
+  {
+    "id": "vb_A1_8",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "to work",
+    "sent": "Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "liest",
+      "antworten",
+      "wohnt"
+    ],
+    "ans": "arbeitet",
+    "ar": "My father works at a large hospital."
+  },
+  {
+    "id": "vb_A1_9",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "to drink",
+    "sent": "Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "bezahlen",
+      "verstehe",
+      "trinke",
+      "kaufe"
+    ],
+    "ans": "trinke",
+    "ar": "I like to drink a cup of coffee with breakfast."
+  },
+  {
+    "id": "vb_A1_10",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "to eat",
+    "sent": "Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "brauche",
+      "essen",
+      "öffnet",
+      "geht"
+    ],
+    "ans": "essen",
+    "ar": "In the evening, we eat hot soup together."
+  },
+  {
+    "id": "vb_A1_11",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "buys",
+    "sent": "Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "fährt",
+      "schreibe",
+      "kaufe",
+      "trinke"
+    ],
+    "ans": "kaufe",
+    "ar": "I am buying fresh apples and bread at the market."
+  },
+  {
+    "id": "vb_A1_12",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "to do / to make",
+    "sent": "Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "fragt",
+      "geben",
+      "macht",
+      "Sprechen"
+    ],
+    "ans": "macht",
+    "ar": "What are you all doing this coming weekend?"
+  },
+  {
+    "id": "vb_A1_13",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "to read",
+    "sent": "Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "arbeitet",
+      "warten",
+      "kommst",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "In the evening, she likes to read an exciting novel."
+  },
+  {
+    "id": "vb_A1_14",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "to write",
+    "sent": "Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "höre",
+      "Sprechen",
+      "sehen",
+      "schreibe"
+    ],
+    "ans": "schreibe",
+    "ar": "I am writing a short email to my friend."
+  },
+  {
+    "id": "vb_A1_15",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "hears",
+    "sent": "Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "schließt",
+      "höre",
+      "arbeitet",
+      "Sprechen"
+    ],
+    "ans": "höre",
+    "ar": "I always listen to a German podcast on the bus."
+  },
+  {
+    "id": "vb_A1_16",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "to see",
+    "sent": "Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "bin",
+      "sehen",
+      "haben",
+      "kostet"
+    ],
+    "ans": "sehen",
+    "ar": "From the balcony, we can see the beautiful garden."
+  },
+  {
+    "id": "vb_A1_17",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "travels/drives",
+    "sent": "Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "fährt",
+      "bezahlen",
+      "schließt",
+      "lerne"
+    ],
+    "ans": "fährt",
+    "ar": "The train to Frankfurt departs at 10."
+  },
+  {
+    "id": "vb_A1_18",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "sleeps",
+    "sent": "Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "verstehe",
+      "suchen",
+      "schlafe",
+      "lerne"
+    ],
+    "ans": "schlafe",
+    "ar": "On Sundays, I love sleeping in a little longer."
+  },
+  {
+    "id": "vb_A1_19",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "to cook",
+    "sent": "Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "spielen",
+      "kocht",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "kocht",
+    "ar": "My brother is cooking pasta with tomato sauce this evening."
+  },
+  {
+    "id": "vb_A1_20",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "to play",
+    "sent": "Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "finde",
+      "Sprechen",
+      "fährt",
+      "spielen"
+    ],
+    "ans": "spielen",
+    "ar": "The children are playing happily in the park."
+  },
+  {
+    "id": "vb_A1_21",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "asks",
+    "sent": "Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "fragt",
+      "arbeitet",
+      "schlafe",
+      "wohnt"
+    ],
+    "ans": "fragt",
+    "ar": "The tourist is asking for directions to the station."
+  },
+  {
+    "id": "vb_A1_22",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "answers",
+    "sent": "Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "antworten",
+      "kaufe",
+      "arbeitet",
+      "geben"
+    ],
+    "ans": "antworten",
+    "ar": "Please reply briefly to my message."
+  },
+  {
+    "id": "vb_A1_23",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "needs",
+    "sent": "Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "arbeitet",
+      "öffnet",
+      "brauche",
+      "Sprechen"
+    ],
+    "ans": "brauche",
+    "ar": "I need a new notebook for the course."
+  },
+  {
+    "id": "vb_A1_24",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "to search",
+    "sent": "Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "suchen",
+      "wohnt",
+      "bin",
+      "trinke"
+    ],
+    "ans": "suchen",
+    "ar": "We are looking for a bright apartment with a balcony."
+  },
+  {
+    "id": "vb_A1_25",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "to find",
+    "sent": "Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "Sprechen",
+      "kostet",
+      "schreibe",
+      "finde"
+    ],
+    "ans": "finde",
+    "ar": "I find German grammar very logical."
+  },
+  {
+    "id": "vb_A1_26",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "to give",
+    "sent": "Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "geben",
+      "fährt",
+      "macht",
+      "essen"
+    ],
+    "ans": "geben",
+    "ar": "Could you pass me the salt, please?"
+  },
+  {
+    "id": "vb_A1_27",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "to take",
+    "sent": "Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "wohnt",
+      "nehme",
+      "essen",
+      "macht"
+    ],
+    "ans": "nehme",
+    "ar": "I'll have a tea with lemon, please."
+  },
+  {
+    "id": "vb_A1_28",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "helps",
+    "sent": "Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "verstehe",
+      "helfen",
+      "essen",
+      "bezahlen"
+    ],
+    "ans": "helfen",
+    "ar": "Could you help me a little bit with the homework?"
+  },
+  {
+    "id": "vb_A1_29",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "pay",
+    "sent": "Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "kommst",
+      "liest",
+      "bezahlen",
+      "macht"
+    ],
+    "ans": "bezahlen",
+    "ar": "Would you like to pay with cash or by card?"
+  },
+  {
+    "id": "vb_A1_30",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "to cost",
+    "sent": "Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "kommst",
+      "finde",
+      "kostet",
+      "kocht"
+    ],
+    "ans": "kostet",
+    "ar": "How much is a kilo of strawberries today?"
+  },
+  {
+    "id": "vb_A1_31",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "to open",
+    "sent": "Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "geben",
+      "öffnet",
+      "kostet",
+      "höre"
+    ],
+    "ans": "öffnet",
+    "ar": "The bakery opens at 6 AM."
+  },
+  {
+    "id": "vb_A1_32",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "to close",
+    "sent": "Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "macht",
+      "kocht",
+      "lerne"
+    ],
+    "ans": "schließt",
+    "ar": "Unfortunately, the museum closes at 5 PM today."
+  },
+  {
+    "id": "vb_A1_33",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "to wait",
+    "sent": "Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "höre",
+      "helfen",
+      "fragt"
+    ],
+    "ans": "warten",
+    "ar": "We have been waiting for the subway for ten minutes."
+  },
+  {
+    "id": "vb_A1_34",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "to stay",
+    "sent": "Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "kaufe",
+      "bleibe",
+      "schlafe",
+      "arbeitet"
+    ],
+    "ans": "bleibe",
+    "ar": "I am staying home today because of the rain."
+  },
+  {
+    "id": "vb_A1_35",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "to understand",
+    "sent": "Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "antworten",
+      "haben",
+      "verstehe",
+      "höre"
+    ],
+    "ans": "verstehe",
+    "ar": "Sorry, I don't understand this word."
+  },
+  {
+    "id": "vb_A1_36",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "to be",
+    "sent": "Which German verb means \"to be\"?  ___",
+    "opts": [
+      "sein",
+      "arbeiten",
+      "schlafen",
+      "kommen"
+    ],
+    "ans": "sein",
+    "ar": "to be"
+  },
+  {
+    "id": "vb_A1_37",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "to own",
+    "sent": "Which German verb means \"to own\"?  ___",
+    "opts": [
+      "fragen",
+      "lesen",
+      "bezahlen",
+      "haben"
+    ],
+    "ans": "haben",
+    "ar": "to own"
+  },
+  {
+    "id": "vb_A1_38",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "to go",
+    "sent": "Which German verb means \"to go\"?  ___",
+    "opts": [
+      "haben",
+      "kommen",
+      "kosten",
+      "gehen"
+    ],
+    "ans": "gehen",
+    "ar": "to go"
+  },
+  {
+    "id": "vb_A1_39",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "to come",
+    "sent": "Which German verb means \"to come\"?  ___",
+    "opts": [
+      "lernen",
+      "trinken",
+      "kommen",
+      "kosten"
+    ],
+    "ans": "kommen",
+    "ar": "to come"
+  },
+  {
+    "id": "vb_A1_40",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "to live",
+    "sent": "Which German verb means \"to live\"?  ___",
+    "opts": [
+      "wohnen",
+      "öffnen",
+      "lesen",
+      "schlafen"
+    ],
+    "ans": "wohnen",
+    "ar": "to live"
+  },
+  {
+    "id": "vb_A1_41",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "to learn",
+    "sent": "Which German verb means \"to learn\"?  ___",
+    "opts": [
+      "geben",
+      "lernen",
+      "suchen",
+      "lesen"
+    ],
+    "ans": "lernen",
+    "ar": "to learn"
+  },
+  {
+    "id": "vb_A1_42",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "to speak",
+    "sent": "Which German verb means \"to speak\"?  ___",
+    "opts": [
+      "öffnen",
+      "antworten",
+      "schließen",
+      "sprechen"
+    ],
+    "ans": "sprechen",
+    "ar": "to speak"
+  },
+  {
+    "id": "vb_A1_43",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "to work",
+    "sent": "Which German verb means \"to work\"?  ___",
+    "opts": [
+      "essen",
+      "lesen",
+      "bleiben",
+      "arbeiten"
+    ],
+    "ans": "arbeiten",
+    "ar": "to work"
+  },
+  {
+    "id": "vb_A1_44",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "to drink",
+    "sent": "Which German verb means \"to drink\"?  ___",
+    "opts": [
+      "trinken",
+      "sprechen",
+      "kochen",
+      "kaufen"
+    ],
+    "ans": "trinken",
+    "ar": "to drink"
+  },
+  {
+    "id": "vb_A1_45",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "to eat",
+    "sent": "Which German verb means \"to eat\"?  ___",
+    "opts": [
+      "lernen",
+      "essen",
+      "fahren",
+      "antworten"
+    ],
+    "ans": "essen",
+    "ar": "to eat"
+  },
+  {
+    "id": "vb_A1_46",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "buys",
+    "sent": "Which German verb means \"buys\"?  ___",
+    "opts": [
+      "trinken",
+      "kaufen",
+      "sein",
+      "nehmen"
+    ],
+    "ans": "kaufen",
+    "ar": "buys"
+  },
+  {
+    "id": "vb_A1_47",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "to do / to make",
+    "sent": "Which German verb means \"to do / to make\"?  ___",
+    "opts": [
+      "machen",
+      "schlafen",
+      "lesen",
+      "kochen"
+    ],
+    "ans": "machen",
+    "ar": "to do / to make"
+  },
+  {
+    "id": "vb_A1_48",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "to read",
+    "sent": "Which German verb means \"to read\"?  ___",
+    "opts": [
+      "kosten",
+      "trinken",
+      "lesen",
+      "schließen"
+    ],
+    "ans": "lesen",
+    "ar": "to read"
+  },
+  {
+    "id": "vb_A1_49",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "to write",
+    "sent": "Which German verb means \"to write\"?  ___",
+    "opts": [
+      "bleiben",
+      "fahren",
+      "brauchen",
+      "schreiben"
+    ],
+    "ans": "schreiben",
+    "ar": "to write"
+  },
+  {
+    "id": "vb_A1_50",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "hears",
+    "sent": "Which German verb means \"hears\"?  ___",
+    "opts": [
+      "arbeiten",
+      "helfen",
+      "verstehen",
+      "hören"
+    ],
+    "ans": "hören",
+    "ar": "hears"
+  },
+  {
+    "id": "vb_A1_51",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "to see",
+    "sent": "Which German verb means \"to see\"?  ___",
+    "opts": [
+      "antworten",
+      "sehen",
+      "arbeiten",
+      "schließen"
+    ],
+    "ans": "sehen",
+    "ar": "to see"
+  },
+  {
+    "id": "vb_A1_52",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "travels/drives",
+    "sent": "Which German verb means \"travels/drives\"?  ___",
+    "opts": [
+      "fahren",
+      "warten",
+      "verstehen",
+      "spielen"
+    ],
+    "ans": "fahren",
+    "ar": "travels/drives"
+  },
+  {
+    "id": "vb_A1_53",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "sleeps",
+    "sent": "Which German verb means \"sleeps\"?  ___",
+    "opts": [
+      "arbeiten",
+      "sprechen",
+      "lernen",
+      "schlafen"
+    ],
+    "ans": "schlafen",
+    "ar": "sleeps"
+  },
+  {
+    "id": "vb_A1_54",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "to cook",
+    "sent": "Which German verb means \"to cook\"?  ___",
+    "opts": [
+      "helfen",
+      "fragen",
+      "kochen",
+      "brauchen"
+    ],
+    "ans": "kochen",
+    "ar": "to cook"
+  },
+  {
+    "id": "vb_A1_55",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "to play",
+    "sent": "Which German verb means \"to play\"?  ___",
+    "opts": [
+      "sehen",
+      "spielen",
+      "essen",
+      "nehmen"
+    ],
+    "ans": "spielen",
+    "ar": "to play"
+  },
+  {
+    "id": "vb_A1_56",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "asks",
+    "sent": "Which German verb means \"asks\"?  ___",
+    "opts": [
+      "kochen",
+      "fragen",
+      "machen",
+      "schreiben"
+    ],
+    "ans": "fragen",
+    "ar": "asks"
+  },
+  {
+    "id": "vb_A1_57",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "answers",
+    "sent": "Which German verb means \"answers\"?  ___",
+    "opts": [
+      "gehen",
+      "antworten",
+      "öffnen",
+      "bleiben"
+    ],
+    "ans": "antworten",
+    "ar": "answers"
+  },
+  {
+    "id": "vb_A1_58",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "needs",
+    "sent": "Which German verb means \"needs\"?  ___",
+    "opts": [
+      "brauchen",
+      "sehen",
+      "öffnen",
+      "haben"
+    ],
+    "ans": "brauchen",
+    "ar": "needs"
+  },
+  {
+    "id": "vb_A1_59",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "to search",
+    "sent": "Which German verb means \"to search\"?  ___",
+    "opts": [
+      "suchen",
+      "sprechen",
+      "kommen",
+      "verstehen"
+    ],
+    "ans": "suchen",
+    "ar": "to search"
+  },
+  {
+    "id": "vb_A1_60",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "to find",
+    "sent": "Which German verb means \"to find\"?  ___",
+    "opts": [
+      "lernen",
+      "finden",
+      "helfen",
+      "nehmen"
+    ],
+    "ans": "finden",
+    "ar": "to find"
+  },
+  {
+    "id": "vb_A1_61",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "to give",
+    "sent": "Which German verb means \"to give\"?  ___",
+    "opts": [
+      "hören",
+      "wohnen",
+      "geben",
+      "bleiben"
+    ],
+    "ans": "geben",
+    "ar": "to give"
+  },
+  {
+    "id": "vb_A1_62",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "to take",
+    "sent": "Which German verb means \"to take\"?  ___",
+    "opts": [
+      "gehen",
+      "kommen",
+      "essen",
+      "nehmen"
+    ],
+    "ans": "nehmen",
+    "ar": "to take"
+  },
+  {
+    "id": "vb_A1_63",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "helps",
+    "sent": "Which German verb means \"helps\"?  ___",
+    "opts": [
+      "helfen",
+      "schreiben",
+      "kosten",
+      "fragen"
+    ],
+    "ans": "helfen",
+    "ar": "helps"
+  },
+  {
+    "id": "vb_A1_64",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "pay",
+    "sent": "Which German verb means \"pay\"?  ___",
+    "opts": [
+      "suchen",
+      "bezahlen",
+      "warten",
+      "spielen"
+    ],
+    "ans": "bezahlen",
+    "ar": "pay"
+  },
+  {
+    "id": "vb_A1_65",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "to cost",
+    "sent": "Which German verb means \"to cost\"?  ___",
+    "opts": [
+      "verstehen",
+      "schließen",
+      "kosten",
+      "fragen"
+    ],
+    "ans": "kosten",
+    "ar": "to cost"
+  },
+  {
+    "id": "vb_A1_66",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "to open",
+    "sent": "Which German verb means \"to open\"?  ___",
+    "opts": [
+      "öffnen",
+      "lesen",
+      "wohnen",
+      "trinken"
+    ],
+    "ans": "öffnen",
+    "ar": "to open"
+  },
+  {
+    "id": "vb_A1_67",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "to close",
+    "sent": "Which German verb means \"to close\"?  ___",
+    "opts": [
+      "schließen",
+      "kommen",
+      "kaufen",
+      "schlafen"
+    ],
+    "ans": "schließen",
+    "ar": "to close"
+  },
+  {
+    "id": "vb_A1_68",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "to wait",
+    "sent": "Which German verb means \"to wait\"?  ___",
+    "opts": [
+      "kaufen",
+      "gehen",
+      "warten",
+      "wohnen"
+    ],
+    "ans": "warten",
+    "ar": "to wait"
+  },
+  {
+    "id": "vb_A1_69",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "to stay",
+    "sent": "Which German verb means \"to stay\"?  ___",
+    "opts": [
+      "sehen",
+      "suchen",
+      "verstehen",
+      "bleiben"
+    ],
+    "ans": "bleiben",
+    "ar": "to stay"
+  },
+  {
+    "id": "vb_A1_70",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "to understand",
+    "sent": "Which German verb means \"to understand\"?  ___",
+    "opts": [
+      "verstehen",
+      "spielen",
+      "öffnen",
+      "trinken"
+    ],
+    "ans": "verstehen",
+    "ar": "to understand"
+  },
+  {
+    "id": "vb_A1_71",
+    "level": "A1",
+    "inf": "sein",
+    "infAr": "to be",
+    "sent": "Complete the verb: Ich ___ heute sehr glücklich.",
+    "opts": [
+      "helfen",
+      "fragt",
+      "bin",
+      "brauche"
+    ],
+    "ans": "bin",
+    "ar": "I am very happy today."
+  },
+  {
+    "id": "vb_A1_72",
+    "level": "A1",
+    "inf": "haben",
+    "infAr": "to own",
+    "sent": "Complete the verb: Wir ___ eine kleine Wohnung in Berlin.",
+    "opts": [
+      "macht",
+      "suchen",
+      "schlafe",
+      "haben"
+    ],
+    "ans": "haben",
+    "ar": "We have a small apartment in Berlin."
+  },
+  {
+    "id": "vb_A1_73",
+    "level": "A1",
+    "inf": "gehen",
+    "infAr": "to go",
+    "sent": "Complete the verb: Er ___ jeden Morgen um 8 Uhr zur Arbeit.",
+    "opts": [
+      "öffnet",
+      "lerne",
+      "antworten",
+      "geht"
+    ],
+    "ans": "geht",
+    "ar": "He goes to work every morning at 8 o'clock."
+  },
+  {
+    "id": "vb_A1_74",
+    "level": "A1",
+    "inf": "kommen",
+    "infAr": "to come",
+    "sent": "Complete the verb: Woher ___ du ursprünglich?",
+    "opts": [
+      "helfen",
+      "öffnet",
+      "kocht",
+      "kommst"
+    ],
+    "ans": "kommst",
+    "ar": "Where are you originally from?"
+  },
+  {
+    "id": "vb_A1_75",
+    "level": "A1",
+    "inf": "wohnen",
+    "infAr": "to live",
+    "sent": "Complete the verb: Meine Schwester ___ seit einem Jahr in München.",
+    "opts": [
+      "bin",
+      "bezahlen",
+      "fährt",
+      "wohnt"
+    ],
+    "ans": "wohnt",
+    "ar": "My sister has been living in Munich for a year."
+  },
+  {
+    "id": "vb_A1_76",
+    "level": "A1",
+    "inf": "lernen",
+    "infAr": "to learn",
+    "sent": "Complete the verb: Ich ___ jeden Tag zwanzig Minuten Deutsch.",
+    "opts": [
+      "schließt",
+      "lerne",
+      "höre",
+      "kocht"
+    ],
+    "ans": "lerne",
+    "ar": "I study German for twenty minutes every day."
+  },
+  {
+    "id": "vb_A1_77",
+    "level": "A1",
+    "inf": "sprechen",
+    "infAr": "to speak",
+    "sent": "Complete the verb: ___ Sie auch Englisch oder nur Deutsch?",
+    "opts": [
+      "Sprechen",
+      "verstehe",
+      "liest",
+      "fragt"
+    ],
+    "ans": "Sprechen",
+    "ar": "Do you speak English as well, or only German?"
+  },
+  {
+    "id": "vb_A1_78",
+    "level": "A1",
+    "inf": "arbeiten",
+    "infAr": "to work",
+    "sent": "Complete the verb: Mein Vater ___ in einem großen Krankenhaus.",
+    "opts": [
+      "arbeitet",
+      "nehme",
+      "geben",
+      "bezahlen"
+    ],
+    "ans": "arbeitet",
+    "ar": "My father works at a large hospital."
+  },
+  {
+    "id": "vb_A1_79",
+    "level": "A1",
+    "inf": "trinken",
+    "infAr": "to drink",
+    "sent": "Complete the verb: Zum Frühstück ___ ich gern eine Tasse Kaffee.",
+    "opts": [
+      "schließt",
+      "trinke",
+      "fährt",
+      "bleibe"
+    ],
+    "ans": "trinke",
+    "ar": "I like to drink a cup of coffee with breakfast."
+  },
+  {
+    "id": "vb_A1_80",
+    "level": "A1",
+    "inf": "essen",
+    "infAr": "to eat",
+    "sent": "Complete the verb: Am Abend ___ wir zusammen warme Suppe.",
+    "opts": [
+      "essen",
+      "kostet",
+      "geben",
+      "schreibe"
+    ],
+    "ans": "essen",
+    "ar": "In the evening, we eat hot soup together."
+  },
+  {
+    "id": "vb_A1_81",
+    "level": "A1",
+    "inf": "kaufen",
+    "infAr": "buys",
+    "sent": "Complete the verb: Ich ___ frische Äpfel und Brot auf dem Markt.",
+    "opts": [
+      "helfen",
+      "öffnet",
+      "kaufe",
+      "haben"
+    ],
+    "ans": "kaufe",
+    "ar": "I am buying fresh apples and bread at the market."
+  },
+  {
+    "id": "vb_A1_82",
+    "level": "A1",
+    "inf": "machen",
+    "infAr": "to do / to make",
+    "sent": "Complete the verb: Was ___ ihr am kommenden Wochenende?",
+    "opts": [
+      "schließt",
+      "macht",
+      "suchen",
+      "kostet"
+    ],
+    "ans": "macht",
+    "ar": "What are you all doing this coming weekend?"
+  },
+  {
+    "id": "vb_A1_83",
+    "level": "A1",
+    "inf": "lesen",
+    "infAr": "to read",
+    "sent": "Complete the verb: Abends ___ sie gern einen spannenden Roman.",
+    "opts": [
+      "kocht",
+      "helfen",
+      "fährt",
+      "liest"
+    ],
+    "ans": "liest",
+    "ar": "In the evening, she likes to read an exciting novel."
+  },
+  {
+    "id": "vb_A1_84",
+    "level": "A1",
+    "inf": "schreiben",
+    "infAr": "to write",
+    "sent": "Complete the verb: Ich ___ meiner Freundin eine kurze E-Mail.",
+    "opts": [
+      "bin",
+      "schreibe",
+      "fragt",
+      "kocht"
+    ],
+    "ans": "schreibe",
+    "ar": "I am writing a short email to my friend."
+  },
+  {
+    "id": "vb_A1_85",
+    "level": "A1",
+    "inf": "hören",
+    "infAr": "hears",
+    "sent": "Complete the verb: Im Bus ___ ich immer deutsche Podcasts.",
+    "opts": [
+      "lerne",
+      "kaufe",
+      "suchen",
+      "höre"
+    ],
+    "ans": "höre",
+    "ar": "I always listen to a German podcast on the bus."
+  },
+  {
+    "id": "vb_A1_86",
+    "level": "A1",
+    "inf": "sehen",
+    "infAr": "to see",
+    "sent": "Complete the verb: Vom Balkon aus ___ wir den schönen Park.",
+    "opts": [
+      "helfen",
+      "sehen",
+      "kaufe",
+      "öffnet"
+    ],
+    "ans": "sehen",
+    "ar": "From the balcony, we can see the beautiful garden."
+  },
+  {
+    "id": "vb_A1_87",
+    "level": "A1",
+    "inf": "fahren",
+    "infAr": "travels/drives",
+    "sent": "Complete the verb: Der Zug nach Frankfurt ___ um 10 Uhr ab.",
+    "opts": [
+      "fährt",
+      "macht",
+      "liest",
+      "warten"
+    ],
+    "ans": "fährt",
+    "ar": "The train to Frankfurt departs at 10."
+  },
+  {
+    "id": "vb_A1_88",
+    "level": "A1",
+    "inf": "schlafen",
+    "infAr": "sleeps",
+    "sent": "Complete the verb: Am Sonntag ___ ich gern etwas länger.",
+    "opts": [
+      "brauche",
+      "schlafe",
+      "haben",
+      "öffnet"
+    ],
+    "ans": "schlafe",
+    "ar": "On Sundays, I love sleeping in a little longer."
+  },
+  {
+    "id": "vb_A1_89",
+    "level": "A1",
+    "inf": "kochen",
+    "infAr": "to cook",
+    "sent": "Complete the verb: Mein Bruder ___ heute Abend Pasta mit Tomaten.",
+    "opts": [
+      "kocht",
+      "Sprechen",
+      "nehme",
+      "geht"
+    ],
+    "ans": "kocht",
+    "ar": "My brother is cooking pasta with tomato sauce this evening."
+  },
+  {
+    "id": "vb_A1_90",
+    "level": "A1",
+    "inf": "spielen",
+    "infAr": "to play",
+    "sent": "Complete the verb: Die Kinder ___ fröhlich im Garten.",
+    "opts": [
+      "helfen",
+      "spielen",
+      "lerne",
+      "kocht"
+    ],
+    "ans": "spielen",
+    "ar": "The children are playing happily in the park."
+  },
+  {
+    "id": "vb_A1_91",
+    "level": "A1",
+    "inf": "fragen",
+    "infAr": "asks",
+    "sent": "Complete the verb: Der Tourist ___ nach dem Weg zum Bahnhof.",
+    "opts": [
+      "fragt",
+      "trinke",
+      "bleibe",
+      "liest"
+    ],
+    "ans": "fragt",
+    "ar": "The tourist is asking for directions to the station."
+  },
+  {
+    "id": "vb_A1_92",
+    "level": "A1",
+    "inf": "antworten",
+    "infAr": "answers",
+    "sent": "Complete the verb: Bitte ___ Sie kurz auf meine Nachricht.",
+    "opts": [
+      "nehme",
+      "sehen",
+      "trinke",
+      "antworten"
+    ],
+    "ans": "antworten",
+    "ar": "Please reply briefly to my message."
+  },
+  {
+    "id": "vb_A1_93",
+    "level": "A1",
+    "inf": "brauchen",
+    "infAr": "needs",
+    "sent": "Complete the verb: Für den Kurs ___ ich ein neues Heft.",
+    "opts": [
+      "brauche",
+      "verstehe",
+      "wohnt",
+      "spielen"
+    ],
+    "ans": "brauche",
+    "ar": "I need a new notebook for the course."
+  },
+  {
+    "id": "vb_A1_94",
+    "level": "A1",
+    "inf": "suchen",
+    "infAr": "to search",
+    "sent": "Complete the verb: Wir ___ eine helle Wohnung mit Balkon.",
+    "opts": [
+      "bleibe",
+      "höre",
+      "fährt",
+      "suchen"
+    ],
+    "ans": "suchen",
+    "ar": "We are looking for a bright apartment with a balcony."
+  },
+  {
+    "id": "vb_A1_95",
+    "level": "A1",
+    "inf": "finden",
+    "infAr": "to find",
+    "sent": "Complete the verb: Ich ___ die deutsche Grammatik sehr logisch.",
+    "opts": [
+      "liest",
+      "finde",
+      "spielen",
+      "essen"
+    ],
+    "ans": "finde",
+    "ar": "I find German grammar very logical."
+  },
+  {
+    "id": "vb_A1_96",
+    "level": "A1",
+    "inf": "geben",
+    "infAr": "to give",
+    "sent": "Complete the verb: Kannst du mir bitte das Salz ___?",
+    "opts": [
+      "bezahlen",
+      "warten",
+      "geben",
+      "geht"
+    ],
+    "ans": "geben",
+    "ar": "Could you pass me the salt, please?"
+  },
+  {
+    "id": "vb_A1_97",
+    "level": "A1",
+    "inf": "nehmen",
+    "infAr": "to take",
+    "sent": "Complete the verb: Ich ___ einen Tee mit Zitrone, bitte.",
+    "opts": [
+      "kostet",
+      "schlafe",
+      "nehme",
+      "warten"
+    ],
+    "ans": "nehme",
+    "ar": "I'll have a tea with lemon, please."
+  },
+  {
+    "id": "vb_A1_98",
+    "level": "A1",
+    "inf": "helfen",
+    "infAr": "helps",
+    "sent": "Complete the verb: Kannst du mir kurz bei den Hausaufgaben ___?",
+    "opts": [
+      "helfen",
+      "bleibe",
+      "schlafe",
+      "geben"
+    ],
+    "ans": "helfen",
+    "ar": "Could you help me a little bit with the homework?"
+  },
+  {
+    "id": "vb_A1_99",
+    "level": "A1",
+    "inf": "bezahlen",
+    "infAr": "pay",
+    "sent": "Complete the verb: Möchten Sie bar oder mit Karte ___?",
+    "opts": [
+      "bezahlen",
+      "spielen",
+      "kocht",
+      "öffnet"
+    ],
+    "ans": "bezahlen",
+    "ar": "Would you like to pay with cash or by card?"
+  },
+  {
+    "id": "vb_A1_100",
+    "level": "A1",
+    "inf": "kosten",
+    "infAr": "to cost",
+    "sent": "Complete the verb: Wie viel ___ ein Kilo Erdbeeren heute?",
+    "opts": [
+      "bin",
+      "fragt",
+      "kostet",
+      "helfen"
+    ],
+    "ans": "kostet",
+    "ar": "How much is a kilo of strawberries today?"
+  },
+  {
+    "id": "vb_A1_101",
+    "level": "A1",
+    "inf": "öffnen",
+    "infAr": "to open",
+    "sent": "Complete the verb: Die Bäckerei ___ morgens schon um sechs Uhr.",
+    "opts": [
+      "schreibe",
+      "spielen",
+      "öffnet",
+      "liest"
+    ],
+    "ans": "öffnet",
+    "ar": "The bakery opens at 6 AM."
+  },
+  {
+    "id": "vb_A1_102",
+    "level": "A1",
+    "inf": "schließen",
+    "infAr": "to close",
+    "sent": "Complete the verb: Das Museum ___ heute leider schon um 17 Uhr.",
+    "opts": [
+      "schließt",
+      "kaufe",
+      "Sprechen",
+      "geht"
+    ],
+    "ans": "schließt",
+    "ar": "Unfortunately, the museum closes at 5 PM today."
+  },
+  {
+    "id": "vb_A1_103",
+    "level": "A1",
+    "inf": "warten",
+    "infAr": "to wait",
+    "sent": "Complete the verb: Wir ___ seit zehn Minuten auf die U-Bahn.",
+    "opts": [
+      "warten",
+      "bin",
+      "macht",
+      "trinke"
+    ],
+    "ans": "warten",
+    "ar": "We have been waiting for the subway for ten minutes."
+  },
+  {
+    "id": "vb_A1_104",
+    "level": "A1",
+    "inf": "bleiben",
+    "infAr": "to stay",
+    "sent": "Complete the verb: Heute ___ ich wegen des Regens zu Hause.",
+    "opts": [
+      "bleibe",
+      "kommst",
+      "liest",
+      "lerne"
+    ],
+    "ans": "bleibe",
+    "ar": "I am staying home today because of the rain."
+  },
+  {
+    "id": "vb_A1_105",
+    "level": "A1",
+    "inf": "verstehen",
+    "infAr": "to understand",
+    "sent": "Complete the verb: Entschuldigung, ich ___ das Wort nicht.",
+    "opts": [
+      "kommst",
+      "geht",
+      "sehen",
+      "verstehe"
+    ],
+    "ans": "verstehe",
+    "ar": "Sorry, I don't understand this word."
+  },
+  {
+    "id": "vb_A2_106",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "to begin",
+    "sent": "Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "passt",
+      "fängt",
+      "vergiss",
+      "empfehlen"
+    ],
+    "ans": "fängt",
+    "ar": "When does the new A2 course start next week?"
+  },
+  {
+    "id": "vb_A2_107",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "stops",
+    "sent": "Es ___ endlich auf zu regnen.",
+    "opts": [
+      "absagen",
+      "danke",
+      "entschuldige",
+      "hört"
+    ],
+    "ans": "hört",
+    "ar": "The rain has finally stopped."
+  },
+  {
+    "id": "vb_A2_108",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "to invite",
+    "sent": "Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "schenke",
+      "lade",
+      "passt",
+      "vereinbaren"
+    ],
+    "ans": "lade",
+    "ar": "I warmly invite you to my party."
+  },
+  {
+    "id": "vb_A2_109",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "to shop",
+    "sent": "Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "freuen",
+      "kaufen",
+      "ärgert",
+      "hört"
+    ],
+    "ans": "kaufen",
+    "ar": "On Saturdays, we do our grocery shopping for the whole week."
+  },
+  {
+    "id": "vb_A2_110",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "to wake up",
+    "sent": "Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "repariert",
+      "entschuldige",
+      "gehört",
+      "stehe"
+    ],
+    "ans": "stehe",
+    "ar": "During the week, I wake up at 6:00."
+  },
+  {
+    "id": "vb_A2_111",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "to bring along",
+    "sent": "Was soll ich zum Picknick ___?",
+    "opts": [
+      "anprobieren",
+      "mitbringen",
+      "vergiss",
+      "wandern"
+    ],
+    "ans": "mitbringen",
+    "ar": "What should I bring along for the picnic?"
+  },
+  {
+    "id": "vb_A2_112",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "to call",
+    "sent": "Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "repariert",
+      "rufe",
+      "träumen",
+      "hört"
+    ],
+    "ans": "rufe",
+    "ar": "I will call you this evening after work."
+  },
+  {
+    "id": "vb_A2_113",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "to move house",
+    "sent": "Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "verschieben",
+      "ziehen",
+      "bestellen",
+      "mieten"
+    ],
+    "ans": "ziehen",
+    "ar": "We are moving into a larger apartment next month."
+  },
+  {
+    "id": "vb_A2_114",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "receives/picks up",
+    "sent": "Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "verloren",
+      "holt",
+      "empfehlen",
+      "mitbringen"
+    ],
+    "ans": "holt",
+    "ar": "My friend is picking me up at the airport."
+  },
+  {
+    "id": "vb_A2_115",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "to forget",
+    "sent": "Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "verschieben",
+      "interessiert",
+      "ziehen",
+      "vergiss"
+    ],
+    "ans": "vergiss",
+    "ar": "Please don't forget your passport!"
+  },
+  {
+    "id": "vb_A2_116",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "to lose",
+    "sent": "Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "wandern",
+      "vergiss",
+      "verloren",
+      "freuen"
+    ],
+    "ans": "verloren",
+    "ar": "I lost my key yesterday."
+  },
+  {
+    "id": "vb_A2_117",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "to win",
+    "sent": "Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "gewonnen",
+      "vereinbaren",
+      "fängt",
+      "vergiss"
+    ],
+    "ans": "gewonnen",
+    "ar": "Our team won the match."
+  },
+  {
+    "id": "vb_A2_118",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "to explain",
+    "sent": "Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "erklärt",
+      "verschieben",
+      "vereinbaren",
+      "erzählt"
+    ],
+    "ans": "erklärt",
+    "ar": "The teacher explains the rule very clearly."
+  },
+  {
+    "id": "vb_A2_119",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "to tell (a story)",
+    "sent": "Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "vergiss",
+      "besuchen",
+      "erklärt",
+      "erzählt"
+    ],
+    "ans": "erzählt",
+    "ar": "Grandpa often tells interesting stories from his youth."
+  },
+  {
+    "id": "vb_A2_120",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "visits",
+    "sent": "Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "ärgert",
+      "stehe",
+      "reservieren",
+      "besuchen"
+    ],
+    "ans": "besuchen",
+    "ar": "On Sundays, we visit our grandparents."
+  },
+  {
+    "id": "vb_A2_121",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "to book",
+    "sent": "Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "wandern",
+      "reservieren",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "reservieren",
+    "ar": "I would like to reserve a table for four people."
+  },
+  {
+    "id": "vb_A2_122",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "repairs",
+    "sent": "Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "liefert",
+      "passt",
+      "repariert",
+      "schenke"
+    ],
+    "ans": "repariert",
+    "ar": "The mechanic is fixing my broken bike."
+  },
+  {
+    "id": "vb_A2_123",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "to recommend",
+    "sent": "Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "ärgert",
+      "wandern",
+      "empfehlen",
+      "besuchen"
+    ],
+    "ans": "empfehlen",
+    "ar": "Which restaurant can you recommend to me?"
+  },
+  {
+    "id": "vb_A2_124",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "apologizes",
+    "sent": "Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "gehört",
+      "entschuldige",
+      "passt",
+      "reservieren"
+    ],
+    "ans": "entschuldige",
+    "ar": "I apologize for the slight delay."
+  },
+  {
+    "id": "vb_A2_125",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "to be happy",
+    "sent": "Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "danke",
+      "wandern",
+      "empfehlen",
+      "freuen"
+    ],
+    "ans": "freuen",
+    "ar": "We are really looking forward to the summer vacation."
+  },
+  {
+    "id": "vb_A2_126",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "to be annoyed",
+    "sent": "Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "lade",
+      "interessiert",
+      "stehe",
+      "ärgert"
+    ],
+    "ans": "ärgert",
+    "ar": "He gets very annoyed by the morning traffic."
+  },
+  {
+    "id": "vb_A2_127",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "to care about",
+    "sent": "Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "mitbringen",
+      "erzählt",
+      "liefert",
+      "interessiert"
+    ],
+    "ans": "interessiert",
+    "ar": "She is very interested in German history."
+  },
+  {
+    "id": "vb_A2_128",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "dreams",
+    "sent": "Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "träumen",
+      "mitbringen",
+      "rufe",
+      "liefert"
+    ],
+    "ans": "träumen",
+    "ar": "Many people dream of a house by the sea."
+  },
+  {
+    "id": "vb_A2_129",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "makes an appointment",
+    "sent": "Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "empfehlen",
+      "stehe",
+      "vereinbaren",
+      "besuchen"
+    ],
+    "ans": "vereinbaren",
+    "ar": "I would like to book an appointment with my family doctor."
+  },
+  {
+    "id": "vb_A2_130",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "to cancel",
+    "sent": "Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "absagen",
+      "holt",
+      "hört",
+      "ärgert"
+    ],
+    "ans": "absagen",
+    "ar": "Unfortunately, I have to cancel our meeting tomorrow."
+  },
+  {
+    "id": "vb_A2_131",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "to postpone",
+    "sent": "Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "erzählt",
+      "verschieben",
+      "wandern",
+      "liefert"
+    ],
+    "ans": "verschieben",
+    "ar": "Can we postpone the meeting to Thursday?"
+  },
+  {
+    "id": "vb_A2_132",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "requests",
+    "sent": "Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "interessiert",
+      "kaufen"
+    ],
+    "ans": "bestellen",
+    "ar": "We are ordering two pizzas and two bottles of mineral water."
+  },
+  {
+    "id": "vb_A2_133",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "to deliver",
+    "sent": "Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "anprobieren",
+      "liefert",
+      "erzählt",
+      "absagen"
+    ],
+    "ans": "liefert",
+    "ar": "The shop delivers the package within two days."
+  },
+  {
+    "id": "vb_A2_134",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "tries on clothes",
+    "sent": "Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "gehört",
+      "anprobieren",
+      "freuen",
+      "fängt"
+    ],
+    "ans": "anprobieren",
+    "ar": "Can I try on this winter jacket quickly?"
+  },
+  {
+    "id": "vb_A2_135",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "to suit/fit",
+    "sent": "Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "besuchen",
+      "mitbringen",
+      "passt",
+      "ärgert"
+    ],
+    "ans": "passt",
+    "ar": "The new trousers fit me perfectly."
+  },
+  {
+    "id": "vb_A2_136",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerns",
+    "sent": "Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "gehört",
+      "besuchen",
+      "schenke",
+      "vereinbaren"
+    ],
+    "ans": "gehört",
+    "ar": "Whose black bag is this here?"
+  },
+  {
+    "id": "vb_A2_137",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "to thank",
+    "sent": "Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "danke",
+      "mitbringen",
+      "bestellen",
+      "gehört"
+    ],
+    "ans": "danke",
+    "ar": "I sincerely thank you for your quick help."
+  },
+  {
+    "id": "vb_A2_138",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "to gift",
+    "sent": "Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "wandern",
+      "schenke",
+      "ärgert",
+      "mitbringen"
+    ],
+    "ans": "schenke",
+    "ar": "At Christmas, I give my mother flowers."
+  },
+  {
+    "id": "vb_A2_139",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "to rent / to hire",
+    "sent": "Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "mitbringen",
+      "lade",
+      "mieten",
+      "vereinbaren"
+    ],
+    "ans": "mieten",
+    "ar": "We are renting a small car for the holiday."
+  },
+  {
+    "id": "vb_A2_140",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "to go for a walk",
+    "sent": "Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "gewonnen",
+      "wandern",
+      "erklärt",
+      "mieten"
+    ],
+    "ans": "wandern",
+    "ar": "On the weekend, we love hiking in the mountains."
+  },
+  {
+    "id": "vb_A2_141",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "to begin",
+    "sent": "Which German verb means \"to begin\"?  ___",
+    "opts": [
+      "anfangen",
+      "entschuldigen",
+      "freuen",
+      "danken"
+    ],
+    "ans": "anfangen",
+    "ar": "to begin"
+  },
+  {
+    "id": "vb_A2_142",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "stops",
+    "sent": "Which German verb means \"stops\"?  ___",
+    "opts": [
+      "anrufen",
+      "einkaufen",
+      "verlieren",
+      "aufhören"
+    ],
+    "ans": "aufhören",
+    "ar": "stops"
+  },
+  {
+    "id": "vb_A2_143",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "to invite",
+    "sent": "Which German verb means \"to invite\"?  ___",
+    "opts": [
+      "erklären",
+      "einladen",
+      "empfehlen",
+      "interessieren"
+    ],
+    "ans": "einladen",
+    "ar": "to invite"
+  },
+  {
+    "id": "vb_A2_144",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "to shop",
+    "sent": "Which German verb means \"to shop\"?  ___",
+    "opts": [
+      "einkaufen",
+      "danken",
+      "anprobieren",
+      "mieten"
+    ],
+    "ans": "einkaufen",
+    "ar": "to shop"
+  },
+  {
+    "id": "vb_A2_145",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "to wake up",
+    "sent": "Which German verb means \"to wake up\"?  ___",
+    "opts": [
+      "vereinbaren",
+      "freuen",
+      "umziehen",
+      "aufstehen"
+    ],
+    "ans": "aufstehen",
+    "ar": "to wake up"
+  },
+  {
+    "id": "vb_A2_146",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "to bring along",
+    "sent": "Which German verb means \"to bring along\"?  ___",
+    "opts": [
+      "bestellen",
+      "empfehlen",
+      "mitbringen",
+      "entschuldigen"
+    ],
+    "ans": "mitbringen",
+    "ar": "to bring along"
+  },
+  {
+    "id": "vb_A2_147",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "to call",
+    "sent": "Which German verb means \"to call\"?  ___",
+    "opts": [
+      "reparieren",
+      "anrufen",
+      "bestellen",
+      "danken"
+    ],
+    "ans": "anrufen",
+    "ar": "to call"
+  },
+  {
+    "id": "vb_A2_148",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "to move house",
+    "sent": "Which German verb means \"to move house\"?  ___",
+    "opts": [
+      "bestellen",
+      "passen",
+      "umziehen",
+      "erzählen"
+    ],
+    "ans": "umziehen",
+    "ar": "to move house"
+  },
+  {
+    "id": "vb_A2_149",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "receives/picks up",
+    "sent": "Which German verb means \"receives/picks up\"?  ___",
+    "opts": [
+      "abholen",
+      "vereinbaren",
+      "reservieren",
+      "umziehen"
+    ],
+    "ans": "abholen",
+    "ar": "receives/picks up"
+  },
+  {
+    "id": "vb_A2_150",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "to forget",
+    "sent": "Which German verb means \"to forget\"?  ___",
+    "opts": [
+      "aufhören",
+      "vergessen",
+      "gehören",
+      "träumen"
+    ],
+    "ans": "vergessen",
+    "ar": "to forget"
+  },
+  {
+    "id": "vb_A2_151",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "to lose",
+    "sent": "Which German verb means \"to lose\"?  ___",
+    "opts": [
+      "verlieren",
+      "anrufen",
+      "danken",
+      "erzählen"
+    ],
+    "ans": "verlieren",
+    "ar": "to lose"
+  },
+  {
+    "id": "vb_A2_152",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "to win",
+    "sent": "Which German verb means \"to win\"?  ___",
+    "opts": [
+      "bestellen",
+      "verschieben",
+      "anrufen",
+      "gewinnen"
+    ],
+    "ans": "gewinnen",
+    "ar": "to win"
+  },
+  {
+    "id": "vb_A2_153",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "to explain",
+    "sent": "Which German verb means \"to explain\"?  ___",
+    "opts": [
+      "erklären",
+      "träumen",
+      "verlieren",
+      "danken"
+    ],
+    "ans": "erklären",
+    "ar": "to explain"
+  },
+  {
+    "id": "vb_A2_154",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "to tell (a story)",
+    "sent": "Which German verb means \"to tell (a story)\"?  ___",
+    "opts": [
+      "danken",
+      "aufhören",
+      "einkaufen",
+      "erzählen"
+    ],
+    "ans": "erzählen",
+    "ar": "to tell (a story)"
+  },
+  {
+    "id": "vb_A2_155",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "visits",
+    "sent": "Which German verb means \"visits\"?  ___",
+    "opts": [
+      "bestellen",
+      "besuchen",
+      "aufstehen",
+      "abholen"
+    ],
+    "ans": "besuchen",
+    "ar": "visits"
+  },
+  {
+    "id": "vb_A2_156",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "to book",
+    "sent": "Which German verb means \"to book\"?  ___",
+    "opts": [
+      "mieten",
+      "reservieren",
+      "anprobieren",
+      "aufstehen"
+    ],
+    "ans": "reservieren",
+    "ar": "to book"
+  },
+  {
+    "id": "vb_A2_157",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "repairs",
+    "sent": "Which German verb means \"repairs\"?  ___",
+    "opts": [
+      "schenken",
+      "reparieren",
+      "interessieren",
+      "erzählen"
+    ],
+    "ans": "reparieren",
+    "ar": "repairs"
+  },
+  {
+    "id": "vb_A2_158",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "to recommend",
+    "sent": "Which German verb means \"to recommend\"?  ___",
+    "opts": [
+      "aufhören",
+      "schenken",
+      "empfehlen",
+      "interessieren"
+    ],
+    "ans": "empfehlen",
+    "ar": "to recommend"
+  },
+  {
+    "id": "vb_A2_159",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "apologizes",
+    "sent": "Which German verb means \"apologizes\"?  ___",
+    "opts": [
+      "entschuldigen",
+      "aufhören",
+      "mieten",
+      "reparieren"
+    ],
+    "ans": "entschuldigen",
+    "ar": "apologizes"
+  },
+  {
+    "id": "vb_A2_160",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "to be happy",
+    "sent": "Which German verb means \"to be happy\"?  ___",
+    "opts": [
+      "abholen",
+      "umziehen",
+      "mitbringen",
+      "freuen"
+    ],
+    "ans": "freuen",
+    "ar": "to be happy"
+  },
+  {
+    "id": "vb_A2_161",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "to be annoyed",
+    "sent": "Which German verb means \"to be annoyed\"?  ___",
+    "opts": [
+      "ärgern",
+      "wandern",
+      "passen",
+      "aufstehen"
+    ],
+    "ans": "ärgern",
+    "ar": "to be annoyed"
+  },
+  {
+    "id": "vb_A2_162",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "to care about",
+    "sent": "Which German verb means \"to care about\"?  ___",
+    "opts": [
+      "interessieren",
+      "erzählen",
+      "einkaufen",
+      "freuen"
+    ],
+    "ans": "interessieren",
+    "ar": "to care about"
+  },
+  {
+    "id": "vb_A2_163",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "dreams",
+    "sent": "Which German verb means \"dreams\"?  ___",
+    "opts": [
+      "liefern",
+      "empfehlen",
+      "träumen",
+      "aufhören"
+    ],
+    "ans": "träumen",
+    "ar": "dreams"
+  },
+  {
+    "id": "vb_A2_164",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "makes an appointment",
+    "sent": "Which German verb means \"makes an appointment\"?  ___",
+    "opts": [
+      "liefern",
+      "ärgern",
+      "umziehen",
+      "vereinbaren"
+    ],
+    "ans": "vereinbaren",
+    "ar": "makes an appointment"
+  },
+  {
+    "id": "vb_A2_165",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "to cancel",
+    "sent": "Which German verb means \"to cancel\"?  ___",
+    "opts": [
+      "wandern",
+      "empfehlen",
+      "absagen",
+      "vergessen"
+    ],
+    "ans": "absagen",
+    "ar": "to cancel"
+  },
+  {
+    "id": "vb_A2_166",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "to postpone",
+    "sent": "Which German verb means \"to postpone\"?  ___",
+    "opts": [
+      "verschieben",
+      "danken",
+      "einladen",
+      "abholen"
+    ],
+    "ans": "verschieben",
+    "ar": "to postpone"
+  },
+  {
+    "id": "vb_A2_167",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "requests",
+    "sent": "Which German verb means \"requests\"?  ___",
+    "opts": [
+      "absagen",
+      "ärgern",
+      "anrufen",
+      "bestellen"
+    ],
+    "ans": "bestellen",
+    "ar": "requests"
+  },
+  {
+    "id": "vb_A2_168",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "to deliver",
+    "sent": "Which German verb means \"to deliver\"?  ___",
+    "opts": [
+      "aufstehen",
+      "verschieben",
+      "liefern",
+      "besuchen"
+    ],
+    "ans": "liefern",
+    "ar": "to deliver"
+  },
+  {
+    "id": "vb_A2_169",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "tries on clothes",
+    "sent": "Which German verb means \"tries on clothes\"?  ___",
+    "opts": [
+      "gehören",
+      "anprobieren",
+      "einladen",
+      "ärgern"
+    ],
+    "ans": "anprobieren",
+    "ar": "tries on clothes"
+  },
+  {
+    "id": "vb_A2_170",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "to suit/fit",
+    "sent": "Which German verb means \"to suit/fit\"?  ___",
+    "opts": [
+      "einkaufen",
+      "anfangen",
+      "anrufen",
+      "passen"
+    ],
+    "ans": "passen",
+    "ar": "to suit/fit"
+  },
+  {
+    "id": "vb_A2_171",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerns",
+    "sent": "Which German verb means \"concerns\"?  ___",
+    "opts": [
+      "träumen",
+      "gehören",
+      "reparieren",
+      "anprobieren"
+    ],
+    "ans": "gehören",
+    "ar": "concerns"
+  },
+  {
+    "id": "vb_A2_172",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "to thank",
+    "sent": "Which German verb means \"to thank\"?  ___",
+    "opts": [
+      "vereinbaren",
+      "mieten",
+      "danken",
+      "gewinnen"
+    ],
+    "ans": "danken",
+    "ar": "to thank"
+  },
+  {
+    "id": "vb_A2_173",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "to gift",
+    "sent": "Which German verb means \"to gift\"?  ___",
+    "opts": [
+      "umziehen",
+      "erzählen",
+      "schenken",
+      "mitbringen"
+    ],
+    "ans": "schenken",
+    "ar": "to gift"
+  },
+  {
+    "id": "vb_A2_174",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "to rent / to hire",
+    "sent": "Which German verb means \"to rent / to hire\"?  ___",
+    "opts": [
+      "mieten",
+      "bestellen",
+      "interessieren",
+      "gehören"
+    ],
+    "ans": "mieten",
+    "ar": "to rent / to hire"
+  },
+  {
+    "id": "vb_A2_175",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "to go for a walk",
+    "sent": "Which German verb means \"to go for a walk\"?  ___",
+    "opts": [
+      "interessieren",
+      "wandern",
+      "mitbringen",
+      "passen"
+    ],
+    "ans": "wandern",
+    "ar": "to go for a walk"
+  },
+  {
+    "id": "vb_A2_176",
+    "level": "A2",
+    "inf": "anfangen",
+    "infAr": "to begin",
+    "sent": "Complete the verb: Wann ___ der neue A2-Kurs nächste Woche an?",
+    "opts": [
+      "fängt",
+      "träumen",
+      "mieten",
+      "kaufen"
+    ],
+    "ans": "fängt",
+    "ar": "When does the new A2 course start next week?"
+  },
+  {
+    "id": "vb_A2_177",
+    "level": "A2",
+    "inf": "aufhören",
+    "infAr": "stops",
+    "sent": "Complete the verb: Es ___ endlich auf zu regnen.",
+    "opts": [
+      "hört",
+      "erklärt",
+      "ärgert",
+      "vergiss"
+    ],
+    "ans": "hört",
+    "ar": "The rain has finally stopped."
+  },
+  {
+    "id": "vb_A2_178",
+    "level": "A2",
+    "inf": "einladen",
+    "infAr": "to invite",
+    "sent": "Complete the verb: Ich ___ dich herzlich zu meiner Party ein.",
+    "opts": [
+      "ziehen",
+      "erklärt",
+      "liefert",
+      "lade"
+    ],
+    "ans": "lade",
+    "ar": "I warmly invite you to my party."
+  },
+  {
+    "id": "vb_A2_179",
+    "level": "A2",
+    "inf": "einkaufen",
+    "infAr": "to shop",
+    "sent": "Complete the verb: Am Samstag ___ wir für die ganze Woche ein.",
+    "opts": [
+      "besuchen",
+      "holt",
+      "anprobieren",
+      "kaufen"
+    ],
+    "ans": "kaufen",
+    "ar": "On Saturdays, we do our grocery shopping for the whole week."
+  },
+  {
+    "id": "vb_A2_180",
+    "level": "A2",
+    "inf": "aufstehen",
+    "infAr": "to wake up",
+    "sent": "Complete the verb: Unter der Woche ___ ich um 6 Uhr auf.",
+    "opts": [
+      "mieten",
+      "stehe",
+      "besuchen",
+      "erzählt"
+    ],
+    "ans": "stehe",
+    "ar": "During the week, I wake up at 6:00."
+  },
+  {
+    "id": "vb_A2_181",
+    "level": "A2",
+    "inf": "mitbringen",
+    "infAr": "to bring along",
+    "sent": "Complete the verb: Was soll ich zum Picknick ___?",
+    "opts": [
+      "empfehlen",
+      "absagen",
+      "holt",
+      "mitbringen"
+    ],
+    "ans": "mitbringen",
+    "ar": "What should I bring along for the picnic?"
+  },
+  {
+    "id": "vb_A2_182",
+    "level": "A2",
+    "inf": "anrufen",
+    "infAr": "to call",
+    "sent": "Complete the verb: Ich ___ dich heute Abend nach der Arbeit an.",
+    "opts": [
+      "danke",
+      "vergiss",
+      "anprobieren",
+      "rufe"
+    ],
+    "ans": "rufe",
+    "ar": "I will call you this evening after work."
+  },
+  {
+    "id": "vb_A2_183",
+    "level": "A2",
+    "inf": "umziehen",
+    "infAr": "to move house",
+    "sent": "Complete the verb: Nächsten Monat ___ wir in eine größere Wohnung um.",
+    "opts": [
+      "ziehen",
+      "holt",
+      "erzählt",
+      "anprobieren"
+    ],
+    "ans": "ziehen",
+    "ar": "We are moving into a larger apartment next month."
+  },
+  {
+    "id": "vb_A2_184",
+    "level": "A2",
+    "inf": "abholen",
+    "infAr": "receives/picks up",
+    "sent": "Complete the verb: Mein Freund ___ mich am Flughafen ab.",
+    "opts": [
+      "träumen",
+      "stehe",
+      "holt",
+      "entschuldige"
+    ],
+    "ans": "holt",
+    "ar": "My friend is picking me up at the airport."
+  },
+  {
+    "id": "vb_A2_185",
+    "level": "A2",
+    "inf": "vergessen",
+    "infAr": "to forget",
+    "sent": "Complete the verb: Bitte ___ deinen Reisepass nicht!",
+    "opts": [
+      "entschuldige",
+      "vergiss",
+      "stehe",
+      "erzählt"
+    ],
+    "ans": "vergiss",
+    "ar": "Please don't forget your passport!"
+  },
+  {
+    "id": "vb_A2_186",
+    "level": "A2",
+    "inf": "verlieren",
+    "infAr": "to lose",
+    "sent": "Complete the verb: Ich habe gestern meinen Schlüssel ___.",
+    "opts": [
+      "liefert",
+      "verloren",
+      "interessiert",
+      "erzählt"
+    ],
+    "ans": "verloren",
+    "ar": "I lost my key yesterday."
+  },
+  {
+    "id": "vb_A2_187",
+    "level": "A2",
+    "inf": "gewinnen",
+    "infAr": "to win",
+    "sent": "Complete the verb: Unsere Mannschaft hat das Spiel ___.",
+    "opts": [
+      "holt",
+      "stehe",
+      "gehört",
+      "gewonnen"
+    ],
+    "ans": "gewonnen",
+    "ar": "Our team won the match."
+  },
+  {
+    "id": "vb_A2_188",
+    "level": "A2",
+    "inf": "erklären",
+    "infAr": "to explain",
+    "sent": "Complete the verb: Die Lehrerin ___ die Regel sehr verständlich.",
+    "opts": [
+      "ziehen",
+      "erklärt",
+      "träumen",
+      "anprobieren"
+    ],
+    "ans": "erklärt",
+    "ar": "The teacher explains the rule very clearly."
+  },
+  {
+    "id": "vb_A2_189",
+    "level": "A2",
+    "inf": "erzählen",
+    "infAr": "to tell (a story)",
+    "sent": "Complete the verb: Opa ___ oft spannende Geschichten aus seiner Jugend.",
+    "opts": [
+      "interessiert",
+      "kaufen",
+      "erzählt",
+      "verschieben"
+    ],
+    "ans": "erzählt",
+    "ar": "Grandpa often tells interesting stories from his youth."
+  },
+  {
+    "id": "vb_A2_190",
+    "level": "A2",
+    "inf": "besuchen",
+    "infAr": "visits",
+    "sent": "Complete the verb: Am Sonntag ___ wir unsere Großeltern.",
+    "opts": [
+      "besuchen",
+      "lade",
+      "empfehlen",
+      "passt"
+    ],
+    "ans": "besuchen",
+    "ar": "On Sundays, we visit our grandparents."
+  },
+  {
+    "id": "vb_A2_191",
+    "level": "A2",
+    "inf": "reservieren",
+    "infAr": "to book",
+    "sent": "Complete the verb: Ich möchte gern einen Tisch für vier Personen ___.",
+    "opts": [
+      "fängt",
+      "repariert",
+      "mitbringen",
+      "reservieren"
+    ],
+    "ans": "reservieren",
+    "ar": "I would like to reserve a table for four people."
+  },
+  {
+    "id": "vb_A2_192",
+    "level": "A2",
+    "inf": "reparieren",
+    "infAr": "repairs",
+    "sent": "Complete the verb: Der Mechaniker ___ mein kaputtes Fahrrad.",
+    "opts": [
+      "repariert",
+      "mieten",
+      "vergiss",
+      "hört"
+    ],
+    "ans": "repariert",
+    "ar": "The mechanic is fixing my broken bike."
+  },
+  {
+    "id": "vb_A2_193",
+    "level": "A2",
+    "inf": "empfehlen",
+    "infAr": "to recommend",
+    "sent": "Complete the verb: Welches Restaurant können Sie mir ___?",
+    "opts": [
+      "hört",
+      "empfehlen",
+      "schenke",
+      "passt"
+    ],
+    "ans": "empfehlen",
+    "ar": "Which restaurant can you recommend to me?"
+  },
+  {
+    "id": "vb_A2_194",
+    "level": "A2",
+    "inf": "entschuldigen",
+    "infAr": "apologizes",
+    "sent": "Complete the verb: Ich ___ mich für die kleine Verspätung.",
+    "opts": [
+      "träumen",
+      "empfehlen",
+      "mieten",
+      "entschuldige"
+    ],
+    "ans": "entschuldige",
+    "ar": "I apologize for the slight delay."
+  },
+  {
+    "id": "vb_A2_195",
+    "level": "A2",
+    "inf": "freuen",
+    "infAr": "to be happy",
+    "sent": "Complete the verb: Wir ___ uns sehr auf den Sommerurlaub.",
+    "opts": [
+      "anprobieren",
+      "gehört",
+      "freuen",
+      "hört"
+    ],
+    "ans": "freuen",
+    "ar": "We are really looking forward to the summer vacation."
+  },
+  {
+    "id": "vb_A2_196",
+    "level": "A2",
+    "inf": "ärgern",
+    "infAr": "to be annoyed",
+    "sent": "Complete the verb: Er ___ sich oft über den Stau am Morgen.",
+    "opts": [
+      "freuen",
+      "verloren",
+      "ärgert",
+      "besuchen"
+    ],
+    "ans": "ärgert",
+    "ar": "He gets very annoyed by the morning traffic."
+  },
+  {
+    "id": "vb_A2_197",
+    "level": "A2",
+    "inf": "interessieren",
+    "infAr": "to care about",
+    "sent": "Complete the verb: Sie ___ sich sehr für deutsche Geschichte.",
+    "opts": [
+      "stehe",
+      "interessiert",
+      "lade",
+      "träumen"
+    ],
+    "ans": "interessiert",
+    "ar": "She is very interested in German history."
+  },
+  {
+    "id": "vb_A2_198",
+    "level": "A2",
+    "inf": "träumen",
+    "infAr": "dreams",
+    "sent": "Complete the verb: Viele Menschen ___ von einem Haus am Meer.",
+    "opts": [
+      "verschieben",
+      "träumen",
+      "erklärt",
+      "verloren"
+    ],
+    "ans": "träumen",
+    "ar": "Many people dream of a house by the sea."
+  },
+  {
+    "id": "vb_A2_199",
+    "level": "A2",
+    "inf": "vereinbaren",
+    "infAr": "makes an appointment",
+    "sent": "Complete the verb: Ich möchte einen Termin beim Hausarzt ___.",
+    "opts": [
+      "reservieren",
+      "kaufen",
+      "vereinbaren",
+      "interessiert"
+    ],
+    "ans": "vereinbaren",
+    "ar": "I would like to book an appointment with my family doctor."
+  },
+  {
+    "id": "vb_A2_200",
+    "level": "A2",
+    "inf": "absagen",
+    "infAr": "to cancel",
+    "sent": "Complete the verb: Leider muss ich unser Treffen morgen ___.",
+    "opts": [
+      "absagen",
+      "kaufen",
+      "bestellen",
+      "vereinbaren"
+    ],
+    "ans": "absagen",
+    "ar": "Unfortunately, I have to cancel our meeting tomorrow."
+  },
+  {
+    "id": "vb_A2_201",
+    "level": "A2",
+    "inf": "verschieben",
+    "infAr": "to postpone",
+    "sent": "Complete the verb: Können wir das Meeting auf Donnerstag ___?",
+    "opts": [
+      "mieten",
+      "gehört",
+      "verschieben",
+      "entschuldige"
+    ],
+    "ans": "verschieben",
+    "ar": "Can we postpone the meeting to Thursday?"
+  },
+  {
+    "id": "vb_A2_202",
+    "level": "A2",
+    "inf": "bestellen",
+    "infAr": "requests",
+    "sent": "Complete the verb: Wir ___ zwei Pizzen und zwei Mineralwasser.",
+    "opts": [
+      "verschieben",
+      "mitbringen",
+      "schenke",
+      "bestellen"
+    ],
+    "ans": "bestellen",
+    "ar": "We are ordering two pizzas and two bottles of mineral water."
+  },
+  {
+    "id": "vb_A2_203",
+    "level": "A2",
+    "inf": "liefern",
+    "infAr": "to deliver",
+    "sent": "Complete the verb: Der Online-Shop ___ das Paket innerhalb von zwei Tagen.",
+    "opts": [
+      "liefert",
+      "stehe",
+      "reservieren",
+      "rufe"
+    ],
+    "ans": "liefert",
+    "ar": "The shop delivers the package within two days."
+  },
+  {
+    "id": "vb_A2_204",
+    "level": "A2",
+    "inf": "anprobieren",
+    "infAr": "tries on clothes",
+    "sent": "Complete the verb: Darf ich diese Winterjacke kurz ___?",
+    "opts": [
+      "verloren",
+      "vereinbaren",
+      "interessiert",
+      "anprobieren"
+    ],
+    "ans": "anprobieren",
+    "ar": "Can I try on this winter jacket quickly?"
+  },
+  {
+    "id": "vb_A2_205",
+    "level": "A2",
+    "inf": "passen",
+    "infAr": "to suit/fit",
+    "sent": "Complete the verb: Die neue Hose ___ mir wie angegossen.",
+    "opts": [
+      "passt",
+      "vergiss",
+      "anprobieren",
+      "holt"
+    ],
+    "ans": "passt",
+    "ar": "The new trousers fit me perfectly."
+  },
+  {
+    "id": "vb_A2_206",
+    "level": "A2",
+    "inf": "gehören",
+    "infAr": "concerns",
+    "sent": "Complete the verb: Wem ___ diese schwarze Tasche hier?",
+    "opts": [
+      "entschuldige",
+      "gehört",
+      "passt",
+      "mieten"
+    ],
+    "ans": "gehört",
+    "ar": "Whose black bag is this here?"
+  },
+  {
+    "id": "vb_A2_207",
+    "level": "A2",
+    "inf": "danken",
+    "infAr": "to thank",
+    "sent": "Complete the verb: Ich ___ dir herzlich für deine schnelle Hilfe.",
+    "opts": [
+      "ärgert",
+      "interessiert",
+      "danke",
+      "rufe"
+    ],
+    "ans": "danke",
+    "ar": "I sincerely thank you for your quick help."
+  },
+  {
+    "id": "vb_A2_208",
+    "level": "A2",
+    "inf": "schenken",
+    "infAr": "to gift",
+    "sent": "Complete the verb: Zum Geburtstag ___ ich meiner Mutter Blumen.",
+    "opts": [
+      "bestellen",
+      "erzählt",
+      "schenke",
+      "träumen"
+    ],
+    "ans": "schenke",
+    "ar": "At Christmas, I give my mother flowers."
+  },
+  {
+    "id": "vb_A2_209",
+    "level": "A2",
+    "inf": "mieten",
+    "infAr": "to rent / to hire",
+    "sent": "Complete the verb: Wir ___ im Urlaub ein kleines Auto.",
+    "opts": [
+      "fängt",
+      "freuen",
+      "mieten",
+      "bestellen"
+    ],
+    "ans": "mieten",
+    "ar": "We are renting a small car for the holiday."
+  },
+  {
+    "id": "vb_A2_210",
+    "level": "A2",
+    "inf": "wandern",
+    "infAr": "to go for a walk",
+    "sent": "Complete the verb: Am Wochenende ___ wir gern in den Bergen.",
+    "opts": [
+      "wandern",
+      "danke",
+      "verschieben",
+      "rufe"
+    ],
+    "ans": "wandern",
+    "ar": "On the weekend, we love hiking in the mountains."
+  },
+  {
+    "id": "vb_B1_211",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "decides",
+    "sent": "Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "entscheiden",
+      "überzeugt",
+      "bestehen",
+      "verändert"
+    ],
+    "ans": "entscheiden",
+    "ar": "We must decide on a solution soon."
+  },
+  {
+    "id": "vb_B1_212",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "to apply for a job",
+    "sent": "Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "reagiert",
+      "Erinnerst",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "bewirbt",
+    "ar": "She is applying for a job at the hospital."
+  },
+  {
+    "id": "vb_B1_213",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "prepares",
+    "sent": "Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "entwickelt",
+      "bestehen",
+      "bereite",
+      "verlassen"
+    ],
+    "ans": "bereite",
+    "ar": "I am preparing thoroughly for the B1 exam."
+  },
+  {
+    "id": "vb_B1_214",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participates",
+    "sent": "Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "unterstützt",
+      "überzeugt",
+      "schützen",
+      "nehme"
+    ],
+    "ans": "nehme",
+    "ar": "I am participating in a seminar next week."
+  },
+  {
+    "id": "vb_B1_215",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "complains",
+    "sent": "Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "beschweren",
+      "beachten",
+      "erlaubt",
+      "hängen"
+    ],
+    "ans": "beschweren",
+    "ar": "The guests are complaining about the noise in the hotel."
+  },
+  {
+    "id": "vb_B1_216",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "to remember",
+    "sent": "___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "vermeiden",
+      "verzichten",
+      "Erinnerst",
+      "diskutieren"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Do you still remember our first day in the course?"
+  },
+  {
+    "id": "vb_B1_217",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "get used to",
+    "sent": "Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "entscheiden",
+      "gewöhnt",
+      "diskutieren",
+      "erlaubt"
+    ],
+    "ans": "gewöhnt",
+    "ar": "One quickly gets used to the cold weather."
+  },
+  {
+    "id": "vb_B1_218",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "relies on",
+    "sent": "Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "unterstützt",
+      "informiere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verlassen",
+    "ar": "I can always count on my friends."
+  },
+  {
+    "id": "vb_B1_219",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "to do without / to dispense with",
+    "sent": "Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "ablehnen",
+      "verbessere",
+      "verzichten",
+      "verlassen"
+    ],
+    "ans": "verzichten",
+    "ar": "I can't go without coffee in the morning."
+  },
+  {
+    "id": "vb_B1_220",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "relies on",
+    "sent": "Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "diskutieren",
+      "hängen",
+      "überzeugt",
+      "reagiert"
+    ],
+    "ans": "hängen",
+    "ar": "Our plans depend heavily on the weather."
+  },
+  {
+    "id": "vb_B1_221",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "to succeed",
+    "sent": "Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "vergleichen",
+      "bestehen",
+      "informiere",
+      "verändert"
+    ],
+    "ans": "bestehen",
+    "ar": "I am sure you will pass the exam."
+  },
+  {
+    "id": "vb_B1_222",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "compares",
+    "sent": "Man sollte immer Preise online ___.",
+    "opts": [
+      "verlassen",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "vergleichen",
+    "ar": "You should always compare prices online."
+  },
+  {
+    "id": "vb_B1_223",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "to be busy with",
+    "sent": "Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "verlassen",
+      "kümmert",
+      "beschäftigt",
+      "verzichten"
+    ],
+    "ans": "beschäftigt",
+    "ar": "He is deeply engaged with Artificial Intelligence."
+  },
+  {
+    "id": "vb_B1_224",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "to take care of",
+    "sent": "Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "entscheiden",
+      "schützen",
+      "kümmert",
+      "überzeugt"
+    ],
+    "ans": "kümmert",
+    "ar": "Who is looking after the plants during the vacation?"
+  },
+  {
+    "id": "vb_B1_225",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "inquires",
+    "sent": "Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "bewirbt",
+      "informiere",
+      "erlaubt",
+      "vergleichen"
+    ],
+    "ans": "informiere",
+    "ar": "I regularly check the latest news."
+  },
+  {
+    "id": "vb_B1_226",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "to discuss",
+    "sent": "Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "berichtet",
+      "diskutieren",
+      "verändert",
+      "kümmert"
+    ],
+    "ans": "diskutieren",
+    "ar": "We are discussing environmental protection in class."
+  },
+  {
+    "id": "vb_B1_227",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "persuades",
+    "sent": "Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "bewirbt",
+      "nehme",
+      "verzichten",
+      "überzeugt"
+    ],
+    "ans": "überzeugt",
+    "ar": "Your arguments have completely convinced me."
+  },
+  {
+    "id": "vb_B1_228",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "supports",
+    "sent": "Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "unterstützt",
+      "schlage",
+      "bereite",
+      "entwickelt"
+    ],
+    "ans": "unterstützt",
+    "ar": "My family supports me every step of the way."
+  },
+  {
+    "id": "vb_B1_229",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "develops",
+    "sent": "Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "vergleichen",
+      "verzichten",
+      "entwickelt",
+      "erlaubt"
+    ],
+    "ans": "entwickelt",
+    "ar": "The company is developing a new learning app."
+  },
+  {
+    "id": "vb_B1_230",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "to change",
+    "sent": "Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "nehme",
+      "verändert",
+      "warnen",
+      "bewirbt"
+    ],
+    "ans": "verändert",
+    "ar": "Digitization is rapidly changing our daily lives."
+  },
+  {
+    "id": "vb_B1_231",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "to improve",
+    "sent": "Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "erlaubt",
+      "verbessere",
+      "vergleichen",
+      "reagiert"
+    ],
+    "ans": "verbessere",
+    "ar": "I improve my pronunciation through daily shadowing."
+  },
+  {
+    "id": "vb_B1_232",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "investigates",
+    "sent": "Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "überzeugt",
+      "erlaubt",
+      "verändert",
+      "erreichen"
+    ],
+    "ans": "erreichen",
+    "ar": "With perseverance, any goal can be achieved."
+  },
+  {
+    "id": "vb_B1_233",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "considers",
+    "sent": "Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "warnen",
+      "beachten",
+      "verlassen",
+      "hängen"
+    ],
+    "ans": "beachten",
+    "ar": "Please observe the important safety guidelines."
+  },
+  {
+    "id": "vb_B1_234",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Avoids",
+    "sent": "Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "vermeiden",
+      "Erinnerst",
+      "schlage",
+      "vergleichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "With good planning, many mistakes can be avoided."
+  },
+  {
+    "id": "vb_B1_235",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "to provide/save",
+    "sent": "Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "spart",
+      "schlage",
+      "kümmert",
+      "beachten"
+    ],
+    "ans": "spart",
+    "ar": "By bike, we save both time and money."
+  },
+  {
+    "id": "vb_B1_236",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "to protect",
+    "sent": "Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "schützen",
+      "entscheiden",
+      "verbessere",
+      "warnen"
+    ],
+    "ans": "schützen",
+    "ar": "Vaccinations protect against serious infections."
+  },
+  {
+    "id": "vb_B1_237",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "warns",
+    "sent": "Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "warnen",
+      "unterstützt",
+      "hängen",
+      "Erinnerst"
+    ],
+    "ans": "warnen",
+    "ar": "Experts warn against online fraud."
+  },
+  {
+    "id": "vb_B1_238",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "to interact",
+    "sent": "Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "verbietet",
+      "hängen",
+      "spart",
+      "reagiert"
+    ],
+    "ans": "reagiert",
+    "ar": "How did your manager react to the proposal?"
+  },
+  {
+    "id": "vb_B1_239",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "to present/offer",
+    "sent": "Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "gewöhnt",
+      "warnen",
+      "verlassen"
+    ],
+    "ans": "bietet",
+    "ar": "The company offers flexible working hours."
+  },
+  {
+    "id": "vb_B1_240",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "to accept",
+    "sent": "Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "berichtet",
+      "bietet",
+      "nehme",
+      "beschweren"
+    ],
+    "ans": "nehme",
+    "ar": "I gladly accept your fair offer."
+  },
+  {
+    "id": "vb_B1_241",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuses",
+    "sent": "Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "bietet",
+      "entwickelt",
+      "hängen",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "Unfortunately, I have to decline the invitation due to illness."
+  },
+  {
+    "id": "vb_B1_242",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggests / proposes",
+    "sent": "Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "bestehen",
+      "schlage",
+      "unterstützt",
+      "verzichten"
+    ],
+    "ans": "schlage",
+    "ar": "I suggest we meet at 6 PM."
+  },
+  {
+    "id": "vb_B1_243",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "to report",
+    "sent": "Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "entwickelt",
+      "beschweren",
+      "unterstützt"
+    ],
+    "ans": "berichtet",
+    "ar": "The newspaper is reporting on the new project today."
+  },
+  {
+    "id": "vb_B1_244",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "allows",
+    "sent": "Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "berichtet",
+      "erlaubt",
+      "verzichten",
+      "verbessere"
+    ],
+    "ans": "erlaubt",
+    "ar": "The law does not allow for exceptions in this case."
+  },
+  {
+    "id": "vb_B1_245",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "to forbid",
+    "sent": "Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "berichtet",
+      "verbietet",
+      "schlage",
+      "verbessere"
+    ],
+    "ans": "verbietet",
+    "ar": "The sign prohibits parking in front of the entrance."
+  },
+  {
+    "id": "vb_B1_246",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "decides",
+    "sent": "Which German verb means \"decides\"?  ___",
+    "opts": [
+      "abhängen",
+      "entscheiden",
+      "beschweren",
+      "gewöhnen"
+    ],
+    "ans": "entscheiden",
+    "ar": "decides"
+  },
+  {
+    "id": "vb_B1_247",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "to apply for a job",
+    "sent": "Which German verb means \"to apply for a job\"?  ___",
+    "opts": [
+      "reagieren",
+      "gewöhnen",
+      "vorschlagen",
+      "bewerben"
+    ],
+    "ans": "bewerben",
+    "ar": "to apply for a job"
+  },
+  {
+    "id": "vb_B1_248",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "prepares",
+    "sent": "Which German verb means \"prepares\"?  ___",
+    "opts": [
+      "sparen",
+      "berichten",
+      "abhängen",
+      "vorbereiten"
+    ],
+    "ans": "vorbereiten",
+    "ar": "prepares"
+  },
+  {
+    "id": "vb_B1_249",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participates",
+    "sent": "Which German verb means \"participates\"?  ___",
+    "opts": [
+      "erlauben",
+      "bewerben",
+      "erinnern",
+      "teilnehmen"
+    ],
+    "ans": "teilnehmen",
+    "ar": "participates"
+  },
+  {
+    "id": "vb_B1_250",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "complains",
+    "sent": "Which German verb means \"complains\"?  ___",
+    "opts": [
+      "reagieren",
+      "annehmen",
+      "vergleichen",
+      "beschweren"
+    ],
+    "ans": "beschweren",
+    "ar": "complains"
+  },
+  {
+    "id": "vb_B1_251",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "to remember",
+    "sent": "Which German verb means \"to remember\"?  ___",
+    "opts": [
+      "verlassen",
+      "vergleichen",
+      "vermeiden",
+      "erinnern"
+    ],
+    "ans": "erinnern",
+    "ar": "to remember"
+  },
+  {
+    "id": "vb_B1_252",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "get used to",
+    "sent": "Which German verb means \"get used to\"?  ___",
+    "opts": [
+      "bewerben",
+      "bestehen",
+      "vorschlagen",
+      "gewöhnen"
+    ],
+    "ans": "gewöhnen",
+    "ar": "get used to"
+  },
+  {
+    "id": "vb_B1_253",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "relies on",
+    "sent": "Which German verb means \"relies on\"?  ___",
+    "opts": [
+      "gewöhnen",
+      "erinnern",
+      "verlassen",
+      "unterstützen"
+    ],
+    "ans": "verlassen",
+    "ar": "relies on"
+  },
+  {
+    "id": "vb_B1_254",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "to do without / to dispense with",
+    "sent": "Which German verb means \"to do without / to dispense with\"?  ___",
+    "opts": [
+      "reagieren",
+      "verzichten",
+      "verbessern",
+      "vorschlagen"
+    ],
+    "ans": "verzichten",
+    "ar": "to do without / to dispense with"
+  },
+  {
+    "id": "vb_B1_255",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "relies on",
+    "sent": "Which German verb means \"relies on\"?  ___",
+    "opts": [
+      "abhängen",
+      "ablehnen",
+      "erreichen",
+      "warnen"
+    ],
+    "ans": "abhängen",
+    "ar": "relies on"
+  },
+  {
+    "id": "vb_B1_256",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "to succeed",
+    "sent": "Which German verb means \"to succeed\"?  ___",
+    "opts": [
+      "bestehen",
+      "anbieten",
+      "informieren",
+      "entwickeln"
+    ],
+    "ans": "bestehen",
+    "ar": "to succeed"
+  },
+  {
+    "id": "vb_B1_257",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "compares",
+    "sent": "Which German verb means \"compares\"?  ___",
+    "opts": [
+      "reagieren",
+      "berichten",
+      "vergleichen",
+      "verlassen"
+    ],
+    "ans": "vergleichen",
+    "ar": "compares"
+  },
+  {
+    "id": "vb_B1_258",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "to be busy with",
+    "sent": "Which German verb means \"to be busy with\"?  ___",
+    "opts": [
+      "beschäftigen",
+      "gewöhnen",
+      "beachten",
+      "entscheiden"
+    ],
+    "ans": "beschäftigen",
+    "ar": "to be busy with"
+  },
+  {
+    "id": "vb_B1_259",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "to take care of",
+    "sent": "Which German verb means \"to take care of\"?  ___",
+    "opts": [
+      "kümmern",
+      "annehmen",
+      "überzeugen",
+      "beachten"
+    ],
+    "ans": "kümmern",
+    "ar": "to take care of"
+  },
+  {
+    "id": "vb_B1_260",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "inquires",
+    "sent": "Which German verb means \"inquires\"?  ___",
+    "opts": [
+      "vorbereiten",
+      "annehmen",
+      "bestehen",
+      "informieren"
+    ],
+    "ans": "informieren",
+    "ar": "inquires"
+  },
+  {
+    "id": "vb_B1_261",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "to discuss",
+    "sent": "Which German verb means \"to discuss\"?  ___",
+    "opts": [
+      "informieren",
+      "annehmen",
+      "diskutieren",
+      "beschäftigen"
+    ],
+    "ans": "diskutieren",
+    "ar": "to discuss"
+  },
+  {
+    "id": "vb_B1_262",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "persuades",
+    "sent": "Which German verb means \"persuades\"?  ___",
+    "opts": [
+      "berichten",
+      "überzeugen",
+      "abhängen",
+      "vorbereiten"
+    ],
+    "ans": "überzeugen",
+    "ar": "persuades"
+  },
+  {
+    "id": "vb_B1_263",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "supports",
+    "sent": "Which German verb means \"supports\"?  ___",
+    "opts": [
+      "kümmern",
+      "diskutieren",
+      "unterstützen",
+      "bewerben"
+    ],
+    "ans": "unterstützen",
+    "ar": "supports"
+  },
+  {
+    "id": "vb_B1_264",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "develops",
+    "sent": "Which German verb means \"develops\"?  ___",
+    "opts": [
+      "verändern",
+      "schützen",
+      "bestehen",
+      "entwickeln"
+    ],
+    "ans": "entwickeln",
+    "ar": "develops"
+  },
+  {
+    "id": "vb_B1_265",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "to change",
+    "sent": "Which German verb means \"to change\"?  ___",
+    "opts": [
+      "beschäftigen",
+      "vorbereiten",
+      "verändern",
+      "bestehen"
+    ],
+    "ans": "verändern",
+    "ar": "to change"
+  },
+  {
+    "id": "vb_B1_266",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "to improve",
+    "sent": "Which German verb means \"to improve\"?  ___",
+    "opts": [
+      "verbessern",
+      "entscheiden",
+      "verlassen",
+      "ablehnen"
+    ],
+    "ans": "verbessern",
+    "ar": "to improve"
+  },
+  {
+    "id": "vb_B1_267",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "investigates",
+    "sent": "Which German verb means \"investigates\"?  ___",
+    "opts": [
+      "anbieten",
+      "verbessern",
+      "erreichen",
+      "warnen"
+    ],
+    "ans": "erreichen",
+    "ar": "investigates"
+  },
+  {
+    "id": "vb_B1_268",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "considers",
+    "sent": "Which German verb means \"considers\"?  ___",
+    "opts": [
+      "beachten",
+      "verbieten",
+      "erinnern",
+      "annehmen"
+    ],
+    "ans": "beachten",
+    "ar": "considers"
+  },
+  {
+    "id": "vb_B1_269",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Avoids",
+    "sent": "Which German verb means \"Avoids\"?  ___",
+    "opts": [
+      "abhängen",
+      "beschweren",
+      "vermeiden",
+      "erreichen"
+    ],
+    "ans": "vermeiden",
+    "ar": "Avoids"
+  },
+  {
+    "id": "vb_B1_270",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "to provide/save",
+    "sent": "Which German verb means \"to provide/save\"?  ___",
+    "opts": [
+      "bewerben",
+      "abhängen",
+      "entscheiden",
+      "sparen"
+    ],
+    "ans": "sparen",
+    "ar": "to provide/save"
+  },
+  {
+    "id": "vb_B1_271",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "to protect",
+    "sent": "Which German verb means \"to protect\"?  ___",
+    "opts": [
+      "teilnehmen",
+      "reagieren",
+      "anbieten",
+      "schützen"
+    ],
+    "ans": "schützen",
+    "ar": "to protect"
+  },
+  {
+    "id": "vb_B1_272",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "warns",
+    "sent": "Which German verb means \"warns\"?  ___",
+    "opts": [
+      "warnen",
+      "entscheiden",
+      "diskutieren",
+      "berichten"
+    ],
+    "ans": "warnen",
+    "ar": "warns"
+  },
+  {
+    "id": "vb_B1_273",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "to interact",
+    "sent": "Which German verb means \"to interact\"?  ___",
+    "opts": [
+      "reagieren",
+      "sparen",
+      "schützen",
+      "vermeiden"
+    ],
+    "ans": "reagieren",
+    "ar": "to interact"
+  },
+  {
+    "id": "vb_B1_274",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "to present/offer",
+    "sent": "Which German verb means \"to present/offer\"?  ___",
+    "opts": [
+      "informieren",
+      "überzeugen",
+      "kümmern",
+      "anbieten"
+    ],
+    "ans": "anbieten",
+    "ar": "to present/offer"
+  },
+  {
+    "id": "vb_B1_275",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "to accept",
+    "sent": "Which German verb means \"to accept\"?  ___",
+    "opts": [
+      "teilnehmen",
+      "berichten",
+      "annehmen",
+      "erreichen"
+    ],
+    "ans": "annehmen",
+    "ar": "to accept"
+  },
+  {
+    "id": "vb_B1_276",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuses",
+    "sent": "Which German verb means \"refuses\"?  ___",
+    "opts": [
+      "erreichen",
+      "ablehnen",
+      "verändern",
+      "abhängen"
+    ],
+    "ans": "ablehnen",
+    "ar": "refuses"
+  },
+  {
+    "id": "vb_B1_277",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggests / proposes",
+    "sent": "Which German verb means \"suggests / proposes\"?  ___",
+    "opts": [
+      "gewöhnen",
+      "vorschlagen",
+      "erlauben",
+      "beschweren"
+    ],
+    "ans": "vorschlagen",
+    "ar": "suggests / proposes"
+  },
+  {
+    "id": "vb_B1_278",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "to report",
+    "sent": "Which German verb means \"to report\"?  ___",
+    "opts": [
+      "berichten",
+      "informieren",
+      "verbieten",
+      "gewöhnen"
+    ],
+    "ans": "berichten",
+    "ar": "to report"
+  },
+  {
+    "id": "vb_B1_279",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "allows",
+    "sent": "Which German verb means \"allows\"?  ___",
+    "opts": [
+      "erlauben",
+      "sparen",
+      "beschweren",
+      "ablehnen"
+    ],
+    "ans": "erlauben",
+    "ar": "allows"
+  },
+  {
+    "id": "vb_B1_280",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "to forbid",
+    "sent": "Which German verb means \"to forbid\"?  ___",
+    "opts": [
+      "verbieten",
+      "schützen",
+      "verändern",
+      "überzeugen"
+    ],
+    "ans": "verbieten",
+    "ar": "to forbid"
+  },
+  {
+    "id": "vb_B1_281",
+    "level": "B1",
+    "inf": "entscheiden",
+    "infAr": "decides",
+    "sent": "Complete the verb: Wir müssen uns bald für eine Lösung ___.",
+    "opts": [
+      "entscheiden",
+      "beschweren",
+      "vergleichen",
+      "spart"
+    ],
+    "ans": "entscheiden",
+    "ar": "We must decide on a solution soon."
+  },
+  {
+    "id": "vb_B1_282",
+    "level": "B1",
+    "inf": "bewerben",
+    "infAr": "to apply for a job",
+    "sent": "Complete the verb: Sie ___ sich um eine Stelle im Krankenhaus.",
+    "opts": [
+      "verbessere",
+      "bewirbt",
+      "kümmert",
+      "ablehnen"
+    ],
+    "ans": "bewirbt",
+    "ar": "She is applying for a job at the hospital."
+  },
+  {
+    "id": "vb_B1_283",
+    "level": "B1",
+    "inf": "vorbereiten",
+    "infAr": "prepares",
+    "sent": "Complete the verb: Ich ___ mich intensiv auf die B1-Prüfung vor.",
+    "opts": [
+      "bereite",
+      "kümmert",
+      "verbessere",
+      "schützen"
+    ],
+    "ans": "bereite",
+    "ar": "I am preparing thoroughly for the B1 exam."
+  },
+  {
+    "id": "vb_B1_284",
+    "level": "B1",
+    "inf": "teilnehmen",
+    "infAr": "participates",
+    "sent": "Complete the verb: Nächste Woche ___ ich an einem Seminar teil.",
+    "opts": [
+      "vermeiden",
+      "entscheiden",
+      "nehme",
+      "vergleichen"
+    ],
+    "ans": "nehme",
+    "ar": "I am participating in a seminar next week."
+  },
+  {
+    "id": "vb_B1_285",
+    "level": "B1",
+    "inf": "beschweren",
+    "infAr": "complains",
+    "sent": "Complete the verb: Die Gäste ___ sich über den Lärm im Hotel.",
+    "opts": [
+      "verbietet",
+      "spart",
+      "beschweren",
+      "schlage"
+    ],
+    "ans": "beschweren",
+    "ar": "The guests are complaining about the noise in the hotel."
+  },
+  {
+    "id": "vb_B1_286",
+    "level": "B1",
+    "inf": "erinnern",
+    "infAr": "to remember",
+    "sent": "Complete the verb: ___ du dich noch an unseren ersten Kurstag?",
+    "opts": [
+      "verbietet",
+      "reagiert",
+      "vergleichen",
+      "Erinnerst"
+    ],
+    "ans": "Erinnerst",
+    "ar": "Do you still remember our first day in the course?"
+  },
+  {
+    "id": "vb_B1_287",
+    "level": "B1",
+    "inf": "gewöhnen",
+    "infAr": "get used to",
+    "sent": "Complete the verb: Man ___ sich schnell an das kühle Wetter.",
+    "opts": [
+      "vermeiden",
+      "kümmert",
+      "gewöhnt",
+      "verändert"
+    ],
+    "ans": "gewöhnt",
+    "ar": "One quickly gets used to the cold weather."
+  },
+  {
+    "id": "vb_B1_288",
+    "level": "B1",
+    "inf": "verlassen",
+    "infAr": "relies on",
+    "sent": "Complete the verb: Auf meine Freunde kann ich mich immer ___.",
+    "opts": [
+      "verlassen",
+      "erlaubt",
+      "hängen",
+      "schlage"
+    ],
+    "ans": "verlassen",
+    "ar": "I can always count on my friends."
+  },
+  {
+    "id": "vb_B1_289",
+    "level": "B1",
+    "inf": "verzichten",
+    "infAr": "to do without / to dispense with",
+    "sent": "Complete the verb: Morgens kann ich nicht auf Kaffee ___.",
+    "opts": [
+      "beachten",
+      "erlaubt",
+      "verzichten",
+      "hängen"
+    ],
+    "ans": "verzichten",
+    "ar": "I can't go without coffee in the morning."
+  },
+  {
+    "id": "vb_B1_290",
+    "level": "B1",
+    "inf": "abhängen",
+    "infAr": "relies on",
+    "sent": "Complete the verb: Unsere Pläne ___ stark vom Wetter ab.",
+    "opts": [
+      "vergleichen",
+      "hängen",
+      "schlage",
+      "bewirbt"
+    ],
+    "ans": "hängen",
+    "ar": "Our plans depend heavily on the weather."
+  },
+  {
+    "id": "vb_B1_291",
+    "level": "B1",
+    "inf": "bestehen",
+    "infAr": "to succeed",
+    "sent": "Complete the verb: Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "opts": [
+      "schlage",
+      "berichtet",
+      "bestehen",
+      "verlassen"
+    ],
+    "ans": "bestehen",
+    "ar": "I am sure you will pass the exam."
+  },
+  {
+    "id": "vb_B1_292",
+    "level": "B1",
+    "inf": "vergleichen",
+    "infAr": "compares",
+    "sent": "Complete the verb: Man sollte immer Preise online ___.",
+    "opts": [
+      "bereite",
+      "überzeugt",
+      "entwickelt",
+      "vergleichen"
+    ],
+    "ans": "vergleichen",
+    "ar": "You should always compare prices online."
+  },
+  {
+    "id": "vb_B1_293",
+    "level": "B1",
+    "inf": "beschäftigen",
+    "infAr": "to be busy with",
+    "sent": "Complete the verb: Er ___ sich intensiv mit künstlicher Intelligenz.",
+    "opts": [
+      "schlage",
+      "entscheiden",
+      "reagiert",
+      "beschäftigt"
+    ],
+    "ans": "beschäftigt",
+    "ar": "He is deeply engaged with Artificial Intelligence."
+  },
+  {
+    "id": "vb_B1_294",
+    "level": "B1",
+    "inf": "kümmern",
+    "infAr": "to take care of",
+    "sent": "Complete the verb: Wer ___ sich während des Urlaubs um die Pflanzen?",
+    "opts": [
+      "berichtet",
+      "kümmert",
+      "erreichen",
+      "hängen"
+    ],
+    "ans": "kümmert",
+    "ar": "Who is looking after the plants during the vacation?"
+  },
+  {
+    "id": "vb_B1_295",
+    "level": "B1",
+    "inf": "informieren",
+    "infAr": "inquires",
+    "sent": "Complete the verb: Ich ___ mich regelmäßig über aktuelle Nachrichten.",
+    "opts": [
+      "vermeiden",
+      "erreichen",
+      "informiere",
+      "diskutieren"
+    ],
+    "ans": "informiere",
+    "ar": "I regularly check the latest news."
+  },
+  {
+    "id": "vb_B1_296",
+    "level": "B1",
+    "inf": "diskutieren",
+    "infAr": "to discuss",
+    "sent": "Complete the verb: Im Unterricht ___ wir über Umweltschutz.",
+    "opts": [
+      "bestehen",
+      "informiere",
+      "diskutieren",
+      "spart"
+    ],
+    "ans": "diskutieren",
+    "ar": "We are discussing environmental protection in class."
+  },
+  {
+    "id": "vb_B1_297",
+    "level": "B1",
+    "inf": "überzeugen",
+    "infAr": "persuades",
+    "sent": "Complete the verb: Deine Argumente haben mich vollständig ___.",
+    "opts": [
+      "bietet",
+      "überzeugt",
+      "warnen",
+      "spart"
+    ],
+    "ans": "überzeugt",
+    "ar": "Your arguments have completely convinced me."
+  },
+  {
+    "id": "vb_B1_298",
+    "level": "B1",
+    "inf": "unterstützen",
+    "infAr": "supports",
+    "sent": "Complete the verb: Meine Familie ___ mich bei jedem Schritt.",
+    "opts": [
+      "vermeiden",
+      "beschäftigt",
+      "reagiert",
+      "unterstützt"
+    ],
+    "ans": "unterstützt",
+    "ar": "My family supports me every step of the way."
+  },
+  {
+    "id": "vb_B1_299",
+    "level": "B1",
+    "inf": "entwickeln",
+    "infAr": "develops",
+    "sent": "Complete the verb: Die Firma ___ eine neue Lern-App.",
+    "opts": [
+      "entwickelt",
+      "bewirbt",
+      "beachten",
+      "verbietet"
+    ],
+    "ans": "entwickelt",
+    "ar": "The company is developing a new learning app."
+  },
+  {
+    "id": "vb_B1_300",
+    "level": "B1",
+    "inf": "verändern",
+    "infAr": "to change",
+    "sent": "Complete the verb: Digitalisierung ___ unseren Alltag rasant.",
+    "opts": [
+      "verändert",
+      "bereite",
+      "unterstützt",
+      "reagiert"
+    ],
+    "ans": "verändert",
+    "ar": "Digitization is rapidly changing our daily lives."
+  },
+  {
+    "id": "vb_B1_301",
+    "level": "B1",
+    "inf": "verbessern",
+    "infAr": "to improve",
+    "sent": "Complete the verb: Durch tägliches Shadowing ___ ich meine Aussprache.",
+    "opts": [
+      "vermeiden",
+      "informiere",
+      "Erinnerst",
+      "verbessere"
+    ],
+    "ans": "verbessere",
+    "ar": "I improve my pronunciation through daily shadowing."
+  },
+  {
+    "id": "vb_B1_302",
+    "level": "B1",
+    "inf": "erreichen",
+    "infAr": "investigates",
+    "sent": "Complete the verb: Mit Ausdauer kann man jedes Ziel ___.",
+    "opts": [
+      "hängen",
+      "entscheiden",
+      "erreichen",
+      "reagiert"
+    ],
+    "ans": "erreichen",
+    "ar": "With perseverance, any goal can be achieved."
+  },
+  {
+    "id": "vb_B1_303",
+    "level": "B1",
+    "inf": "beachten",
+    "infAr": "considers",
+    "sent": "Complete the verb: Bitte ___ Sie die wichtigen Sicherheitshinweise.",
+    "opts": [
+      "bestehen",
+      "informiere",
+      "beachten",
+      "vergleichen"
+    ],
+    "ans": "beachten",
+    "ar": "Please observe the important safety guidelines."
+  },
+  {
+    "id": "vb_B1_304",
+    "level": "B1",
+    "inf": "vermeiden",
+    "infAr": "Avoids",
+    "sent": "Complete the verb: Durch gute Planung lassen sich viele Fehler ___.",
+    "opts": [
+      "bewirbt",
+      "hängen",
+      "vermeiden",
+      "verlassen"
+    ],
+    "ans": "vermeiden",
+    "ar": "With good planning, many mistakes can be avoided."
+  },
+  {
+    "id": "vb_B1_305",
+    "level": "B1",
+    "inf": "sparen",
+    "infAr": "to provide/save",
+    "sent": "Complete the verb: Mit dem Fahrrad ___ man Zeit und Geld.",
+    "opts": [
+      "beschäftigt",
+      "spart",
+      "verändert",
+      "vergleichen"
+    ],
+    "ans": "spart",
+    "ar": "By bike, we save both time and money."
+  },
+  {
+    "id": "vb_B1_306",
+    "level": "B1",
+    "inf": "schützen",
+    "infAr": "to protect",
+    "sent": "Complete the verb: Impfungen ___ vor schweren Infektionen.",
+    "opts": [
+      "kümmert",
+      "beschäftigt",
+      "überzeugt",
+      "schützen"
+    ],
+    "ans": "schützen",
+    "ar": "Vaccinations protect against serious infections."
+  },
+  {
+    "id": "vb_B1_307",
+    "level": "B1",
+    "inf": "warnen",
+    "infAr": "warns",
+    "sent": "Complete the verb: Experten ___ vor Betrug im Internet.",
+    "opts": [
+      "bietet",
+      "warnen",
+      "vergleichen",
+      "bewirbt"
+    ],
+    "ans": "warnen",
+    "ar": "Experts warn against online fraud."
+  },
+  {
+    "id": "vb_B1_308",
+    "level": "B1",
+    "inf": "reagieren",
+    "infAr": "to interact",
+    "sent": "Complete the verb: Wie hat dein Chef auf den Vorschlag ___?",
+    "opts": [
+      "reagiert",
+      "überzeugt",
+      "beachten",
+      "verändert"
+    ],
+    "ans": "reagiert",
+    "ar": "How did your manager react to the proposal?"
+  },
+  {
+    "id": "vb_B1_309",
+    "level": "B1",
+    "inf": "anbieten",
+    "infAr": "to present/offer",
+    "sent": "Complete the verb: Die Firma ___ flexible Arbeitszeiten an.",
+    "opts": [
+      "bietet",
+      "erlaubt",
+      "Erinnerst",
+      "berichtet"
+    ],
+    "ans": "bietet",
+    "ar": "The company offers flexible working hours."
+  },
+  {
+    "id": "vb_B1_310",
+    "level": "B1",
+    "inf": "annehmen",
+    "infAr": "to accept",
+    "sent": "Complete the verb: Ich ___ Ihr faires Angebot sehr gern an.",
+    "opts": [
+      "nehme",
+      "erreichen",
+      "vergleichen",
+      "verändert"
+    ],
+    "ans": "nehme",
+    "ar": "I gladly accept your fair offer."
+  },
+  {
+    "id": "vb_B1_311",
+    "level": "B1",
+    "inf": "ablehnen",
+    "infAr": "refuses",
+    "sent": "Complete the verb: Leider musste er die Einladung wegen Krankheit ___.",
+    "opts": [
+      "bereite",
+      "bestehen",
+      "vermeiden",
+      "ablehnen"
+    ],
+    "ans": "ablehnen",
+    "ar": "Unfortunately, I have to decline the invitation due to illness."
+  },
+  {
+    "id": "vb_B1_312",
+    "level": "B1",
+    "inf": "vorschlagen",
+    "infAr": "suggests / proposes",
+    "sent": "Complete the verb: Ich ___ vor, dass wir uns um 18 Uhr treffen.",
+    "opts": [
+      "verbietet",
+      "vermeiden",
+      "schlage",
+      "ablehnen"
+    ],
+    "ans": "schlage",
+    "ar": "I suggest we meet at 6 PM."
+  },
+  {
+    "id": "vb_B1_313",
+    "level": "B1",
+    "inf": "berichten",
+    "infAr": "to report",
+    "sent": "Complete the verb: Die Zeitung ___ heute über das neue Projekt.",
+    "opts": [
+      "berichtet",
+      "überzeugt",
+      "bewirbt",
+      "verlassen"
+    ],
+    "ans": "berichtet",
+    "ar": "The newspaper is reporting on the new project today."
+  },
+  {
+    "id": "vb_B1_314",
+    "level": "B1",
+    "inf": "erlauben",
+    "infAr": "allows",
+    "sent": "Complete the verb: Das Gesetz ___ keine Ausnahmen in diesem Fall.",
+    "opts": [
+      "erlaubt",
+      "diskutieren",
+      "verbietet",
+      "gewöhnt"
+    ],
+    "ans": "erlaubt",
+    "ar": "The law does not allow for exceptions in this case."
+  },
+  {
+    "id": "vb_B1_315",
+    "level": "B1",
+    "inf": "verbieten",
+    "infAr": "to forbid",
+    "sent": "Complete the verb: Das Schild ___ das Parken vor der Einfahrt.",
+    "opts": [
+      "diskutieren",
+      "verbietet",
+      "verlassen",
+      "unterstützt"
+    ],
+    "ans": "verbietet",
+    "ar": "The sign prohibits parking in front of the entrance."
+  },
+  {
+    "id": "vb_B2_316",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "to take into account",
+    "sent": "Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "erfordert",
+      "beeinflussen",
+      "zweifelt"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "In this plan, we must take all costs into account."
+  },
+  {
+    "id": "vb_B2_317",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "to affect / to influence",
+    "sent": "Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "beeinflussen",
+      "wirkt",
+      "erweitert",
+      "gewährleisten"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Social media has a powerful influence on shaping public opinion."
+  },
+  {
+    "id": "vb_B2_318",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "to contribute to",
+    "sent": "Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "hebt",
+      "abwägen",
+      "trägt",
+      "fördert"
+    ],
+    "ans": "trägt",
+    "ar": "Regular exercise contributes significantly to good health."
+  },
+  {
+    "id": "vb_B2_319",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "stipulates",
+    "sent": "Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "hinweisen",
+      "erschweren",
+      "setzt",
+      "zweifelt"
+    ],
+    "ans": "setzt",
+    "ar": "This job requires excellent German language skills."
+  },
+  {
+    "id": "vb_B2_320",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "to implement/enforce",
+    "sent": "Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "gewährleisten",
+      "durchsetzen",
+      "scheiterte",
+      "wirkt"
+    ],
+    "ans": "durchsetzen",
+    "ar": "He managed to push through his innovative idea and make it a success within the team."
+  },
+  {
+    "id": "vb_B2_321",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "to have / to own",
+    "sent": "Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "berücksichtigen",
+      "scheiterte",
+      "hebt",
+      "verfügt"
+    ],
+    "ans": "verfügt",
+    "ar": "She has many years of professional experience."
+  },
+  {
+    "id": "vb_B2_322",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "to require",
+    "sent": "Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "übernimmt",
+      "gewährleisten",
+      "erfordert",
+      "berücksichtigen"
+    ],
+    "ans": "erfordert",
+    "ar": "The B2 exam requires thorough preparation."
+  },
+  {
+    "id": "vb_B2_323",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Overcomes",
+    "sent": "Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "bewältigen",
+      "trägt",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bewältigen",
+    "ar": "Together, we can overcome even the toughest challenges."
+  },
+  {
+    "id": "vb_B2_324",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "guarantees",
+    "sent": "Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "festhalten",
+      "abwägen",
+      "beeinflussen",
+      "gewährleisten"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Clear standards ensure high-quality care."
+  },
+  {
+    "id": "vb_B2_325",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "to put into practice",
+    "sent": "Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "gehen",
+      "hinterfragen",
+      "trägt",
+      "umgesetzt"
+    ],
+    "ans": "umgesetzt",
+    "ar": "The new proposals will be implemented starting in May."
+  },
+  {
+    "id": "vb_B2_326",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "to question critically",
+    "sent": "Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "hinterfragen",
+      "entschärfen",
+      "scheiterte",
+      "abwägen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "You should always critically evaluate online sources."
+  },
+  {
+    "id": "vb_B2_327",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "to contradict",
+    "sent": "Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "durchsetzen",
+      "widerspricht",
+      "erfordert",
+      "verschärfen"
+    ],
+    "ans": "widerspricht",
+    "ar": "This study contradicts previous assumptions."
+  },
+  {
+    "id": "vb_B2_328",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "highlights",
+    "sent": "Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "erfordert",
+      "zweifelt",
+      "hebt",
+      "verschärfen"
+    ],
+    "ans": "hebt",
+    "ar": "The speaker highlights the long-term benefits."
+  },
+  {
+    "id": "vb_B2_329",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "to visualize",
+    "sent": "Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "veranschaulicht",
+      "fördert",
+      "widerspricht",
+      "berücksichtigen"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "A good chart clarifies complex relationships."
+  },
+  {
+    "id": "vb_B2_330",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "to restrict",
+    "sent": "Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "trägt",
+      "beeinflussen",
+      "veranschaulicht",
+      "schränken"
+    ],
+    "ans": "schränken",
+    "ar": "New regulations restrict car traffic in the city center."
+  },
+  {
+    "id": "vb_B2_331",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "to expand",
+    "sent": "Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "gelingt",
+      "berücksichtigen",
+      "erweitert",
+      "verschärfen"
+    ],
+    "ans": "erweitert",
+    "ar": "Reading is a great way to massively expand your vocabulary."
+  },
+  {
+    "id": "vb_B2_332",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "to deepen",
+    "sent": "Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "vertiefen",
+      "beeinflussen",
+      "schränken",
+      "berücksichtigen"
+    ],
+    "ans": "vertiefen",
+    "ar": "In the course, we are deepening our knowledge of the Konjunktiv."
+  },
+  {
+    "id": "vb_B2_333",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "to fail due to",
+    "sent": "Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "zweifelt",
+      "scheiterte",
+      "verschärfen",
+      "gewährleisten"
+    ],
+    "ans": "scheiterte",
+    "ar": "Unfortunately, the project failed due to a lack of funding."
+  },
+  {
+    "id": "vb_B2_334",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "to succeed",
+    "sent": "Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "hinterfragen",
+      "hinweisen",
+      "gelingt",
+      "vertiefen"
+    ],
+    "ans": "gelingt",
+    "ar": "With discipline, anyone can achieve fluency."
+  },
+  {
+    "id": "vb_B2_335",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "to doubt",
+    "sent": "Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "verfügt",
+      "zweifelt",
+      "belegen",
+      "erweitert"
+    ],
+    "ans": "zweifelt",
+    "ar": "No one doubts your professional competence."
+  },
+  {
+    "id": "vb_B2_336",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "to confirm",
+    "sent": "Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "scheiterte",
+      "erschweren",
+      "bestätigen",
+      "fordert"
+    ],
+    "ans": "bestätigen",
+    "ar": "Current figures confirm this positive trend."
+  },
+  {
+    "id": "vb_B2_337",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "to prove with evidence",
+    "sent": "Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "belegen",
+      "entschärfen",
+      "veranschaulicht",
+      "erleichtern"
+    ],
+    "ans": "belegen",
+    "ar": "Scientific studies prove the benefits of SRS (spaced repetition)."
+  },
+  {
+    "id": "vb_B2_338",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "to exacerbate",
+    "sent": "Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "verschärfen",
+      "festhalten",
+      "belegen",
+      "erfordert"
+    ],
+    "ans": "verschärfen",
+    "ar": "Rising rents are worsening the situation in the housing market."
+  },
+  {
+    "id": "vb_B2_339",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "to defuse",
+    "sent": "Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "setzt",
+      "fordert",
+      "entschärfen",
+      "bewältigen"
+    ],
+    "ans": "entschärfen",
+    "ar": "Open conversations defuse conflicts early on."
+  },
+  {
+    "id": "vb_B2_340",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "facilitates",
+    "sent": "Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "erleichtern",
+      "abwägen",
+      "übernimmt",
+      "trägt"
+    ],
+    "ans": "erleichtern",
+    "ar": "Digital tools make daily documentation easier."
+  },
+  {
+    "id": "vb_B2_341",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "makes difficult",
+    "sent": "Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "trägt",
+      "hinweisen",
+      "entschärfen",
+      "erschweren"
+    ],
+    "ans": "erschweren",
+    "ar": "Unclear instructions make collaboration difficult."
+  },
+  {
+    "id": "vb_B2_342",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "reinforces",
+    "sent": "Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "vertiefen",
+      "zweifelt",
+      "fördert",
+      "verfügt"
+    ],
+    "ans": "fördert",
+    "ar": "The government is providing targeted support for renewable energy."
+  },
+  {
+    "id": "vb_B2_343",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "demands",
+    "sent": "Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "gewährleisten",
+      "hinterfragen",
+      "fordert",
+      "zweifelt"
+    ],
+    "ans": "fordert",
+    "ar": "The union is demanding fairer working conditions."
+  },
+  {
+    "id": "vb_B2_344",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "to assume",
+    "sent": "Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "umgesetzt",
+      "widerspricht",
+      "gehen",
+      "berücksichtigen"
+    ],
+    "ans": "gehen",
+    "ar": "We assume the appointment will take place on time."
+  },
+  {
+    "id": "vb_B2_345",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "points to",
+    "sent": "Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinterfragen",
+      "erleichtern",
+      "hinweisen",
+      "berücksichtigen"
+    ],
+    "ans": "hinweisen",
+    "ar": "I would like to explicitly point out this deadline."
+  },
+  {
+    "id": "vb_B2_346",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "takes over",
+    "sent": "Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "bestätigen",
+      "verfügt",
+      "fördert",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "She will take over the department management starting in April."
+  },
+  {
+    "id": "vb_B2_347",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "to understand",
+    "sent": "Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "festhalten",
+      "nachvollziehen",
+      "schränken",
+      "vertiefen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "I can fully understand your decision."
+  },
+  {
+    "id": "vb_B2_348",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "to affect / to influence",
+    "sent": "Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "beeinflussen",
+      "fordert",
+      "wirkt",
+      "berücksichtigen"
+    ],
+    "ans": "wirkt",
+    "ar": "Lack of sleep negatively affects concentration."
+  },
+  {
+    "id": "vb_B2_349",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "to balance",
+    "sent": "Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "nachvollziehen",
+      "bewältigen",
+      "abwägen",
+      "erfordert"
+    ],
+    "ans": "abwägen",
+    "ar": "Before taking big steps, all risks should be weighed."
+  },
+  {
+    "id": "vb_B2_350",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "to verify/fix",
+    "sent": "Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "scheiterte",
+      "vertiefen",
+      "hinweisen",
+      "festhalten"
+    ],
+    "ans": "festhalten",
+    "ar": "In conclusion, it can be emphasized that practice is crucial."
+  },
+  {
+    "id": "vb_B2_351",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "to take into account",
+    "sent": "Which German verb means \"to take into account\"?  ___",
+    "opts": [
+      "berücksichtigen",
+      "fördern",
+      "gelingen",
+      "abwägen"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "to take into account"
+  },
+  {
+    "id": "vb_B2_352",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "to affect / to influence",
+    "sent": "Which German verb means \"to affect / to influence\"?  ___",
+    "opts": [
+      "nachvollziehen",
+      "erschweren",
+      "beeinflussen",
+      "hinterfragen"
+    ],
+    "ans": "beeinflussen",
+    "ar": "to affect / to influence"
+  },
+  {
+    "id": "vb_B2_353",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "to contribute to",
+    "sent": "Which German verb means \"to contribute to\"?  ___",
+    "opts": [
+      "entschärfen",
+      "belegen",
+      "zweifeln",
+      "beitragen"
+    ],
+    "ans": "beitragen",
+    "ar": "to contribute to"
+  },
+  {
+    "id": "vb_B2_354",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "stipulates",
+    "sent": "Which German verb means \"stipulates\"?  ___",
+    "opts": [
+      "voraussetzen",
+      "einschränken",
+      "fordern",
+      "hinweisen"
+    ],
+    "ans": "voraussetzen",
+    "ar": "stipulates"
+  },
+  {
+    "id": "vb_B2_355",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "to implement/enforce",
+    "sent": "Which German verb means \"to implement/enforce\"?  ___",
+    "opts": [
+      "durchsetzen",
+      "scheitern",
+      "erweitern",
+      "umsetzen"
+    ],
+    "ans": "durchsetzen",
+    "ar": "to implement/enforce"
+  },
+  {
+    "id": "vb_B2_356",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "to have / to own",
+    "sent": "Which German verb means \"to have / to own\"?  ___",
+    "opts": [
+      "umsetzen",
+      "bewältigen",
+      "verfügen",
+      "berücksichtigen"
+    ],
+    "ans": "verfügen",
+    "ar": "to have / to own"
+  },
+  {
+    "id": "vb_B2_357",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "to require",
+    "sent": "Which German verb means \"to require\"?  ___",
+    "opts": [
+      "nachvollziehen",
+      "bestätigen",
+      "erfordern",
+      "voraussetzen"
+    ],
+    "ans": "erfordern",
+    "ar": "to require"
+  },
+  {
+    "id": "vb_B2_358",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Overcomes",
+    "sent": "Which German verb means \"Overcomes\"?  ___",
+    "opts": [
+      "bewältigen",
+      "einschränken",
+      "veranschaulichen",
+      "ausgehen"
+    ],
+    "ans": "bewältigen",
+    "ar": "Overcomes"
+  },
+  {
+    "id": "vb_B2_359",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "guarantees",
+    "sent": "Which German verb means \"guarantees\"?  ___",
+    "opts": [
+      "gewährleisten",
+      "verschärfen",
+      "einschränken",
+      "erweitern"
+    ],
+    "ans": "gewährleisten",
+    "ar": "guarantees"
+  },
+  {
+    "id": "vb_B2_360",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "to put into practice",
+    "sent": "Which German verb means \"to put into practice\"?  ___",
+    "opts": [
+      "fordern",
+      "beeinflussen",
+      "umsetzen",
+      "gewährleisten"
+    ],
+    "ans": "umsetzen",
+    "ar": "to put into practice"
+  },
+  {
+    "id": "vb_B2_361",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "to question critically",
+    "sent": "Which German verb means \"to question critically\"?  ___",
+    "opts": [
+      "hinterfragen",
+      "umsetzen",
+      "beeinflussen",
+      "hinweisen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "to question critically"
+  },
+  {
+    "id": "vb_B2_362",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "to contradict",
+    "sent": "Which German verb means \"to contradict\"?  ___",
+    "opts": [
+      "umsetzen",
+      "bestätigen",
+      "hinterfragen",
+      "widersprechen"
+    ],
+    "ans": "widersprechen",
+    "ar": "to contradict"
+  },
+  {
+    "id": "vb_B2_363",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "highlights",
+    "sent": "Which German verb means \"highlights\"?  ___",
+    "opts": [
+      "hinweisen",
+      "hervorheben",
+      "erleichtern",
+      "verfügen"
+    ],
+    "ans": "hervorheben",
+    "ar": "highlights"
+  },
+  {
+    "id": "vb_B2_364",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "to visualize",
+    "sent": "Which German verb means \"to visualize\"?  ___",
+    "opts": [
+      "veranschaulichen",
+      "hervorheben",
+      "nachvollziehen",
+      "ausgehen"
+    ],
+    "ans": "veranschaulichen",
+    "ar": "to visualize"
+  },
+  {
+    "id": "vb_B2_365",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "to restrict",
+    "sent": "Which German verb means \"to restrict\"?  ___",
+    "opts": [
+      "bestätigen",
+      "einschränken",
+      "veranschaulichen",
+      "durchsetzen"
+    ],
+    "ans": "einschränken",
+    "ar": "to restrict"
+  },
+  {
+    "id": "vb_B2_366",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "to expand",
+    "sent": "Which German verb means \"to expand\"?  ___",
+    "opts": [
+      "erweitern",
+      "bestätigen",
+      "erleichtern",
+      "durchsetzen"
+    ],
+    "ans": "erweitern",
+    "ar": "to expand"
+  },
+  {
+    "id": "vb_B2_367",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "to deepen",
+    "sent": "Which German verb means \"to deepen\"?  ___",
+    "opts": [
+      "vertiefen",
+      "erweitern",
+      "verfügen",
+      "widersprechen"
+    ],
+    "ans": "vertiefen",
+    "ar": "to deepen"
+  },
+  {
+    "id": "vb_B2_368",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "to fail due to",
+    "sent": "Which German verb means \"to fail due to\"?  ___",
+    "opts": [
+      "hervorheben",
+      "hinterfragen",
+      "berücksichtigen",
+      "scheitern"
+    ],
+    "ans": "scheitern",
+    "ar": "to fail due to"
+  },
+  {
+    "id": "vb_B2_369",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "to succeed",
+    "sent": "Which German verb means \"to succeed\"?  ___",
+    "opts": [
+      "nachvollziehen",
+      "scheitern",
+      "gelingen",
+      "vertiefen"
+    ],
+    "ans": "gelingen",
+    "ar": "to succeed"
+  },
+  {
+    "id": "vb_B2_370",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "to doubt",
+    "sent": "Which German verb means \"to doubt\"?  ___",
+    "opts": [
+      "voraussetzen",
+      "verfügen",
+      "zweifeln",
+      "hervorheben"
+    ],
+    "ans": "zweifeln",
+    "ar": "to doubt"
+  },
+  {
+    "id": "vb_B2_371",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "to confirm",
+    "sent": "Which German verb means \"to confirm\"?  ___",
+    "opts": [
+      "ausgehen",
+      "nachvollziehen",
+      "bestätigen",
+      "verschärfen"
+    ],
+    "ans": "bestätigen",
+    "ar": "to confirm"
+  },
+  {
+    "id": "vb_B2_372",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "to prove with evidence",
+    "sent": "Which German verb means \"to prove with evidence\"?  ___",
+    "opts": [
+      "voraussetzen",
+      "bewältigen",
+      "belegen",
+      "gewährleisten"
+    ],
+    "ans": "belegen",
+    "ar": "to prove with evidence"
+  },
+  {
+    "id": "vb_B2_373",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "to exacerbate",
+    "sent": "Which German verb means \"to exacerbate\"?  ___",
+    "opts": [
+      "festhalten",
+      "verschärfen",
+      "erweitern",
+      "beitragen"
+    ],
+    "ans": "verschärfen",
+    "ar": "to exacerbate"
+  },
+  {
+    "id": "vb_B2_374",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "to defuse",
+    "sent": "Which German verb means \"to defuse\"?  ___",
+    "opts": [
+      "entschärfen",
+      "festhalten",
+      "erschweren",
+      "verschärfen"
+    ],
+    "ans": "entschärfen",
+    "ar": "to defuse"
+  },
+  {
+    "id": "vb_B2_375",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "facilitates",
+    "sent": "Which German verb means \"facilitates\"?  ___",
+    "opts": [
+      "übernehmen",
+      "gewährleisten",
+      "erleichtern",
+      "fördern"
+    ],
+    "ans": "erleichtern",
+    "ar": "facilitates"
+  },
+  {
+    "id": "vb_B2_376",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "makes difficult",
+    "sent": "Which German verb means \"makes difficult\"?  ___",
+    "opts": [
+      "erschweren",
+      "gewährleisten",
+      "gelingen",
+      "belegen"
+    ],
+    "ans": "erschweren",
+    "ar": "makes difficult"
+  },
+  {
+    "id": "vb_B2_377",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "reinforces",
+    "sent": "Which German verb means \"reinforces\"?  ___",
+    "opts": [
+      "vertiefen",
+      "berücksichtigen",
+      "fördern",
+      "entschärfen"
+    ],
+    "ans": "fördern",
+    "ar": "reinforces"
+  },
+  {
+    "id": "vb_B2_378",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "demands",
+    "sent": "Which German verb means \"demands\"?  ___",
+    "opts": [
+      "ausgehen",
+      "fordern",
+      "bewältigen",
+      "erfordern"
+    ],
+    "ans": "fordern",
+    "ar": "demands"
+  },
+  {
+    "id": "vb_B2_379",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "to assume",
+    "sent": "Which German verb means \"to assume\"?  ___",
+    "opts": [
+      "übernehmen",
+      "scheitern",
+      "ausgehen",
+      "erfordern"
+    ],
+    "ans": "ausgehen",
+    "ar": "to assume"
+  },
+  {
+    "id": "vb_B2_380",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "points to",
+    "sent": "Which German verb means \"points to\"?  ___",
+    "opts": [
+      "hinweisen",
+      "veranschaulichen",
+      "abwägen",
+      "erweitern"
+    ],
+    "ans": "hinweisen",
+    "ar": "points to"
+  },
+  {
+    "id": "vb_B2_381",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "takes over",
+    "sent": "Which German verb means \"takes over\"?  ___",
+    "opts": [
+      "hinterfragen",
+      "abwägen",
+      "übernehmen",
+      "widersprechen"
+    ],
+    "ans": "übernehmen",
+    "ar": "takes over"
+  },
+  {
+    "id": "vb_B2_382",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "to understand",
+    "sent": "Which German verb means \"to understand\"?  ___",
+    "opts": [
+      "verfügen",
+      "nachvollziehen",
+      "fördern",
+      "veranschaulichen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "to understand"
+  },
+  {
+    "id": "vb_B2_383",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "to affect / to influence",
+    "sent": "Which German verb means \"to affect / to influence\"?  ___",
+    "opts": [
+      "nachvollziehen",
+      "widersprechen",
+      "verfügen",
+      "auswirken"
+    ],
+    "ans": "auswirken",
+    "ar": "to affect / to influence"
+  },
+  {
+    "id": "vb_B2_384",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "to balance",
+    "sent": "Which German verb means \"to balance\"?  ___",
+    "opts": [
+      "voraussetzen",
+      "hinweisen",
+      "abwägen",
+      "durchsetzen"
+    ],
+    "ans": "abwägen",
+    "ar": "to balance"
+  },
+  {
+    "id": "vb_B2_385",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "to verify/fix",
+    "sent": "Which German verb means \"to verify/fix\"?  ___",
+    "opts": [
+      "erschweren",
+      "widersprechen",
+      "festhalten",
+      "erfordern"
+    ],
+    "ans": "festhalten",
+    "ar": "to verify/fix"
+  },
+  {
+    "id": "vb_B2_386",
+    "level": "B2",
+    "inf": "berücksichtigen",
+    "infAr": "to take into account",
+    "sent": "Complete the verb: Bei dieser Planung müssen wir alle Kosten ___.",
+    "opts": [
+      "berücksichtigen",
+      "abwägen",
+      "entschärfen",
+      "gelingt"
+    ],
+    "ans": "berücksichtigen",
+    "ar": "In this plan, we must take all costs into account."
+  },
+  {
+    "id": "vb_B2_387",
+    "level": "B2",
+    "inf": "beeinflussen",
+    "infAr": "to affect / to influence",
+    "sent": "Complete the verb: Soziale Medien ___ die Meinungsbildung stark.",
+    "opts": [
+      "durchsetzen",
+      "beeinflussen",
+      "erschweren",
+      "widerspricht"
+    ],
+    "ans": "beeinflussen",
+    "ar": "Social media has a powerful influence on shaping public opinion."
+  },
+  {
+    "id": "vb_B2_388",
+    "level": "B2",
+    "inf": "beitragen",
+    "infAr": "to contribute to",
+    "sent": "Complete the verb: Regelmäßiger Sport ___ wesentlich zur Gesundheit bei.",
+    "opts": [
+      "entschärfen",
+      "trägt",
+      "verfügt",
+      "wirkt"
+    ],
+    "ans": "trägt",
+    "ar": "Regular exercise contributes significantly to good health."
+  },
+  {
+    "id": "vb_B2_389",
+    "level": "B2",
+    "inf": "voraussetzen",
+    "infAr": "stipulates",
+    "sent": "Complete the verb: Diese Stelle ___ sehr gute Deutschkenntnisse voraus.",
+    "opts": [
+      "gelingt",
+      "erweitert",
+      "entschärfen",
+      "setzt"
+    ],
+    "ans": "setzt",
+    "ar": "This job requires excellent German language skills."
+  },
+  {
+    "id": "vb_B2_390",
+    "level": "B2",
+    "inf": "durchsetzen",
+    "infAr": "to implement/enforce",
+    "sent": "Complete the verb: Er konnte seine innovative Idee im Team ___.",
+    "opts": [
+      "gelingt",
+      "entschärfen",
+      "fördert",
+      "durchsetzen"
+    ],
+    "ans": "durchsetzen",
+    "ar": "He managed to push through his innovative idea and make it a success within the team."
+  },
+  {
+    "id": "vb_B2_391",
+    "level": "B2",
+    "inf": "verfügen",
+    "infAr": "to have / to own",
+    "sent": "Complete the verb: Sie ___ über langjährige Berufserfahrung.",
+    "opts": [
+      "belegen",
+      "erleichtern",
+      "verfügt",
+      "erfordert"
+    ],
+    "ans": "verfügt",
+    "ar": "She has many years of professional experience."
+  },
+  {
+    "id": "vb_B2_392",
+    "level": "B2",
+    "inf": "erfordern",
+    "infAr": "to require",
+    "sent": "Complete the verb: Die B2-Prüfung ___ eine gründliche Vorbereitung.",
+    "opts": [
+      "erfordert",
+      "erschweren",
+      "erweitert",
+      "umgesetzt"
+    ],
+    "ans": "erfordert",
+    "ar": "The B2 exam requires thorough preparation."
+  },
+  {
+    "id": "vb_B2_393",
+    "level": "B2",
+    "inf": "bewältigen",
+    "infAr": "Overcomes",
+    "sent": "Complete the verb: Gemeinsam können wir auch schwierige Krisen ___.",
+    "opts": [
+      "bewältigen",
+      "setzt",
+      "erschweren",
+      "vertiefen"
+    ],
+    "ans": "bewältigen",
+    "ar": "Together, we can overcome even the toughest challenges."
+  },
+  {
+    "id": "vb_B2_394",
+    "level": "B2",
+    "inf": "gewährleisten",
+    "infAr": "guarantees",
+    "sent": "Complete the verb: Klare Standards ___ eine hohe Pflegequalität.",
+    "opts": [
+      "gewährleisten",
+      "nachvollziehen",
+      "verschärfen",
+      "erfordert"
+    ],
+    "ans": "gewährleisten",
+    "ar": "Clear standards ensure high-quality care."
+  },
+  {
+    "id": "vb_B2_395",
+    "level": "B2",
+    "inf": "umsetzen",
+    "infAr": "to put into practice",
+    "sent": "Complete the verb: Die neuen Vorschläge werden ab Mai praktisch ___.",
+    "opts": [
+      "umgesetzt",
+      "erweitert",
+      "veranschaulicht",
+      "bewältigen"
+    ],
+    "ans": "umgesetzt",
+    "ar": "The new proposals will be implemented starting in May."
+  },
+  {
+    "id": "vb_B2_396",
+    "level": "B2",
+    "inf": "hinterfragen",
+    "infAr": "to question critically",
+    "sent": "Complete the verb: Man sollte Online-Quellen stets kritisch ___.",
+    "opts": [
+      "trägt",
+      "festhalten",
+      "hinterfragen",
+      "bestätigen"
+    ],
+    "ans": "hinterfragen",
+    "ar": "You should always critically evaluate online sources."
+  },
+  {
+    "id": "vb_B2_397",
+    "level": "B2",
+    "inf": "widersprechen",
+    "infAr": "to contradict",
+    "sent": "Complete the verb: Diese Studie ___ den bisherigen Annahmen.",
+    "opts": [
+      "widerspricht",
+      "hinweisen",
+      "belegen",
+      "beeinflussen"
+    ],
+    "ans": "widerspricht",
+    "ar": "This study contradicts previous assumptions."
+  },
+  {
+    "id": "vb_B2_398",
+    "level": "B2",
+    "inf": "hervorheben",
+    "infAr": "highlights",
+    "sent": "Complete the verb: Die Referentin ___ die langfristigen Vorteile hervor.",
+    "opts": [
+      "hinterfragen",
+      "gehen",
+      "festhalten",
+      "hebt"
+    ],
+    "ans": "hebt",
+    "ar": "The speaker highlights the long-term benefits."
+  },
+  {
+    "id": "vb_B2_399",
+    "level": "B2",
+    "inf": "veranschaulichen",
+    "infAr": "to visualize",
+    "sent": "Complete the verb: Eine gute Grafik ___ komplexe Zusammenhänge.",
+    "opts": [
+      "gelingt",
+      "veranschaulicht",
+      "hinterfragen",
+      "scheiterte"
+    ],
+    "ans": "veranschaulicht",
+    "ar": "A good chart clarifies complex relationships."
+  },
+  {
+    "id": "vb_B2_400",
+    "level": "B2",
+    "inf": "einschränken",
+    "infAr": "to restrict",
+    "sent": "Complete the verb: Neue Regeln ___ den Autoverkehr im Zentrum ein.",
+    "opts": [
+      "vertiefen",
+      "schränken",
+      "erschweren",
+      "erweitert"
+    ],
+    "ans": "schränken",
+    "ar": "New regulations restrict car traffic in the city center."
+  },
+  {
+    "id": "vb_B2_401",
+    "level": "B2",
+    "inf": "erweitern",
+    "infAr": "to expand",
+    "sent": "Complete the verb: Durch Lesen ___ man seinen Wortschatz enorm.",
+    "opts": [
+      "widerspricht",
+      "umgesetzt",
+      "erweitert",
+      "erfordert"
+    ],
+    "ans": "erweitert",
+    "ar": "Reading is a great way to massively expand your vocabulary."
+  },
+  {
+    "id": "vb_B2_402",
+    "level": "B2",
+    "inf": "vertiefen",
+    "infAr": "to deepen",
+    "sent": "Complete the verb: Im Kurs ___ wir unser Wissen über Konjunktiv II.",
+    "opts": [
+      "gewährleisten",
+      "vertiefen",
+      "hinweisen",
+      "erschweren"
+    ],
+    "ans": "vertiefen",
+    "ar": "In the course, we are deepening our knowledge of the Konjunktiv."
+  },
+  {
+    "id": "vb_B2_403",
+    "level": "B2",
+    "inf": "scheitern",
+    "infAr": "to fail due to",
+    "sent": "Complete the verb: Das Projekt ___ leider an mangelnder Finanzierung.",
+    "opts": [
+      "schränken",
+      "abwägen",
+      "scheiterte",
+      "erfordert"
+    ],
+    "ans": "scheiterte",
+    "ar": "Unfortunately, the project failed due to a lack of funding."
+  },
+  {
+    "id": "vb_B2_404",
+    "level": "B2",
+    "inf": "gelingen",
+    "infAr": "to succeed",
+    "sent": "Complete the verb: Mit Disziplin ___ es jedem, fließend zu sprechen.",
+    "opts": [
+      "hebt",
+      "gewährleisten",
+      "gehen",
+      "gelingt"
+    ],
+    "ans": "gelingt",
+    "ar": "With discipline, anyone can achieve fluency."
+  },
+  {
+    "id": "vb_B2_405",
+    "level": "B2",
+    "inf": "zweifeln",
+    "infAr": "to doubt",
+    "sent": "Complete the verb: Niemand ___ an deiner fachlichen Kompetenz.",
+    "opts": [
+      "zweifelt",
+      "entschärfen",
+      "hebt",
+      "gewährleisten"
+    ],
+    "ans": "zweifelt",
+    "ar": "No one doubts your professional competence."
+  },
+  {
+    "id": "vb_B2_406",
+    "level": "B2",
+    "inf": "bestätigen",
+    "infAr": "to confirm",
+    "sent": "Complete the verb: Aktuelle Zahlen ___ diesen positiven Trend.",
+    "opts": [
+      "setzt",
+      "hinterfragen",
+      "wirkt",
+      "bestätigen"
+    ],
+    "ans": "bestätigen",
+    "ar": "Current figures confirm this positive trend."
+  },
+  {
+    "id": "vb_B2_407",
+    "level": "B2",
+    "inf": "belegen",
+    "infAr": "to prove with evidence",
+    "sent": "Complete the verb: Wissenschaftliche Studien ___ den Nutzen von SRS.",
+    "opts": [
+      "durchsetzen",
+      "belegen",
+      "abwägen",
+      "bestätigen"
+    ],
+    "ans": "belegen",
+    "ar": "Scientific studies prove the benefits of SRS (spaced repetition)."
+  },
+  {
+    "id": "vb_B2_408",
+    "level": "B2",
+    "inf": "verschärfen",
+    "infAr": "to exacerbate",
+    "sent": "Complete the verb: Steigende Mieten ___ die Lage auf dem Wohnungsmarkt.",
+    "opts": [
+      "bewältigen",
+      "veranschaulicht",
+      "hinterfragen",
+      "verschärfen"
+    ],
+    "ans": "verschärfen",
+    "ar": "Rising rents are worsening the situation in the housing market."
+  },
+  {
+    "id": "vb_B2_409",
+    "level": "B2",
+    "inf": "entschärfen",
+    "infAr": "to defuse",
+    "sent": "Complete the verb: Offene Gespräche ___ Konflikte frühzeitig.",
+    "opts": [
+      "scheiterte",
+      "entschärfen",
+      "hebt",
+      "festhalten"
+    ],
+    "ans": "entschärfen",
+    "ar": "Open conversations defuse conflicts early on."
+  },
+  {
+    "id": "vb_B2_410",
+    "level": "B2",
+    "inf": "erleichtern",
+    "infAr": "facilitates",
+    "sent": "Complete the verb: Digitale Tools ___ die tägliche Dokumentation.",
+    "opts": [
+      "durchsetzen",
+      "erleichtern",
+      "hinweisen",
+      "erfordert"
+    ],
+    "ans": "erleichtern",
+    "ar": "Digital tools make daily documentation easier."
+  },
+  {
+    "id": "vb_B2_411",
+    "level": "B2",
+    "inf": "erschweren",
+    "infAr": "makes difficult",
+    "sent": "Complete the verb: Unklare Anweisungen ___ die Zusammenarbeit.",
+    "opts": [
+      "verfügt",
+      "erschweren",
+      "fördert",
+      "belegen"
+    ],
+    "ans": "erschweren",
+    "ar": "Unclear instructions make collaboration difficult."
+  },
+  {
+    "id": "vb_B2_412",
+    "level": "B2",
+    "inf": "fördern",
+    "infAr": "reinforces",
+    "sent": "Complete the verb: Der Staat ___ erneuerbare Energien gezielt.",
+    "opts": [
+      "bewältigen",
+      "erleichtern",
+      "verschärfen",
+      "fördert"
+    ],
+    "ans": "fördert",
+    "ar": "The government is providing targeted support for renewable energy."
+  },
+  {
+    "id": "vb_B2_413",
+    "level": "B2",
+    "inf": "fordern",
+    "infAr": "demands",
+    "sent": "Complete the verb: Die Gewerkschaft ___ fairere Arbeitsbedingungen.",
+    "opts": [
+      "wirkt",
+      "fordert",
+      "erweitert",
+      "fördert"
+    ],
+    "ans": "fordert",
+    "ar": "The union is demanding fairer working conditions."
+  },
+  {
+    "id": "vb_B2_414",
+    "level": "B2",
+    "inf": "ausgehen",
+    "infAr": "to assume",
+    "sent": "Complete the verb: Wir ___ davon aus, dass der Termin stattfindet.",
+    "opts": [
+      "fördert",
+      "belegen",
+      "gehen",
+      "hinterfragen"
+    ],
+    "ans": "gehen",
+    "ar": "We assume the appointment will take place on time."
+  },
+  {
+    "id": "vb_B2_415",
+    "level": "B2",
+    "inf": "hinweisen",
+    "infAr": "points to",
+    "sent": "Complete the verb: Ich möchte ausdrücklich auf diese Frist ___.",
+    "opts": [
+      "hinweisen",
+      "erfordert",
+      "festhalten",
+      "fordert"
+    ],
+    "ans": "hinweisen",
+    "ar": "I would like to explicitly point out this deadline."
+  },
+  {
+    "id": "vb_B2_416",
+    "level": "B2",
+    "inf": "übernehmen",
+    "infAr": "takes over",
+    "sent": "Complete the verb: Sie ___ ab April die Leitung der Abteilung.",
+    "opts": [
+      "widerspricht",
+      "nachvollziehen",
+      "schränken",
+      "übernimmt"
+    ],
+    "ans": "übernimmt",
+    "ar": "She will take over the department management starting in April."
+  },
+  {
+    "id": "vb_B2_417",
+    "level": "B2",
+    "inf": "nachvollziehen",
+    "infAr": "to understand",
+    "sent": "Complete the verb: Ich kann deine Entscheidung gut ___.",
+    "opts": [
+      "belegen",
+      "setzt",
+      "hinterfragen",
+      "nachvollziehen"
+    ],
+    "ans": "nachvollziehen",
+    "ar": "I can fully understand your decision."
+  },
+  {
+    "id": "vb_B2_418",
+    "level": "B2",
+    "inf": "auswirken",
+    "infAr": "to affect / to influence",
+    "sent": "Complete the verb: Schlafmangel ___ sich negativ auf die Konzentration aus.",
+    "opts": [
+      "nachvollziehen",
+      "wirkt",
+      "erleichtern",
+      "gehen"
+    ],
+    "ans": "wirkt",
+    "ar": "Lack of sleep negatively affects concentration."
+  },
+  {
+    "id": "vb_B2_419",
+    "level": "B2",
+    "inf": "abwägen",
+    "infAr": "to balance",
+    "sent": "Complete the verb: Vor großen Schritten sollte man alle Risiken ___.",
+    "opts": [
+      "abwägen",
+      "gewährleisten",
+      "beeinflussen",
+      "wirkt"
+    ],
+    "ans": "abwägen",
+    "ar": "Before taking big steps, all risks should be weighed."
+  },
+  {
+    "id": "vb_B2_420",
+    "level": "B2",
+    "inf": "festhalten",
+    "infAr": "to verify/fix",
+    "sent": "Complete the verb: Abschließend lässt sich ___, dass Übung entscheidend ist.",
+    "opts": [
+      "durchsetzen",
+      "festhalten",
+      "widerspricht",
+      "gelingt"
+    ],
+    "ans": "festhalten",
+    "ar": "In conclusion, it can be emphasized that practice is crucial."
+  }
+]

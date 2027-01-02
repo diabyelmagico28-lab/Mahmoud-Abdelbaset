@@ -1,0 +1,1114 @@
+{
+  "satzklammer": [
+    {
+      "p1": "Ich",
+      "v2": "muss",
+      "mid": "morgen sehr früh ins Büro",
+      "vend": "gehen.",
+      "ar": "يجب أن أذهب غداً مبكراً جداً للمكتب.",
+      "rule": "فعل ناقص (muss) في المركز 2 + المصدر (gehen) في الآخر"
+    },
+    {
+      "p1": "Er",
+      "v2": "hat",
+      "mid": "gestern ein interessantes Buch",
+      "vend": "gelesen.",
+      "ar": "قرأ أمس كتاباً شيقاً.",
+      "rule": "الفعل المساعد (hat) في المركز 2 + التصريف الثالث (gelesen) في الآخر"
+    },
+    {
+      "p1": "Wir",
+      "v2": "kaufen",
+      "mid": "am Samstag im Supermarkt",
+      "vend": "ein.",
+      "ar": "نتسوق يوم السبت في السوبرماركت.",
+      "rule": "فعل منفصل (einkaufen): الفعل في المركز 2 والبادئة (ein) في الآخر"
+    },
+    {
+      "p1": "Sie",
+      "v2": "wird",
+      "mid": "nächstes Jahr in Berlin",
+      "vend": "studieren.",
+      "ar": "ستدرس العام القادم في برلين.",
+      "rule": "المستقبل (werden) في المركز 2 + المصدر في الآخر"
+    },
+    {
+      "p1": "Heute",
+      "v2": "möchte",
+      "mid": "ich mit meinen Freunden",
+      "vend": "telefonieren.",
+      "ar": "اليوم أود التحدث هاتفياً مع أصدقائي.",
+      "rule": "الزمان في المركز 1 → الفعل الناقص (möchte) في المركز 2 + المصدر في الآخر"
+    },
+    {
+      "p1": "Der Zug",
+      "v2": "fährt",
+      "mid": "pünktlich um 8 Uhr von Gleis 4",
+      "vend": "ab.",
+      "ar": "ينطلق القطار بالضبط الساعة 8 من رصيف 4.",
+      "rule": "فعل منفصل (abfahren): البادئة ab تقفل قوس الجملة في الآخر"
+    },
+    {
+      "p1": "Das Auto",
+      "v2": "wird",
+      "mid": "seit gestern in der Werkstatt",
+      "vend": "repariert.",
+      "ar": "السيارة تُصلّح منذ أمس في الورشة.",
+      "rule": "المبني للمجهول (Passiv): werden في المركز 2 + Partizip II في الآخر"
+    },
+    {
+      "p1": "Ich",
+      "v2": "rufe",
+      "mid": "dich nach dem Deutschkurs sofort",
+      "vend": "an.",
+      "ar": "سأتصل بك فوراً بعد كورس الألماني.",
+      "rule": "فعل منفصل (anrufen): البادئة an في آخر الجملة"
+    },
+    {
+      "p1": "Wir",
+      "v2": "haben",
+      "mid": "uns sehr auf die Prüfung",
+      "vend": "vorbereitet.",
+      "ar": "استعددنا جيداً للامتحان.",
+      "rule": "Perfekt مع فعل منفصل (vorbereiten → vorbereitet)"
+    },
+    {
+      "p1": "Man",
+      "v2": "darf",
+      "mid": "im Krankenhaus auf keinen Fall",
+      "vend": "rauchen.",
+      "ar": "لا يُسمح بالتدخين إطلاقاً في المستشفى.",
+      "rule": "Modalverb (darf) في المركز 2 + المصدر في الآخر"
+    }
+  ],
+  "tekamolo": [
+    {
+      "subjectVerb": "Ich fahre",
+      "t": "heute",
+      "k": "wegen des Regens",
+      "m": "mit dem Bus",
+      "l": "zur Arbeit.",
+      "ar": "أذهب اليوم بسبب المطر بالحافلة إلى العمل."
+    },
+    {
+      "subjectVerb": "Wir bleiben",
+      "t": "am Wochenende",
+      "k": "aus Müdigkeit",
+      "m": "gemütlich",
+      "l": "zu Hause.",
+      "ar": "نبقى في نهاية الأسبوع بسبب التعب براحة في المنزل."
+    },
+    {
+      "subjectVerb": "Er lernt",
+      "t": "jeden Abend",
+      "k": "für die B1-Prüfung",
+      "m": "sehr fleißig",
+      "l": "in der Bibliothek.",
+      "ar": "يدرس كل مساء من أجل امتحان B1 بجد في المكتبة."
+    },
+    {
+      "subjectVerb": "Sie fliegt",
+      "t": "nächsten Monat",
+      "k": "aus beruflichen Gründen",
+      "m": "allein",
+      "l": "nach München.",
+      "ar": "تسافر الشهر القادم لأسباب مهنية بمفردها إلى ميونخ."
+    },
+    {
+      "subjectVerb": "Die Kinder spielen",
+      "t": "am Nachmittag",
+      "k": "vor Freude",
+      "m": "laut",
+      "l": "im Garten.",
+      "ar": "يلعب الأطفال بعد الظهر من الفرح بصوت عالٍ في الحديقة."
+    },
+    {
+      "subjectVerb": "Ich arbeite",
+      "t": "seit Montag",
+      "k": "wegen der Renovierung",
+      "m": "ruhig",
+      "l": "im Homeoffice.",
+      "ar": "أعمل منذ الإثنين بسبب التجديد بهدوء من المنزل."
+    },
+    {
+      "subjectVerb": "Mein Bruder geht",
+      "t": "morgens",
+      "k": "für seine Gesundheit",
+      "m": "schnell",
+      "l": "durch den Park.",
+      "ar": "يمشي أخي صباحاً من أجل صحته بسرعة عبر الحديقة."
+    },
+    {
+      "subjectVerb": "Wir treffen uns",
+      "t": "um 19 Uhr",
+      "k": "zu Saras Geburtstag",
+      "m": "spontan",
+      "l": "im Café.",
+      "ar": "نتقابل الساعة 7 مساءً لعيد ميلاد سارة بعفوية في المقهى."
+    }
+  ],
+  "wechselpraepositionen": [
+    {
+      "prep": "in",
+      "woDe": "Ich bin in der Schule. (Dativ)",
+      "wohinDe": "Ich gehe in die Schule. (Akkusativ)",
+      "ar": "في المدرسة (سكون) ← إلى المدرسة (حركة)"
+    },
+    {
+      "prep": "auf",
+      "woDe": "Das Buch liegt auf dem Tisch. (Dativ)",
+      "wohinDe": "Ich lege das Buch auf den Tisch. (Akkusativ)",
+      "ar": "موضوع على الطاولة ← أضعه على الطاولة"
+    },
+    {
+      "prep": "an",
+      "woDe": "Das Bild hängt an der Wand. (Dativ)",
+      "wohinDe": "Ich hänge das Bild an die Wand. (Akkusativ)",
+      "ar": "معلق على الحائط ← أعلقه على الحائط"
+    },
+    {
+      "prep": "unter",
+      "woDe": "Die Katze schläft unter dem Bett. (Dativ)",
+      "wohinDe": "Die Katze läuft unter das Bett. (Akkusativ)",
+      "ar": "تنام تحت السرير ← تجري تحت السرير"
+    },
+    {
+      "prep": "über",
+      "woDe": "Die Lampe hängt über dem Tisch. (Dativ)",
+      "wohinDe": "Er hängt die Lampe über den Tisch. (Akkusativ)",
+      "ar": "فوق الطاولة (ثبات) ← يعلقها فوق الطاولة"
+    },
+    {
+      "prep": "vor",
+      "woDe": "Das Auto steht vor dem Haus. (Dativ)",
+      "wohinDe": "Er parkt das Auto vor das Haus. (Akkusativ)",
+      "ar": "واقف أمام البيت ← يركنها أمام البيت"
+    },
+    {
+      "prep": "hinter",
+      "woDe": "Der Garten liegt hinter dem Haus. (Dativ)",
+      "wohinDe": "Wir gehen hinter das Haus. (Akkusativ)",
+      "ar": "خلف البيت (سكون) ← نذهب خلف البيت"
+    },
+    {
+      "prep": "neben",
+      "woDe": "Sie sitzt neben dem Fenster. (Dativ)",
+      "wohinDe": "Sie setzt sich neben das Fenster. (Akkusativ)",
+      "ar": "تجلس بجانب الشباك ← تتجه للجلوس بجانبه"
+    },
+    {
+      "prep": "zwischen",
+      "woDe": "Der Stuhl steht zwischen dem Bett und dem Schrank. (Dativ)",
+      "wohinDe": "Ich stelle den Stuhl zwischen das Bett und den Schrank. (Akkusativ)",
+      "ar": "موجود بين السرير والدولاب ← أضعه بينهما"
+    }
+  ],
+  "nebensaetze": [
+    {
+      "pair": "weil vs. denn vs. deshalb",
+      "ex1": "Ich bleibe zu Hause, weil ich krank bin. (الفعل في الآخر)",
+      "ex2": "Ich bleibe zu Hause, denn ich bin krank. (الفعل في المركز 2)",
+      "ex3": "Ich bin krank, deshalb bleibe ich zu Hause. (الفعل مباشرة بعد deshalb)",
+      "ar": "الفرق في ترتيب الفعل بين الروابط الثلاثة بمعنى (لأن / لذلك)."
+    },
+    {
+      "pair": "obwohl vs. trotzdem",
+      "ex1": "Obwohl es stark regnet, gehen wir spazieren.",
+      "ex2": "Es regnet stark, trotzdem gehen wir spazieren.",
+      "ex3": "Wir gehen spazieren, obwohl es stark regnet.",
+      "ar": "obwohl ترمي الفعل للآخر، بينما trotzdem ظرف يأتي بعده الفعل مباشرة."
+    },
+    {
+      "pair": "damit vs. um ... zu",
+      "ex1": "Ich lerne Deutsch, um in Deutschland zu arbeiten. (نفس الفاعل)",
+      "ex2": "Ich spreche langsam, damit du mich gut verstehst. (فاعلان مختلفان)",
+      "ex3": "Er spart Geld, um ein Auto zu kaufen.",
+      "ar": "الاتنين بمعنى (لكي): um...zu لنفس الفاعل، وdamit عند اختلاف الفاعلين."
+    },
+    {
+      "pair": "als vs. wenn",
+      "ex1": "Als ich zehn Jahre alt war, wohnte ich in Kairo. (مرة واحدة في الماضي)",
+      "ex2": "Immer wenn ich Zeit habe, lese ich ein Buch. (حاضر أو تكرار)",
+      "ex3": "Wenn es morgen regnet, bleiben wir drin. (مستقبل/شرط)",
+      "ar": "als لحدث وحيد في الماضي فقط، وwenn للحاضر والمستقبل والتكرار."
+    },
+    {
+      "pair": "bevor vs. nachdem",
+      "ex1": "Bevor ich schlafe, lerne ich 10 Wörter.",
+      "ex2": "Nachdem ich gegessen hatte, ging ich spazieren.",
+      "ex3": "Putzen Sie die Zähne, bevor Sie ins Bett gehen!",
+      "ar": "bevor (قبل أن) وnachdem (بعد أن — تتطلب زمناً أقدم في الجملة الأولى)."
+    },
+    {
+      "pair": "sobald vs. solange",
+      "ex1": "Ruf mich an, sobald du am Bahnhof ankommst.",
+      "ex2": "Solange ich in Berlin bin, besuche ich viele Museen.",
+      "ex3": "Sobald die Prüfung vorbei ist, feiern wir!",
+      "ar": "sobald (بمجرد أن) وsolange (طالما)."
+    }
+  ],
+  "passivDrills": [
+    {
+      "aktiv": "Der Mechaniker repariert das Auto.",
+      "passiv": "Das Auto wird (vom Mechaniker) repariert.",
+      "tense": "Präsens Passiv",
+      "ar": "الميكانيكي يصلّح السيارة ← السيارة تُصلّح."
+    },
+    {
+      "aktiv": "Die Firma baute das Gebäude 2020.",
+      "passiv": "Das Gebäude wurde 2020 gebaut.",
+      "tense": "Präteritum Passiv",
+      "ar": "بنت الشركة المبنى ← بُني المبنى عام 2020."
+    },
+    {
+      "aktiv": "Man muss die Regeln beachten.",
+      "passiv": "Die Regeln müssen beachtet werden.",
+      "tense": "Passiv mit Modalverb",
+      "ar": "يجب مراعاة القواعد."
+    },
+    {
+      "aktiv": "Der Arzt hat den Patienten untersucht.",
+      "passiv": "Der Patient ist untersucht worden.",
+      "tense": "Perfekt Passiv",
+      "ar": "تم فحص المريض."
+    },
+    {
+      "aktiv": "Man kann den Termin verschieben.",
+      "passiv": "Der Termin kann verschoben werden.",
+      "tense": "Passiv mit Modalverb",
+      "ar": "يمكن تأجيل الموعد."
+    },
+    {
+      "aktiv": "Die Lehrerin erklärt die Grammatik.",
+      "passiv": "Die Grammatik wird (von der Lehrerin) erklärt.",
+      "tense": "Präsens Passiv",
+      "ar": "تُشرح القواعد بواسطة المعلمة."
+    },
+    {
+      "aktiv": "Man darf hier nicht fotografieren.",
+      "passiv": "Hier darf nicht fotografiert werden.",
+      "tense": "Passiv mit Modalverb",
+      "ar": "لا يُسمح بالتصوير هنا."
+    },
+    {
+      "aktiv": "Man hat das Paket geliefert.",
+      "passiv": "Das Paket ist geliefert worden.",
+      "tense": "Perfekt Passiv",
+      "ar": "تم تسليم الطرد."
+    }
+  ],
+  "konjunktivPolite": [
+    {
+      "direct": "Gib mir das Salz!",
+      "polite": "Könntest du mir bitte das Salz geben?",
+      "ar": "أعطني الملح ← هل يمكنك من فضلك إعطائي الملح؟"
+    },
+    {
+      "direct": "Ich will einen Kaffee.",
+      "polite": "Ich hätte gern einen Kaffee, bitte.",
+      "ar": "أريد قهوة ← أود الحصول على قهوة من فضلك."
+    },
+    {
+      "direct": "Helfen Sie mir!",
+      "polite": "Könnten Sie mir bitte kurz helfen?",
+      "ar": "ساعدني ← هل يمكنك مساعدتي للحظة من فضلك؟"
+    },
+    {
+      "direct": "Öffne das Fenster!",
+      "polite": "Würdest du bitte das Fenster öffnen?",
+      "ar": "افتح الشباك ← هل تفتح الشباك من فضلك؟"
+    },
+    {
+      "direct": "Ich will morgen Urlaub nehmen.",
+      "polite": "Wäre es möglich, morgen Urlaub zu nehmen?",
+      "ar": "هل سيكون من الممكن أخذ إجازة غداً؟"
+    },
+    {
+      "direct": "Schicken Sie mir das Protokoll!",
+      "polite": "Würden Sie mir bitte das Protokoll zusenden?",
+      "ar": "هل تتفضل بإرسال محضر الاجتماع لي؟"
+    },
+    {
+      "direct": "Ich habe eine Frage.",
+      "polite": "Dürfte ich Ihnen kurz eine Frage stellen?",
+      "ar": "هل يُسمح لي بطرح سؤال سريع عليك؟"
+    },
+    {
+      "direct": "Du musst mehr schlafen.",
+      "polite": "An deiner Stelle würde ich mehr schlafen.",
+      "ar": "لو كنت مكانك لنمت أكثر (نصيحة مهذبة)."
+    }
+  ],
+  "relativsaetze": [
+    {
+      "q": "Das ist der Mann, ___ mir gestern geholfen hat.",
+      "opts": [
+        "der",
+        "den",
+        "dem",
+        "dessen"
+      ],
+      "ans": "der",
+      "exp": "der Mann (مذكر) وهو الفاعل في الجملة التانية (Nominativ) ← der."
+    },
+    {
+      "q": "Das ist das Buch, ___ ich gerade lese.",
+      "opts": [
+        "das",
+        "dem",
+        "den",
+        "die"
+      ],
+      "ans": "das",
+      "exp": "das Buch (محايد) ومفعول به لـ lesen (Akkusativ) ← das."
+    },
+    {
+      "q": "Die Kollegin, mit ___ ich arbeite, ist sehr nett.",
+      "opts": [
+        "der",
+        "die",
+        "dem",
+        "denen"
+      ],
+      "ans": "der",
+      "exp": "حرف الجر mit يأخذ Dativ والمؤنث في Dativ يصبح der."
+    },
+    {
+      "q": "Der Film, ___ wir gestern gesehen haben, war spannend.",
+      "opts": [
+        "den",
+        "der",
+        "dem",
+        "das"
+      ],
+      "ans": "den",
+      "exp": "der Film (مذكر) ومفعول به لـ sehen (Akkusativ) ← den."
+    },
+    {
+      "q": "Die Freunde, ___ ich die Einladung geschickt habe, kommen alle.",
+      "opts": [
+        "denen",
+        "die",
+        "der",
+        "dem"
+      ],
+      "ans": "denen",
+      "exp": "الجمع في حالة Dativ (schicken + Dat) يأخذ دائماً denen."
+    },
+    {
+      "q": "Das ist die Stadt, in ___ ich geboren bin.",
+      "opts": [
+        "der",
+        "die",
+        "dem",
+        "das"
+      ],
+      "ans": "der",
+      "exp": "in + سكون = Dativ، وdie Stadt (مؤنث) في Dativ تصبح der."
+    },
+    {
+      "q": "Der Nachbar, ___ Hund so laut bellt, wohnt oben.",
+      "opts": [
+        "dessen",
+        "deren",
+        "dem",
+        "den"
+      ],
+      "ans": "dessen",
+      "exp": "للملكية (Genitiv) مع الاسم المذكر نستخدم dessen."
+    },
+    {
+      "q": "Die Frau, ___ Tasche gestohlen wurde, rief die Polizei.",
+      "opts": [
+        "deren",
+        "dessen",
+        "der",
+        "die"
+      ],
+      "ans": "deren",
+      "exp": "للملكية (Genitiv) مع الاسم المؤنث نستخدم deren."
+    }
+  ],
+  "nomenVerb": [
+    {
+      "de": "eine Entscheidung treffen",
+      "ar": "يتخذ قراراً",
+      "ex": "Wir müssen bald eine Entscheidung treffen."
+    },
+    {
+      "de": "in Frage kommen",
+      "ar": "يكون مطروحاً / ممكناً",
+      "ex": "Dieses Angebot kommt für mich nicht in Frage."
+    },
+    {
+      "de": "zur Verfügung stehen",
+      "ar": "يكون متاحاً تحت التصرف",
+      "ex": "Bei Fragen stehe ich Ihnen gern zur Verfügung."
+    },
+    {
+      "de": "in Betracht ziehen",
+      "ar": "يأخذ بعين الاعتبار",
+      "ex": "Wir sollten auch eine andere Lösung in Betracht ziehen."
+    },
+    {
+      "de": "Kritik üben an (+Dat)",
+      "ar": "يوجّه انتقاداً لـ",
+      "ex": "Viele Bürger üben Kritik an den hohen Preisen."
+    },
+    {
+      "de": "Rücksicht nehmen auf (+Akk)",
+      "ar": "يراعي مشاعر/ظروف",
+      "ex": "Man muss im Straßenverkehr Rücksicht auf andere nehmen."
+    },
+    {
+      "de": "einen Antrag stellen",
+      "ar": "يقدّم طلباً رسمياً",
+      "ex": "Ich habe einen Antrag auf Verlängerung gestellt."
+    },
+    {
+      "de": "Bescheid geben",
+      "ar": "يُخبر / يُعلم",
+      "ex": "Gib mir bitte rechtzeitig Bescheid!"
+    },
+    {
+      "de": "in Anspruch nehmen",
+      "ar": "يستفيد من / يستغرق",
+      "ex": "Die Bearbeitung nimmt etwa zwei Wochen in Anspruch."
+    },
+    {
+      "de": "Verantwortung übernehmen",
+      "ar": "يتحمل المسؤولية",
+      "ex": "Sie übernimmt die Verantwortung für das ganze Team."
+    },
+    {
+      "de": "eine Rolle spielen",
+      "ar": "يلعب دوراً",
+      "ex": "Gute Sprachkenntnisse spielen eine wichtige Rolle."
+    },
+    {
+      "de": "zum Ausdruck bringen",
+      "ar": "يعبّر عن",
+      "ex": "Er brachte seine Dankbarkeit deutlich zum Ausdruck."
+    },
+    {
+      "de": "in Kauf nehmen",
+      "ar": "يتقبّل (تضحية/سلبيات)",
+      "ex": "Für den Traumjob nimmt er den langen Weg in Kauf."
+    },
+    {
+      "de": "auf dem Laufenden halten",
+      "ar": "يُبقي على اطلاع دائم",
+      "ex": "Halten Sie mich bitte auf dem Laufenden."
+    },
+    {
+      "de": "zu Ende bringen",
+      "ar": "يُنهي / يُتمّ",
+      "ex": "Ich möchte dieses Projekt heute zu Ende bringen."
+    },
+    {
+      "de": "eine Frage stellen",
+      "ar": "يطرح سؤالاً",
+      "ex": "Darf ich Ihnen eine kurze Frage stellen?"
+    },
+    {
+      "de": "Hilfe leisten",
+      "ar": "يقدّم مساعدة",
+      "ex": "Die Feuerwehr leistete sofort erste Hilfe."
+    },
+    {
+      "de": "in Verbindung setzen (sich)",
+      "ar": "يتواصل مع",
+      "ex": "Bitte setzen Sie sich mit unserem Büro in Verbindung."
+    },
+    {
+      "de": "einen Vorschlag machen",
+      "ar": "يقدّم اقتراحاً",
+      "ex": "Ich möchte einen konkreten Vorschlag machen."
+    },
+    {
+      "de": "Abschied nehmen von",
+      "ar": "يودّع",
+      "ex": "Es fiel mir schwer, von meinen Freunden Abschied zu nehmen."
+    },
+    {
+      "de": "Einfluss nehmen auf (+Akk)",
+      "ar": "يؤثّر على",
+      "ex": "Soziale Medien nehmen starken Einfluss auf Jugendliche."
+    },
+    {
+      "de": "zu Wort kommen",
+      "ar": "يأخذ الكلمة / يتحدث",
+      "ex": "In der Diskussion sollte jeder zu Wort kommen."
+    },
+    {
+      "de": "in Gang setzen",
+      "ar": "يُشغّل / يُطلق",
+      "ex": "Die Reform hat positive Veränderungen in Gang gesetzt."
+    },
+    {
+      "de": "Wert legen auf (+Akk)",
+      "ar": "يولي أهمية لـ",
+      "ex": "Unser Betrieb legt großen Wert auf Pünktlichkeit."
+    },
+    {
+      "de": "Gefahr laufen",
+      "ar": "يُخاطر / يتعرض لخطر",
+      "ex": "Ohne Vorbereitung läuft man Gefahr durchzufallen."
+    },
+    {
+      "de": "eine Lösung finden",
+      "ar": "يجد حلاً",
+      "ex": "Gemeinsam werden wir sicher eine Lösung finden."
+    },
+    {
+      "de": "in Erfahrung bringen",
+      "ar": "يستعلم / يعرف",
+      "ex": "Ich werde in Erfahrung bringen, wann der Kurs startet."
+    },
+    {
+      "de": "unter Druck stehen",
+      "ar": "يكون تحت ضغط",
+      "ex": "Vor Prüfungen stehen viele Studierende unter Druck."
+    },
+    {
+      "de": "Stellung nehmen zu (+Dat)",
+      "ar": "يُبدي موقفاً من",
+      "ex": "Der Minister nahm zu den Vorwürfen Stellung."
+    },
+    {
+      "de": "eine Vereinbarung treffen",
+      "ar": "يعقد اتفاقاً",
+      "ex": "Beide Parteien haben eine klare Vereinbarung getroffen."
+    },
+    {
+      "de": "Aussicht haben auf (+Akk)",
+      "ar": "له فرصة / أمل في",
+      "ex": "Mit B2 hat man sehr gute Aussichten auf eine Stelle."
+    },
+    {
+      "de": "einen Beitrag leisten zu",
+      "ar": "يساهم في",
+      "ex": "Jeder kann einen Beitrag zum Umweltschutz leisten."
+    },
+    {
+      "de": "in Kraft treten",
+      "ar": "يدخل حيز التنفيذ (قانون)",
+      "ex": "Das neue Gesetz tritt am 1. Januar in Kraft."
+    },
+    {
+      "de": "außer Acht lassen",
+      "ar": "يتجاهل / يغفل عن",
+      "ex": "Diesen wichtigen Punkt darf man nicht außer Acht lassen."
+    },
+    {
+      "de": "zur Sprache bringen",
+      "ar": "يطرح للنقاش",
+      "ex": "Ich möchte im Meeting ein Problem zur Sprache bringen."
+    },
+    {
+      "de": "Bezug nehmen auf (+Akk)",
+      "ar": "يشير إلى (في إيميل رسمي)",
+      "ex": "Ich nehme Bezug auf unser gestriges Telefonat."
+    },
+    {
+      "de": "Eindruck machen auf",
+      "ar": "يترك انطباعاً لدى",
+      "ex": "Ihr Vortrag hat einen sehr guten Eindruck gemacht."
+    },
+    {
+      "de": "im Mittelpunkt stehen",
+      "ar": "يكون محور الاهتمام",
+      "ex": "Bei uns steht der Patient immer im Mittelpunkt."
+    },
+    {
+      "de": "Zweifel haben an (+Dat)",
+      "ar": "لديه شكوك في",
+      "ex": "Ich habe keine Zweifel an deinem Erfolg."
+    },
+    {
+      "de": "einen Fehler begehen",
+      "ar": "يرتكب خطأً",
+      "ex": "Aus jedem Fehler, den man begeht, lernt man etwas."
+    }
+  ],
+  "minimalPairs": [
+    {
+      "a": "Mutter",
+      "aAr": "أم",
+      "b": "Mütter",
+      "bAr": "أمهات",
+      "focus": "u vs. ü"
+    },
+    {
+      "a": "schon",
+      "aAr": "بالفعل",
+      "b": "schön",
+      "bAr": "جميل",
+      "focus": "o vs. ö"
+    },
+    {
+      "a": "Kirche",
+      "aAr": "كنيسة",
+      "b": "Kirsche",
+      "bAr": "كرز",
+      "focus": "ch vs. sch"
+    },
+    {
+      "a": "Biene",
+      "aAr": "نحلة",
+      "b": "Beine",
+      "bAr": "سيقان",
+      "focus": "ie (إي) vs. ei (آي)"
+    },
+    {
+      "a": "Bruder",
+      "aAr": "أخ",
+      "b": "Brüder",
+      "bAr": "إخوة",
+      "focus": "u vs. ü"
+    },
+    {
+      "a": "konnte",
+      "aAr": "استطاع",
+      "b": "könnte",
+      "bAr": "يمكن أن (مهذب)",
+      "focus": "o vs. ö"
+    },
+    {
+      "a": "liegen",
+      "aAr": "يستلقي",
+      "b": "lügen",
+      "bAr": "يكذب",
+      "focus": "ie vs. ü"
+    },
+    {
+      "a": "Tier",
+      "aAr": "حيوان",
+      "b": "Tür",
+      "bAr": "باب",
+      "focus": "ie vs. ü"
+    },
+    {
+      "a": "zahlen",
+      "aAr": "يدفع",
+      "b": "zählen",
+      "bAr": "يعدّ / يحسب",
+      "focus": "a vs. ä"
+    },
+    {
+      "a": "Hose",
+      "aAr": "بنطلون",
+      "b": "Hase",
+      "bAr": "أرنب",
+      "focus": "o vs. a"
+    },
+    {
+      "a": "Staat",
+      "aAr": "دولة (مد طويل)",
+      "b": "Stadt",
+      "bAr": "مدينة (قصير)",
+      "focus": "aa vs. a"
+    },
+    {
+      "a": "wohnen",
+      "aAr": "يسكن",
+      "b": "gewöhnen",
+      "bAr": "يعتاد",
+      "focus": "o vs. ö"
+    }
+  ],
+  "komposita": [
+    {
+      "word": "Krankenhausaufenthalt",
+      "parts": [
+        "Kranken (مرضى)",
+        "Haus (بيت)",
+        "Aufenthalt (إقامة)"
+      ],
+      "article": "der",
+      "ar": "الإقامة في المستشفى",
+      "stress": "KRAN-ken-haus-auf-ent-halt"
+    },
+    {
+      "word": "Geschwindigkeitsbegrenzung",
+      "parts": [
+        "Geschwindigkeit (سرعة)",
+        "s",
+        "Begrenzung (تحديد)"
+      ],
+      "article": "die",
+      "ar": "الحد الأقصى للسرعة",
+      "stress": "Ge-SCHWIN-dig-keits-be-gren-zung"
+    },
+    {
+      "word": "Führerscheinprüfung",
+      "parts": [
+        "Führer (سائق)",
+        "Schein (رخصة)",
+        "Prüfung (امتحان)"
+      ],
+      "article": "die",
+      "ar": "امتحان رخصة القيادة",
+      "stress": "FÜH-rer-schein-prü-fung"
+    },
+    {
+      "word": "Krankenversicherungskarte",
+      "parts": [
+        "Kranken (مرضى)",
+        "Versicherung (تأمين)",
+        "Karte (بطاقة)"
+      ],
+      "article": "die",
+      "ar": "بطاقة التأمين الصحي",
+      "stress": "KRAN-ken-ver-si-che-rungs-kar-te"
+    },
+    {
+      "word": "Arbeitslosengeld",
+      "parts": [
+        "Arbeitslosen (عاطلين)",
+        "Geld (مال)"
+      ],
+      "article": "das",
+      "ar": "إعانة البطالة",
+      "stress": "AR-beits-lo-sen-geld"
+    },
+    {
+      "word": "Sehenswürdigkeit",
+      "parts": [
+        "Sehens (رؤية)",
+        "Würdig (جدير)",
+        "keit (لاحقة مؤنثة)"
+      ],
+      "article": "die",
+      "ar": "معلم سياحي",
+      "stress": "SE-hens-wür-dig-keit"
+    },
+    {
+      "word": "Geburtstagsgeschenk",
+      "parts": [
+        "Geburt (ميلاد)",
+        "Tag (يوم)",
+        "Geschenk (هدية)"
+      ],
+      "article": "das",
+      "ar": "هدية عيد الميلاد",
+      "stress": "Ge-BURTS-tags-ge-schenk"
+    },
+    {
+      "word": "Sprachkursanmeldung",
+      "parts": [
+        "Sprach (لغة)",
+        "Kurs (دورة)",
+        "Anmeldung (تسجيل)"
+      ],
+      "article": "die",
+      "ar": "التسجيل في كورس اللغة",
+      "stress": "SPRACH-kurs-an-mel-dung"
+    },
+    {
+      "word": "Wohnungssuche",
+      "parts": [
+        "Wohnung (شقة)",
+        "s",
+        "Suche (بحث)"
+      ],
+      "article": "die",
+      "ar": "البحث عن شقة",
+      "stress": "WOH-nungs-su-che"
+    },
+    {
+      "word": "Lebensmittelgeschäft",
+      "parts": [
+        "Leben (حياة)",
+        "Mittel (وسائل/غذاء)",
+        "Geschäft (متجر)"
+      ],
+      "article": "das",
+      "ar": "متجر مواد غذائية",
+      "stress": "LE-bens-mit-tel-ge-schäft"
+    },
+    {
+      "word": "Öffnungszeiten",
+      "parts": [
+        "Öffnung (فتح)",
+        "s",
+        "Zeiten (أوقات)"
+      ],
+      "article": "die (Pl)",
+      "ar": "مواعيد العمل",
+      "stress": "ÖFF-nungs-zei-ten"
+    },
+    {
+      "word": "Kundenservice",
+      "parts": [
+        "Kunden (عملاء)",
+        "Service (خدمة)"
+      ],
+      "article": "der",
+      "ar": "خدمة العملاء",
+      "stress": "KUN-den-ser-vice"
+    }
+  ],
+  "umgangssprache": [
+    {
+      "formal": "Ich habe keine Zeit.",
+      "street": "Ich hab keine Zeit.",
+      "ar": "معنديش وقت."
+    },
+    {
+      "formal": "Gehen wir heute ins Kino?",
+      "street": "Gehn wa heute ins Kino?",
+      "ar": "نروح السينما النهارده؟"
+    },
+    {
+      "formal": "Wie geht es dir?",
+      "street": "Wie geht's dir? / Alles klar?",
+      "ar": "عامل إيه؟ / كله تمام؟"
+    },
+    {
+      "formal": "Ich weiß es nicht.",
+      "street": "Keine Ahnung! / Ich weiß nich.",
+      "ar": "معرفش خالص!"
+    },
+    {
+      "formal": "Hast du eine Idee?",
+      "street": "Hast du ne Idee?",
+      "ar": "عندك فكرة؟"
+    },
+    {
+      "formal": "Das ist ein bisschen teuer.",
+      "street": "Das is n bisschen teuer.",
+      "ar": "ده غالي شوية."
+    },
+    {
+      "formal": "Wollen wir einen Kaffee trinken?",
+      "street": "Wollen wa nen Kaffee trinken?",
+      "ar": "تيجي نشرب قهوة؟"
+    },
+    {
+      "formal": "Das macht nichts.",
+      "street": "Kein Ding! / Passt schon!",
+      "ar": "ولا يهمك / مفيش مشكلة!"
+    },
+    {
+      "formal": "Ich habe das schon gemacht.",
+      "street": "Hab ich schon gemacht.",
+      "ar": "عملته خلاص."
+    },
+    {
+      "formal": "Komm einmal her!",
+      "street": "Komm mal her!",
+      "ar": "تعالى هنا ثانية!"
+    },
+    {
+      "formal": "Das ist wirklich toll!",
+      "street": "Das ist echt mega / krass!",
+      "ar": "ده جامد جداً!"
+    },
+    {
+      "formal": "Bis später!",
+      "street": "Bis gleich! / Bis dann!",
+      "ar": "أشوفك بعد شوية!"
+    }
+  ],
+  "articulation": [
+    {
+      "sound": "ü (über, Tür)",
+      "howAr": "ضمّ شفايفك كأنك هتقول (أو) بس انطق صوت (إي) بلسانك من جوه.",
+      "ex": "über, Tür, München, fünf"
+    },
+    {
+      "sound": "ö (schön, öffnen)",
+      "howAr": "ضمّ شفايفك كأنك هتقول (أو) بس انطق صوت (إيه) بلسانك.",
+      "ex": "schön, öffnen, zwölf, hören"
+    },
+    {
+      "sound": "ch — ich-Laut",
+      "howAr": "بعد (i, e, ä, ö, ü): ارفع وسط لسانك لسقف الحلق وانفخ هواء ناعم زي صوت هسهسة القطة (مش شين كاملة ولا خاء).",
+      "ex": "ich, Milch, sprechen, leicht"
+    },
+    {
+      "sound": "ch — ach-Laut",
+      "howAr": "بعد (a, o, u, au): انطقها حرف (خ) عربي واضح من آخر الحلق.",
+      "ex": "Buch, machen, Nacht, auch"
+    },
+    {
+      "sound": "r (rot vs. Mutter)",
+      "howAr": "في أول الكلمة بتتنطق غين خفيفة من الحلق (rot)، وفي آخر الكلمة بعد e بتتخفف لألف قصيرة (Mutter → Mutta).",
+      "ex": "rot, richtig, fahren, Mutter"
+    },
+    {
+      "sound": "z / tz (Zeit, Platz)",
+      "howAr": "دايماً بتتنطق (تس = ts) مش زين أبداً!",
+      "ex": "Zeit, Zug, Platz, zusammen"
+    }
+  ],
+  "zungenbrecher": [
+    {
+      "lvl": "A1",
+      "de": "Fischers Fritz fischt frische Fische.",
+      "ar": "فريتز الصياد يصطاد أسماكاً طازجة."
+    },
+    {
+      "lvl": "A1",
+      "de": "Zehn zahme Ziegen zogen zehn Zentner Zucker zum Zoo.",
+      "ar": "عشر ماعزات أليفة جرّت عشرة قناطير سكر إلى حديقة الحيوان."
+    },
+    {
+      "lvl": "A2",
+      "de": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+      "ar": "الكرنب الأحمر يبقى كرنباً وفستان العروس يبقى فستان عروس."
+    },
+    {
+      "lvl": "A2",
+      "de": "Zwischen zwei Zwetschgenzweigen sitzen zwei zwitschernde Schwalben.",
+      "ar": "بين غصني برقوق تجلس سنونوتان تزقزقان."
+    },
+    {
+      "lvl": "B1",
+      "de": "Der Cottbuser Postkutscher putzt den Cottbuser Postkutschkasten.",
+      "ar": "سائق عربة البريد ينظف صندوق العربة."
+    },
+    {
+      "lvl": "B1",
+      "de": "Wenn Fliegen hinter Fliegen fliegen, fliegen Fliegen Fliegen nach.",
+      "ar": "عندما تطير الذبابات خلف ذبابات، تطير الذبابات وراء الذبابات."
+    },
+    {
+      "lvl": "B2",
+      "de": "In Ulm, um Ulm und um Ulm herum.",
+      "ar": "في أولم وحول أولم وفي محيط أولم (تدريب حرف u و l)."
+    },
+    {
+      "lvl": "B2",
+      "de": "Schnecken erschrecken, wenn Schnecken an Schnecken schlecken.",
+      "ar": "القواقع تفزع عندما تلعق القواقع بعضها."
+    }
+  ],
+  "buchstabier": [
+    {
+      "ch": "A",
+      "word": "Anton"
+    },
+    {
+      "ch": "Ä",
+      "word": "Ärger"
+    },
+    {
+      "ch": "B",
+      "word": "Berta"
+    },
+    {
+      "ch": "C",
+      "word": "Cäsar"
+    },
+    {
+      "ch": "D",
+      "word": "Dora"
+    },
+    {
+      "ch": "E",
+      "word": "Emil"
+    },
+    {
+      "ch": "F",
+      "word": "Friedrich"
+    },
+    {
+      "ch": "G",
+      "word": "Gustav"
+    },
+    {
+      "ch": "H",
+      "word": "Heinrich"
+    },
+    {
+      "ch": "I",
+      "word": "Ida"
+    },
+    {
+      "ch": "J",
+      "word": "Julius"
+    },
+    {
+      "ch": "K",
+      "word": "Kaufmann"
+    },
+    {
+      "ch": "L",
+      "word": "Ludwig"
+    },
+    {
+      "ch": "M",
+      "word": "Martha"
+    },
+    {
+      "ch": "N",
+      "word": "Nordpol"
+    },
+    {
+      "ch": "O",
+      "word": "Otto"
+    },
+    {
+      "ch": "Ö",
+      "word": "Ökonom"
+    },
+    {
+      "ch": "P",
+      "word": "Paula"
+    },
+    {
+      "ch": "Q",
+      "word": "Quelle"
+    },
+    {
+      "ch": "R",
+      "word": "Richard"
+    },
+    {
+      "ch": "S",
+      "word": "Samuel"
+    },
+    {
+      "ch": "Sch",
+      "word": "Schule"
+    },
+    {
+      "ch": "ß",
+      "word": "Eszett"
+    },
+    {
+      "ch": "T",
+      "word": "Theodor"
+    },
+    {
+      "ch": "U",
+      "word": "Ulrich"
+    },
+    {
+      "ch": "Ü",
+      "word": "Übermut"
+    },
+    {
+      "ch": "V",
+      "word": "Viktor"
+    },
+    {
+      "ch": "W",
+      "word": "Wilhelm"
+    },
+    {
+      "ch": "X",
+      "word": "Xanthippe"
+    },
+    {
+      "ch": "Y",
+      "word": "Ypsilon"
+    },
+    {
+      "ch": "Z",
+      "word": "Zacharias"
+    }
+  ]
+}

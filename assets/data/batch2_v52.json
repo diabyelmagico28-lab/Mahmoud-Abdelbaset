@@ -1,0 +1,501 @@
+{
+  "streetGerman": [
+    {
+      "level": "A2",
+      "book": "Hast du Zeit?",
+      "street": "Haste Zeit?",
+      "ar": "عندك وقت؟",
+      "note": "الألمان بيدمجوا hast + du في كلمة واحدة: haste."
+    },
+    {
+      "level": "A2",
+      "book": "Willst du mitkommen?",
+      "street": "Willste mitkomm'n?",
+      "ar": "عايز تيجي معانا؟",
+      "note": "willst + du بتتنطق willste."
+    },
+    {
+      "level": "A2",
+      "book": "Kannst du mir helfen?",
+      "street": "Kannste mir helfen?",
+      "ar": "تقدر تساعدني؟",
+      "note": "kannst + du = kannste في الكلام السريع."
+    },
+    {
+      "level": "A2",
+      "book": "Gehen wir!",
+      "street": "Geh'n wa!",
+      "ar": "يلا بينا نمشي!",
+      "note": "في الشارع الألماني (خصوصاً برلين) wir بتتخفف لـ wa أو ma."
+    },
+    {
+      "level": "A2",
+      "book": "Ich habe keine Ahnung.",
+      "street": "Ich hab kein' Plan / keine Ahnung.",
+      "ar": "معنديش أي فكرة.",
+      "note": "حرف الـ e في آخر ich habe / ich mache بيتحذف دايماً في الكلام."
+    },
+    {
+      "level": "A2",
+      "book": "Ein bisschen",
+      "street": "'n bisschen",
+      "ar": "شوية صغيرين",
+      "note": "أداة ein بتتختصر لصوت n خفيف قبل الكلمة."
+    },
+    {
+      "level": "A2",
+      "book": "Eine Frage",
+      "street": "'ne Frage",
+      "ar": "سؤال واحد",
+      "note": "eine بتتختصر لـ 'ne في الكلام اليومي."
+    },
+    {
+      "level": "A2",
+      "book": "Einen Kaffee bitte.",
+      "street": "'nen Kaffee bitte.",
+      "ar": "قهوة لو سمحت.",
+      "note": "einen في حالة Akkusativ بتتختصر لـ 'nen."
+    },
+    {
+      "level": "A2",
+      "book": "Was ist denn los?",
+      "street": "Was'n los?",
+      "ar": "إيه اللي حاصل؟",
+      "note": "ist + denn بتندمج لصوت سريع: was'n."
+    },
+    {
+      "level": "A2",
+      "book": "Wie geht es dir?",
+      "street": "Wie geht's?",
+      "ar": "أخبارك إيه؟",
+      "note": "es بتندمج مع الفعل: geht's / gibt's / macht's."
+    },
+    {
+      "level": "A2",
+      "book": "Das ist mir egal.",
+      "street": "Is' mir egal.",
+      "ar": "مش فارقة معايا.",
+      "note": "Das ist بتتخفف لـ Is' في الكلام السريع."
+    },
+    {
+      "level": "A2",
+      "book": "Komm einmal her!",
+      "street": "Komm mal her!",
+      "ar": "تعالى هنا ثانية!",
+      "note": "einmal دايماً بتتقال mal في الشارع."
+    },
+    {
+      "level": "A2",
+      "book": "Ich weiß es nicht.",
+      "street": "Weiß ich nich' / Keine Ahnung.",
+      "ar": "مش عارف.",
+      "note": "حرف الـ t في آخر nicht بيقع كتير في النطق اليومي."
+    },
+    {
+      "level": "A2",
+      "book": "Guten Morgen!",
+      "street": "Morgen! / Moin!",
+      "ar": "صباح الخير!",
+      "note": "في شمال ألمانيا Moin بتتقال الصبح والليل."
+    },
+    {
+      "level": "A2",
+      "book": "Auf Wiedersehen!",
+      "street": "Tschüss! / Ciao! / Bis dann!",
+      "ar": "مع السلامة!",
+      "note": "Auf Wiedersehen رسمية، وفي الشارع بيقولوا Tschüss أو Bis dann."
+    },
+    {
+      "level": "B1",
+      "book": "Wir müssen jetzt gehen.",
+      "street": "Wir müss'n jetzt los.",
+      "ar": "لازم نمشي دلوقتي.",
+      "note": "los بتغني عن gehen في كلام الشارع (Ich muss los)."
+    },
+    {
+      "level": "B1",
+      "book": "Können wir das machen?",
+      "street": "Könn' wa das machen?",
+      "ar": "نقدر نعمل ده؟",
+      "note": "اختصار النهاية -en مع wir."
+    },
+    {
+      "level": "B1",
+      "book": "Darauf habe ich keine Lust.",
+      "street": "Da hab ich kein' Bock drauf.",
+      "ar": "ماليش مزاج لده خالص.",
+      "note": "Kein Bock أشهر تعبير شبابي لمعنى ماليش نفس."
+    },
+    {
+      "level": "B1",
+      "book": "Das ist sehr gut.",
+      "street": "Das is' mega / voll gut!",
+      "ar": "ده جامد جداً!",
+      "note": "الألمان بيستخدموا voll وmega بدل sehr في الكلام اليومي."
+    },
+    {
+      "level": "B1",
+      "book": "Ich bin sehr müde.",
+      "street": "Ich bin total platt / fertig.",
+      "ar": "أنا مقتول تعب / مهدود.",
+      "note": "platt أو fertig معناها تعبان على الآخر."
+    },
+    {
+      "level": "B1",
+      "book": "Warte einen Moment!",
+      "street": "Warte mal kurz!",
+      "ar": "استنى ثانية!",
+      "note": "mal kurz أخف وأشهر من einen Moment."
+    },
+    {
+      "level": "B1",
+      "book": "Das stimmt genau.",
+      "street": "Stimmt! / Voll!",
+      "ar": "صح بالظبط!",
+      "note": "اختصار Das stimmt لكلمة واحدة: Stimmt."
+    },
+    {
+      "level": "B1",
+      "book": "Was machst du heute?",
+      "street": "Was machste heute so?",
+      "ar": "هتعمل إيه النهارده؟",
+      "note": "كلمة so في آخر السؤال بتخليه ودود وطبيعي جداً."
+    },
+    {
+      "level": "B1",
+      "book": "Kommst du klar?",
+      "street": "Kommste klar?",
+      "ar": "أنت تمام / متصرف؟",
+      "note": "تعبير عملي جداً للسؤال هل حد محتاج مساعدة."
+    },
+    {
+      "level": "B1",
+      "book": "Ich habe es vergessen.",
+      "street": "Hab's voll verpeilt.",
+      "ar": "نسيتها خالص / راحت من بالي.",
+      "note": "verpeilen تعبير يومي شهير بمعنى ينسى أو يتلخبط."
+    },
+    {
+      "level": "B1",
+      "book": "Kein Problem!",
+      "street": "Kein Ding! / Alles gut!",
+      "ar": "ولا يهمك / عادي!",
+      "note": "Alles gut أشهر رد ألماني على الاعتذار أو الشكر."
+    },
+    {
+      "level": "B1",
+      "book": "Das ist mir zu teuer.",
+      "street": "Das is' mir echt zu teuer.",
+      "ar": "ده غالي عليا بجد.",
+      "note": "echt بتتقال كتير بمعنى بجد/فعلاً."
+    },
+    {
+      "level": "B1",
+      "book": "Gehört das dir?",
+      "street": "Is' das deins?",
+      "ar": "ده بتاعك؟",
+      "note": "أبسط وأسرع في الكلام اليومي."
+    },
+    {
+      "level": "B1",
+      "book": "Hör auf damit!",
+      "street": "Lass das! / Hör auf!",
+      "ar": "بطّل ده / كفاية!",
+      "note": "Lass das سريعة ومباشرة جداً."
+    },
+    {
+      "level": "B1",
+      "book": "Ich verstehe das nicht.",
+      "street": "Ich check das nich' / Ich raff das nich'.",
+      "ar": "مش فاهمها خالص.",
+      "note": "checken / raffen تعبيرات شبابية شائعة للفهم."
+    },
+    {
+      "level": "B2",
+      "book": "Das ist wirklich unglaublich.",
+      "street": "Das is' ja krass / der Hammer!",
+      "ar": "ده مش معقول / رهيب!",
+      "note": "krass بتتقال للدهشة سواء إيجابية أو سلبية."
+    },
+    {
+      "level": "B2",
+      "book": "Ich mache mir keine Sorgen.",
+      "street": "Ich mach mir da kein' Kopf.",
+      "ar": "مش شايل هم الموضوع.",
+      "note": "Mach dir keinen Kopf = متشيلش هم."
+    },
+    {
+      "level": "B2",
+      "book": "Das ergibt keinen Sinn.",
+      "street": "Das macht null Sinn.",
+      "ar": "ده مالوش أي معنى.",
+      "note": "null بتستخدم بدل kein للتأكيد القوي."
+    },
+    {
+      "level": "B2",
+      "book": "Wir können später darüber sprechen.",
+      "street": "Quatschen wa später drüber.",
+      "ar": "ندردش فيها بعدين.",
+      "note": "quatschen = يدردش، وdarüber بتتختصر لـ drüber."
+    },
+    {
+      "level": "B2",
+      "book": "Das nervt mich sehr.",
+      "street": "Das geht mir voll auf die Nerven.",
+      "ar": "الموضوع ده بيستفزني جداً.",
+      "note": "تعبير حيوي جداً في الكلام اليومي."
+    },
+    {
+      "level": "B2",
+      "book": "Es lohnt sich nicht.",
+      "street": "Bringt eh nix.",
+      "ar": "كده كده مالوش لازمة.",
+      "note": "eh = sowieso (كده كده)، وnix = nichts."
+    },
+    {
+      "level": "B2",
+      "book": "Warum bist du so gestresst?",
+      "street": "Warum machste dir so'n Stress?",
+      "ar": "ليه عامِل لنفسك التوتر ده كله؟",
+      "note": "so ein بتتختصر لـ so'n."
+    },
+    {
+      "level": "B2",
+      "book": "Ich bin gleich wieder da.",
+      "street": "Bin gleich wieder da.",
+      "ar": "راجع حالاً.",
+      "note": "حذف ich في بداية الجملة شائع جداً في الكلام السريع والرسائل."
+    },
+    {
+      "level": "B2",
+      "book": "Das war ein großer Fehler.",
+      "street": "Das war voll daneben.",
+      "ar": "ده كان غلط كبير / بره السياق تماماً.",
+      "note": "daneben = غير موفق أو غلط."
+    },
+    {
+      "level": "B2",
+      "book": "Ich bin einverstanden.",
+      "street": "Passt! / Deal! / Läuft!",
+      "ar": "تمام ماشي / اتفقنا!",
+      "note": "Passt وLäuft من أكتر الكلمات اللي هتسمعها يومياً في ألمانيا."
+    }
+  ],
+  "accentDrills": [
+    {
+      "title": "الفرق بين ü و u (الأوملاوت المضموم)",
+      "tipAr": "عشان تنطق ü صح: ضمّ شفايفك كأنك بتقول «أو» (u)، لكن انطق بلسانك صوت «إي» (i)! متخليهاش «يو» ولا «أو».",
+      "pairs": [
+        {
+          "a": "Mutter",
+          "b": "Mütter",
+          "ar": "أم ↔ أمهات"
+        },
+        {
+          "a": "Bruder",
+          "b": "Brüder",
+          "ar": "أخ ↔ إخوة"
+        },
+        {
+          "a": "Drucken",
+          "b": "Drücken",
+          "ar": "يطبع ↔ يضغط"
+        },
+        {
+          "a": "Zug",
+          "b": "Züge",
+          "ar": "قطار ↔ قطارات"
+        }
+      ],
+      "practiceSentence": "Mein Bruder drückt den grünen Knopf für die fünf Züge."
+    },
+    {
+      "title": "الفرق بين ö و o",
+      "tipAr": "ضمّ شفايفك على شكل دائرة (o)، وانطق بلسانك صوت «إيه» (e). الصوت ده مش موجود في العربي ومحتاج تدوير الشفايف.",
+      "pairs": [
+        {
+          "a": "schon",
+          "b": "schön",
+          "ar": "بالفعل ↔ جميل"
+        },
+        {
+          "a": "konnte",
+          "b": "könnte",
+          "ar": "استطاع ↔ يمكن أن"
+        },
+        {
+          "a": "Wort",
+          "b": "Wörter",
+          "ar": "كلمة ↔ كلمات"
+        },
+        {
+          "a": "horen",
+          "b": "hören",
+          "ar": "— ↔ يسمع"
+        }
+      ],
+      "practiceSentence": "Ich möchte heute zwölf schöne Wörter hören."
+    },
+    {
+      "title": "الفرق بين ich-Laut (خفيف) و ach-Laut (خ)",
+      "tipAr": "بعد a, o, u, au انطق ch زي حرف «خ» العربي (Buch, Nacht). بعد i, e, ä, ö, ü انطقها صوت هواء ناعم من وسط اللسان (قريب من «ش» خفيفة جداً لكن بدون ما تطبق شفايفك — زي ich, nicht, Milch).",
+      "pairs": [
+        {
+          "a": "Buch",
+          "b": "Bücher",
+          "ar": "كتاب (خ) ↔ كتب (خفيف)"
+        },
+        {
+          "a": "Nacht",
+          "b": "Nächte",
+          "ar": "ليلة (خ) ↔ ليالي (خفيف)"
+        },
+        {
+          "a": "doch",
+          "b": "dich",
+          "ar": "بلى (خ) ↔ إياك (خفيف)"
+        },
+        {
+          "a": "machen",
+          "b": "möchten",
+          "ar": "يفعل (خ) ↔ يريد (خفيف)"
+        }
+      ],
+      "practiceSentence": "Ich möchte heute Nacht ein gutes Buch lesen, nicht schlafen."
+    },
+    {
+      "title": "حرف R الألماني (الحلقي والخفيف)",
+      "tipAr": "في أول الكلمة أو قبل حرف متحرك: بيتنطق زي «غ» خفيفة جداً من آخر الحلق (Rot, Reise). في آخر الكلمة بعد حرف متحرك (زي Wasser, Mutter, wir): بيتحول لصوت «أ» خفيف جداً ومش بيتنطق راء عربية أبداً!",
+      "pairs": [
+        {
+          "a": "Wasser",
+          "b": "Wetter",
+          "ar": "ماء (فاسا) ↔ طقس (فيتا)"
+        },
+        {
+          "a": "Reise",
+          "b": "Brot",
+          "ar": "رحلة ↔ خبز"
+        },
+        {
+          "a": "hier",
+          "b": "vier",
+          "ar": "هنا (هيا) ↔ أربعة (فيا)"
+        },
+        {
+          "a": "Lehrer",
+          "b": "Vater",
+          "ar": "معلم ↔ أب"
+        }
+      ],
+      "practiceSentence": "Unser Lehrer trinkt morgens vier Gläser Wasser."
+    },
+    {
+      "title": "الفرق بين P (انفجاري بهواء) و B",
+      "tipAr": "في العربي مفيش P فكتير بننطقها B وده بيغير المعنى! حط ورقة قدام بقك — لما تنطق P لازم الورقة تتحرك من دفعة الهواء (Packen ≠ Backen).",
+      "pairs": [
+        {
+          "a": "Packen",
+          "b": "Backen",
+          "ar": "يحزم حقيبة ↔ يخبز"
+        },
+        {
+          "a": "Pass",
+          "b": "Bass",
+          "ar": "جواز سفر ↔ صوت جهير"
+        },
+        {
+          "a": "Pein",
+          "b": "Bein",
+          "ar": "ألم ↔ ساق"
+        },
+        {
+          "a": "Oper",
+          "b": "Ober",
+          "ar": "أوبرا ↔ نادل"
+        }
+      ],
+      "practiceSentence": "Peter packt seinen Pass und backt später Brot."
+    },
+    {
+      "title": "الفرق بين ei (آي) و ie (إي طويلة)",
+      "tipAr": "قاعدة ذهبية مستحيل تنساها: انطق دايماً الحرف التاني! في ei التاني i ← «آي» (mein = ماين). في ie التاني e ← «إي طويلة» (Bier = بيير).",
+      "pairs": [
+        {
+          "a": "Wein",
+          "b": "Wien",
+          "ar": "نبيذ (فاين) ↔ فيينا (فيين)"
+        },
+        {
+          "a": "leid",
+          "b": "Lied",
+          "ar": "أسف (لايد) ↔ أغنية (لييد)"
+        },
+        {
+          "a": "sein",
+          "b": "sie",
+          "ar": "يكون (زاين) ↔ هي (زيي)"
+        },
+        {
+          "a": "heißen",
+          "b": "hier",
+          "ar": "يُسمى (هايسن) ↔ هنا (هيير)"
+        }
+      ],
+      "practiceSentence": "Mein Freund spielt ein schönes Lied in Wien."
+    },
+    {
+      "title": "نطق sp و st في بداية الكلمة (شب / شت)",
+      "tipAr": "أي كلمة ألمانية تبدأ بـ sp أو st بتتنطق دايماً «شب» و«شت» (Sport = شبورت، Straße = شتراسه)، لكن لو جت في وسط أو آخر الكلمة بتتنطق س عادية (Gast = جاست).",
+      "pairs": [
+        {
+          "a": "Sport",
+          "b": "Sprache",
+          "ar": "رياضة (شبورت) ↔ لغة (شبراخه)"
+        },
+        {
+          "a": "Stadt",
+          "b": "Straße",
+          "ar": "مدينة (شتات) ↔ شارع (شتراسه)"
+        },
+        {
+          "a": "spielen",
+          "b": "sprechen",
+          "ar": "يلعب ↔ يتحدث"
+        },
+        {
+          "a": "stehen",
+          "b": "studieren",
+          "ar": "يقف ↔ يدرس"
+        }
+      ],
+      "practiceSentence": "Wir sprechen Deutsch und spielen Sport in der Stadt."
+    }
+  ],
+  "starterArticles": [
+    {
+      "level": "A2",
+      "title": "Warum das Fahrrad in Deutschland so beliebt ist",
+      "source": "DeutschMeister Kultur",
+      "body": "In vielen deutschen Städten fahren jeden Tag Millionen Menschen mit dem Fahrrad zur Arbeit oder zur Universität. Städte wie Münster, Freiburg und Berlin haben breite Fahrradwege. Das Fahrrad ist nicht nur gesund und umweltfreundlich, sondern oft auch schneller als das Auto im Berufsverkehr. Außerdem spart man viel Geld für Benzin und Parkplätze."
+    },
+    {
+      "level": "B1",
+      "title": "Pünktlichkeit und Termine im deutschen Alltag",
+      "source": "DeutschMeister Alltag",
+      "body": "Wer in Deutschland lebt, merkt schnell, wie wichtig Termine sind. Ob beim Arzt, beim Bürgeramt oder bei der Arbeit: Ohne einen festen Termin muss man oft lange warten. Wenn man sich um mehr als fünf Minuten verspätet, sollte man unbedingt kurz anrufen oder eine Nachricht schreiben. Pünktlichkeit gilt hier als Zeichen von Respekt gegenüber der Zeit anderer Menschen."
+    },
+    {
+      "level": "B1",
+      "title": "Pfandsystem: Warum leere Flaschen Geld wert sind",
+      "source": "DeutschMeister Umwelt",
+      "body": "In Deutschland wirft man Plastikflaschen und Dosen nicht einfach in den Müll. Beim Kauf bezahlt man ein Pfand von meistens 25 Cent pro Flasche. Später bringt man die leeren Flaschen zurück zum Supermarkt und steckt sie in den Pfandautomaten. Der Automat druckt einen Bon aus, den man direkt an der Kasse einlösen kann. So werden über 95 Prozent der Flaschen recycelt."
+    },
+    {
+      "level": "B2",
+      "title": "Homeoffice und Work-Life-Balance in modernen Firmen",
+      "source": "DeutschMeister Beruf",
+      "body": "Seit einigen Jahren hat sich die Arbeitswelt in Deutschland stark verändert. Viele Unternehmen bieten heute hybride Arbeitsmodelle an, bei denen Mitarbeitende zwei bis drei Tage pro Woche von zu Hause aus arbeiten können. Während Angestellte die gewonnene Flexibilität und den Wegfall langer Pendelzeiten schätzen, betonen Führungskräfte die Bedeutung persönlicher Begegnungen für den Teamgeist und die Kreativität."
+    }
+  ]
+}

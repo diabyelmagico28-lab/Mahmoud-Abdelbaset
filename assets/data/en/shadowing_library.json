@@ -1,0 +1,3352 @@
+[
+  {
+    "id": "tat_a1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Greetings & Everyday Phrases",
+    "titleDe": "Alltag & kurze Sätze",
+    "topic": "Short sentences for everyday conversation",
+    "durationSec": 66,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich wohne hier.",
+        "tr": "I live here.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34465.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34465.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/444985"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte beeil dich!",
+        "tr": "Please hurry up!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34977.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34977.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/454208"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wie geht es euch?",
+        "tr": "How are you all?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745154.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745154.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/901351"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Kannst du kommen?",
+        "tr": "Can you come?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69353.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69353.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1313789"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Komm bitte wieder.",
+        "tr": "Please come again.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69539.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314890"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte sag es mir.",
+        "tr": "Please tell me.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69487.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314661"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Bitte schau mich an.",
+        "tr": "Please look at me.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/46383.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/46383.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/876440"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Was ist mit morgen?",
+        "tr": "What about tomorrow?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70615.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1341999"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wie war deine Nacht?",
+        "tr": "How was your night?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70616.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1342000"
+      },
+      {
+        "s": 0,
+        "e": 1260,
+        "de": "Ich wohne in der Stadt.",
+        "tr": "I live in the city.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690564.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690564.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/931308"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich wohne auf dem Land.",
+        "tr": "I live in the countryside.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690565.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690565.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/942314"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich komme nach Hause.",
+        "tr": "I am coming home.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745442.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745442.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2661004"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Home, Food & Time",
+    "titleDe": "Zuhause, Essen & Zeit",
+    "topic": "Simple phrases about home, meals, and time",
+    "durationSec": 67,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Sie essen Äpfel.",
+        "tr": "They are eating apples.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34744.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34744.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450538"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich esse einen Apfel.",
+        "tr": "I am eating an apple.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690556.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690556.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/451361"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Räum den Tisch ab.",
+        "tr": "Clear the table.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34846.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34846.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/452677"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Lies dieses Buch.",
+        "tr": "Read this book.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/35258.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/35258.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/458605"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Dieses Buch ist neu.",
+        "tr": "This book is new.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/40357.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/40357.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/586952"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Das ist meine Küche.",
+        "tr": "This is my kitchen.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745091.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745091.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/613643"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wessen Zimmer ist das?",
+        "tr": "Whose room is this?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745081.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745081.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/516039"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Der Kaffee ist bitter.",
+        "tr": "The coffee is bitter.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690570.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690570.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1133943"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Das Essen ist kalt.",
+        "tr": "The food is cold.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69526.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69526.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314800"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Die Uhr geht falsch.",
+        "tr": "The clock is wrong.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/44127.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/44127.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/722071"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich habe morgen Nachmittag Zeit.",
+        "tr": "I have time tomorrow afternoon.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/633604"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Ich hatte Hunger.",
+        "tr": "I was hungry.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/45807.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/45807.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/837344"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Travel, Bus & Shopping",
+    "titleDe": "Reisen, Bus & Einkaufen",
+    "topic": "Getting around by bus/train and shopping questions",
+    "durationSec": 71,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Er kam mit dem Bus.",
+        "tr": "He came by bus.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69435.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69435.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314530"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ist das Frühstück im Preis enthalten?",
+        "tr": "Is breakfast included in the price?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745057.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745057.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/370210"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo kann ich es kaufen?",
+        "tr": "Where can I buy it?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745280.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745280.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1693831"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Verzeihung, was kosten diese hier?",
+        "tr": "Excuse me, how much are these?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745619.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745619.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3868186"
+      },
+      {
+        "s": 0,
+        "e": 1908,
+        "de": "Wie soll ich die Rückfahrt bezahlen?",
+        "tr": "How should I pay for the return trip?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694859.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694859.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361701"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Lass uns zusammen zum Bahnhof gehen.",
+        "tr": "Let's go to the train station together.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694909.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694909.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432430"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Wie oft kommt der Bus?",
+        "tr": "How often does the bus come?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695037.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695037.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220735"
+      },
+      {
+        "s": 0,
+        "e": 2916,
+        "de": "Hast du schonmal dein Gepäck am Flughafen verloren?",
+        "tr": "Have you ever lost your luggage at the airport?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746670.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746670.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220880"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Dieses Zimmer ist zu klein.",
+        "tr": "This room is too small.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8332795"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wo ist mein Ticket?",
+        "tr": "Where is my ticket?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698527.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698527.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333048"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Ich bin mit dem Zug gekommen.",
+        "tr": "I came by train.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698539.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8334945"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Von welchem Flughafen fliege ich ab?",
+        "tr": "Which airport do I depart from?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708173.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708173.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8360801"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Feelings, Health & Routine",
+    "titleDe": "Gefühle, Gesundheit & Alltag",
+    "topic": "Expressing feelings and daily activities",
+    "durationSec": 72,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Warum bist du so traurig?",
+        "tr": "Why are you so sad?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/518625"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ich habe ihn gestern getroffen.",
+        "tr": "I met him yesterday.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745087.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745087.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/562115"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich gehe nach dem Abendessen raus.",
+        "tr": "I am going out after dinner.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745141.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745141.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/790176"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Iss deine Suppe, bevor sie kalt wird.",
+        "tr": "Eat your soup before it gets cold.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745184.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745184.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1071851"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Nach dem Aufstehen bin ich schwimmen gegangen.",
+        "tr": "After waking up, I went swimming.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745208.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745208.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1248072"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Hab keine Angst, Fehler zu machen.",
+        "tr": "Don't be afraid to make mistakes.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745219.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745219.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1334417"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Das hier ist ein Krankenhaus.",
+        "tr": "This is a hospital.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745250.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745250.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1537613"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Hab keine Angst, Neues auszuprobieren.",
+        "tr": "Don't be afraid to try new things.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745320.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745320.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1913829"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ich würde jetzt gern schlafen gehen.",
+        "tr": "I would like to go to sleep now.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745344.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745344.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2044318"
+      },
+      {
+        "s": 0,
+        "e": 1764,
+        "de": "Wer hat diesen Kuchen gebacken?",
+        "tr": "Who baked this cake?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745464.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745464.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2876648"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Ich bin mit meinem Hund spazieren gegangen.",
+        "tr": "I went for a walk with my dog.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746171.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746171.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6945812"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Ich habe den ganzen Tag geschlafen.",
+        "tr": "I slept all day.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746218.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746218.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7289977"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "Work, Plans & Opinions",
+    "titleDe": "Arbeit, Pläne & Meinungen",
+    "topic": "Sharing opinions, reasons, and future plans",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 2700,
+        "de": "Würde es Sie stören, wenn ich den Fernseher leiser stelle?",
+        "tr": "Would you mind if I turned the TV down?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745181.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745181.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1030891"
+      },
+      {
+        "s": 0,
+        "e": 2340,
+        "de": "Bist du der Meinung, dass Englisch schwer ist?",
+        "tr": "Do you think that English is difficult?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745302.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745302.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1786259"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fürchte, dass Ihr Plan nicht funktionieren wird.",
+        "tr": "I am afraid that your plan will not work.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745829.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745829.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6487372"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich habe da drei Monate lang gearbeitet.",
+        "tr": "I worked there for three months.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745835.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745835.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6569366"
+      },
+      {
+        "s": 0,
+        "e": 2592,
+        "de": "Ich hab mich gefragt, was deine Meinung geändert hat.",
+        "tr": "I wondered what changed your mind.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746249.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746249.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337546"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fuhr nach Hause, weil es schon spät war.",
+        "tr": "I drove home because it was already late.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746263.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746263.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7345222"
+      },
+      {
+        "s": 0,
+        "e": 2196,
+        "de": "Ich wäre dir dankbar, wenn du das tätest.",
+        "tr": "I would be grateful if you did that.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746339.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746339.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7421859"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Es stört mich nicht, wenn du hier bleibst.",
+        "tr": "I don't mind if you stay here.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694929.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694929.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432510"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "Social Life & Helping Out",
+    "titleDe": "Gespräche & Miteinander",
+    "topic": "Connecting with people, helping, and meeting up",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3060,
+        "de": "Erfolg wird nicht notwendigerweise am Geld gemessen.",
+        "tr": "Success is not necessarily measured by money.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7706429"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Hast du die Lösung zu dem Problem gefunden.",
+        "tr": "Did you find the solution to the problem?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695083.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695083.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220876"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Stört es dich, wenn ich mit dir gehe?",
+        "tr": "Do you mind if I go with you?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695222.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695222.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237726"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Wo waren Sie im Frühling im Urlaub?",
+        "tr": "Where were you on vacation in the spring?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708129.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708129.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333284"
+      },
+      {
+        "s": 0,
+        "e": 2664,
+        "de": "Wenn du nicht zur Party gehen willst, musst du nicht.",
+        "tr": "If you don't want to go to the party, you don't have to.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745245.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745245.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1516383"
+      },
+      {
+        "s": 0,
+        "e": 2556,
+        "de": "Ich werde mich nach meiner Rückkehr mit ihm treffen.",
+        "tr": "I will meet with him after my return.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745387.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745387.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2251871"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich werde dir helfen, solang ich lebe.",
+        "tr": "I will help you as long as I live.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745487.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3028187"
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Real German Voices — Everyday Mix (1)",
+    "titleDe": "Alltagssätze von Muttersprachlern 1",
+    "topic": "Listening practice across natural German accents",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_1.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5105,
+        "de": "Kettenbriefe leite ich aus Prinzip nicht weiter.",
+        "tr": "I never forward chain letters on principle."
+      },
+      {
+        "s": 5105,
+        "e": 14293,
+        "de": "Plaaz besitzt einen Bahnhof an den Bahnstrecken Rostock–Neustrelitz und Plaaz–Güstrow.",
+        "tr": "Plaaz has a railway station on the Rostock–Neustrelitz and Plaaz–Güstrow lines."
+      },
+      {
+        "s": 14293,
+        "e": 19398,
+        "de": "Des Deutschen Volkes Edelstein.",
+        "tr": "The jewel of the German people."
+      },
+      {
+        "s": 19398,
+        "e": 25524,
+        "de": "Das war im September letzten Jahres.",
+        "tr": "That was in September last year."
+      },
+      {
+        "s": 25974,
+        "e": 28074,
+        "de": "Ach du Schreck!",
+        "tr": "Oh goodness! What a shock!"
+      },
+      {
+        "s": 28074,
+        "e": 30174,
+        "de": "Hilf mir mal.",
+        "tr": "Give me a hand for a moment."
+      },
+      {
+        "s": 30174,
+        "e": 34374,
+        "de": "Der Strahl wird in kleinste Partikel zerstäubt.",
+        "tr": "The jet is atomized into tiny particles."
+      },
+      {
+        "s": 37524,
+        "e": 43824,
+        "de": "Vor der Kirche befindet sich ein Taufstein, in den Menschendarstellungen und Symbole eingearbeitet sind.",
+        "tr": "In front of the church stands a baptismal font carved with human figures and symbols."
+      },
+      {
+        "s": 45924,
+        "e": 50286,
+        "de": "Eine entsprechende Satzung besteht beispielsweise in Lüneburg.",
+        "tr": "A similar regulation exists in Lüneburg, for example."
+      },
+      {
+        "s": 50736,
+        "e": 56796,
+        "de": "Dieser Anblick zog zahlreiche Neugierige an.",
+        "tr": "This sight attracted numerous curious onlookers."
+      },
+      {
+        "s": 56796,
+        "e": 62857,
+        "de": "In diesen drei Action-Filmen werden Themen des modernen organisierten Verbrechens behandelt.",
+        "tr": "These three action films deal with modern organized crime."
+      },
+      {
+        "s": 64877,
+        "e": 70937,
+        "de": "Fördern bedeutet natürlich auch immer eine gewisse finanzielle Unterstützung.",
+        "tr": "Supporting naturally always involves some financial backing too."
+      },
+      {
+        "s": 70937,
+        "e": 74978,
+        "de": "Was hat sich darüber hinaus verändert?",
+        "tr": "What else changed beyond that?"
+      },
+      {
+        "s": 76998,
+        "e": 80028,
+        "de": "Karim eröffnet.",
+        "tr": "Karim opens."
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Real German Voices — Everyday Mix (2)",
+    "titleDe": "Alltagssätze von Muttersprachlern 2",
+    "topic": "Varied topics spoken by German volunteers",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_2.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5189,
+        "de": "Wie lange ist der letzte Ölwechsel her?",
+        "tr": "How long ago was the last oil change?"
+      },
+      {
+        "s": 5189,
+        "e": 8302,
+        "de": "Keine Ahnung.",
+        "tr": "No idea."
+      },
+      {
+        "s": 8302,
+        "e": 16603,
+        "de": "Auch die am Platz liegende Kindertagesstätte trägt den Namen der beiden Kinder.",
+        "tr": "The daycare center on the square also bears the two children's names."
+      },
+      {
+        "s": 16603,
+        "e": 21792,
+        "de": "Zwei Softball-Spieler versuchen, einen Ball zu fangen.",
+        "tr": "Two softball players try to catch a ball."
+      },
+      {
+        "s": 22242,
+        "e": 26307,
+        "de": "Dieses Maß wird in Zoll angegeben.",
+        "tr": "This measurement is given in inches."
+      },
+      {
+        "s": 30372,
+        "e": 35454,
+        "de": "Aus den Prozessakten der Hexenverfolgung sind keine authentischen Rezepte bekannt.",
+        "tr": "No authentic recipes are known from those historical trial records."
+      },
+      {
+        "s": 37486,
+        "e": 42568,
+        "de": "Ein großer Teil der Conciergerie wird heute für die Pariser Gerichte genutzt.",
+        "tr": "A large part of the Conciergerie is used today by Paris courts."
+      },
+      {
+        "s": 45616,
+        "e": 48665,
+        "de": "Weshalb möchtest du nach Bergheim?",
+        "tr": "Why do you want to go to Bergheim?"
+      },
+      {
+        "s": 49681,
+        "e": 51714,
+        "de": "Auflage des Wettbewerbes.",
+        "tr": "Edition of the competition."
+      },
+      {
+        "s": 52164,
+        "e": 56364,
+        "de": "Alle Mitgliedstaaten profitieren direkt oder indirekt.",
+        "tr": "All member states benefit directly or indirectly."
+      },
+      {
+        "s": 57414,
+        "e": 62664,
+        "de": "Der Pfarrhof war von da an von Weltgeistlichen bewohnt.",
+        "tr": "From then on the rectory was inhabited by secular clergy."
+      },
+      {
+        "s": 63714,
+        "e": 66864,
+        "de": "Konstantinopel war die Hauptstadt des Byzantinischen Reichs.",
+        "tr": "Constantinople was the capital of the Byzantine Empire."
+      },
+      {
+        "s": 67914,
+        "e": 71064,
+        "de": "Sie muss Folge leisten.",
+        "tr": "She must comply."
+      },
+      {
+        "s": 72114,
+        "e": 79680,
+        "de": "Sie gehört der Verbandsgemeinde Südeifel an und liegt am Naturschutzgebiet Ourschleife-Falkenstein.",
+        "tr": "It belongs to the Südeifel municipality and lies next to the Ourschleife-Falkenstein nature reserve."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Authentic German — Society & Life (1)",
+    "titleDe": "Stimmen & Akzente 1",
+    "topic": "Intermediate sentences with authentic accents",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_1.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4200,
+        "de": "Macht euch nur darüber lustig.",
+        "tr": "Go ahead and make fun of it."
+      },
+      {
+        "s": 5250,
+        "e": 9450,
+        "de": "Abschließend möchte ich Ihnen gerne etwas sehr Wichtiges mitteilen.",
+        "tr": "Finally, I would like to tell you something very important."
+      },
+      {
+        "s": 10500,
+        "e": 16800,
+        "de": "Inhaltlich gesehen hat die Kommission noch eine Bringschuld.",
+        "tr": "In terms of content, the commission still owes a clear deliverable."
+      },
+      {
+        "s": 19950,
+        "e": 25524,
+        "de": "Dieses Rittergut wird heute für private Wohnzwecke genutzt.",
+        "tr": "This manor estate is used today as private housing."
+      },
+      {
+        "s": 25974,
+        "e": 33037,
+        "de": "Seine ersten vier Lebensjahre verbrachte er in seinem Geburtsort.",
+        "tr": "He spent his first four years of life in his birthplace."
+      },
+      {
+        "s": 33037,
+        "e": 39091,
+        "de": "Außerdem gibt es ein Röhrenwerk und Betriebe der Bauwirtschaft.",
+        "tr": "There is also a tube factory and construction businesses."
+      },
+      {
+        "s": 39091,
+        "e": 44136,
+        "de": "Die Romane erschienen im Kelter Verlag.",
+        "tr": "The novels were published by Kelter Verlag."
+      },
+      {
+        "s": 44136,
+        "e": 50190,
+        "de": "Er ist verheiratet und hat fünf Kinder.",
+        "tr": "He is married and has five children."
+      },
+      {
+        "s": 50640,
+        "e": 57821,
+        "de": "Nach nur ein paar gespielten Partien zog sich die Mannschaft aber vom Spielbetrieb zurück.",
+        "tr": "After only a few games played, however, the team withdrew from the league."
+      },
+      {
+        "s": 57821,
+        "e": 61924,
+        "de": "Ein Wal ist gestrandet.",
+        "tr": "A whale has beached."
+      },
+      {
+        "s": 61924,
+        "e": 67053,
+        "de": "Die Strichfarbe ist weiß.",
+        "tr": "The streak color is white."
+      },
+      {
+        "s": 67053,
+        "e": 71156,
+        "de": "Soweit zu dieser Sache!",
+        "tr": "So much for that matter!"
+      },
+      {
+        "s": 71156,
+        "e": 80388,
+        "de": "Es ist bedauerlich, wie viele Kinder beim Laternenumzug nur noch LED-Laternen tragen dürfen.",
+        "tr": "It is regrettable how many children may only carry LED lanterns in the lantern parade."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Authentic German — Society & Life (2)",
+    "titleDe": "Stimmen & Akzente 2",
+    "topic": "Training rhythm and natural word linking",
+    "durationSec": 81,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_2.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4945,
+        "de": "In geübter Hand sind die Risiken gering.",
+        "tr": "In skilled hands, the risks are low."
+      },
+      {
+        "s": 4945,
+        "e": 10879,
+        "de": "Außerdem wurde das Armaturenbrett komplett neu gestaltet.",
+        "tr": "The dashboard was also completely redesigned."
+      },
+      {
+        "s": 10879,
+        "e": 16812,
+        "de": "In Deutschland ist seine Verbreitung auf die Nordhälfte beschränkt.",
+        "tr": "In Germany, its distribution is limited to the northern half."
+      },
+      {
+        "s": 16812,
+        "e": 21757,
+        "de": "Was nicht passt, wird passend gemacht.",
+        "tr": "If it doesn't fit, we make it fit (German saying)."
+      },
+      {
+        "s": 21757,
+        "e": 28680,
+        "de": "Wegen Verstoßes gegen die Lizenzauflagen wurden dem Verein vier Punkte abgezogen.",
+        "tr": "Four points were deducted from the club for violating licensing conditions."
+      },
+      {
+        "s": 29130,
+        "e": 33330,
+        "de": "Insgesamt ist der Sound etwas zu basslastig.",
+        "tr": "Overall the sound is a bit too bass-heavy."
+      },
+      {
+        "s": 35430,
+        "e": 38580,
+        "de": "Wie ist die derzeitige Verkehrssituation?",
+        "tr": "How is the current traffic situation?"
+      },
+      {
+        "s": 40680,
+        "e": 44880,
+        "de": "Sein Vermögen vermachte er der Kirche zur Stiftung einer Vikarie.",
+        "tr": "He left his fortune to endow a local church position."
+      },
+      {
+        "s": 46980,
+        "e": 54390,
+        "de": "Vielleicht können Sie uns diese Frage am Ende der Aussprache beantworten.",
+        "tr": "Perhaps you can answer this question at the end of the discussion."
+      },
+      {
+        "s": 54840,
+        "e": 62945,
+        "de": "Der schmale Anbau im Westen hatte ein Giebeldach.",
+        "tr": "The narrow west annex had a gabled roof."
+      },
+      {
+        "s": 62945,
+        "e": 69023,
+        "de": "Hast du dein Ticket nach Görlitz schon gebucht?",
+        "tr": "Have you already booked your ticket to Görlitz?"
+      },
+      {
+        "s": 69023,
+        "e": 75102,
+        "de": "Da wird Rebecca sich aber freuen!",
+        "tr": "Rebecca will be so happy about that!"
+      },
+      {
+        "s": 75102,
+        "e": 81180,
+        "de": "Es entstand dadurch das Gefühl, dass die Gerechtigkeit niemals siegen könne.",
+        "tr": "This created the feeling that justice could never prevail."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Culture, Science & Media (1)",
+    "titleDe": "Flüssiges Deutsch 1",
+    "topic": "Diverse excerpts read by native speakers",
+    "durationSec": 85,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_1.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3150,
+        "de": "Wie blöd muss man sein?",
+        "tr": "How foolish can someone be?"
+      },
+      {
+        "s": 4200,
+        "e": 9450,
+        "de": "Ein Merkmal des Filmes ist, dass keiner der Charaktere beim Namen genannt wird.",
+        "tr": "One feature of the film is that none of the characters are called by name."
+      },
+      {
+        "s": 11550,
+        "e": 14700,
+        "de": "Ich werde Ihnen das sofort beweisen.",
+        "tr": "I will prove that to you right away."
+      },
+      {
+        "s": 15750,
+        "e": 18900,
+        "de": "Hast du noch eine Ersatzpatrone?",
+        "tr": "Do you still have a spare cartridge?"
+      },
+      {
+        "s": 21000,
+        "e": 23100,
+        "de": "Der einzige Unterschied ist die Dicke der Bauform.",
+        "tr": "The only difference is the thickness of the design."
+      },
+      {
+        "s": 24150,
+        "e": 28404,
+        "de": "Die unabhängige Jury kann sich dabei auch gegen die Vergabe eines Prädikats entscheiden.",
+        "tr": "The independent jury may also decide against awarding a distinction."
+      },
+      {
+        "s": 28854,
+        "e": 35005,
+        "de": "Meine Lieblingsfarbe ist schwarz, sagte Lola.",
+        "tr": "My favorite color is black, said Lola."
+      },
+      {
+        "s": 35005,
+        "e": 45256,
+        "de": "Nach dem Verlust dieser Funktion beschäftigten sich die Einwohner hauptsächlich mit Landwirtschaft.",
+        "tr": "After losing that role, the residents mainly turned to farming."
+      },
+      {
+        "s": 45256,
+        "e": 51407,
+        "de": "Sie wurde nach der Stadt Boise in Idaho benannt.",
+        "tr": "It was named after the city of Boise in Idaho."
+      },
+      {
+        "s": 51407,
+        "e": 57558,
+        "de": "Er arbeitete anschließend am Brookhaven National Laboratory.",
+        "tr": "He subsequently worked at Brookhaven National Laboratory."
+      },
+      {
+        "s": 58008,
+        "e": 63783,
+        "de": "Als Forscher hat er die Entwicklung der Psychiatrie stark beeinflusst.",
+        "tr": "As a researcher, he strongly influenced the development of psychiatry."
+      },
+      {
+        "s": 63783,
+        "e": 70083,
+        "de": "Wir werden in diese Debatte nicht erneut eintreten.",
+        "tr": "We will not re-enter this debate."
+      },
+      {
+        "s": 70083,
+        "e": 74808,
+        "de": "Auch Todesfälle in bislang unbestimmter Zahl sind vorgefallen.",
+        "tr": "Fatalities in an as-yet undetermined number have also occurred."
+      },
+      {
+        "s": 74808,
+        "e": 79533,
+        "de": "Im Winter wird Rugby Union gespielt, im Sommer Cricket.",
+        "tr": "Rugby union is played in winter, cricket in summer."
+      },
+      {
+        "s": 79533,
+        "e": 85356,
+        "de": "Er errang den ersten Platz in seiner Hubraumklasse.",
+        "tr": "He won first place in his engine displacement class."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Culture, Science & Media (2)",
+    "titleDe": "Flüssiges Deutsch 2",
+    "topic": "News and literary phrasing for listening fluency",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_2.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3053,
+        "de": "Der Datenschutz ist gewährleistet.",
+        "tr": "Data protection is guaranteed."
+      },
+      {
+        "s": 4071,
+        "e": 12213,
+        "de": "Die Frühjahrstagung des Rates hat das unter Beweis gestellt.",
+        "tr": "The council's spring session demonstrated that."
+      },
+      {
+        "s": 14249,
+        "e": 18320,
+        "de": "Aus dieser Ehe stammt die Schauspielerin und Sängerin Laura Schneiderhan.",
+        "tr": "The actress and singer Laura Schneiderhan comes from this marriage."
+      },
+      {
+        "s": 18320,
+        "e": 27480,
+        "de": "Laut Clamp dienen diese beiden Manga dazu, das gesamte Clamp-Universum zu verbinden.",
+        "tr": "According to Clamp, these two manga connect the entire Clamp universe."
+      },
+      {
+        "s": 27930,
+        "e": 34219,
+        "de": "„Dann kann er jetzt vergnügt sein und schnell laufen“, sagte Tante Dahlia lebhaft.",
+        "tr": "\"Then he can be cheerful now and run fast,\" Aunt Dahlia said brightly."
+      },
+      {
+        "s": 34219,
+        "e": 36315,
+        "de": "Müller, geboren.",
+        "tr": "Müller, by birth."
+      },
+      {
+        "s": 37363,
+        "e": 41556,
+        "de": "Sie liegt im Osten des Landes, an der Grenze zu Tansania.",
+        "tr": "It lies in the east of the country, on the border with Tanzania."
+      },
+      {
+        "s": 42604,
+        "e": 49941,
+        "de": "Zu seinen weiteren Aufgaben gehört die Abnahme von neu eingekauften oder geleasten Flugzeugen.",
+        "tr": "His other duties include accepting newly purchased or leased aircraft."
+      },
+      {
+        "s": 50989,
+        "e": 55182,
+        "de": "Der Standesbeamte war ein komischer Vogel.",
+        "tr": "The registrar was a funny character."
+      },
+      {
+        "s": 55632,
+        "e": 61564,
+        "de": "Polnische Armee sich westlich der Weichsel Brückenköpfe erkämpften.",
+        "tr": "Polish forces fought to hold bridgeheads west of the Vistula."
+      },
+      {
+        "s": 63542,
+        "e": 67497,
+        "de": "Sie sind heute noch in Kraft.",
+        "tr": "They are still in force today."
+      },
+      {
+        "s": 67497,
+        "e": 74418,
+        "de": "Der Tunnel ist der längste dieser Eisenbahnstrecke und bildet mit den zweithöchsten Punkt.",
+        "tr": "The tunnel is the longest on this rail line and forms one of its highest points."
+      },
+      {
+        "s": 78372,
+        "e": 83316,
+        "de": "Später übernahm die Stadt Heilbronn dies als offiziellen Namen.",
+        "tr": "Later the city of Heilbronn adopted this as its official name."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Advanced Accent Challenge (1)",
+    "titleDe": "Gesellschaft & Wissen 1",
+    "topic": "Complex clauses and advanced vocabulary at natural speed",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_1.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 8400,
+        "de": "Bei Siebmacher ist der Wappenschild waagrecht geteilt in Silber und Schwarz.",
+        "tr": "In Siebmacher's armorial, the coat of arms is divided horizontally into silver and black."
+      },
+      {
+        "s": 8400,
+        "e": 10500,
+        "de": "Das Attentat war stümperhaft geplant.",
+        "tr": "The plot was clumsily planned."
+      },
+      {
+        "s": 18900,
+        "e": 26268,
+        "de": "vier Er ist Mitglied des Landesvorstands im \"Team Stronach für Steiermark\".",
+        "tr": "Four: He is a member of the state executive of Team Stronach for Styria."
+      },
+      {
+        "s": 26718,
+        "e": 33679,
+        "de": "Dort existiert ein Vulkan, der Kahlberg, der kurz vor dem Ausbruch steht.",
+        "tr": "There is a volcano there, Mount Kahlberg, about to erupt."
+      },
+      {
+        "s": 33679,
+        "e": 39156,
+        "de": "Die Reaktion von weißem Phosphor mit Sauerstoff ist stark exotherm.",
+        "tr": "The reaction of white phosphorus with oxygen is strongly exothermic."
+      },
+      {
+        "s": 39917,
+        "e": 45014,
+        "de": "Drittens, die wichtige Frage der Einwanderung.",
+        "tr": "Thirdly, the important question of immigration."
+      },
+      {
+        "s": 48399,
+        "e": 53610,
+        "de": "Dieses Abkommen tritt mit seiner Unterschrift in Kraft.",
+        "tr": "This agreement enters into force upon signature."
+      },
+      {
+        "s": 54060,
+        "e": 65400,
+        "de": "Prägend für Marianne war die liebevolle, nicht autoritäre Erziehung durch ihre Eltern.",
+        "tr": "Shaping for Marianne was the loving, non-authoritarian upbringing by her parents."
+      },
+      {
+        "s": 65400,
+        "e": 74514,
+        "de": "Es gibt vier Staubblätter.",
+        "tr": "There are four stamens."
+      },
+      {
+        "s": 74514,
+        "e": 75900,
+        "de": "Die bundesdeutsche Anti-Atom-Bewegung erlebte in Brokdorf ihren unaufhaltsamen Aufstieg und ihre größten Niederlagen.",
+        "tr": "The West German anti-nuclear movement experienced both its rise and its greatest setbacks in Brokdorf."
+      },
+      {
+        "s": 75900,
+        "e": 83280,
+        "de": "Ein unbekannter Tatverdächtiger wird in seinem Wagen verfolgt.",
+        "tr": "An unknown suspect is being pursued in his car."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Advanced Accent Challenge (2)",
+    "titleDe": "Gesellschaft & Wissen 2",
+    "topic": "History, society, and descriptive German at full speed",
+    "durationSec": 82,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_2.mp3",
+    "speaker": "Mozilla Common Voice Volunteers",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 7140,
+        "de": "Joe meldet sich daraufhin freiwillig zur Armee.",
+        "tr": "Joe thereupon volunteers for military service."
+      },
+      {
+        "s": 7140,
+        "e": 12240,
+        "de": "Das kann nicht gehen.",
+        "tr": "That cannot work."
+      },
+      {
+        "s": 12240,
+        "e": 20400,
+        "de": "Ähnlich gefärbte Ziegen kommen auch im Piemont und im Hochsavoyen der französischen Alpen vor.",
+        "tr": "Similarly colored goats are also found in Piedmont and Haute-Savoie in the French Alps."
+      },
+      {
+        "s": 20400,
+        "e": 28560,
+        "de": "Sie trugen alle sowjetische Hoheitszeichen, als sie per Bahn im Reich eintrafen.",
+        "tr": "They all bore Soviet insignia when they arrived by rail."
+      },
+      {
+        "s": 29010,
+        "e": 35213,
+        "de": "Güngör ist verheiratet, hat ein Kind und wohnt in Bremen-Osterholz.",
+        "tr": "Güngör is married, has one child, and lives in Bremen-Osterholz."
+      },
+      {
+        "s": 35213,
+        "e": 42450,
+        "de": "Johann Carl entstammte der österreichischen Adelsfamilie Khevenhüller.",
+        "tr": "Johann Carl descended from the Austrian noble family Khevenhüller."
+      },
+      {
+        "s": 42450,
+        "e": 49687,
+        "de": "Überdeutlich wird dies bei jeder Form von Gewalt in der Pflege.",
+        "tr": "This becomes unmistakably clear with any form of mistreatment in care."
+      },
+      {
+        "s": 49687,
+        "e": 55890,
+        "de": "Gewerkschaften und Sozialdemokraten riefen erfolgreich zu großen Demonstrationen auf.",
+        "tr": "Trade unions and Social Democrats successfully called for major demonstrations."
+      },
+      {
+        "s": 56340,
+        "e": 61517,
+        "de": "Eislutscher sind viel leckerer als Eistüten.",
+        "tr": "Popsicles are much tastier than ice cream cones."
+      },
+      {
+        "s": 62552,
+        "e": 67729,
+        "de": "Seit ihrem achten Lebensjahr bekam sie Tanzunterricht.",
+        "tr": "Since age eight, she took dance lessons."
+      },
+      {
+        "s": 68764,
+        "e": 73941,
+        "de": "Wenn nicht, dann legt man sie irgendwo hin, wo Platz ist.",
+        "tr": "If not, you simply put it somewhere there is room."
+      },
+      {
+        "s": 74976,
+        "e": 82224,
+        "de": "Der Innenraum trägt eine flache Holzdecke, an der Nord- und Westwand sind Emporen angebracht.",
+        "tr": "The interior has a flat wooden ceiling, with galleries along the north and west walls."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Brothers Grimm: Sweet Porridge",
+    "titleDe": "Der süße Brei",
+    "topic": "A famous and charming German folk tale",
+    "durationSec": 100,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_103_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15400,
+        "e": 22800,
+        "de": "Es war einmal ein armes, frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen.",
+        "tr": "Once upon a time there was a poor, good girl who lived alone with her mother, and they had nothing left to eat."
+      },
+      {
+        "s": 22800,
+        "e": 31100,
+        "de": "Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen.",
+        "tr": "So the child went out into the forest and met an old woman who already knew her sorrow and gave her a little pot."
+      },
+      {
+        "s": 31100,
+        "e": 37000,
+        "de": "Zu dem sollte es sagen: „Töpfchen, koche!“, so kochte es guten, süßen Hirsebrei.",
+        "tr": "To it she was to say, \"Little pot, cook!\" and it would cook good, sweet millet porridge."
+      },
+      {
+        "s": 37000,
+        "e": 40700,
+        "de": "Und wenn es sagte: „Töpfchen, steh!“, so hörte es wieder auf zu kochen.",
+        "tr": "And when she said, \"Little pot, stop!\" it stopped cooking again."
+      },
+      {
+        "s": 40700,
+        "e": 49700,
+        "de": "Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, so oft sie wollten.",
+        "tr": "The girl brought the pot home to her mother, and now they were free from poverty and hunger and ate sweet porridge as often as they liked."
+      },
+      {
+        "s": 49700,
+        "e": 58600,
+        "de": "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche!“, da kocht es, und sie isst sich satt.",
+        "tr": "Once when the girl had gone out, the mother said, \"Little pot, cook!\" It cooked, and she ate her fill."
+      },
+      {
+        "s": 58600,
+        "e": 63900,
+        "de": "Nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.",
+        "tr": "Now she wants the little pot to stop, but she does not know the word."
+      },
+      {
+        "s": 63900,
+        "e": 68600,
+        "de": "Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immerzu.",
+        "tr": "So it keeps on cooking, and the porridge rises over the rim and keeps cooking continuously."
+      },
+      {
+        "s": 68600,
+        "e": 79900,
+        "de": "Die Küche und das ganze Haus voll, und das zweite Haus, und dann die Straße, als wollte es die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen.",
+        "tr": "The kitchen and the whole house filled up, then the next house, and the street, as if it wanted to feed the whole world, and nobody knew what to do."
+      },
+      {
+        "s": 79900,
+        "e": 89300,
+        "de": "Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh!“, da steht es und hört auf zu kochen.",
+        "tr": "Finally, when only a single house remained, the child came home and simply said, \"Little pot, stop!\" and it stopped cooking."
+      },
+      {
+        "s": 89300,
+        "e": 94200,
+        "de": "Und wer wieder in die Stadt wollte, der musste sich durchessen.",
+        "tr": "And whoever wanted to enter the town again had to eat their way through."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Brothers Grimm: The Ungrateful Son",
+    "titleDe": "Der undankbare Sohn",
+    "topic": "A short fable about gratitude toward parents",
+    "durationSec": 73,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_146_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16900,
+        "e": 23900,
+        "de": "Es saß einmal ein Mann mit seiner Frau vor der Haustür, und sie hatten ein gebratenes Huhn vor sich stehen und wollten das zusammen verzehren.",
+        "tr": "Once a man sat with his wife in front of their house door, and they had a roast chicken before them to eat together."
+      },
+      {
+        "s": 23900,
+        "e": 31600,
+        "de": "Da sah der Mann, wie sein alter Vater daherkam; geschwind nahm er das Huhn und versteckte es, weil er ihm davon nichts gönnte.",
+        "tr": "Then the man saw his old father coming; quickly he took the chicken and hid it, because he grudged him any share."
+      },
+      {
+        "s": 31600,
+        "e": 36000,
+        "de": "Der Alte kam, tat einen Trunk und ging fort.",
+        "tr": "The old man came, took a drink, and went away."
+      },
+      {
+        "s": 36000,
+        "e": 45100,
+        "de": "Nun wollte der Sohn das gebratene Huhn wieder auf den Tisch tragen; aber als er danach griff, war es eine große Kröte geworden, die sprang ihm ins Angesicht und saß da und ging nicht wieder weg.",
+        "tr": "Now the son went to bring the roast chicken back to the table, but when he reached for it, it had turned into a huge toad that jumped onto his face and would not leave."
+      },
+      {
+        "s": 45100,
+        "e": 54500,
+        "de": "Und wenn man sie wegtun wollte, sah sie ihn giftig an, als wollte sie ihm ins Angesicht springen, sodass keiner sie anzurühren getraute.",
+        "tr": "And whenever anyone tried to remove it, it glared poisonously as if to strike, so nobody dared touch it."
+      },
+      {
+        "s": 55500,
+        "e": 59700,
+        "de": "Und die Kröte musste der undankbare Sohn alle Tage füttern, sonst fraß sie ihm aus seinem eigenen Gesichte.",
+        "tr": "And the ungrateful son had to feed the toad every day, otherwise it bit at his own face."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Brothers Grimm: The Golden Key",
+    "titleDe": "Der goldene Schlüssel",
+    "topic": "A short, intriguing classic tale",
+    "durationSec": 85,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_201_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15900,
+        "e": 23400,
+        "de": "Zur Winterzeit, als einmal ein tiefer Schnee lag, musste ein armer Junge hinausgehen und Holz auf einem Schlitten holen.",
+        "tr": "In wintertime, when deep snow lay on the ground, a poor boy had to go out and fetch wood on a sled."
+      },
+      {
+        "s": 23400,
+        "e": 33500,
+        "de": "Wie er es nun zusammengesucht und aufgeladen hatte, wollte er, weil er so erfroren war, noch nicht nach Haus gehen, sondern erst Feuer anmachen und sich ein bisschen wärmen.",
+        "tr": "When he had gathered and loaded it, being so frozen, he did not want to go home yet, but first make a fire and warm himself a little."
+      },
+      {
+        "s": 33500,
+        "e": 40200,
+        "de": "Da scharrte er den Schnee weg, und wie er so den Erdboden aufräumte, fand er einen kleinen goldenen Schlüssel.",
+        "tr": "So he scraped away the snow, and as he cleared the ground, he found a small golden key."
+      },
+      {
+        "s": 40200,
+        "e": 47900,
+        "de": "Nun glaubte er, wo der Schlüssel wäre, müsste auch das Schloss dazu sein, grub in der Erde und fand ein eisernes Kästchen.",
+        "tr": "He believed that where the key was, the lock must also be; he dug into the earth and found a little iron chest."
+      },
+      {
+        "s": 47900,
+        "e": 54300,
+        "de": "„Wenn der Schlüssel nur passt!“, dachte er, „es sind gewiss kostbare Sachen in dem Kästchen.“",
+        "tr": "\"If only the key fits!\" he thought. \"There are certainly precious things inside the chest.\""
+      },
+      {
+        "s": 55300,
+        "e": 63900,
+        "de": "Er suchte, aber es war kein Schlüsselloch da; endlich entdeckte er eins, aber so klein, dass man es kaum sehen konnte.",
+        "tr": "He searched, but there was no keyhole; at last he discovered one, so tiny it could scarcely be seen."
+      },
+      {
+        "s": 63900,
+        "e": 67400,
+        "de": "Er probierte, und der Schlüssel passte glücklich.",
+        "tr": "He tried it, and luckily the key fit."
+      },
+      {
+        "s": 67400,
+        "e": 77800,
+        "de": "Da drehte er einmal herum, und nun müssen wir warten, bis er vollends aufgeschlossen und den Deckel aufgemacht hat; dann werden wir erfahren, was für wunderbare Sachen in dem Kästchen lagen.",
+        "tr": "Then he turned it once, and now we must wait until he has unlocked it completely and lifted the lid; then we shall learn what wonderful things lay inside."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Brothers Grimm: The Fox and the Geese",
+    "titleDe": "Der Fuchs und die Gänse",
+    "topic": "A witty tale with expressive dialogue",
+    "durationSec": 111,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_086_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16700,
+        "e": 23700,
+        "de": "Der Fuchs kam einmal auf eine Wiese, wo eine Herde schöner fetter Gänse saß; da lachte er und sprach:",
+        "tr": "The fox once came to a meadow where a flock of fine fat geese sat; he laughed and said:"
+      },
+      {
+        "s": 23700,
+        "e": 29700,
+        "de": "„Ich komme ja wie gerufen, ihr sitzt hübsch beisammen, so kann ich eine nach der anderen auffressen.“",
+        "tr": "\"I come right on cue! You sit neatly together, so I can eat you one after another.\""
+      },
+      {
+        "s": 29700,
+        "e": 35700,
+        "de": "Die Gänse gackerten vor Schrecken, sprangen auf, fingen an zu jammern und kläglich um ihr Leben zu bitten.",
+        "tr": "The geese cackled in terror, jumped up, began lamenting, and begged pitifully for their lives."
+      },
+      {
+        "s": 35700,
+        "e": 42700,
+        "de": "Der Fuchs aber wollte auf nichts hören und sprach: „Da ist keine Gnade, ihr müsst sterben.“",
+        "tr": "But the fox would listen to nothing and said, \"There is no mercy; you must die.\""
+      },
+      {
+        "s": 42700,
+        "e": 58700,
+        "de": "Endlich nahm sich eine ein Herz und sagte: „Sollen wir armen Gänse doch einmal unser jung frisch Leben lassen, so erzeige uns eine einzige Gnade und erlaube uns noch ein Gebet, damit wir nicht in unseren Sünden sterben.“",
+        "tr": "At last one took heart and said, \"If we poor geese must lose our young lives, show us one single grace and allow us one last prayer.\""
+      },
+      {
+        "s": 58700,
+        "e": 64700,
+        "de": "„Hernach wollen wir uns auch in eine Reihe stellen, damit du dir immer die fetteste aussuchen kannst.“",
+        "tr": "\"Afterwards we will even line up in a row so you can always pick the fattest one.\""
+      },
+      {
+        "s": 64700,
+        "e": 73700,
+        "de": "„Ja,“ sagte der Fuchs, „das ist billig und ist eine fromme Bitte. Betet, ich will so lange warten.“",
+        "tr": "\"Yes,\" said the fox, \"that is fair and a pious request. Pray; I will wait that long.\""
+      },
+      {
+        "s": 74700,
+        "e": 87700,
+        "de": "Also fing die erste ein recht langes Gebet an, immer „Ga! ga!“, und weil sie gar nicht aufhören wollte, wartete die zweite nicht, bis die Reihe an sie kam, sondern fing auch an: „Ga! ga!“",
+        "tr": "So the first began a very long prayer, always \"Ga! Ga!\", and as she would not stop, the second did not wait her turn but also began \"Ga! Ga!\""
+      },
+      {
+        "s": 89700,
+        "e": 101700,
+        "de": "Die dritte und vierte folgte ihr, und bald gackerten sie alle zusammen. Und wenn sie ausgebetet haben, soll das Märchen weitererzählt werden; sie beten aber alleweil noch immer fort.",
+        "tr": "The third and fourth followed, and soon they all cackled together. When they finish praying, the tale will continue — but they are still praying to this day!"
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Brothers Grimm: Choosing a Bride",
+    "titleDe": "Die Brautschau",
+    "topic": "A humorous story with rich vocabulary",
+    "durationSec": 81,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_156_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 12600,
+        "e": 27800,
+        "de": "Es war ein junger Hirt, der wollte gern heiraten und kannte drei Schwestern, davon war eine so schön wie die andere, dass ihm die Wahl schwer wurde und er sich nicht entschließen konnte, einer davon den Vorzug zu geben.",
+        "tr": "There was a young shepherd who wished to marry and knew three sisters, each as pretty as the other, so choosing was hard and he could not decide whom to prefer."
+      },
+      {
+        "s": 27800,
+        "e": 37800,
+        "de": "Da fragte er seine Mutter um Rat; die sprach: „Lad alle drei ein, und setz ihnen Käse vor, und hab acht, wie sie ihn anschneiden.“",
+        "tr": "So he asked his mother for advice; she said, \"Invite all three, set cheese before them, and watch how they cut it.\""
+      },
+      {
+        "s": 37800,
+        "e": 43300,
+        "de": "Das tat der Jüngling; die erste aber verschlang den Käse mit der Rinde.",
+        "tr": "The young man did so; the first devoured the cheese, rind and all."
+      },
+      {
+        "s": 43300,
+        "e": 53300,
+        "de": "Die zweite schnitt in der Hast die Rinde vom Käse ab, weil sie aber so hastig war, ließ sie noch viel Gutes daran und warf das mit weg.",
+        "tr": "The second hastily cut the rind off the cheese, and being in such a rush, left plenty of good cheese on it and threw that away too."
+      },
+      {
+        "s": 53300,
+        "e": 59300,
+        "de": "Die dritte schälte ordentlich die Rinde ab, nicht zu viel und nicht zu wenig.",
+        "tr": "The third neatly peeled off the rind, neither too much nor too little."
+      },
+      {
+        "s": 59300,
+        "e": 70800,
+        "de": "Der Hirt erzählte das alles seiner Mutter, da sprach sie: „Nimm die dritte zu deiner Frau.“ Das tat er und lebte zufrieden und glücklich mit ihr.",
+        "tr": "The shepherd told his mother all this, and she said, \"Take the third as your wife.\" He did so and lived happily and contentedly with her."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Brothers Grimm: The Ear of Corn",
+    "titleDe": "Die Kornähre",
+    "topic": "An expressive literary fable about gratitude",
+    "durationSec": 92,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_195_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 14400,
+        "e": 21400,
+        "de": "Vorzeiten, als Gott noch selbst auf Erden wandelte, da war die Fruchtbarkeit des Bodens viel größer, als sie jetzt ist.",
+        "tr": "Long ago, in olden times, the fertility of the soil was far greater than it is today."
+      },
+      {
+        "s": 21400,
+        "e": 29400,
+        "de": "Damals trugen die Ähren nicht fünfzig- oder sechzigfältig, sondern vier- bis fünfhundertfältig. Da wuchsen die Körner am Halm von unten bis oben hinauf.",
+        "tr": "Back then, the ears yielded not fifty- or sixtyfold, but four- to five-hundredfold, and grains grew all along the stalk from bottom to top."
+      },
+      {
+        "s": 29400,
+        "e": 39400,
+        "de": "So lang er war, so lang war auch die Ähre. Aber wie die Menschen sind, im Überfluss achten sie des Segens nicht mehr, werden gleichgültig und leichtsinnig.",
+        "tr": "As long as the stalk was, so long was the ear. But as people are, in abundance they stop valuing the blessing and grow careless."
+      },
+      {
+        "s": 39400,
+        "e": 47400,
+        "de": "Eines Tages ging eine Frau an einem Kornfeld vorbei, und ihr kleines Kind, das neben ihr sprang, fiel in eine Pfütze und beschmutzte sein Kleidchen.",
+        "tr": "One day a woman walked past a cornfield, and her little child, skipping beside her, fell into a puddle and soiled its little dress."
+      },
+      {
+        "s": 47400,
+        "e": 52400,
+        "de": "Da riss die Mutter eine Handvoll der schönen Ähren ab und reinigte ihm damit das Kleid.",
+        "tr": "So the mother tore off a handful of the fine ears and wiped the dress clean with them."
+      },
+      {
+        "s": 52400,
+        "e": 63400,
+        "de": "Als der Herr, der eben vorüberkam, das sah, zürnte er und sprach: „Fortan soll der Kornhalm keine Ähre mehr tragen; die Menschen sind der himmlischen Gabe nicht länger wert.“",
+        "tr": "Seeing this wasteful act, a stern judgment was spoken: henceforth the stalk should bear no grain at all, since people no longer valued the gift."
+      },
+      {
+        "s": 63400,
+        "e": 75400,
+        "de": "Die Umstehenden, die das hörten, erschraken, fielen auf die Knie und flehten, er möchte noch etwas an dem Halm stehen lassen: wenn sie es selbst auch nicht verdienten, doch der unschuldigen Hühner wegen, die sonst verhungern müssten.",
+        "tr": "The bystanders were terrified, fell to their knees, and begged that something remain on the stalk — if not for themselves, then for the innocent chickens that would otherwise starve."
+      },
+      {
+        "s": 75400,
+        "e": 84400,
+        "de": "Der Herr, der ihr Elend voraussah, erbarmte sich und gewährte die Bitte. Also blieb noch oben die Ähre übrig, wie sie jetzt wächst.",
+        "tr": "Mercy was shown and the plea was granted. Thus only the ear at the very top remained, just as it grows today."
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Coffee & Daily Food",
+    "titleDe": "Kaffee & Essen",
+    "topic": "Simple sentences for coffee and meals",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Einen Kaffee bitte!",
+        "tr": "One coffee, please!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103356.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2116041"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ist das Kaffee?",
+        "tr": "Is that coffee?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/203949.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/203949.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3374025"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Das ist Kaffee.",
+        "tr": "That is coffee.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690194.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690194.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320503"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Mögen Sie Kaffee?",
+        "tr": "Do you like coffee?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/165304.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/165304.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2739817"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Will jemand Kaffee?",
+        "tr": "Does anyone want coffee?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244939"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Wir trinken Kaffee.",
+        "tr": "We are drinking coffee.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690146.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690146.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320452"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Das harte Brot ist lecker.",
+        "tr": "The crusty bread is tasty.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690259.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690259.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320568"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich warte auf das Essen.",
+        "tr": "I am waiting for the food.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690354.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690354.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320674"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf das Frühstück.",
+        "tr": "I am waiting for breakfast.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690356.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320676"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du kannst hier nicht essen.",
+        "tr": "You cannot eat here.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745172.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745172.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/954887"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Family & Friends",
+    "titleDe": "Familie & Freunde",
+    "topic": "Talking about family, siblings and friends",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir sind Brüder.",
+        "tr": "We are brothers.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/79548.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/79548.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1789978"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Wir sind Freunde.",
+        "tr": "We are friends.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/194088.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/194088.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3208213"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wo ist mein Vater?",
+        "tr": "Where is my father?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/90239.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/90239.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1959338"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Wer ist dein Vater?",
+        "tr": "Who is your father?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745790.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745790.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6050308"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich will meine Mutter.",
+        "tr": "I want my mother.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746047.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746047.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6643491"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wir alle haben Familie.",
+        "tr": "We all have a family.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698449.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698449.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8328752"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich habe eine Schwester.",
+        "tr": "I have a sister.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745664.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745664.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4391672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Dieser Junge ist mein Sohn.",
+        "tr": "This boy is my son.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745689.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745689.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4778190"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Meine Eltern werden sich freuen.",
+        "tr": "My parents will be happy.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694779.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694779.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337548"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich will einen Freund haben.",
+        "tr": "I want to have a friend.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746234.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746234.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7319786"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Time, Clocks & Days",
+    "titleDe": "Uhrzeit & Tage",
+    "topic": "Everyday phrases about today, yesterday and tomorrow",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Ich mag Uhren.",
+        "tr": "I like clocks and watches.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745097.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745097.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/642470"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Es ist Morgen.",
+        "tr": "It is morning.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104711.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104711.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199020"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Er kommt morgen.",
+        "tr": "He is coming tomorrow.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/249367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/249367.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4177363"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich komme morgen.",
+        "tr": "I am coming tomorrow.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/221912.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/221912.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3680762"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Das ist meine Uhr.",
+        "tr": "This is my watch.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745345.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745345.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2051002"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Uhren messen Zeit.",
+        "tr": "Clocks measure time.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695338.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695338.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244906"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Heute ist Mittwoch.",
+        "tr": "Today is Wednesday.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104705.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104705.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199005"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Lies das heute Nacht.",
+        "tr": "Read this tonight.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695275.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695275.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8243105"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich hab dich gestern gesehen.",
+        "tr": "I saw you yesterday.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745229.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745229.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1345761"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Jeden Dienstag habe ich frei.",
+        "tr": "I am free every Tuesday.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694795.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694795.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361481"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "City, Directions & Car",
+    "titleDe": "Stadt & Unterwegs",
+    "topic": "Finding the station, streets and getting around",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Biege rechts ab!",
+        "tr": "Turn right!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103844.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103844.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2146687"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Das ist eine Straße.",
+        "tr": "That is a street.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690185.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690185.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320494"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich suche den Bahnhof.",
+        "tr": "I am looking for the train station.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690424.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690424.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320752"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich liebe meine Stadt.",
+        "tr": "I love my city.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698735.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698735.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358643"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Kommst du noch mit zum Bahnhof?",
+        "tr": "Are you coming with me to the station?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694935.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694935.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7457212"
+      },
+      {
+        "s": 0,
+        "e": 1980,
+        "de": "Das Buch ist links neben der Tasse.",
+        "tr": "The book is to the left of the cup.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694997.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694997.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7581373"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich bin in der Schule.",
+        "tr": "I am at school.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745996.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745996.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6626012"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich kam mit dem Auto.",
+        "tr": "I came by car.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644289"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich bin in meinem Auto.",
+        "tr": "I am in my car.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746119.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746119.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644710"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das ist ein gutes Auto.",
+        "tr": "That is a good car.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746140.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746140.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6645606"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "At the Doctor & Health",
+    "titleDe": "Beim Arzt & Gesundheit",
+    "topic": "Practical phrases for illness, fatigue and doctors",
+    "durationSec": 65,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Du bist der Arzt.",
+        "tr": "You are the doctor.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746776.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746776.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438033"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie sind der Arzt.",
+        "tr": "You are the doctor (formal).",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746778.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746778.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438035"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ist dein Vater Arzt?",
+        "tr": "Is your father a doctor?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/152139.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/152139.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2579963"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich bin seit Montag krank.",
+        "tr": "I have been sick since Monday.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220871"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Sie muss krank sein.",
+        "tr": "She must be sick.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/42207.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/42207.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/657351"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Er sieht gesund aus.",
+        "tr": "He looks healthy.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69516.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69516.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314719"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Hat sie noch Fieber?",
+        "tr": "Does she still have a fever?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745343.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745343.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2037478"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Ich bin nicht gesund.",
+        "tr": "I am not healthy.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694706.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694706.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3513315"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich bin zu müde.",
+        "tr": "I am too tired.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745615.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3857584"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wo ist der Arzt?",
+        "tr": "Where is the doctor?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/240360.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/240360.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3949547"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Shopping, Clothes & Routine",
+    "titleDe": "Einkaufen & Alltag",
+    "topic": "Phrases for clothing, money and daily habits",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1332,
+        "de": "Habe ich recht?",
+        "tr": "Am I right?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/88113.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/88113.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1935227"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie hatten recht.",
+        "tr": "You were right (formal).",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/112580.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/112580.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2244511"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du hattest recht.",
+        "tr": "You were right.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/171939.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/171939.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2911815"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Erledige es morgen!",
+        "tr": "Finish it tomorrow!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/81821.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/81821.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1851644"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Ich zog meine Schuhe aus.",
+        "tr": "I took off my shoes.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745248.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745248.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1523151"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich brauchte noch mehr Geld.",
+        "tr": "I needed even more money.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745808.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745808.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6323003"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Möchtest du dieses Hemd haben?",
+        "tr": "Would you like this shirt?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698721.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698721.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358513"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo sind die Schuhe?",
+        "tr": "Where are the shoes?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745039.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745039.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/353672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich habe das Frühstück ausgelassen.",
+        "tr": "I skipped breakfast.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745077.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745077.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450713"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich mag chinesisches Essen.",
+        "tr": "I like Chinese food.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745134.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745134.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/774160"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Home, Room & Garden",
+    "titleDe": "Haus & Zuhause",
+    "topic": "Describing rooms, furniture and habits at home",
+    "durationSec": 66,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Zieh die Uhr auf.",
+        "tr": "Wind up the clock.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745298.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745298.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1778990"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Er trinkt Kaffee.",
+        "tr": "He drinks coffee.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690616.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5185153"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Sie trinkt Kaffee.",
+        "tr": "She drinks coffee.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690617.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690617.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5206445"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Er sitzt auf dem Stuhl.",
+        "tr": "He is sitting on the chair.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690561.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690561.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/770125"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich mache nie mein Bett.",
+        "tr": "I never make my bed.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745405.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745405.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2356854"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich klingelte an der Tür.",
+        "tr": "I rang the doorbell.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745407.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745407.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2392653"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Ich habe die Fenster geöffnet.",
+        "tr": "I opened the windows.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746431.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746431.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7466831"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Garten ist voller Blumen.",
+        "tr": "The garden is full of flowers.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695221.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695221.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237723"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich lese oft im Bett.",
+        "tr": "I often read in bed.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746707.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746707.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244864"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das kleine Haus ist schön.",
+        "tr": "The small house is beautiful.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690255.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690255.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320564"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Messages, Waiting & Weather",
+    "titleDe": "Nachrichten & Warten",
+    "topic": "Key phrases for texting, waiting and daily updates",
+    "durationSec": 68,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich habe heute geweint.",
+        "tr": "I cried today.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746193.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746193.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7150894"
+      },
+      {
+        "s": 0,
+        "e": 2520,
+        "de": "Alle Zufahrtswege zum Bahnhof sind versperrt.",
+        "tr": "All access roads to the station are blocked.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694960.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694960.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7532434"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich warte auf deine Antwort.",
+        "tr": "I am waiting for your reply.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690586.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690586.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2509816"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Schreiben Sie mir eine Nachricht!",
+        "tr": "Write me a message!",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746575.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746575.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8060554"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir warten auf den Abflug.",
+        "tr": "We are waiting for departure.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690361.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690361.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320681"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wir warten auf die Ampel.",
+        "tr": "We are waiting at the traffic light.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320686"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf die Antwort.",
+        "tr": "I am waiting for the answer.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690367.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320687"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich will heute nicht gehen.",
+        "tr": "I do not want to go today.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695165.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695165.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237540"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Himmel ist heute bewölkt.",
+        "tr": "The sky is cloudy today.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694915.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694915.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432452"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Vielleicht brauche ich Hilfe.",
+        "tr": "Maybe I need help.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746583.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746583.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8072724"
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm: The Star Money",
+    "titleDe": "Die Sterntaler",
+    "topic": "Beloved classic tale of kindness and generosity",
+    "durationSec": 124,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_154_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein kleines Mädchen, dem war Vater und Mutter gestorben, und es war so arm, dass es kein Kämmerchen mehr hatte darin zu wohnen und kein Bettchen mehr darin zu schlafen.",
+        "tr": "Once there was a little girl whose father and mother had died, and she was so poor she had no room to live in and no bed to sleep in."
+      },
+      {
+        "s": 29000,
+        "e": 40000,
+        "de": "Es war aber gut und fromm. Und weil es so von aller Welt verlassen war, ging es im Vertrauen auf den lieben Gott hinaus ins Feld.",
+        "tr": "She was good and pious. Forsaken by all the world, she went out into the fields trusting in God."
+      },
+      {
+        "s": 40000,
+        "e": 52000,
+        "de": "Da begegnete ihm ein armer Mann, der sprach: „Ach, gib mir etwas zu essen, ich bin so hungrig.“ Es reichte ihm das ganze Stückchen Brot und sagte: „Gott segne dir’s“, und ging weiter.",
+        "tr": "A poor man met her and said: \"Please give me something to eat, I am so hungry.\" She gave him all her bread, said \"God bless it,\" and walked on."
+      },
+      {
+        "s": 52000,
+        "e": 65000,
+        "de": "Da kam ein Kind, das jammerte und sprach: „Es friert mich so an meinem Kopfe, schenk mir etwas, womit ich ihn bedecken kann.“ Da tat es seine Mütze ab und gab sie ihm.",
+        "tr": "Then a child came crying: \"My head is so cold, give me something to cover it.\" She took off her cap and gave it to him."
+      },
+      {
+        "s": 65000,
+        "e": 77000,
+        "de": "Und als es noch eine Weile gegangen war, kam wieder ein Kind und hatte kein Leibchen an und fror: da gab es ihm seins. Und noch weiter, da bat eins um ein Röcklein, das gab es auch von sich hin.",
+        "tr": "A little further on, another child was cold without a jacket, so she gave hers. Then another asked for a skirt, and she gave that too."
+      },
+      {
+        "s": 77000,
+        "e": 92000,
+        "de": "Endlich gelangte es in einen Wald, und es war schon dunkel geworden, da kam noch eins und bat um ein Hemdlein, und das fromme Mädchen zog das Hemd ab und gab es auch noch hin.",
+        "tr": "Finally she reached a forest at nightfall, where another child asked for a shirt, and the kind girl gave even that away."
+      },
+      {
+        "s": 92000,
+        "e": 108000,
+        "de": "Und wie es so stand und gar nichts mehr hatte, fielen auf einmal die Sterne vom Himmel, und waren lauter blanke Taler.",
+        "tr": "As she stood with nothing left at all, the stars suddenly fell from the sky as shining silver coins."
+      },
+      {
+        "s": 108000,
+        "e": 120000,
+        "de": "Da sammelte es sich die Taler hinein und war reich für sein Lebtag.",
+        "tr": "She gathered the coins together and was rich for the rest of her life."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm: Old Grandfather & Grandson",
+    "titleDe": "Der alte Großvater und der Enkel",
+    "topic": "Touching story about respecting elders",
+    "durationSec": 116,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_078_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.",
+        "tr": "There was once a very old man whose eyes had grown dim, his ears deaf, and his knees trembled."
+      },
+      {
+        "s": 29000,
+        "e": 42000,
+        "de": "Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch.",
+        "tr": "When he sat at the table and could scarcely hold a spoon, he spilled soup onto the tablecloth."
+      },
+      {
+        "s": 42000,
+        "e": 56000,
+        "de": "Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der alte Großvater hinter den Ofen in die Ecke setzen.",
+        "tr": "His son and his son's wife were disgusted, so the old grandfather had to sit in the corner behind the stove."
+      },
+      {
+        "s": 56000,
+        "e": 69000,
+        "de": "Sie gaben ihm sein Essen in ein irdenes Schüsselchen, und einmal fiel es ihm aus den zittrigen Händen und zerbrach.",
+        "tr": "They gave him food in a clay bowl, and once it slipped from his trembling hands and broke."
+      },
+      {
+        "s": 69000,
+        "e": 81000,
+        "de": "Da kauften sie ihm ein hölzernes Schüsselchen für ein paar Pfennige, daraus musste er essen.",
+        "tr": "So they bought him a cheap wooden bowl to eat from."
+      },
+      {
+        "s": 81000,
+        "e": 95000,
+        "de": "Eines Tages trug der kleine Enkel von vier Jahren kleine Brettlein zusammen. „Ich mache ein Tröglein“, sagte das Kind, „daraus sollen Vater und Mutter essen, wenn ich groß bin.“",
+        "tr": "One day the four-year-old grandson gathered small boards: \"I am making a little trough for Mother and Father to eat from when I grow up.\""
+      },
+      {
+        "s": 95000,
+        "e": 112000,
+        "de": "Da fingen Mann und Frau an zu weinen, holten den alten Großvater sofort an den Tisch und ließen ihn immer mitessen.",
+        "tr": "The husband and wife began to cry, brought the grandfather straight back to the table, and always let him eat with them."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm: The Fox and the Cat",
+    "titleDe": "Der Fuchs und die Katze",
+    "topic": "Witty fable contrasting humility and arrogance",
+    "durationSec": 128,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_075_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 28000,
+        "de": "Es trug sich zu, dass die Katze in einem Walde dem Herrn Fuchs begegnete, und sie sprach ihm freundlich zu: „Guten Tag, lieber Herr Fuchs, wie geht’s?“",
+        "tr": "It happened that a cat met Mr. Fox in a forest and spoke kindly: \"Good day, dear Mr. Fox, how are you?\""
+      },
+      {
+        "s": 28000,
+        "e": 44000,
+        "de": "Der Fuchs, alles Hochmutes voll, betrachtete die Katze von Kopf bis zu Füßen und wusste lange nicht, ob er eine Antwort geben sollte.",
+        "tr": "The proud fox looked the cat up and down and hesitated before bothering to answer."
+      },
+      {
+        "s": 44000,
+        "e": 61000,
+        "de": "Endlich sprach er: „Du armseliger Mäusejäger, was unterstehst du dich zu fragen? Wie viele Künste verstehst du denn?“",
+        "tr": "At last he said: \"You poor mouse-hunter, how dare you ask me? How many tricks do you know?\""
+      },
+      {
+        "s": 61000,
+        "e": 77000,
+        "de": "„Ich verstehe nur eine einzige“, antwortete bescheiden die Katze. „Wenn die Hunde hinter mir her sind, kann ich auf einen Baum springen und mich retten.“",
+        "tr": "\"I know only one,\" replied the cat modestly. \"When the hounds chase me, I can leap up a tree and save myself.\""
+      },
+      {
+        "s": 77000,
+        "e": 94000,
+        "de": "„Ist das alles?“, sagte der Fuchs. „Ich bin Herr über hundert Künste und habe überdies noch einen Sack voll Listen.“",
+        "tr": "\"Is that all?\" sneered the fox. \"I master a hundred arts and have a whole sack full of tricks besides.\""
+      },
+      {
+        "s": 94000,
+        "e": 111000,
+        "de": "Indem kam ein Jäger mit vier Hunden daher. Die Katze sprang behend auf einen Baum und verbarg sich im Laubwerk.",
+        "tr": "Just then a hunter arrived with four hounds. The cat leaped swiftly into a tree and hid in the leaves."
+      },
+      {
+        "s": 111000,
+        "e": 124000,
+        "de": "Aber die Hunde packten den Fuchs fest. „Ei, Herr Fuchs“, rief die Katze, „ihr bleibt mit euren hundert Künsten stecken!“",
+        "tr": "But the hounds seized the fox. \"Oh, Mr. Fox,\" called the cat, \"you are stuck with all your hundred tricks!\""
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm: The Three Sluggards",
+    "titleDe": "Die drei Faulen",
+    "topic": "Humorous tale about extreme laziness",
+    "durationSec": 106,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_151_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 27000,
+        "de": "Ein König hatte drei Söhne, die waren ihm alle gleich lieb, und er wusste nicht, welchen er zum König nach seinem Tode bestimmen sollte.",
+        "tr": "A king had three sons whom he loved equally, and he did not know which one should succeed him."
+      },
+      {
+        "s": 27000,
+        "e": 41000,
+        "de": "Als die Zeit kam, rief er sie vor sein Bett und sprach: „Welcher von euch der faulste ist, der soll nach mir König werden.“",
+        "tr": "When the time came, he called them and said: \"Whichever of you is the laziest shall become king after me.\""
+      },
+      {
+        "s": 41000,
+        "e": 56000,
+        "de": "Da sprach der älteste: „Vater, ich bin so faul: wenn ich schlafen will und mir ein Tropfen ins Auge fällt, mag ich es nicht zutun.“",
+        "tr": "The eldest said: \"Father, I am so lazy that when I want to sleep and a drop falls in my eye, I do not bother to close it.\""
+      },
+      {
+        "s": 56000,
+        "e": 72000,
+        "de": "Der zweite sprach: „Wenn ich beim Feuer sitze, lasse ich mir eher die Fersen verbrennen, ehe ich die Beine zurückziehe.“",
+        "tr": "The second said: \"When I sit by the fire, I would rather let my heels burn than pull my legs back.\""
+      },
+      {
+        "s": 72000,
+        "e": 88000,
+        "de": "Der dritte sprach: „Selbst mit einem scharfen Messer in der Hand würde ich mich eher aufhängen lassen, ehe ich den Strick zerschneide.“",
+        "tr": "The third said: \"Even with a sharp knife in my hand, I would rather be hanged than lift a hand to cut the rope.\""
+      },
+      {
+        "s": 88000,
+        "e": 102000,
+        "de": "Wie der Vater das hörte, sprach er: „Du hast es am weitesten gebracht und sollst der König sein.“",
+        "tr": "When the father heard that, he said: \"You have gone the furthest of all, and you shall be king.\""
+      }
+    ]
+  }
+]

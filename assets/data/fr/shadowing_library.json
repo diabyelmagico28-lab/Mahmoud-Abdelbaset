@@ -1,0 +1,3352 @@
+[
+  {
+    "id": "tat_a1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Salutations et phrases du quotidien",
+    "titleDe": "Alltag & kurze Sätze",
+    "topic": "Phrases courtes pour la conversation quotidienne",
+    "durationSec": 66,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich wohne hier.",
+        "tr": "J'habite ici.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34465.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34465.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/444985"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte beeil dich!",
+        "tr": "Dépêche-toi, s'il te plaît !",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34977.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34977.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/454208"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wie geht es euch?",
+        "tr": "Comment allez-vous ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745154.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745154.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/901351"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Kannst du kommen?",
+        "tr": "Peux-tu venir ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69353.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69353.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1313789"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Komm bitte wieder.",
+        "tr": "Reviens, s'il te plaît.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69539.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314890"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Bitte sag es mir.",
+        "tr": "Dis-le-moi, s'il te plaît.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69487.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314661"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Bitte schau mich an.",
+        "tr": "Regarde-moi, s'il te plaît.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/46383.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/46383.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/876440"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Was ist mit morgen?",
+        "tr": "Et demain ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70615.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1341999"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wie war deine Nacht?",
+        "tr": "Comment a été ta nuit ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/70616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/70616.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1342000"
+      },
+      {
+        "s": 0,
+        "e": 1260,
+        "de": "Ich wohne in der Stadt.",
+        "tr": "J'habite en ville.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690564.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690564.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/931308"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich wohne auf dem Land.",
+        "tr": "J'habite à la campagne.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690565.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690565.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/942314"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich komme nach Hause.",
+        "tr": "Je rentre à la maison.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745442.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745442.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2661004"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Maison, nourriture et temps",
+    "titleDe": "Zuhause, Essen & Zeit",
+    "topic": "Phrases simples sur la maison, les repas et l'heure",
+    "durationSec": 67,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Sie essen Äpfel.",
+        "tr": "Ils mangent des pommes.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34744.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34744.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450538"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Ich esse einen Apfel.",
+        "tr": "Je mange une pomme.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690556.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690556.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/451361"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Räum den Tisch ab.",
+        "tr": "Débarrasse la table.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/34846.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/34846.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/452677"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Lies dieses Buch.",
+        "tr": "Lis ce livre.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/35258.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/35258.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/458605"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Dieses Buch ist neu.",
+        "tr": "Ce livre est neuf.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/40357.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/40357.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/586952"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Das ist meine Küche.",
+        "tr": "C'est ma cuisine.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745091.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745091.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/613643"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wessen Zimmer ist das?",
+        "tr": "À qui est cette chambre ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745081.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745081.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/516039"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Der Kaffee ist bitter.",
+        "tr": "Le café est amer.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690570.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690570.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1133943"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Das Essen ist kalt.",
+        "tr": "La nourriture est froide.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69526.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69526.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314800"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Die Uhr geht falsch.",
+        "tr": "L'horloge est déréglée.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/44127.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/44127.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/722071"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich habe morgen Nachmittag Zeit.",
+        "tr": "J'ai du temps demain après-midi.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/633604"
+      },
+      {
+        "s": 0,
+        "e": 1512,
+        "de": "Ich hatte Hunger.",
+        "tr": "J'avais faim.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/45807.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/45807.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/837344"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Transports, achats et voyage",
+    "titleDe": "Reisen, Bus & Einkaufen",
+    "topic": "Se déplacer en bus/train et faire des achats",
+    "durationSec": 71,
+    "speaker": "Yeti • MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Er kam mit dem Bus.",
+        "tr": "Il est venu en bus.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69435.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69435.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314530"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ist das Frühstück im Preis enthalten?",
+        "tr": "Le petit-déjeuner est-il compris dans le prix ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745057.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745057.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/370210"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo kann ich es kaufen?",
+        "tr": "Où puis-je l'acheter ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745280.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745280.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1693831"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Verzeihung, was kosten diese hier?",
+        "tr": "Excusez-moi, combien coûtent ceux-ci ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745619.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745619.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3868186"
+      },
+      {
+        "s": 0,
+        "e": 1908,
+        "de": "Wie soll ich die Rückfahrt bezahlen?",
+        "tr": "Comment dois-je payer le retour ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694859.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694859.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361701"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Lass uns zusammen zum Bahnhof gehen.",
+        "tr": "Allons ensemble à la gare.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694909.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694909.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432430"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Wie oft kommt der Bus?",
+        "tr": "À quelle fréquence passe le bus ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695037.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695037.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220735"
+      },
+      {
+        "s": 0,
+        "e": 2916,
+        "de": "Hast du schonmal dein Gepäck am Flughafen verloren?",
+        "tr": "As-tu déjà perdu tes bagages à l'aéroport ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746670.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746670.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220880"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Dieses Zimmer ist zu klein.",
+        "tr": "Cette chambre est trop petite.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8332795"
+      },
+      {
+        "s": 0,
+        "e": 1368,
+        "de": "Wo ist mein Ticket?",
+        "tr": "Où est mon billet ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698527.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698527.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333048"
+      },
+      {
+        "s": 0,
+        "e": 1656,
+        "de": "Ich bin mit dem Zug gekommen.",
+        "tr": "Je suis venu en train.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698539.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698539.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8334945"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Von welchem Flughafen fliege ich ab?",
+        "tr": "De quel aéroport est-ce que je pars ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708173.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708173.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8360801"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Émotions, santé et routine",
+    "titleDe": "Gefühle, Gesundheit & Alltag",
+    "topic": "Exprimer ses émotions et ses activités quotidiennes",
+    "durationSec": 72,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Warum bist du so traurig?",
+        "tr": "Pourquoi es-tu si triste ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/518625"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ich habe ihn gestern getroffen.",
+        "tr": "Je l'ai rencontré hier.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745087.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745087.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/562115"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich gehe nach dem Abendessen raus.",
+        "tr": "Je sors après le dîner.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745141.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745141.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/790176"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Iss deine Suppe, bevor sie kalt wird.",
+        "tr": "Mange ta soupe avant qu'elle ne refroidisse.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745184.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745184.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1071851"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Nach dem Aufstehen bin ich schwimmen gegangen.",
+        "tr": "Après m'être levé, je suis allé nager.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745208.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745208.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1248072"
+      },
+      {
+        "s": 0,
+        "e": 2016,
+        "de": "Hab keine Angst, Fehler zu machen.",
+        "tr": "N'aie pas peur de faire des erreurs.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745219.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745219.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1334417"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Das hier ist ein Krankenhaus.",
+        "tr": "C'est un hôpital.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745250.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745250.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1537613"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Hab keine Angst, Neues auszuprobieren.",
+        "tr": "N'aie pas peur d'essayer de nouvelles choses.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745320.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745320.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1913829"
+      },
+      {
+        "s": 0,
+        "e": 2160,
+        "de": "Ich würde jetzt gern schlafen gehen.",
+        "tr": "J'aimerais aller dormir maintenant.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745344.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745344.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2044318"
+      },
+      {
+        "s": 0,
+        "e": 1764,
+        "de": "Wer hat diesen Kuchen gebacken?",
+        "tr": "Qui a fait ce gâteau ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745464.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745464.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2876648"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Ich bin mit meinem Hund spazieren gegangen.",
+        "tr": "Je suis allé promener mon chien.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746171.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746171.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6945812"
+      },
+      {
+        "s": 0,
+        "e": 2088,
+        "de": "Ich habe den ganzen Tag geschlafen.",
+        "tr": "J'ai dormi toute la journée.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746218.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746218.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7289977"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_1",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "Travail, projets et opinions",
+    "titleDe": "Arbeit, Pläne & Meinungen",
+    "topic": "Partager ses opinions, raisons et projets",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 2700,
+        "de": "Würde es Sie stören, wenn ich den Fernseher leiser stelle?",
+        "tr": "Cela vous dérangerait-il si je baissais la télévision ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745181.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745181.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1030891"
+      },
+      {
+        "s": 0,
+        "e": 2340,
+        "de": "Bist du der Meinung, dass Englisch schwer ist?",
+        "tr": "Penses-tu que l'anglais est difficile ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745302.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745302.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1786259"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fürchte, dass Ihr Plan nicht funktionieren wird.",
+        "tr": "Je crains que votre plan ne fonctionne pas.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745829.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745829.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6487372"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich habe da drei Monate lang gearbeitet.",
+        "tr": "J'y ai travaillé pendant trois mois.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745835.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745835.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6569366"
+      },
+      {
+        "s": 0,
+        "e": 2592,
+        "de": "Ich hab mich gefragt, was deine Meinung geändert hat.",
+        "tr": "Je me demandais ce qui t'avait fait changer d'avis.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746249.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746249.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337546"
+      },
+      {
+        "s": 0,
+        "e": 2304,
+        "de": "Ich fuhr nach Hause, weil es schon spät war.",
+        "tr": "Je suis rentré en voiture parce qu'il était déjà tard.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746263.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746263.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7345222"
+      },
+      {
+        "s": 0,
+        "e": 2196,
+        "de": "Ich wäre dir dankbar, wenn du das tätest.",
+        "tr": "Je te serais reconnaissant si tu faisais cela.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746339.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746339.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7421859"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Es stört mich nicht, wenn du hier bleibst.",
+        "tr": "Cela ne me dérange pas si tu restes ici.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694929.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694929.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432510"
+      }
+    ]
+  },
+  {
+    "id": "tat_b1_2",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "B1",
+    "title": "Vie sociale et entraide",
+    "titleDe": "Gespräche & Miteinander",
+    "topic": "Communiquer, aider et se retrouver",
+    "durationSec": 62,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3060,
+        "de": "Erfolg wird nicht notwendigerweise am Geld gemessen.",
+        "tr": "La réussite ne se mesure pas forcément à l'argent.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746502.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746502.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7706429"
+      },
+      {
+        "s": 0,
+        "e": 2268,
+        "de": "Hast du die Lösung zu dem Problem gefunden.",
+        "tr": "As-tu trouvé la solution au problème ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695083.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695083.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220876"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Stört es dich, wenn ich mit dir gehe?",
+        "tr": "Ça te dérange si je viens avec toi ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695222.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695222.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237726"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Wo waren Sie im Frühling im Urlaub?",
+        "tr": "Où étiez-vous en vacances au printemps ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/708129.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/708129.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8333284"
+      },
+      {
+        "s": 0,
+        "e": 2664,
+        "de": "Wenn du nicht zur Party gehen willst, musst du nicht.",
+        "tr": "Si tu ne veux pas aller à la fête, tu n'es pas obligé.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745245.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745245.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1516383"
+      },
+      {
+        "s": 0,
+        "e": 2556,
+        "de": "Ich werde mich nach meiner Rückkehr mit ihm treffen.",
+        "tr": "Je le rencontrerai après mon retour.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745387.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745387.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2251871"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich werde dir helfen, solang ich lebe.",
+        "tr": "Je t'aiderai tant que je vivrai.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745487.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745487.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3028187"
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Vraies voix allemandes — Mélange quotidien (1)",
+    "titleDe": "Alltagssätze von Muttersprachlern 1",
+    "topic": "Entraînement d'écoute sur des accents allemands naturels",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_1.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5105,
+        "de": "Kettenbriefe leite ich aus Prinzip nicht weiter.",
+        "tr": "Je ne transfère jamais les chaînes de lettres par principe."
+      },
+      {
+        "s": 5105,
+        "e": 14293,
+        "de": "Plaaz besitzt einen Bahnhof an den Bahnstrecken Rostock–Neustrelitz und Plaaz–Güstrow.",
+        "tr": "Plaaz possède une gare sur les lignes Rostock–Neustrelitz et Plaaz–Güstrow."
+      },
+      {
+        "s": 14293,
+        "e": 19398,
+        "de": "Des Deutschen Volkes Edelstein.",
+        "tr": "Le joyau du peuple allemand."
+      },
+      {
+        "s": 19398,
+        "e": 25524,
+        "de": "Das war im September letzten Jahres.",
+        "tr": "C'était en septembre de l'année dernière."
+      },
+      {
+        "s": 25974,
+        "e": 28074,
+        "de": "Ach du Schreck!",
+        "tr": "Oh là là, quelle frayeur !"
+      },
+      {
+        "s": 28074,
+        "e": 30174,
+        "de": "Hilf mir mal.",
+        "tr": "Aide-moi un instant."
+      },
+      {
+        "s": 30174,
+        "e": 34374,
+        "de": "Der Strahl wird in kleinste Partikel zerstäubt.",
+        "tr": "Le jet est pulvérisé en minuscules particules."
+      },
+      {
+        "s": 37524,
+        "e": 43824,
+        "de": "Vor der Kirche befindet sich ein Taufstein, in den Menschendarstellungen und Symbole eingearbeitet sind.",
+        "tr": "Devant l'église se trouve un baptistère orné de figures humaines et de symboles."
+      },
+      {
+        "s": 45924,
+        "e": 50286,
+        "de": "Eine entsprechende Satzung besteht beispielsweise in Lüneburg.",
+        "tr": "Un règlement similaire existe par exemple à Lunebourg."
+      },
+      {
+        "s": 50736,
+        "e": 56796,
+        "de": "Dieser Anblick zog zahlreiche Neugierige an.",
+        "tr": "Ce spectacle a attiré de nombreux curieux."
+      },
+      {
+        "s": 56796,
+        "e": 62857,
+        "de": "In diesen drei Action-Filmen werden Themen des modernen organisierten Verbrechens behandelt.",
+        "tr": "Ces trois films d'action abordent le crime organisé moderne."
+      },
+      {
+        "s": 64877,
+        "e": 70937,
+        "de": "Fördern bedeutet natürlich auch immer eine gewisse finanzielle Unterstützung.",
+        "tr": "Soutenir implique naturellement toujours un certain appui financier."
+      },
+      {
+        "s": 70937,
+        "e": 74978,
+        "de": "Was hat sich darüber hinaus verändert?",
+        "tr": "Qu'est-ce qui a changé d'autre au-delà de cela ?"
+      },
+      {
+        "s": 76998,
+        "e": 80028,
+        "de": "Karim eröffnet.",
+        "tr": "Karim ouvre la séance."
+      }
+    ]
+  },
+  {
+    "id": "cv_a1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "A2",
+    "title": "Vraies voix allemandes — Mélange quotidien (2)",
+    "titleDe": "Alltagssätze von Muttersprachlern 2",
+    "topic": "Sujets variés lus par des bénévoles allemands",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a1_2.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 5189,
+        "de": "Wie lange ist der letzte Ölwechsel her?",
+        "tr": "À quand remonte la dernière vidange ?"
+      },
+      {
+        "s": 5189,
+        "e": 8302,
+        "de": "Keine Ahnung.",
+        "tr": "Aucune idée."
+      },
+      {
+        "s": 8302,
+        "e": 16603,
+        "de": "Auch die am Platz liegende Kindertagesstätte trägt den Namen der beiden Kinder.",
+        "tr": "La crèche située sur la place porte aussi le nom des deux enfants."
+      },
+      {
+        "s": 16603,
+        "e": 21792,
+        "de": "Zwei Softball-Spieler versuchen, einen Ball zu fangen.",
+        "tr": "Deux joueurs de softball essaient d'attraper une balle."
+      },
+      {
+        "s": 22242,
+        "e": 26307,
+        "de": "Dieses Maß wird in Zoll angegeben.",
+        "tr": "Cette mesure est indiquée en pouces."
+      },
+      {
+        "s": 30372,
+        "e": 35454,
+        "de": "Aus den Prozessakten der Hexenverfolgung sind keine authentischen Rezepte bekannt.",
+        "tr": "Aucune recette authentique n'est connue à partir de ces archives judiciaires."
+      },
+      {
+        "s": 37486,
+        "e": 42568,
+        "de": "Ein großer Teil der Conciergerie wird heute für die Pariser Gerichte genutzt.",
+        "tr": "Une grande partie de la Conciergerie sert aujourd'hui aux tribunaux de Paris."
+      },
+      {
+        "s": 45616,
+        "e": 48665,
+        "de": "Weshalb möchtest du nach Bergheim?",
+        "tr": "Pourquoi veux-tu aller à Bergheim ?"
+      },
+      {
+        "s": 49681,
+        "e": 51714,
+        "de": "Auflage des Wettbewerbes.",
+        "tr": "Édition de la compétition."
+      },
+      {
+        "s": 52164,
+        "e": 56364,
+        "de": "Alle Mitgliedstaaten profitieren direkt oder indirekt.",
+        "tr": "Tous les États membres en bénéficient directement ou indirectement."
+      },
+      {
+        "s": 57414,
+        "e": 62664,
+        "de": "Der Pfarrhof war von da an von Weltgeistlichen bewohnt.",
+        "tr": "À partir de là, le presbytère fut habité par le clergé séculier."
+      },
+      {
+        "s": 63714,
+        "e": 66864,
+        "de": "Konstantinopel war die Hauptstadt des Byzantinischen Reichs.",
+        "tr": "Constantinople était la capitale de l'Empire byzantin."
+      },
+      {
+        "s": 67914,
+        "e": 71064,
+        "de": "Sie muss Folge leisten.",
+        "tr": "Elle doit obtempérer."
+      },
+      {
+        "s": 72114,
+        "e": 79680,
+        "de": "Sie gehört der Verbandsgemeinde Südeifel an und liegt am Naturschutzgebiet Ourschleife-Falkenstein.",
+        "tr": "Elle appartient à la commune de Südeifel et jouxte la réserve naturelle d'Ourschleife-Falkenstein."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Allemand authentique — Société et vie (1)",
+    "titleDe": "Stimmen & Akzente 1",
+    "topic": "Phrases intermédiaires aux accents authentiques",
+    "durationSec": 80,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_1.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4200,
+        "de": "Macht euch nur darüber lustig.",
+        "tr": "Allez-y, moquez-vous-en donc."
+      },
+      {
+        "s": 5250,
+        "e": 9450,
+        "de": "Abschließend möchte ich Ihnen gerne etwas sehr Wichtiges mitteilen.",
+        "tr": "Pour conclure, j'aimerais vous communiquer quelque chose de très important."
+      },
+      {
+        "s": 10500,
+        "e": 16800,
+        "de": "Inhaltlich gesehen hat die Kommission noch eine Bringschuld.",
+        "tr": "Sur le fond, la commission doit encore fournir des réponses."
+      },
+      {
+        "s": 19950,
+        "e": 25524,
+        "de": "Dieses Rittergut wird heute für private Wohnzwecke genutzt.",
+        "tr": "Ce domaine sert aujourd'hui de résidence privée."
+      },
+      {
+        "s": 25974,
+        "e": 33037,
+        "de": "Seine ersten vier Lebensjahre verbrachte er in seinem Geburtsort.",
+        "tr": "Il passa ses quatre premières années dans son lieu de naissance."
+      },
+      {
+        "s": 33037,
+        "e": 39091,
+        "de": "Außerdem gibt es ein Röhrenwerk und Betriebe der Bauwirtschaft.",
+        "tr": "Il y a aussi une usine de tubes et des entreprises du bâtiment."
+      },
+      {
+        "s": 39091,
+        "e": 44136,
+        "de": "Die Romane erschienen im Kelter Verlag.",
+        "tr": "Les romans sont parus aux éditions Kelter."
+      },
+      {
+        "s": 44136,
+        "e": 50190,
+        "de": "Er ist verheiratet und hat fünf Kinder.",
+        "tr": "Il est marié et a cinq enfants."
+      },
+      {
+        "s": 50640,
+        "e": 57821,
+        "de": "Nach nur ein paar gespielten Partien zog sich die Mannschaft aber vom Spielbetrieb zurück.",
+        "tr": "Mais après seulement quelques matchs, l'équipe se retira de la compétition."
+      },
+      {
+        "s": 57821,
+        "e": 61924,
+        "de": "Ein Wal ist gestrandet.",
+        "tr": "Une baleine s'est échouée."
+      },
+      {
+        "s": 61924,
+        "e": 67053,
+        "de": "Die Strichfarbe ist weiß.",
+        "tr": "La couleur du trait est blanche."
+      },
+      {
+        "s": 67053,
+        "e": 71156,
+        "de": "Soweit zu dieser Sache!",
+        "tr": "Voilà pour cette affaire !"
+      },
+      {
+        "s": 71156,
+        "e": 80388,
+        "de": "Es ist bedauerlich, wie viele Kinder beim Laternenumzug nur noch LED-Laternen tragen dürfen.",
+        "tr": "Il est regrettable que tant d'enfants ne puissent plus porter que des lanternes LED lors du défilé."
+      }
+    ]
+  },
+  {
+    "id": "cv_a2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Allemand authentique — Société et vie (2)",
+    "titleDe": "Stimmen & Akzente 2",
+    "topic": "Travail du rythme et des liaisons naturelles",
+    "durationSec": 81,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_a2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_a2_2.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 4945,
+        "de": "In geübter Hand sind die Risiken gering.",
+        "tr": "Entre des mains exercées, les risques sont faibles."
+      },
+      {
+        "s": 4945,
+        "e": 10879,
+        "de": "Außerdem wurde das Armaturenbrett komplett neu gestaltet.",
+        "tr": "Le tableau de bord a également été entièrement repensé."
+      },
+      {
+        "s": 10879,
+        "e": 16812,
+        "de": "In Deutschland ist seine Verbreitung auf die Nordhälfte beschränkt.",
+        "tr": "En Allemagne, sa présence se limite à la moitié nord."
+      },
+      {
+        "s": 16812,
+        "e": 21757,
+        "de": "Was nicht passt, wird passend gemacht.",
+        "tr": "Ce qui ne rentre pas, on l'adapte (dicton allemand)."
+      },
+      {
+        "s": 21757,
+        "e": 28680,
+        "de": "Wegen Verstoßes gegen die Lizenzauflagen wurden dem Verein vier Punkte abgezogen.",
+        "tr": "Quatre points ont été retirés au club pour non-respect de la licence."
+      },
+      {
+        "s": 29130,
+        "e": 33330,
+        "de": "Insgesamt ist der Sound etwas zu basslastig.",
+        "tr": "Dans l'ensemble, le son a un peu trop de basses."
+      },
+      {
+        "s": 35430,
+        "e": 38580,
+        "de": "Wie ist die derzeitige Verkehrssituation?",
+        "tr": "Comment est la situation routière actuelle ?"
+      },
+      {
+        "s": 40680,
+        "e": 44880,
+        "de": "Sein Vermögen vermachte er der Kirche zur Stiftung einer Vikarie.",
+        "tr": "Il légua sa fortune pour fonder une vicairie."
+      },
+      {
+        "s": 46980,
+        "e": 54390,
+        "de": "Vielleicht können Sie uns diese Frage am Ende der Aussprache beantworten.",
+        "tr": "Vous pourrez peut-être répondre à cette question à la fin du débat."
+      },
+      {
+        "s": 54840,
+        "e": 62945,
+        "de": "Der schmale Anbau im Westen hatte ein Giebeldach.",
+        "tr": "L'annexe étroite à l'ouest avait un toit à pignon."
+      },
+      {
+        "s": 62945,
+        "e": 69023,
+        "de": "Hast du dein Ticket nach Görlitz schon gebucht?",
+        "tr": "As-tu déjà réservé ton billet pour Görlitz ?"
+      },
+      {
+        "s": 69023,
+        "e": 75102,
+        "de": "Da wird Rebecca sich aber freuen!",
+        "tr": "Rebecca va être ravie !"
+      },
+      {
+        "s": 75102,
+        "e": 81180,
+        "de": "Es entstand dadurch das Gefühl, dass die Gerechtigkeit niemals siegen könne.",
+        "tr": "Cela donna le sentiment que la justice ne pourrait jamais triompher."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Culture, science et médias (1)",
+    "titleDe": "Flüssiges Deutsch 1",
+    "topic": "Extraits variés lus par des locuteurs natifs",
+    "durationSec": 85,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_1.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3150,
+        "de": "Wie blöd muss man sein?",
+        "tr": "Faut-il être bête ?"
+      },
+      {
+        "s": 4200,
+        "e": 9450,
+        "de": "Ein Merkmal des Filmes ist, dass keiner der Charaktere beim Namen genannt wird.",
+        "tr": "Une particularité du film est qu'aucun personnage n'est nommé."
+      },
+      {
+        "s": 11550,
+        "e": 14700,
+        "de": "Ich werde Ihnen das sofort beweisen.",
+        "tr": "Je vais vous le prouver tout de suite."
+      },
+      {
+        "s": 15750,
+        "e": 18900,
+        "de": "Hast du noch eine Ersatzpatrone?",
+        "tr": "As-tu encore une cartouche de rechange ?"
+      },
+      {
+        "s": 21000,
+        "e": 23100,
+        "de": "Der einzige Unterschied ist die Dicke der Bauform.",
+        "tr": "La seule différence est l'épaisseur du boîtier."
+      },
+      {
+        "s": 24150,
+        "e": 28404,
+        "de": "Die unabhängige Jury kann sich dabei auch gegen die Vergabe eines Prädikats entscheiden.",
+        "tr": "Le jury indépendant peut aussi décider de ne pas décerner de label."
+      },
+      {
+        "s": 28854,
+        "e": 35005,
+        "de": "Meine Lieblingsfarbe ist schwarz, sagte Lola.",
+        "tr": "Ma couleur préférée est le noir, dit Lola."
+      },
+      {
+        "s": 35005,
+        "e": 45256,
+        "de": "Nach dem Verlust dieser Funktion beschäftigten sich die Einwohner hauptsächlich mit Landwirtschaft.",
+        "tr": "Après la perte de cette fonction, les habitants se consacrèrent surtout à l'agriculture."
+      },
+      {
+        "s": 45256,
+        "e": 51407,
+        "de": "Sie wurde nach der Stadt Boise in Idaho benannt.",
+        "tr": "Elle fut nommée d'après la ville de Boise dans l'Idaho."
+      },
+      {
+        "s": 51407,
+        "e": 57558,
+        "de": "Er arbeitete anschließend am Brookhaven National Laboratory.",
+        "tr": "Il travailla ensuite au laboratoire national de Brookhaven."
+      },
+      {
+        "s": 58008,
+        "e": 63783,
+        "de": "Als Forscher hat er die Entwicklung der Psychiatrie stark beeinflusst.",
+        "tr": "En tant que chercheur, il influença fortement le développement de la psychiatrie."
+      },
+      {
+        "s": 63783,
+        "e": 70083,
+        "de": "Wir werden in diese Debatte nicht erneut eintreten.",
+        "tr": "Nous ne reprendrons pas ce débat."
+      },
+      {
+        "s": 70083,
+        "e": 74808,
+        "de": "Auch Todesfälle in bislang unbestimmter Zahl sind vorgefallen.",
+        "tr": "Des décès en nombre encore indéterminé sont également survenus."
+      },
+      {
+        "s": 74808,
+        "e": 79533,
+        "de": "Im Winter wird Rugby Union gespielt, im Sommer Cricket.",
+        "tr": "On joue au rugby en hiver et au cricket en été."
+      },
+      {
+        "s": 79533,
+        "e": 85356,
+        "de": "Er errang den ersten Platz in seiner Hubraumklasse.",
+        "tr": "Il remporta la première place dans sa catégorie de cylindrée."
+      }
+    ]
+  },
+  {
+    "id": "cv_b1_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Culture, science et médias (2)",
+    "titleDe": "Flüssiges Deutsch 2",
+    "topic": "Tournures d'actualité et littéraires pour l'écoute",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b1_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b1_2.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 3053,
+        "de": "Der Datenschutz ist gewährleistet.",
+        "tr": "La protection des données est garantie."
+      },
+      {
+        "s": 4071,
+        "e": 12213,
+        "de": "Die Frühjahrstagung des Rates hat das unter Beweis gestellt.",
+        "tr": "La session de printemps du conseil l'a prouvé."
+      },
+      {
+        "s": 14249,
+        "e": 18320,
+        "de": "Aus dieser Ehe stammt die Schauspielerin und Sängerin Laura Schneiderhan.",
+        "tr": "De ce mariage est née l'actrice et chanteuse Laura Schneiderhan."
+      },
+      {
+        "s": 18320,
+        "e": 27480,
+        "de": "Laut Clamp dienen diese beiden Manga dazu, das gesamte Clamp-Universum zu verbinden.",
+        "tr": "Selon Clamp, ces deux mangas servent à relier tout l'univers Clamp."
+      },
+      {
+        "s": 27930,
+        "e": 34219,
+        "de": "„Dann kann er jetzt vergnügt sein und schnell laufen“, sagte Tante Dahlia lebhaft.",
+        "tr": "« Alors il peut maintenant être joyeux et courir vite », dit vivement tante Dahlia."
+      },
+      {
+        "s": 34219,
+        "e": 36315,
+        "de": "Müller, geboren.",
+        "tr": "Né(e) Müller."
+      },
+      {
+        "s": 37363,
+        "e": 41556,
+        "de": "Sie liegt im Osten des Landes, an der Grenze zu Tansania.",
+        "tr": "Elle se situe à l'est du pays, à la frontière de la Tanzanie."
+      },
+      {
+        "s": 42604,
+        "e": 49941,
+        "de": "Zu seinen weiteren Aufgaben gehört die Abnahme von neu eingekauften oder geleasten Flugzeugen.",
+        "tr": "Ses autres missions incluent la réception des avions neufs ou loués."
+      },
+      {
+        "s": 50989,
+        "e": 55182,
+        "de": "Der Standesbeamte war ein komischer Vogel.",
+        "tr": "L'officier d'état civil était un drôle de personnage."
+      },
+      {
+        "s": 55632,
+        "e": 61564,
+        "de": "Polnische Armee sich westlich der Weichsel Brückenköpfe erkämpften.",
+        "tr": "L'armée polonaise établit des têtes de pont à l'ouest de la Vistule."
+      },
+      {
+        "s": 63542,
+        "e": 67497,
+        "de": "Sie sind heute noch in Kraft.",
+        "tr": "Elles sont toujours en vigueur aujourd'hui."
+      },
+      {
+        "s": 67497,
+        "e": 74418,
+        "de": "Der Tunnel ist der längste dieser Eisenbahnstrecke und bildet mit den zweithöchsten Punkt.",
+        "tr": "Le tunnel est le plus long de cette ligne ferroviaire et constitue l'un de ses points culminants."
+      },
+      {
+        "s": 78372,
+        "e": 83316,
+        "de": "Später übernahm die Stadt Heilbronn dies als offiziellen Namen.",
+        "tr": "Plus tard, la ville d'Heilbronn l'adopta comme nom officiel."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_1",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Défi accents avancés (1)",
+    "titleDe": "Gesellschaft & Wissen 1",
+    "topic": "Phrases complexes et lexique avancé à vitesse naturelle",
+    "durationSec": 83,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_1.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_1.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 8400,
+        "de": "Bei Siebmacher ist der Wappenschild waagrecht geteilt in Silber und Schwarz.",
+        "tr": "Chez Siebmacher, l'écu est divisé horizontalement en argent et noir."
+      },
+      {
+        "s": 8400,
+        "e": 10500,
+        "de": "Das Attentat war stümperhaft geplant.",
+        "tr": "La tentative avait été planifiée avec maladresse."
+      },
+      {
+        "s": 18900,
+        "e": 26268,
+        "de": "vier Er ist Mitglied des Landesvorstands im \"Team Stronach für Steiermark\".",
+        "tr": "Quatre : Il est membre du bureau régional de Team Stronach en Styrie."
+      },
+      {
+        "s": 26718,
+        "e": 33679,
+        "de": "Dort existiert ein Vulkan, der Kahlberg, der kurz vor dem Ausbruch steht.",
+        "tr": "Il y existe un volcan, le Kahlberg, prêt à entrer en éruption."
+      },
+      {
+        "s": 33679,
+        "e": 39156,
+        "de": "Die Reaktion von weißem Phosphor mit Sauerstoff ist stark exotherm.",
+        "tr": "La réaction du phosphore blanc avec l'oxygène est fortement exothermique."
+      },
+      {
+        "s": 39917,
+        "e": 45014,
+        "de": "Drittens, die wichtige Frage der Einwanderung.",
+        "tr": "Troisièmement, la question importante de l'immigration."
+      },
+      {
+        "s": 48399,
+        "e": 53610,
+        "de": "Dieses Abkommen tritt mit seiner Unterschrift in Kraft.",
+        "tr": "Cet accord entre en vigueur dès sa signature."
+      },
+      {
+        "s": 54060,
+        "e": 65400,
+        "de": "Prägend für Marianne war die liebevolle, nicht autoritäre Erziehung durch ihre Eltern.",
+        "tr": "Marianne fut marquée par l'éducation affectueuse et non autoritaire de ses parents."
+      },
+      {
+        "s": 65400,
+        "e": 74514,
+        "de": "Es gibt vier Staubblätter.",
+        "tr": "Il y a quatre étamines."
+      },
+      {
+        "s": 74514,
+        "e": 75900,
+        "de": "Die bundesdeutsche Anti-Atom-Bewegung erlebte in Brokdorf ihren unaufhaltsamen Aufstieg und ihre größten Niederlagen.",
+        "tr": "Le mouvement antinucléaire allemand connut à Brokdorf son essor et ses plus grands revers."
+      },
+      {
+        "s": 75900,
+        "e": 83280,
+        "de": "Ein unbekannter Tatverdächtiger wird in seinem Wagen verfolgt.",
+        "tr": "Un suspect inconnu est poursuivi dans sa voiture."
+      }
+    ]
+  },
+  {
+    "id": "cv_b2_2",
+    "source": "common_voice",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Défi accents avancés (2)",
+    "titleDe": "Gesellschaft & Wissen 2",
+    "topic": "Histoire, société et allemand descriptif à plein rythme",
+    "durationSec": 82,
+    "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/common_voice/cv_b2_2.mp3",
+    "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/common_voice/cv_b2_2.mp3",
+    "speaker": "Bénévoles Mozilla Common Voice",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commonvoice.mozilla.org/de",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 7140,
+        "de": "Joe meldet sich daraufhin freiwillig zur Armee.",
+        "tr": "Joe s'engage alors volontairement."
+      },
+      {
+        "s": 7140,
+        "e": 12240,
+        "de": "Das kann nicht gehen.",
+        "tr": "Cela ne peut pas marcher."
+      },
+      {
+        "s": 12240,
+        "e": 20400,
+        "de": "Ähnlich gefärbte Ziegen kommen auch im Piemont und im Hochsavoyen der französischen Alpen vor.",
+        "tr": "Des chèvres de couleur similaire vivent aussi dans le Piémont et en Haute-Savoie."
+      },
+      {
+        "s": 20400,
+        "e": 28560,
+        "de": "Sie trugen alle sowjetische Hoheitszeichen, als sie per Bahn im Reich eintrafen.",
+        "tr": "Ils portaient tous des insignes soviétiques en arrivant par train."
+      },
+      {
+        "s": 29010,
+        "e": 35213,
+        "de": "Güngör ist verheiratet, hat ein Kind und wohnt in Bremen-Osterholz.",
+        "tr": "Güngör est marié, a un enfant et habite à Brême-Osterholz."
+      },
+      {
+        "s": 35213,
+        "e": 42450,
+        "de": "Johann Carl entstammte der österreichischen Adelsfamilie Khevenhüller.",
+        "tr": "Johann Carl était issu de la famille noble autrichienne Khevenhüller."
+      },
+      {
+        "s": 42450,
+        "e": 49687,
+        "de": "Überdeutlich wird dies bei jeder Form von Gewalt in der Pflege.",
+        "tr": "Cela devient particulièrement flagrant face à toute forme de violence dans les soins."
+      },
+      {
+        "s": 49687,
+        "e": 55890,
+        "de": "Gewerkschaften und Sozialdemokraten riefen erfolgreich zu großen Demonstrationen auf.",
+        "tr": "Les syndicats et les sociaux-démocrates appelèrent avec succès à de grandes manifestations."
+      },
+      {
+        "s": 56340,
+        "e": 61517,
+        "de": "Eislutscher sind viel leckerer als Eistüten.",
+        "tr": "Les glaces à l'eau sont bien plus délicieuses que les cornets."
+      },
+      {
+        "s": 62552,
+        "e": 67729,
+        "de": "Seit ihrem achten Lebensjahr bekam sie Tanzunterricht.",
+        "tr": "Depuis l'âge de huit ans, elle prenait des cours de danse."
+      },
+      {
+        "s": 68764,
+        "e": 73941,
+        "de": "Wenn nicht, dann legt man sie irgendwo hin, wo Platz ist.",
+        "tr": "Sinon, on la pose là où il y a de la place."
+      },
+      {
+        "s": 74976,
+        "e": 82224,
+        "de": "Der Innenraum trägt eine flache Holzdecke, an der Nord- und Westwand sind Emporen angebracht.",
+        "tr": "L'intérieur possède un plafond plat en bois, avec des tribunes aux murs nord et ouest."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Frères Grimm : La bouillie sucrée",
+    "titleDe": "Der süße Brei",
+    "topic": "Un conte populaire allemand célèbre et charmant",
+    "durationSec": 100,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_103_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15400,
+        "e": 22800,
+        "de": "Es war einmal ein armes, frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen.",
+        "tr": "Il était une fois une pauvre fille pieuse qui vivait seule avec sa mère, et elles n'avaient plus rien à manger."
+      },
+      {
+        "s": 22800,
+        "e": 31100,
+        "de": "Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen.",
+        "tr": "Alors l'enfant alla dans la forêt et y rencontra une vieille femme qui connaissait déjà sa misère et lui offrit un petit pot."
+      },
+      {
+        "s": 31100,
+        "e": 37000,
+        "de": "Zu dem sollte es sagen: „Töpfchen, koche!“, so kochte es guten, süßen Hirsebrei.",
+        "tr": "Elle devait lui dire : « Petit pot, cuis ! » et il cuisait une bonne bouillie de millet sucrée."
+      },
+      {
+        "s": 37000,
+        "e": 40700,
+        "de": "Und wenn es sagte: „Töpfchen, steh!“, so hörte es wieder auf zu kochen.",
+        "tr": "Et quand elle disait : « Petit pot, arrête ! » il cessait aussitôt de cuire."
+      },
+      {
+        "s": 40700,
+        "e": 49700,
+        "de": "Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, so oft sie wollten.",
+        "tr": "La fille rapporta le pot à sa mère ; elles furent alors délivrées de la pauvreté et de la faim et mangèrent de la bouillie sucrée autant qu'elles voulaient."
+      },
+      {
+        "s": 49700,
+        "e": 58600,
+        "de": "Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche!“, da kocht es, und sie isst sich satt.",
+        "tr": "Un jour que la fille était sortie, la mère dit : « Petit pot, cuis ! » Il cuisit, et elle mangea à sa faim."
+      },
+      {
+        "s": 58600,
+        "e": 63900,
+        "de": "Nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.",
+        "tr": "Puis elle voulut que le petit pot s'arrête, mais elle ne connaissait pas le mot."
+      },
+      {
+        "s": 63900,
+        "e": 68600,
+        "de": "Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immerzu.",
+        "tr": "Alors il continua de cuire, et la bouillie déborda et ne cessa de bouillonner."
+      },
+      {
+        "s": 68600,
+        "e": 79900,
+        "de": "Die Küche und das ganze Haus voll, und das zweite Haus, und dann die Straße, als wollte es die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen.",
+        "tr": "La cuisine et toute la maison se remplirent, puis la maison voisine et la rue, comme s'il voulait rassasier le monde entier, et personne ne savait que faire."
+      },
+      {
+        "s": 79900,
+        "e": 89300,
+        "de": "Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh!“, da steht es und hört auf zu kochen.",
+        "tr": "Enfin, alors qu'il ne restait plus qu'une seule maison, l'enfant revint et dit simplement : « Petit pot, arrête ! » et il cessa de cuire."
+      },
+      {
+        "s": 89300,
+        "e": 94200,
+        "de": "Und wer wieder in die Stadt wollte, der musste sich durchessen.",
+        "tr": "Et quiconque voulait rentrer dans la ville devait se frayer un chemin en mangeant."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Frères Grimm : Le fils ingrat",
+    "titleDe": "Der undankbare Sohn",
+    "topic": "Un court conte sur la gratitude envers ses parents",
+    "durationSec": 73,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_146_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16900,
+        "e": 23900,
+        "de": "Es saß einmal ein Mann mit seiner Frau vor der Haustür, und sie hatten ein gebratenes Huhn vor sich stehen und wollten das zusammen verzehren.",
+        "tr": "Un jour, un homme était assis avec sa femme devant la porte, et ils avaient devant eux un poulet rôti qu'ils voulaient manger ensemble."
+      },
+      {
+        "s": 23900,
+        "e": 31600,
+        "de": "Da sah der Mann, wie sein alter Vater daherkam; geschwind nahm er das Huhn und versteckte es, weil er ihm davon nichts gönnte.",
+        "tr": "Alors l'homme vit venir son vieux père ; il prit vite le poulet et le cacha, car il ne voulait rien lui en donner."
+      },
+      {
+        "s": 31600,
+        "e": 36000,
+        "de": "Der Alte kam, tat einen Trunk und ging fort.",
+        "tr": "Le vieil homme vint, but une gorgée et s'en alla."
+      },
+      {
+        "s": 36000,
+        "e": 45100,
+        "de": "Nun wollte der Sohn das gebratene Huhn wieder auf den Tisch tragen; aber als er danach griff, war es eine große Kröte geworden, die sprang ihm ins Angesicht und saß da und ging nicht wieder weg.",
+        "tr": "Le fils voulut remettre le poulet sur la table, mais en le saisissant, il était devenu un gros crapaud qui lui sauta au visage et n'en partit plus."
+      },
+      {
+        "s": 45100,
+        "e": 54500,
+        "de": "Und wenn man sie wegtun wollte, sah sie ihn giftig an, als wollte sie ihm ins Angesicht springen, sodass keiner sie anzurühren getraute.",
+        "tr": "Et quand on voulait l'enlever, il jetait un regard venimeux si bien que personne n'osait y toucher."
+      },
+      {
+        "s": 55500,
+        "e": 59700,
+        "de": "Und die Kröte musste der undankbare Sohn alle Tage füttern, sonst fraß sie ihm aus seinem eigenen Gesichte.",
+        "tr": "Et le fils ingrat dut nourrir le crapaud tous les jours, sinon il lui dévorait le visage."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Frères Grimm : La clé d'or",
+    "titleDe": "Der goldene Schlüssel",
+    "topic": "Un conte classique court et intriguant",
+    "durationSec": 85,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_201_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 15900,
+        "e": 23400,
+        "de": "Zur Winterzeit, als einmal ein tiefer Schnee lag, musste ein armer Junge hinausgehen und Holz auf einem Schlitten holen.",
+        "tr": "En hiver, alors qu'une neige épaisse couvrait le sol, un pauvre garçon dut sortir chercher du bois sur un traîneau."
+      },
+      {
+        "s": 23400,
+        "e": 33500,
+        "de": "Wie er es nun zusammengesucht und aufgeladen hatte, wollte er, weil er so erfroren war, noch nicht nach Haus gehen, sondern erst Feuer anmachen und sich ein bisschen wärmen.",
+        "tr": "Quand il eut ramassé et chargé le bois, comme il était transi de froid, il ne voulut pas encore rentrer, mais d'abord faire du feu pour se réchauffer un peu."
+      },
+      {
+        "s": 33500,
+        "e": 40200,
+        "de": "Da scharrte er den Schnee weg, und wie er so den Erdboden aufräumte, fand er einen kleinen goldenen Schlüssel.",
+        "tr": "Il écarta donc la neige et, en dégageant la terre, il trouva une petite clé d'or."
+      },
+      {
+        "s": 40200,
+        "e": 47900,
+        "de": "Nun glaubte er, wo der Schlüssel wäre, müsste auch das Schloss dazu sein, grub in der Erde und fand ein eisernes Kästchen.",
+        "tr": "Il pensa que là où était la clé devait aussi être la serrure ; il creusa la terre et trouva un petit coffret de fer."
+      },
+      {
+        "s": 47900,
+        "e": 54300,
+        "de": "„Wenn der Schlüssel nur passt!“, dachte er, „es sind gewiss kostbare Sachen in dem Kästchen.“",
+        "tr": "« Pourvu que la clé aille ! » pensa-t-il, « il y a sûrement des choses précieuses dans ce coffret. »"
+      },
+      {
+        "s": 55300,
+        "e": 63900,
+        "de": "Er suchte, aber es war kein Schlüsselloch da; endlich entdeckte er eins, aber so klein, dass man es kaum sehen konnte.",
+        "tr": "Il chercha, mais il n'y avait pas de trou de serrure ; il finit par en découvrir un, si petit qu'on le voyait à peine."
+      },
+      {
+        "s": 63900,
+        "e": 67400,
+        "de": "Er probierte, und der Schlüssel passte glücklich.",
+        "tr": "Il essaya, et heureusement la clé s'adapta."
+      },
+      {
+        "s": 67400,
+        "e": 77800,
+        "de": "Da drehte er einmal herum, und nun müssen wir warten, bis er vollends aufgeschlossen und den Deckel aufgemacht hat; dann werden wir erfahren, was für wunderbare Sachen in dem Kästchen lagen.",
+        "tr": "Il tourna une fois, et nous devons maintenant attendre qu'il ait tout à fait ouvert le couvercle ; alors nous saurons quelles merveilles se trouvaient dans le coffret."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_1",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Frères Grimm : Le renard et les oies",
+    "titleDe": "Der Fuchs und die Gänse",
+    "topic": "Un conte malin aux dialogues expressifs",
+    "durationSec": 111,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_086_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 16700,
+        "e": 23700,
+        "de": "Der Fuchs kam einmal auf eine Wiese, wo eine Herde schöner fetter Gänse saß; da lachte er und sprach:",
+        "tr": "Le renard vint un jour dans une prairie où se trouvait une troupe de belles oies grasses ; il rit et dit :"
+      },
+      {
+        "s": 23700,
+        "e": 29700,
+        "de": "„Ich komme ja wie gerufen, ihr sitzt hübsch beisammen, so kann ich eine nach der anderen auffressen.“",
+        "tr": "« J'arrive à point nommé, vous êtes bien regroupées, ainsi je pourrai vous manger l'une après l'autre. »"
+      },
+      {
+        "s": 29700,
+        "e": 35700,
+        "de": "Die Gänse gackerten vor Schrecken, sprangen auf, fingen an zu jammern und kläglich um ihr Leben zu bitten.",
+        "tr": "Les oies caquetèrent de frayeur, bondirent, se mirent à se lamenter et supplièrent pour leur vie."
+      },
+      {
+        "s": 35700,
+        "e": 42700,
+        "de": "Der Fuchs aber wollte auf nichts hören und sprach: „Da ist keine Gnade, ihr müsst sterben.“",
+        "tr": "Mais le renard ne voulut rien entendre et dit : « Pas de pitié, vous devez mourir. »"
+      },
+      {
+        "s": 42700,
+        "e": 58700,
+        "de": "Endlich nahm sich eine ein Herz und sagte: „Sollen wir armen Gänse doch einmal unser jung frisch Leben lassen, so erzeige uns eine einzige Gnade und erlaube uns noch ein Gebet, damit wir nicht in unseren Sünden sterben.“",
+        "tr": "Enfin l'une prit courage et dit : « Si nous devons perdre la vie, accorde-nous une seule grâce : permets-nous encore une prière. »"
+      },
+      {
+        "s": 58700,
+        "e": 64700,
+        "de": "„Hernach wollen wir uns auch in eine Reihe stellen, damit du dir immer die fetteste aussuchen kannst.“",
+        "tr": "« Ensuite nous nous mettrons en file afin que tu puisses toujours choisir la plus grasse. »"
+      },
+      {
+        "s": 64700,
+        "e": 73700,
+        "de": "„Ja,“ sagte der Fuchs, „das ist billig und ist eine fromme Bitte. Betet, ich will so lange warten.“",
+        "tr": "« Oui, » dit le renard, « c'est juste et pieux. Priez, j'attendrai tout ce temps. »"
+      },
+      {
+        "s": 74700,
+        "e": 87700,
+        "de": "Also fing die erste ein recht langes Gebet an, immer „Ga! ga!“, und weil sie gar nicht aufhören wollte, wartete die zweite nicht, bis die Reihe an sie kam, sondern fing auch an: „Ga! ga!“",
+        "tr": "La première commença donc une très longue prière, toujours « Ga ! ga ! », et comme elle ne s'arrêtait pas, la deuxième n'attendit pas son tour et s'y mit aussi."
+      },
+      {
+        "s": 89700,
+        "e": 101700,
+        "de": "Die dritte und vierte folgte ihr, und bald gackerten sie alle zusammen. Und wenn sie ausgebetet haben, soll das Märchen weitererzählt werden; sie beten aber alleweil noch immer fort.",
+        "tr": "La troisième et la quatrième suivirent, et bientôt toutes caquetèrent ensemble. Quand elles auront fini de prier, on continuera le conte ; mais elles prient encore aujourd'hui !"
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_2",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Frères Grimm : Le choix de la fiancée",
+    "titleDe": "Die Brautschau",
+    "topic": "Une histoire malicieuse au vocabulaire riche",
+    "durationSec": 81,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_156_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 12600,
+        "e": 27800,
+        "de": "Es war ein junger Hirt, der wollte gern heiraten und kannte drei Schwestern, davon war eine so schön wie die andere, dass ihm die Wahl schwer wurde und er sich nicht entschließen konnte, einer davon den Vorzug zu geben.",
+        "tr": "Il était un jeune berger qui voulait se marier et connaissait trois sœurs toutes aussi belles l'une que l'autre, si bien qu'il ne savait laquelle choisir."
+      },
+      {
+        "s": 27800,
+        "e": 37800,
+        "de": "Da fragte er seine Mutter um Rat; die sprach: „Lad alle drei ein, und setz ihnen Käse vor, und hab acht, wie sie ihn anschneiden.“",
+        "tr": "Il demanda conseil à sa mère, qui lui dit : « Invite les trois, sers-leur du fromage et observe comment elles le coupent. »"
+      },
+      {
+        "s": 37800,
+        "e": 43300,
+        "de": "Das tat der Jüngling; die erste aber verschlang den Käse mit der Rinde.",
+        "tr": "Le jeune homme obéit ; la première avala le fromage avec la croûte."
+      },
+      {
+        "s": 43300,
+        "e": 53300,
+        "de": "Die zweite schnitt in der Hast die Rinde vom Käse ab, weil sie aber so hastig war, ließ sie noch viel Gutes daran und warf das mit weg.",
+        "tr": "La deuxième coupa la croûte à la hâte, laissa beaucoup de bon fromage dessus et le jeta avec."
+      },
+      {
+        "s": 53300,
+        "e": 59300,
+        "de": "Die dritte schälte ordentlich die Rinde ab, nicht zu viel und nicht zu wenig.",
+        "tr": "La troisième pela la croûte soigneusement, ni trop ni trop peu."
+      },
+      {
+        "s": 59300,
+        "e": 70800,
+        "de": "Der Hirt erzählte das alles seiner Mutter, da sprach sie: „Nimm die dritte zu deiner Frau.“ Das tat er und lebte zufrieden und glücklich mit ihr.",
+        "tr": "Le berger raconta tout cela à sa mère, qui lui dit : « Prends la troisième pour femme. » Il le fit et vécut heureux avec elle."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_3",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Frères Grimm : L'épi de blé",
+    "titleDe": "Die Kornähre",
+    "topic": "Une fable littéraire expressive sur la gratitude",
+    "durationSec": 92,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_195_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 14400,
+        "e": 21400,
+        "de": "Vorzeiten, als Gott noch selbst auf Erden wandelte, da war die Fruchtbarkeit des Bodens viel größer, als sie jetzt ist.",
+        "tr": "Jadis, la fertilité de la terre était bien plus grande qu'elle ne l'est aujourd'hui."
+      },
+      {
+        "s": 21400,
+        "e": 29400,
+        "de": "Damals trugen die Ähren nicht fünfzig- oder sechzigfältig, sondern vier- bis fünfhundertfältig. Da wuchsen die Körner am Halm von unten bis oben hinauf.",
+        "tr": "Alors, les épis ne donnaient pas cinquante ou soixante grains, mais quatre à cinq cents, poussant du bas jusqu'en haut de la tige."
+      },
+      {
+        "s": 29400,
+        "e": 39400,
+        "de": "So lang er war, so lang war auch die Ähre. Aber wie die Menschen sind, im Überfluss achten sie des Segens nicht mehr, werden gleichgültig und leichtsinnig.",
+        "tr": "L'épi était aussi long que la tige. Mais les humains, dans l'abondance, cessent d'apprécier la bénédiction et deviennent insouciants."
+      },
+      {
+        "s": 39400,
+        "e": 47400,
+        "de": "Eines Tages ging eine Frau an einem Kornfeld vorbei, und ihr kleines Kind, das neben ihr sprang, fiel in eine Pfütze und beschmutzte sein Kleidchen.",
+        "tr": "Un jour, une femme passait près d'un champ de blé ; son petit enfant, sautillant à côté d'elle, tomba dans une flaque et salit son vêtement."
+      },
+      {
+        "s": 47400,
+        "e": 52400,
+        "de": "Da riss die Mutter eine Handvoll der schönen Ähren ab und reinigte ihm damit das Kleid.",
+        "tr": "La mère arracha une poignée de beaux épis et s'en servit pour nettoyer le vêtement."
+      },
+      {
+        "s": 52400,
+        "e": 63400,
+        "de": "Als der Herr, der eben vorüberkam, das sah, zürnte er und sprach: „Fortan soll der Kornhalm keine Ähre mehr tragen; die Menschen sind der himmlischen Gabe nicht länger wert.“",
+        "tr": "Devant ce gaspillage, une parole sévère fut prononcée : désormais la tige ne porterait plus d'épi, car les hommes n'en étaient plus dignes."
+      },
+      {
+        "s": 63400,
+        "e": 75400,
+        "de": "Die Umstehenden, die das hörten, erschraken, fielen auf die Knie und flehten, er möchte noch etwas an dem Halm stehen lassen: wenn sie es selbst auch nicht verdienten, doch der unschuldigen Hühner wegen, die sonst verhungern müssten.",
+        "tr": "Les témoins effrayés tombèrent à genoux et supplièrent qu'on laisse quelque chose sur la tige, au moins pour les poules innocentes qui mourraient de faim."
+      },
+      {
+        "s": 75400,
+        "e": 84400,
+        "de": "Der Herr, der ihr Elend voraussah, erbarmte sich und gewährte die Bitte. Also blieb noch oben die Ähre übrig, wie sie jetzt wächst.",
+        "tr": "La prière fut exaucée par compassion. Ainsi ne resta que l'épi tout en haut, tel qu'il pousse encore aujourd'hui."
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Café et repas du quotidien",
+    "titleDe": "Kaffee & Essen",
+    "topic": "Phrases simples pour le café et les repas",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Einen Kaffee bitte!",
+        "tr": "Un café, s'il vous plaît !",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103356.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2116041"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ist das Kaffee?",
+        "tr": "C'est du café ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/203949.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/203949.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3374025"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Das ist Kaffee.",
+        "tr": "C'est du café.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690194.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690194.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320503"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Mögen Sie Kaffee?",
+        "tr": "Aimez-vous le café ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/165304.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/165304.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2739817"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Will jemand Kaffee?",
+        "tr": "Quelqu'un veut du café ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244939"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Wir trinken Kaffee.",
+        "tr": "Nous buvons du café.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690146.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690146.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320452"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Das harte Brot ist lecker.",
+        "tr": "Le pain croûtant est délicieux.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690259.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690259.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320568"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich warte auf das Essen.",
+        "tr": "J'attends le repas.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690354.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690354.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320674"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf das Frühstück.",
+        "tr": "J'attends le petit-déjeuner.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690356.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690356.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320676"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du kannst hier nicht essen.",
+        "tr": "Tu ne peux pas manger ici.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745172.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745172.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/954887"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Famille et amis",
+    "titleDe": "Familie & Freunde",
+    "topic": "Parler de la famille et des amis",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir sind Brüder.",
+        "tr": "Nous sommes frères.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/79548.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/79548.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1789978"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Wir sind Freunde.",
+        "tr": "Nous sommes amis.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/194088.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/194088.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3208213"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wo ist mein Vater?",
+        "tr": "Où est mon père ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/90239.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/90239.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1959338"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Wer ist dein Vater?",
+        "tr": "Qui est ton père ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745790.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745790.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6050308"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich will meine Mutter.",
+        "tr": "Je veux ma mère.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746047.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746047.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6643491"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wir alle haben Familie.",
+        "tr": "Nous avons tous une famille.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698449.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698449.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8328752"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich habe eine Schwester.",
+        "tr": "J'ai une sœur.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745664.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745664.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4391672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Dieser Junge ist mein Sohn.",
+        "tr": "Ce garçon est mon fils.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745689.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745689.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4778190"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Meine Eltern werden sich freuen.",
+        "tr": "Mes parents seront contents.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694779.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694779.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7337548"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich will einen Freund haben.",
+        "tr": "Je veux avoir un ami.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746234.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746234.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7319786"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Heure, montres et jours",
+    "titleDe": "Uhrzeit & Tage",
+    "topic": "Phrases de base sur le temps et les jours",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Ich mag Uhren.",
+        "tr": "J'aime les montres.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745097.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745097.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/642470"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Es ist Morgen.",
+        "tr": "C'est le matin.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104711.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104711.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199020"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Er kommt morgen.",
+        "tr": "Il vient demain.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/249367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/249367.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/4177363"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich komme morgen.",
+        "tr": "Je viens demain.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/221912.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/221912.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3680762"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Das ist meine Uhr.",
+        "tr": "C'est ma montre.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745345.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745345.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2051002"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Uhren messen Zeit.",
+        "tr": "Les horloges mesurent le temps.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695338.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695338.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244906"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Heute ist Mittwoch.",
+        "tr": "Aujourd'hui, c'est mercredi.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/104705.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/104705.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2199005"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Lies das heute Nacht.",
+        "tr": "Lis ceci ce soir.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695275.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695275.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8243105"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich hab dich gestern gesehen.",
+        "tr": "Je t'ai vu hier.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745229.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745229.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1345761"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Jeden Dienstag habe ich frei.",
+        "tr": "Je suis libre tous les mardis.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694795.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694795.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7361481"
+      }
+    ]
+  },
+  {
+    "id": "tat_a1_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A1",
+    "title": "Ville, directions et voiture",
+    "titleDe": "Stadt & Unterwegs",
+    "topic": "Trouver la gare, les rues et se déplacer",
+    "durationSec": 66,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Biege rechts ab!",
+        "tr": "Tourne à droite !",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/103844.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/103844.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2146687"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Das ist eine Straße.",
+        "tr": "C'est une rue.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690185.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690185.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320494"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich suche den Bahnhof.",
+        "tr": "Je cherche la gare.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690424.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690424.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320752"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich liebe meine Stadt.",
+        "tr": "J'aime ma ville.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698735.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698735.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358643"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Kommst du noch mit zum Bahnhof?",
+        "tr": "Tu viens avec moi à la gare ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694935.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694935.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7457212"
+      },
+      {
+        "s": 0,
+        "e": 1980,
+        "de": "Das Buch ist links neben der Tasse.",
+        "tr": "Le livre est à gauche de la tasse.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694997.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694997.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7581373"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Ich bin in der Schule.",
+        "tr": "Je suis à l'école.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745996.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745996.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6626012"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Ich kam mit dem Auto.",
+        "tr": "Je suis venu en voiture.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746096.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746096.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644289"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich bin in meinem Auto.",
+        "tr": "Je suis dans ma voiture.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746119.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746119.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6644710"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das ist ein gutes Auto.",
+        "tr": "C'est une bonne voiture.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746140.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746140.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6645606"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_3",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Chez le médecin et santé",
+    "titleDe": "Beim Arzt & Gesundheit",
+    "topic": "Phrases pratiques sur la santé et le médecin",
+    "durationSec": 65,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Du bist der Arzt.",
+        "tr": "Tu es le médecin.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746776.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746776.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438033"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie sind der Arzt.",
+        "tr": "Vous êtes le médecin.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746778.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746778.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8438035"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Ist dein Vater Arzt?",
+        "tr": "Ton père est-il médecin ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/152139.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/152139.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2579963"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich bin seit Montag krank.",
+        "tr": "Je suis malade depuis lundi.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695082.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695082.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8220871"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Sie muss krank sein.",
+        "tr": "Elle doit être malade.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/42207.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/42207.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/657351"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Er sieht gesund aus.",
+        "tr": "Il a l'air en bonne santé.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/69516.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/69516.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1314719"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Hat sie noch Fieber?",
+        "tr": "A-t-elle encore de la fièvre ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745343.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745343.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2037478"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Ich bin nicht gesund.",
+        "tr": "Je ne suis pas en bonne santé.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694706.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694706.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3513315"
+      },
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Ich bin zu müde.",
+        "tr": "Je suis trop fatigué.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745615.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745615.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3857584"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Wo ist der Arzt?",
+        "tr": "Où est le médecin ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/240360.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/240360.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/3949547"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_4",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Achats, vêtements et routine",
+    "titleDe": "Einkaufen & Alltag",
+    "topic": "Phrases sur les vêtements, l'argent et le quotidien",
+    "durationSec": 67,
+    "speaker": "MisterTrouser • Yeti (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1332,
+        "de": "Habe ich recht?",
+        "tr": "Ai-je raison ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/88113.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/88113.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1935227"
+      },
+      {
+        "s": 0,
+        "e": 1476,
+        "de": "Sie hatten recht.",
+        "tr": "Vous aviez raison.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/112580.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/112580.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2244511"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Du hattest recht.",
+        "tr": "Tu avais raison.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/171939.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/171939.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2911815"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Erledige es morgen!",
+        "tr": "Termine-le demain !",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/81821.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/81821.mp3",
+        "speaker": "Yeti",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/Yeti",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1851644"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Ich zog meine Schuhe aus.",
+        "tr": "J'ai enlevé mes chaussures.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745248.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745248.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1523151"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich brauchte noch mehr Geld.",
+        "tr": "J'avais besoin d'encore plus d'argent.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745808.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745808.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/6323003"
+      },
+      {
+        "s": 0,
+        "e": 1872,
+        "de": "Möchtest du dieses Hemd haben?",
+        "tr": "Veux-tu cette chemise ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/698721.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/698721.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8358513"
+      },
+      {
+        "s": 0,
+        "e": 1296,
+        "de": "Wo sind die Schuhe?",
+        "tr": "Où sont les chaussures ?",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745039.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745039.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/353672"
+      },
+      {
+        "s": 0,
+        "e": 2052,
+        "de": "Ich habe das Frühstück ausgelassen.",
+        "tr": "J'ai sauté le petit-déjeuner.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745077.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745077.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/450713"
+      },
+      {
+        "s": 0,
+        "e": 1944,
+        "de": "Ich mag chinesisches Essen.",
+        "tr": "J'aime la cuisine chinoise.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745134.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745134.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/774160"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_5",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Maison, chambre et jardin",
+    "titleDe": "Haus & Zuhause",
+    "topic": "Décrire la maison et les habitudes à la maison",
+    "durationSec": 66,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1404,
+        "de": "Zieh die Uhr auf.",
+        "tr": "Remonte la montre.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745298.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745298.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/1778990"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Er trinkt Kaffee.",
+        "tr": "Il boit du café.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690616.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690616.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5185153"
+      },
+      {
+        "s": 0,
+        "e": 1440,
+        "de": "Sie trinkt Kaffee.",
+        "tr": "Elle boit du café.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690617.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690617.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/5206445"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Er sitzt auf dem Stuhl.",
+        "tr": "Il est assis sur la chaise.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690561.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690561.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/770125"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich mache nie mein Bett.",
+        "tr": "Je ne fais jamais mon lit.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745405.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745405.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2356854"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Ich klingelte an der Tür.",
+        "tr": "J'ai sonné à la porte.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/745407.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/745407.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2392653"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Ich habe die Fenster geöffnet.",
+        "tr": "J'ai ouvert les fenêtres.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746431.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746431.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7466831"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Garten ist voller Blumen.",
+        "tr": "Le jardin est plein de fleurs.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695221.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695221.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237723"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich lese oft im Bett.",
+        "tr": "Je lis souvent au lit.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746707.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746707.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8244864"
+      },
+      {
+        "s": 0,
+        "e": 1728,
+        "de": "Das kleine Haus ist schön.",
+        "tr": "La petite maison est jolie.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690255.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690255.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320564"
+      }
+    ]
+  },
+  {
+    "id": "tat_a2_6",
+    "source": "tatoeba",
+    "mode": "clip_pack",
+    "level": "A2",
+    "title": "Messages, attente et météo",
+    "titleDe": "Nachrichten & Warten",
+    "topic": "Phrases utiles pour écrire et patienter",
+    "durationSec": 68,
+    "speaker": "MisterTrouser (Tatoeba)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/downloads",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "cues": [
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich habe heute geweint.",
+        "tr": "J'ai pleuré aujourd'hui.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746193.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746193.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7150894"
+      },
+      {
+        "s": 0,
+        "e": 2520,
+        "de": "Alle Zufahrtswege zum Bahnhof sind versperrt.",
+        "tr": "Toutes les routes vers la gare sont bloquées.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694960.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694960.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7532434"
+      },
+      {
+        "s": 0,
+        "e": 1692,
+        "de": "Ich warte auf deine Antwort.",
+        "tr": "J'attends ta réponse.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690586.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690586.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/2509816"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Schreiben Sie mir eine Nachricht!",
+        "tr": "Écrivez-moi un message !",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746575.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746575.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8060554"
+      },
+      {
+        "s": 0,
+        "e": 1548,
+        "de": "Wir warten auf den Abflug.",
+        "tr": "Nous attendons le départ.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690361.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690361.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320681"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Wir warten auf die Ampel.",
+        "tr": "Nous attendons le feu rouge.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690366.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690366.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320686"
+      },
+      {
+        "s": 0,
+        "e": 1620,
+        "de": "Ich warte auf die Antwort.",
+        "tr": "J'attends la réponse.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/690367.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/690367.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8320687"
+      },
+      {
+        "s": 0,
+        "e": 1584,
+        "de": "Ich will heute nicht gehen.",
+        "tr": "Je ne veux pas y aller aujourd'hui.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/695165.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/695165.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8237540"
+      },
+      {
+        "s": 0,
+        "e": 1800,
+        "de": "Der Himmel ist heute bewölkt.",
+        "tr": "Le ciel est nuageux aujourd'hui.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/694915.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/694915.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/7432452"
+      },
+      {
+        "s": 0,
+        "e": 1836,
+        "de": "Vielleicht brauche ich Hilfe.",
+        "tr": "Peut-être que j'ai besoin d'aide.",
+        "audioUrl": "https://diabyelmagico28-lab.github.io/Mahmoud-Abdelbaset/shadowing/tatoeba/746583.mp3",
+        "fallbackAudioUrl": "https://raw.githubusercontent.com/diabyelmagico28-lab/Mahmoud-Abdelbaset/main/docs/shadowing/tatoeba/746583.mp3",
+        "speaker": "MisterTrouser",
+        "speakerUrl": "https://tatoeba.org/en/user/profile/MisterTrouser",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/8072724"
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm : L'argent des étoiles",
+    "titleDe": "Die Sterntaler",
+    "topic": "Conte classique sur la bonté et la générosité",
+    "durationSec": 124,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_154_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein kleines Mädchen, dem war Vater und Mutter gestorben, und es war so arm, dass es kein Kämmerchen mehr hatte darin zu wohnen und kein Bettchen mehr darin zu schlafen.",
+        "tr": "Il était une fois une petite fille qui avait perdu ses parents et qui était si pauvre qu'elle n'avait plus ni chambre ni lit."
+      },
+      {
+        "s": 29000,
+        "e": 40000,
+        "de": "Es war aber gut und fromm. Und weil es so von aller Welt verlassen war, ging es im Vertrauen auf den lieben Gott hinaus ins Feld.",
+        "tr": "Mais elle était bonne et pieuse. Abandonnée de tous, elle s'en alla dans les champs en ayant confiance en Dieu."
+      },
+      {
+        "s": 40000,
+        "e": 52000,
+        "de": "Da begegnete ihm ein armer Mann, der sprach: „Ach, gib mir etwas zu essen, ich bin so hungrig.“ Es reichte ihm das ganze Stückchen Brot und sagte: „Gott segne dir’s“, und ging weiter.",
+        "tr": "Un pauvre homme lui demanda à manger. Elle lui donna tout son morceau de pain en disant « Que Dieu te bénisse » et poursuivit sa route."
+      },
+      {
+        "s": 52000,
+        "e": 65000,
+        "de": "Da kam ein Kind, das jammerte und sprach: „Es friert mich so an meinem Kopfe, schenk mir etwas, womit ich ihn bedecken kann.“ Da tat es seine Mütze ab und gab sie ihm.",
+        "tr": "Puis vint un enfant qui avait froid à la tête. Elle retira son bonnet et le lui donna."
+      },
+      {
+        "s": 65000,
+        "e": 77000,
+        "de": "Und als es noch eine Weile gegangen war, kam wieder ein Kind und hatte kein Leibchen an und fror: da gab es ihm seins. Und noch weiter, da bat eins um ein Röcklein, das gab es auch von sich hin.",
+        "tr": "Un peu plus loin, elle donna son corsage à un enfant qui grelottait, puis sa jupe à un autre."
+      },
+      {
+        "s": 77000,
+        "e": 92000,
+        "de": "Endlich gelangte es in einen Wald, und es war schon dunkel geworden, da kam noch eins und bat um ein Hemdlein, und das fromme Mädchen zog das Hemd ab und gab es auch noch hin.",
+        "tr": "Enfin elle arriva dans une forêt sombre, où un dernier enfant demanda une chemise ; elle la lui donna aussi."
+      },
+      {
+        "s": 92000,
+        "e": 108000,
+        "de": "Und wie es so stand und gar nichts mehr hatte, fielen auf einmal die Sterne vom Himmel, und waren lauter blanke Taler.",
+        "tr": "Comme elle n'avait plus rien, les étoiles tombèrent soudain du ciel et se changèrent en écus étincelants."
+      },
+      {
+        "s": 108000,
+        "e": 120000,
+        "de": "Da sammelte es sich die Taler hinein und war reich für sein Lebtag.",
+        "tr": "Elle ramassa les écus et fut riche pour toute sa vie."
+      }
+    ]
+  },
+  {
+    "id": "lv_b1_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B1",
+    "title": "Grimm : Le vieux grand-père et le petit-fils",
+    "titleDe": "Der alte Großvater und der Enkel",
+    "topic": "Histoire touchante sur le respect des aînés",
+    "durationSec": 116,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_078_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 29000,
+        "de": "Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm.",
+        "tr": "Il était une fois un très vieil homme dont les yeux s'étaient troublés, les oreilles assourdies, et dont les genoux tremblaient."
+      },
+      {
+        "s": 29000,
+        "e": 42000,
+        "de": "Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch.",
+        "tr": "Lorsqu'il était à table, il renversait parfois de la soupe sur la nappe car il tenait à peine sa cuillère."
+      },
+      {
+        "s": 42000,
+        "e": 56000,
+        "de": "Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der alte Großvater hinter den Ofen in die Ecke setzen.",
+        "tr": "Son fils et sa femme s'en dégoûtèrent et obligèrent le grand-père à manger dans un coin derrière le poêle."
+      },
+      {
+        "s": 56000,
+        "e": 69000,
+        "de": "Sie gaben ihm sein Essen in ein irdenes Schüsselchen, und einmal fiel es ihm aus den zittrigen Händen und zerbrach.",
+        "tr": "Ils lui servaient son repas dans une écuelle en terre, qui tomba un jour de ses mains tremblantes et se brisa."
+      },
+      {
+        "s": 69000,
+        "e": 81000,
+        "de": "Da kauften sie ihm ein hölzernes Schüsselchen für ein paar Pfennige, daraus musste er essen.",
+        "tr": "Alors ils lui achetèrent une petite écuelle en bois pour quelques sous."
+      },
+      {
+        "s": 81000,
+        "e": 95000,
+        "de": "Eines Tages trug der kleine Enkel von vier Jahren kleine Brettlein zusammen. „Ich mache ein Tröglein“, sagte das Kind, „daraus sollen Vater und Mutter essen, wenn ich groß bin.“",
+        "tr": "Un jour, le petit-fils de quatre ans assembla des planchettes : « Je fais une auge pour papa et maman quand je serai grand. »"
+      },
+      {
+        "s": 95000,
+        "e": 112000,
+        "de": "Da fingen Mann und Frau an zu weinen, holten den alten Großvater sofort an den Tisch und ließen ihn immer mitessen.",
+        "tr": "L'homme et la femme se mirent à pleurer, ramenèrent aussitôt le grand-père à table et ne lui firent plus jamais de reproche."
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_4",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm : Le renard et le chat",
+    "titleDe": "Der Fuchs und die Katze",
+    "topic": "Fable spirituelle sur l'humilité face à l'orgueil",
+    "durationSec": 128,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_075_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 28000,
+        "de": "Es trug sich zu, dass die Katze in einem Walde dem Herrn Fuchs begegnete, und sie sprach ihm freundlich zu: „Guten Tag, lieber Herr Fuchs, wie geht’s?“",
+        "tr": "Un jour, le chat rencontra maître Renard dans la forêt et le salua poliment : « Bonjour, cher monsieur Renard, comment allez-vous ? »"
+      },
+      {
+        "s": 28000,
+        "e": 44000,
+        "de": "Der Fuchs, alles Hochmutes voll, betrachtete die Katze von Kopf bis zu Füßen und wusste lange nicht, ob er eine Antwort geben sollte.",
+        "tr": "Le renard, plein d'orgueil, toisa le chat de la tête aux pieds sans savoir s'il daignerait lui répondre."
+      },
+      {
+        "s": 44000,
+        "e": 61000,
+        "de": "Endlich sprach er: „Du armseliger Mäusejäger, was unterstehst du dich zu fragen? Wie viele Künste verstehst du denn?“",
+        "tr": "Enfin il dit : « Pauvre chasseur de souris, combien d'arts connais-tu donc ? »"
+      },
+      {
+        "s": 61000,
+        "e": 77000,
+        "de": "„Ich verstehe nur eine einzige“, antwortete bescheiden die Katze. „Wenn die Hunde hinter mir her sind, kann ich auf einen Baum springen und mich retten.“",
+        "tr": "« Je n'en connais qu'un seul, répondit modestement le chat : sauter dans un arbre quand les chiens me poursuivent. »"
+      },
+      {
+        "s": 77000,
+        "e": 94000,
+        "de": "„Ist das alles?“, sagte der Fuchs. „Ich bin Herr über hundert Künste und habe überdies noch einen Sack voll Listen.“",
+        "tr": "« C'est tout ? dit le renard. Moi, je maîtrise cent arts et j'ai un sac plein de ruses. »"
+      },
+      {
+        "s": 94000,
+        "e": 111000,
+        "de": "Indem kam ein Jäger mit vier Hunden daher. Die Katze sprang behend auf einen Baum und verbarg sich im Laubwerk.",
+        "tr": "Soudain survint un chasseur avec quatre chiens. Le chat bondit sur un arbre et se cacha dans le feuillage."
+      },
+      {
+        "s": 111000,
+        "e": 124000,
+        "de": "Aber die Hunde packten den Fuchs fest. „Ei, Herr Fuchs“, rief die Katze, „ihr bleibt mit euren hundert Künsten stecken!“",
+        "tr": "Mais les chiens attrapèrent le renard. « Eh bien, monsieur Renard, cria le chat, vous voilà pris avec vos cent arts ! »"
+      }
+    ]
+  },
+  {
+    "id": "lv_b2_5",
+    "source": "librivox",
+    "mode": "library_track",
+    "level": "B2",
+    "title": "Grimm : Les trois paresseux",
+    "titleDe": "Die drei Faulen",
+    "topic": "Conte humoristique sur la paresse extrême",
+    "durationSec": 106,
+    "audioUrl": "https://archive.org/download/kinder_und_hausmaerchen_2003_librivox/maerchen_151_grimm_64kb.mp3",
+    "fallbackAudioUrl": null,
+    "speaker": "Jacob & Wilhelm Grimm • LibriVox",
+    "license": "Public Domain",
+    "sourceUrl": "https://archive.org/details/kinder_und_hausmaerchen_2003_librivox",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "cues": [
+      {
+        "s": 13000,
+        "e": 27000,
+        "de": "Ein König hatte drei Söhne, die waren ihm alle gleich lieb, und er wusste nicht, welchen er zum König nach seinem Tode bestimmen sollte.",
+        "tr": "Un roi avait trois fils qu'il aimait également, et il ne savait lequel choisir comme successeur."
+      },
+      {
+        "s": 27000,
+        "e": 41000,
+        "de": "Als die Zeit kam, rief er sie vor sein Bett und sprach: „Welcher von euch der faulste ist, der soll nach mir König werden.“",
+        "tr": "Le moment venu, il les appela et dit : « Le plus paresseux d'entre vous sera roi après moi. »"
+      },
+      {
+        "s": 41000,
+        "e": 56000,
+        "de": "Da sprach der älteste: „Vater, ich bin so faul: wenn ich schlafen will und mir ein Tropfen ins Auge fällt, mag ich es nicht zutun.“",
+        "tr": "L'aîné dit : « Je suis si paresseux que si une goutte tombe dans mon œil, je ne le ferme même pas pour dormir. »"
+      },
+      {
+        "s": 56000,
+        "e": 72000,
+        "de": "Der zweite sprach: „Wenn ich beim Feuer sitze, lasse ich mir eher die Fersen verbrennen, ehe ich die Beine zurückziehe.“",
+        "tr": "Le second dit : « Près du feu, je laisserais plutôt brûler mes talons que de retirer mes jambes. »"
+      },
+      {
+        "s": 72000,
+        "e": 88000,
+        "de": "Der dritte sprach: „Selbst mit einem scharfen Messer in der Hand würde ich mich eher aufhängen lassen, ehe ich den Strick zerschneide.“",
+        "tr": "Le troisième dit : « Même avec un couteau tranchant à la main, j'aurais la paresse de lever le bras pour couper la corde. »"
+      },
+      {
+        "s": 88000,
+        "e": 102000,
+        "de": "Wie der Vater das hörte, sprach er: „Du hast es am weitesten gebracht und sollst der König sein.“",
+        "tr": "En entendant cela, le père déclara : « Tu es allé le plus loin, c'est toi qui seras roi. »"
+      }
+    ]
+  }
+]

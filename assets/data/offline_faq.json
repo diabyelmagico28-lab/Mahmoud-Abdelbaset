@@ -1,0 +1,252 @@
+[
+  {
+    "q": "إزاي أعرف أداة الكلمة der / die / das؟",
+    "a": "القاعدة الذهبية: احفظ النهايات! مثلاً -ung, -heit, -keit, -schaft, -tion, -ik دايماً die؛ و -chen, -lein, -ment, -um دايماً das؛ و -ling, -ig, -ich, -ismus وأيام الأسبوع والفصول دايماً der.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين Akkusativ و Dativ؟",
+    "a": "الـ Akkusativ هو المفعول به المباشر (الشيء اللي وقع عليه الفعل: Ich kaufe den Tisch)، أما الـ Dativ فهو المستفيد أو المتلقي (Ich gebe dem Freund das Buch) أو بعد أفعال وحروف جر معينة.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى أستخدم nicht وإمتى kein؟",
+    "a": "استخدم kein لنفي الأسماء النكرة أو اللي بدون أداة (Ich habe kein Auto / Ich trinke keinen Kaffee)، واستخدم nicht لنفي الأفعال والصفات والأسماء المعرّفة (Ich arbeite nicht / Das ist nicht mein Buch).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين weil و denn و deshalb؟",
+    "a": "التلاتة معناهم (لأن/لذلك) لكن ترتيب الفعل بيختلف: weil بترمي الفعل لآخر الجملة، denn بتخلي الفعل في المركز التاني عادي، و deshalb بيجي بعدها الفعل مباشرة (Deshalb bleibe ich zu Hause).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى أستخدم haben وإمتى sein في الماضي Perfekt؟",
+    "a": "نستخدم sein مع أفعال الحركة وتغيير المكان (gehen, fahren, fliegen) وأفعال تغيير الحالة (aufwachen, einschlafen, sterben) ومع sein/bleiben/werden. باقي الأفعال (الأغلبية) بتاخد haben.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين Perfekt و Präteritum؟",
+    "a": "في الكلام اليومي الألمان بيستخدموا Perfekt لكل الأفعال تقريباً ماعدا sein (war), haben (hatte), والأفعال الناقصة (konnte, musste, wollte) فدول بيُستخدموا في Präteritum حتى في الكلام.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إزاي أنطق حرف R في الألماني صح؟",
+    "a": "في أول الكلمة أو قبل حرف متحرك بيتنطق قريب من حرف الغين الخفيف من الحلق (زي rot, richtig). وفي آخر الكلمة أو بعد حرف متحرك طويل بيتنطق خفيف جداً قريب من ألف قصيرة (زي Mutter → Mutta).",
+    "cat": "النطق"
+  },
+  {
+    "q": "إيه الفرق بين نطق ch في ich و buch؟",
+    "a": "بعد (a, o, u, au) بتتنطق خاء (ach-Laut: Buch, machen, auch). بعد باقي الحروف المتحركة والـ Umlauts (e, i, ä, ö, ü) بتتنطق شين خفيفة ناعمة من وسط اللسان (ich-Laut: ich, Milch, sprechen).",
+    "cat": "النطق"
+  },
+  {
+    "q": "إزاي أنطق ü و ö بسهولة؟",
+    "a": "لـ ü: اعمل شفايفك كأنك بتقول (أو) بس انطق (إي) بلسانك! ولـ ö: اعمل شفايفك (أو) وانطق (إيه) بلسانك.",
+    "cat": "النطق"
+  },
+  {
+    "q": "إيه ترتيب الجملة الألمانية الصحيح (TeKaMoLo)؟",
+    "a": "الظروف بتيجي بالترتيب: Temporal (الزمان) → Kausal (السبب) → Modal (الطريقة) → Lokal (المكان). مثال: Ich fahre heute (T) wegen des Regens (K) schnell (M) nach Hause (L).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى يجي الفعل في المركز التاني وإمتى في الآخر؟",
+    "a": "في الجملة الخبرية العادية (Hauptsatz) الفعل المصرف دايماً في المركز رقم 2. وفي الجملة الفرعية (Nebensatz) بعد weil, dass, obwohl, wenn الفعل المصرف بيروح لآخر الجملة.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه هي الأفعال المنفصلة (Trennbare Verben)؟",
+    "a": "أفعال تبدأ ببادئة زي an-, auf-, aus-, ein-, mit-, vor-, zu- (زي einkaufen, aufstehen). في المضارع البادئة بتروح لآخر الجملة: Ich stehe um 7 Uhr auf.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه البادئات اللي عمرها ما تنفصل؟",
+    "a": "الـ 8 بادئات دول: be-, ge-, er-, ver-, zer-, emp-, ent-, miss- (زي verstehen, bezahlen). لا تنفصل أبداً ومبتاخدش ge- في الماضي (habe verstanden).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين kennen و wissen و können؟",
+    "a": "kennen = يعرف شخص/مكان/شيء (Ich kenne Berlin). wissen = يعرف معلومة أو حقيقة (Ich weiß, wo er wohnt). können = يستطيع أو يجيد لغة/مهارة (Ich kann Deutsch).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين vor و seit و für مع الوقت؟",
+    "a": "vor + Dativ = قبل/منذ (حدث انتهى في الماضي: vor zwei Jahren). seit + Dativ = منذ (وما زال مستمراً للآن: seit 2023). für + Akkusativ = لمدة (für eine Woche).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين nach و zu و in مع الأماكن؟",
+    "a": "nach مع البلاد والمدن بدون أداة ومع Hause (nach Deutschland, nach Hause). zu مع الأشخاص والأماكن (zum Arzt, zur Arbeit). in مع البلاد ذات الأداة والأماكن المغلقة (in die Schweiz, ins Kino).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه حروف الجر اللي دايماً بتاخد Akkusativ؟",
+    "a": "احفظهم بكلمة FUDGO: für, um, durch, gegen, ohne (وكمان bis, entlang).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه حروف الجر اللي دايماً بتاخد Dativ؟",
+    "a": "احفظهم بالترتيب: aus, außer, bei, mit, nach, seit, von, zu, gegenüber.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى حروف الجر المتغيرة (Wechselpräpositionen) تاخد Akk وإمتى Dat؟",
+    "a": "انظر للسؤال: لو فيه حركة وتغيير مكان (Wohin? إلى أين) تاخد Akkusativ (Ich gehe in den Park). لو سكون وثبات (Wo? أين) تاخد Dativ (Ich bin im Park).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين stellen/stehen و legen/liegen؟",
+    "a": "stellen/legen (يضع عمودياً/أفقياً) أفعال حركة بتاخد Akkusativ. أما stehen/liegen (واقف/موضوع) أفعال سكون بتاخد Dativ.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى أستخدم Konjunktiv II؟",
+    "a": "للطلب المهذب جداً (Könnten Sie mir helfen? / Ich hätte gern...), وللتمني والخيال (Wenn ich Zeit hätte, würde ich reisen).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إزاي أعمل جملة مبني للمجهول (Passiv)؟",
+    "a": "القاعدة: werden (مصرف) + التصريف الثالث (Partizip II) في الآخر. مثال: Das Auto wird repariert (السيارة تُصلّح).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين werden كفعل مستقبل وكمبني للمجهول؟",
+    "a": "مع المصدر (Infinitiv) بتعمل مستقبل: Ich werde lernen. مع التصريف الثالث (Partizip II) بتعمل مبني للمجهول: Das Buch wird gelesen.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إزاي أذاكر لامتحان DeutschMeister B1 بنجاح؟",
+    "a": "ركز على 4 أركان: حل نماذج قراءة واستماع يومياً، احفظ قوالب الـ Redemittel للكتابة والمحادثة، وتدرب 15 دقيقة يومياً على وصف الصور والتحدث مع المايك.",
+    "cat": "الامتحانات"
+  },
+  {
+    "q": "إزاي بتتحسب نتيجة المحاكاة؟",
+    "a": "لازم تكمّل كل المهارات. اختار النموذج والمستوى عشان تشوف الحدود. التدريب القصير مبيفتحش مستوى. Modell A · A1 ≥ 60/100 · A2 ≥ 45/75 + ≥ 15/25 · B1/B2 ≥ 60/100 × 4. Modell B · A1/A2 ≥ 36/60 · B1/B2 ≥ 135/225 + ≥ 45/75.",
+    "cat": "الامتحانات"
+  },
+  {
+    "q": "إيه الفرق بين als و wenn؟",
+    "a": "als لحدث وقع مرة واحدة فقط في الماضي (Als ich Kind war...). أما wenn فللحاضر والمستقبل أو حدث متكرر في الماضي (Immer wenn es regnete...).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين aber و sondern؟",
+    "a": "sondern بتيجي دايماً بعد جملة منفية لتصحيح المعلومة بمعنى (بل): Das ist nicht rot, sondern blau. أما aber فمعناها (لكن) للتناقض العادي.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين sich freuen auf و sich freuen über؟",
+    "a": "sich freuen auf + Akk لفرحة بشيء لسه هيحصل في المستقبل (على الإجازة). sich freuen über + Akk لفرحة بشيء حصل بالفعل أو موجود الآن (بالهدية).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين um ... zu و damit؟",
+    "a": "الاتنين معناهم (لكي). استخدم um ... zu لما الفاعل واحد في الجملتين (Ich lerne, um eine Stelle zu finden). واستخدم damit لما الفاعلين مختلفين (Ich spreche langsam, damit du mich verstehst).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى أستخدم zu قبل الفعل في المصدر؟",
+    "a": "بعد معظم الأفعال والصفات (Ich versuche, pünktlich zu kommen)، لكن **مفيش zu** بعد الأفعال الناقصة (können, müssen...) ولا بعد gehen, fahren, sehen, hören, lassen.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين müssen و sollen؟",
+    "a": "müssen = إلزام وضرورة (لازم). sollen = نصيحة أو توصية من شخص تاني أو الطبيب (ينبغي أن: Der Arzt sagt, ich soll viel trinken).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين dürfen و können؟",
+    "a": "können = القدرة والمهارة (أستطيع). dürfen = الإذن والسماح القانوني أو الأدبي (مسموح لي: Darf ich hier parken?).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إزاي أصرف الصفة بعد أداة معرفة (der/die/das)؟",
+    "a": "سهلة جداً: النهاية بتكون -e فقط في 5 حالات (المفرد Nominativ كله + المؤنث والمحايد Akkusativ)، وفي كل الحالات التانية (الجمع وDativ وGenitiv والمذكر Akk) بتاخد -en!",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه هو الـ n-Deklination؟",
+    "a": "بعض الأسماء المذكرة (زي der Mensch, der Student, der Kollege, der Kunde, der Herr) بتاخد حرف -n أو -en في آخرها في حالات Akkusativ و Dativ و Genitiv المفرد.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين sprechen و reden و sagen؟",
+    "a": "sagen = يقول معلومة (Er sagt, dass...). sprechen = يتحدث لغة أو رسمياً (Ich spreche Deutsch). reden = يدردش أو يتكلم بشكل ودي (Wir reden über alles).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين sehen و schauen و gucken؟",
+    "a": "sehen = يرى (القدرة على الإبصار). schauen / ansehen = ينظر بتركيز (ويُستخدم gucken في الشارع اليومي بكثرة).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين viel و viele؟",
+    "a": "viel (بدون e) مع الأسماء غير المعدودة (viel Zeit, viel Wasser, viel Geld). و viele مع الأسماء المعدودة في الجمع (viele Freunde, viele Bücher).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إمتى أستخدم Genitiv؟",
+    "a": "لإظهار الملكية (das Auto meines Vaters) وبعد حروف جر مهمة في B1/B2 زي wegen, trotz, während, aufgrund, statt.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين obwohl و trotzdem؟",
+    "a": "obwohl رابط جملة فرعية يرمي الفعل للآخر (Obwohl es regnet, gehe ich raus). و trotzdem ظرف يجي بعده الفعل مباشرة (Es regnet, trotzdem gehe ich raus).",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه أهم نصيحة لحفظ الكلمات الألمانية من غير نسيان؟",
+    "a": "احفظ الكلمة بأداتها ولونها جوه جملة كاملة، وراجعها بنظام التكرار المتباعد SRS قبل ما تنساها مباشرة، واستخدمها بصوتك في جملتين من حياتك.",
+    "cat": "استراتيجية التعلم"
+  },
+  {
+    "q": "إيه الفرق بين hören و zuhören؟",
+    "a": "hören = يسمع أي صوت (بدون قصد أحياناً). zuhören + Dativ = ينصت ويستمع بتركيز لشخص (Ich höre dir zu).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين bekommen و werden؟",
+    "a": "انتبه ده فخ مشهور! bekommen معناها (يحصل على / يستلم) مش يصبح! أما (يصبح) فمعناها werden.",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إزاي أقرأ السنوات بالألماني؟",
+    "a": "السنوات قبل 2000 بتتقسم نصين بالمئات: 1995 = neunzehnhundertfünfundneunzig. ومن 2000 وطالع بتتقري عادي: 2026 = zweitausendsechsundzwanzig.",
+    "cat": "النطق"
+  },
+  {
+    "q": "إيه الفرق بين halb acht و 8:30؟",
+    "a": "فخ شهير جداً! halb acht معناها **7:30** (نص ساعة قبل التامنة) مش 8:30!",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه الفرق بين Uhr و Stunde؟",
+    "a": "Uhr = الساعة كوقت محدد (Es ist 5 Uhr) أو ساعة يد. Stunde = مدة زمنية (ساعة كاملة: Der Kurs dauert zwei Stunden).",
+    "cat": "المفردات"
+  },
+  {
+    "q": "إيه هو الضمير man وإزاي يتصرف الفعل معاه؟",
+    "a": "man معناه (المرء / الناس عموماً) وبيتصرف الفعل معاه دايماً زي er/sie/es: Hier darf man nicht rauchen.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه الفرق بين je ... desto؟",
+    "a": "معناها (كلما ... كلما) لـ B1/B2: الجملة الأولى مع je بترمي الفعل للآخر، والتانية مع desto بيجي بعدها الصفة ثم الفعل مباشرة: Je mehr ich übe, desto besser spreche ich.",
+    "cat": "القواعد"
+  },
+  {
+    "q": "إيه هي أفضل مدة للشادوينج اليومي؟",
+    "a": "10 إلى 15 دقيقة يومياً بتركيز (على 5–8 جمل متكررة) أفضل بكتير من ساعة كاملة مرة في الأسبوع.",
+    "cat": "استراتيجية التعلم"
+  },
+  {
+    "q": "إزاي أكتب شكوى رسمية Beschwerde في B2؟",
+    "a": "ابدأ بـ Sehr geehrte Damen und Herren، اذكر سبب الشكوى ومقارنة الإعلان بالواقع بأسلوب هادئ وحازم، ثم اطلب تعويضاً أو حلاً خلال مهلة محددة (14 يوماً)، واختم بـ Mit freundlichen Grüßen.",
+    "cat": "الامتحانات"
+  },
+  {
+    "q": "إمتى أقول Guten Tag وإمتى Hallo؟",
+    "a": "Hallo بين الأصدقاء والزملاء المقربين، أما Guten Tag / Guten Morgen / Guten Abend ففي المواقف الرسمية والمحلات والعيادات والامتحانات.",
+    "cat": "الحياة اليومية"
+  }
+]
