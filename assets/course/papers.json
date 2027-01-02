@@ -24,7 +24,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+      "evidence": "\"Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum.\" — Damit blieb die Zahl unterschiedlicher Gäste nahezu konstant."
      },
      {
       "q": "Wie kam die zusätzliche Abendzeit zustande?",
@@ -38,7 +38,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+      "evidence": "\"Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag.\" — Es wurden also keine neuen Stunden geschaffen, sondern vorhandene verlegt."
      },
      {
       "q": "Warum profitierten Auszubildende kaum?",
@@ -52,7 +52,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+      "evidence": "\"Ihr letzter Bus fuhr bereits um 20 Uhr.\" — Wegen der frühen letzten Rückfahrt profitierten Auszubildende kaum von der Öffnung bis 22 Uhr."
      },
      {
       "q": "Welche Aussage wäre voreilig?",
@@ -66,7 +66,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Argumentation",
-      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+      "evidence": "\"Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück.\" — Mehr Besuche stammen vor allem von Stammgästen, nicht von erheblich mehr Menschen."
      },
      {
       "q": "Was soll der endgültigen Regelung vorausgehen?",
@@ -80,7 +80,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Schlussfolgerung",
-      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+      "evidence": "\"Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln.\" — Vor einer endgültigen Regelung ist ein Gespräch über den Fahrplan geplant."
      }
     ]
    }
@@ -111,7 +111,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+      "evidence": "\"Unsere Reparaturkosten sind höher als erwartet.\" — Die Kosten für die Instandsetzung wurden demnach unterschätzt."
      },
      {
       "q": "Welche Maßnahme wurde nur erwogen?",
@@ -125,7 +125,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+      "evidence": "\"Gebühren waren nur im Gespräch.\" — Eine Gebühr wurde lediglich erwogen, aber nicht eingeführt."
      },
      {
       "q": "Was verbesserte sich bereits vor den Erinnerungen?",
@@ -139,7 +139,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+      "evidence": "\"Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren.\" — Die Pünktlichkeit hatte sich also bereits vor den Erinnerungen verbessert."
      }
     ]
    }
@@ -178,7 +178,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+      "evidence": "\"Erst die dritte Arbeit wurde benotet.\" — Die ersten beiden erhielten nur Kommentare, erst die dritte Seminararbeit bekam eine Note."
      },
      {
       "q": "Was erlaubt der Jahresvergleich unmittelbar festzustellen?",
@@ -192,7 +192,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+      "evidence": "\"Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten.\" — Direkt belegt ist somit nur, dass weniger Personen abbrachen."
      },
      {
       "q": "Was erschwert die Zuordnung der Wirkung?",
@@ -206,7 +206,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+      "evidence": "\"Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war.\" — Die veränderte Gruppengröße erschwert es, die Wirkung eindeutig zuzuordnen."
      },
      {
       "q": "Woran knüpften viele die Überarbeitung?",
@@ -220,7 +220,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Argumentation",
-      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+      "evidence": "\"Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand.\" — Die Überarbeitung hing für viele an einem festen Gesprächstermin."
      },
      {
       "q": "Was soll künftig konstant bleiben?",
@@ -234,7 +234,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Schlussfolgerung",
-      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+      "evidence": "\"Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen.\" — Die Gruppengröße soll im nächsten Versuch konstant bleiben."
      }
     ]
    }
@@ -265,7 +265,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+      "evidence": "\"Abends war aber kein ruhiger Raum frei.\" — Fehlender Raum verhinderte den gewünschten Abendtermin."
      },
      {
       "q": "Wofür bleibt die Anmeldung erforderlich?",
@@ -279,7 +279,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+      "evidence": "\"Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen.\" — Die Anmeldung bleibt nur für ausführliche Gespräche nötig."
      },
      {
       "q": "Wann beginnt die Ausnahme für kurze Fragen?",
@@ -293,7 +293,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+      "evidence": "\"Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche.\" — Die Ausnahme greift ab der zweiten Semesterwoche."
      }
     ]
    }
@@ -332,7 +332,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+      "evidence": "\"Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen.\" — Das Amt trennt zwischen faktischer Nutzung und rechtlich gesichertem Anspruch."
      },
      {
       "q": "Was beabsichtigte das Amt mit der Auslassung?",
@@ -346,7 +346,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+      "evidence": "\"Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen.\" — Mit der Auslassung wollte das Amt keine rechtliche Sicherheit vortäuschen."
      },
      {
       "q": "Wie nutzt der Eigentümer die Leerstelle?",
@@ -360,7 +360,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+      "evidence": "\"Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe.\" — Der Eigentümer nutzt das Fehlen des Weges als Beleg für einen eindeutigen Ausschluss."
      },
      {
       "q": "Wofür steht der Vorschlag der Zeichnerin?",
@@ -374,7 +374,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Argumentation",
-      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+      "evidence": "\"Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen.\" — Die gestrichelte Linie steht für die Kennzeichnung eines ungeklärten Status."
      },
      {
       "q": "Worin liegt die Ironie des Schlusssatzes?",
@@ -388,7 +388,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Schlussfolgerung",
-      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+      "evidence": "\"Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen.\" — Die Ironie liegt darin, dass gerade dieses Beharren auf Eindeutigkeit die falsche Gewissheit des Eigentümers befördert."
      }
     ]
    }
@@ -419,7 +419,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+      "evidence": "\"Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen.\" — Der Name gilt als schwach belegt, jedoch nicht als widerlegt."
      },
      {
       "q": "Welche Entscheidung ist gefallen?",
@@ -433,7 +433,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+      "evidence": "\"Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft.\" — Gestrichen wird er nur im Register, im Kommentar bleibt er erhalten."
      },
      {
       "q": "Worüber gibt die Abschrift am ehesten Aufschluss?",
@@ -447,7 +447,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+      "evidence": "\"Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände.\" — Die Abschrift gibt vor allem Aufschluss über die Vorstellungen ihres Verfassers."
      }
     ]
    }
@@ -486,7 +486,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+      "evidence": "\"Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben.\" — Die Redaktion erlaubte das Streichen, verbot aber das Umformulieren."
      },
      {
       "q": "Welches Bild entsteht durch die Auswahl?",
@@ -500,7 +500,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+      "evidence": "\"Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit.\" — Die Auswahl erzeugt das Bild einer stets abwägenden Kritikerin."
      },
      {
       "q": "Worauf beruht das Lob des Herausgebers?",
@@ -514,7 +514,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+      "evidence": "\"Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels.\" — Sein Lob setzt voraus, dass der gekürzte Text das frühere Urteil repräsentiert."
      },
      {
       "q": "Was gibt die Autorin mit der zweiten Sendung preis?",
@@ -528,7 +528,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Argumentation",
-      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+      "evidence": "\"Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet.\" — Mit den entfernten Sätzen legt sie die Grundlage des geglätteten Bildes offen."
      },
      {
       "q": "Welche Funktion könnte das Material als Vorwort erfüllen?",
@@ -542,7 +542,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Schlussfolgerung",
-      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+      "evidence": "\"Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim.\" — So könnten die Streichungen selbst vorführen, wie fragwürdig die eigene Selbstdarstellung ist."
      }
     ]
    }
@@ -573,7 +573,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Detail",
-      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+      "evidence": "\"Vollständig ist er, wenn man der Gliederung des Nachlasses folgt.\" — Der Anspruch hängt also von der Systematik des Archivs ab."
      },
      {
       "q": "Was räumt die befragte Person indirekt ein?",
@@ -587,7 +587,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Intention",
-      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+      "evidence": "\"Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte.\" — Damit wird eingeräumt, dass die Archivordnung nicht unbedingt der Sicht des Verfassers entspricht."
      },
      {
       "q": "Was spricht gegen die Aufnahme der Karten?",
@@ -601,7 +601,7 @@
       "part": 1,
       "weight": 1,
       "skill": "Kontext",
-      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+      "evidence": "\"Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht.\" — Nicht die Karten selbst, sondern die nötigen Kommentare sprengen den Platz."
      }
     ]
    }

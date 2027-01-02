@@ -31,7 +31,7 @@
   "also",
   "Es regnet schon den ganzen Tag, also nehme ich den Regenschirm.",
   "إنها تمطر طوال اليوم بالفعل، لذا آخذ المظلة.",
-  "It's already raining all day, so I'm taking my umbrella.",
+  "It's been raining all day, so I'm taking my umbrella.",
   "Il pleut déjà toute la journée, alors je prends le parapluie.",
   "Zaten bütün gün yağmur yağıyor, bu yüzden şemsiyeyi alıyorum."
  ],
@@ -113,7 +113,7 @@
   "Das Konzert war ausverkauft.",
   "الحفل كان كامل العدد.",
   "The concert was sold out.",
-  "Le concert affiche complet.",
+  "Le concert était complet.",
   "Konser tamamen doluydu."
  ],
  [
@@ -132,7 +132,7 @@
   "يشتري رامي كيلو تفاح أحمر وموزتين وخبزاً دافئاً.",
   "Rami buys a kilo of red apples, two bananas, and some warm bread.",
   "Rami achète un kilo de pommes rouges, deux bananes et du pain chaud.",
-  "Rami bir kilo kırmızı elma, iki muz ve taze bir ekmek alıyor."
+  "Rami bir kilo kırmızı elma, iki muz ve sıcak bir ekmek alıyor."
  ],
  [
   "A1",
@@ -3865,9 +3865,9 @@
   "bekommen",
   "Sie hat eine sehr gute Note bekommen.",
   "حصلت على درجة ممتازة.",
-  "Ich habe eine Eins bekommen.",
-  "J'ai eu une excellente note.",
-  "Harika bir not aldım."
+  "She got a very good grade.",
+  "Elle a eu une excellente note.",
+  "Harika bir not aldı."
  ],
  [
   "A2",
@@ -4522,9 +4522,9 @@
   "erhalten",
   "Sie hat ein Stipendium erhalten.",
   "حصلت على منحة دراسية.",
-  "Ich habe ein Stipendium bekommen.",
-  "J'ai obtenu une bourse d'études.",
-  "Burs kazandım."
+  "She received a scholarship.",
+  "Elle a obtenu une bourse d'études.",
+  "Burs kazandı."
  ],
  [
   "A2",
@@ -5035,7 +5035,7 @@
   "gemacht",
   "Ich habe meinen Führerschein gemacht.",
   "حصلت على رخصة القيادة.",
-  "Ich habe den Führerschein gemacht.",
+  "I got my driver's license.",
   "J'ai eu mon permis de conduire.",
   "Ehliyetimi aldım."
  ],
@@ -5415,7 +5415,7 @@
   "هل يُسمح بالركن هنا؟",
   "Is parking allowed here?",
   "Est-ce autorisé de se garer ici ?",
-  "Buraya park etmek yasak mı? / Burada park etmek serbest mi?"
+  "Burada park etmek serbest mi?"
  ],
  [
   "A2",
@@ -10733,8 +10733,8 @@
   "Ich bin sehr müde.",
   "أنا مقتول تعب / مهدود.",
   "I am dead tired / beat.",
-  "Ich bin fix und fertig.",
-  "Ich bin platt / Ich bin fix und fertig."
+  "Je suis très fatigué.",
+  "Çok yorgunum."
  ],
  [
   "B1",

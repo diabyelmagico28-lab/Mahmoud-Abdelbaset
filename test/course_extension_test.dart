@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:deutschmeister/models/exam_rules.dart';
@@ -249,5 +250,105 @@ void main() {
     await t.tap(button);
     await t.pumpAndSettle();
     expect(find.textContaining('___'), findsWidgets);
+  });
+  test('QA regressions: context translations and C1/C2 paper evidence',
+      () async {
+    final enContexts = await CourseExtension.contexts('en');
+    final frContexts = await CourseExtension.contexts('fr');
+    final trContexts = await CourseExtension.contexts('tr');
+    expect(
+      enContexts.firstWhere((c) => c.word == 'also').exampleAr,
+      "It's been raining all day, so I'm taking my umbrella.",
+    );
+    expect(
+      frContexts.firstWhere((c) => c.word == 'ausverkauft').exampleAr,
+      'Le concert était complet.',
+    );
+    expect(
+      trContexts.firstWhere((c) => c.word == 'Bananen').exampleAr,
+      'Rami bir kilo kırmızı elma, iki muz ve sıcak bir ekmek alıyor.',
+    );
+    expect(
+      enContexts.firstWhere((c) => c.word == 'bekommen').exampleAr,
+      'She got a very good grade.',
+    );
+    expect(
+      frContexts.firstWhere((c) => c.word == 'bekommen').exampleAr,
+      'Elle a eu une excellente note.',
+    );
+    expect(
+      trContexts.firstWhere((c) => c.word == 'bekommen').exampleAr,
+      'Harika bir not aldı.',
+    );
+    expect(
+      enContexts.firstWhere((c) => c.word == 'erhalten').exampleAr,
+      'She received a scholarship.',
+    );
+    expect(
+      frContexts.firstWhere((c) => c.word == 'erhalten').exampleAr,
+      "Elle a obtenu une bourse d'études.",
+    );
+    expect(
+      trContexts.firstWhere((c) => c.word == 'erhalten').exampleAr,
+      'Burs kazandı.',
+    );
+    expect(
+      enContexts.firstWhere((c) => c.word == 'gemacht').exampleAr,
+      "I got my driver's license.",
+    );
+    expect(
+      trContexts.firstWhere((c) => c.word == 'hier').exampleAr,
+      'Burada park etmek serbest mi?',
+    );
+    expect(
+      frContexts.firstWhere((c) => c.word == 'müde').exampleAr,
+      'Je suis très fatigué.',
+    );
+    expect(
+      trContexts.firstWhere((c) => c.word == 'müde').exampleAr,
+      'Çok yorgunum.',
+    );
+    for (final entry in {
+      'en': enContexts,
+      'fr': frContexts,
+      'tr': trContexts,
+    }.entries) {
+      for (final card in entry.value) {
+        final text = card.exampleAr.trim();
+        expect(text.startsWith('Ich habe '), isFalse,
+            reason: '${entry.key} ${card.word}: $text');
+        expect(text.startsWith('Ich bin '), isFalse,
+            reason: '${entry.key} ${card.word}: $text');
+      }
+    }
+
+    final papers =
+        jsonDecode(await rootBundle.loadString('assets/course/papers.json'))
+            as Map<String, dynamic>;
+    const ids = ['sim4:A:C1:1', 'sim4:A:C1:2', 'sim4:A:C2:1', 'sim4:A:C2:2'];
+    for (final id in ids) {
+      final paper = papers[id] as Map<String, dynamic>;
+      for (final skill in ['Lesen', 'Hören']) {
+        final sections = paper[skill] as List<dynamic>;
+        for (final rawSection in sections) {
+          final section = rawSection as Map<String, dynamic>;
+          final text = section['text'] as String;
+          final items = section['items'] as List<dynamic>;
+          for (final rawItem in items) {
+            final item = rawItem as Map<String, dynamic>;
+            final evidence = (item['evidence'] as String).trim();
+            expect(evidence, isNotEmpty, reason: '$id $skill ${item['q']}');
+            expect(evidence, isNot(text.trim()),
+                reason: '$id $skill ${item['q']}');
+            expect(evidence.length, lessThan(text.length),
+                reason: '$id $skill ${item['q']}');
+            expect(evidence.toLowerCase(), isNot(contains('goethe')),
+                reason: '$id $skill ${item['q']}');
+            expect(evidence.toLowerCase(), isNot(contains('telc')),
+                reason: '$id $skill ${item['q']}');
+          }
+        }
+      }
+    }
   });
 }
