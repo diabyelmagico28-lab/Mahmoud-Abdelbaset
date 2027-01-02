@@ -1628,5 +1628,18 @@
   "الأخطاء فقط": "Mistakes only",
   "إجابتك: {0}": "Your answer: {0}",
   "الدليل من النص": "Evidence in the text",
-  "الدرجة الموزونة: {0} / {1}": "Weighted score: {0} / {1}"
+  "الدرجة الموزونة: {0} / {1}": "Weighted score: {0} / {1}",
+  "توجد محاولة أخرى أو تالفة. بدء محاولة جديدة يمسحها.": "Another or damaged attempt exists. Starting over deletes it.",
+  "استكمال المحاولة المحفوظة؟": "Resume saved attempt?",
+  "مسح وبدء جديد": "Erase and restart",
+  "استكمال": "Resume",
+  "امتحان بوقت وحفظ تلقائي": "Timed exam with autosave",
+  "انتهى الوقت. المحاولة غير مكتملة.": "Time is up. Attempt incomplete.",
+  "المؤقت مستمر بعد الخروج.": "The timer keeps running after exit.",
+  "سجل الامتحانات وخطة المراجعة": "Exam history and review plan",
+  "التقييم الاختياري يحتاج مفتاح Gemini": "Optional assessment requires a Gemini key",
+  "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Send the task and my answer to Gemini for writing feedback",
+  "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Assessment failed. Your answer remains in this attempt.",
+  "أجب عن سؤال المتابعة": "Answer the follow-up",
+  "قصص وتدريبات إضافية": "Extra stories and exercises"
 }

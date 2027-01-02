@@ -6,7 +6,8 @@ import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 
 class EdgeTtsService {
-  static const String _trustedToken = '';
+  static const String _trustedToken = String.fromEnvironment('DM_EDGE_PUBLIC_CLIENT_TOKEN');
+  static bool get available => _trustedToken.isNotEmpty;
   static const String _chromiumFullVersion = '143.0.3650.75';
   static const String _secMsGecVersion = '1-$_chromiumFullVersion';
 
@@ -133,7 +134,7 @@ class EdgeTtsService {
     Duration timeout = const Duration(seconds: 12),
   }) async {
     final clean = text.trim();
-    if (clean.isEmpty) return null;
+    if (!available || clean.isEmpty) return null;
 
     WebSocket? ws;
     try {
@@ -233,7 +234,7 @@ class EdgeTtsService {
       await ws.close();
       return result;
     } catch (e) {
-      debugPrint('EdgeTtsService error: $e');
+      debugPrint('EdgeTtsService unavailable');
       try {
         await ws?.close();
       } catch (_) {}

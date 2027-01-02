@@ -245,7 +245,7 @@
   "Hören": [
    {
     "title": "Kochabend",
-    "text": "Guten Tag! Kochabend: Wir treffen uns in der Schulküche. Los geht es um 17 Uhr. Wir wollen Suppe kochen. Bitte bringt Folgendes mit: eine Schürze. Der alte Termin fällt aus wegen eines Feiertags.",
+    "text": "Hier ist eine Durchsage. Kochabend: Wir treffen uns in der Schulküche. Los geht es um 17 Uhr. Wir wollen Suppe kochen. Bitte bringt Folgendes mit: eine Schürze. Der alte Termin fällt aus wegen eines Feiertags.",
     "items": [
      {
       "type": "choice",
@@ -307,11 +307,17 @@
       "ans": "Wegen eines Feiertags",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Kochabend: Wir treffen uns in der Schulküche. Los geht es um 17 Uhr. Wir wollen Suppe kochen. Bitte bringt Folgendes mit: eine Schürze. Der alte Termin fällt aus wegen eines Feiertags."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Badefest",
-    "text": "Hallo zusammen! Es geht um unser Angebot „Badefest“. Wegen Wind gibt es einen neuen Termin. Wir starten um 12 Uhr am Badesee. Wer möchte mit uns schwimmen lernen? Nicht vergessen: ein Handtuch!",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Badefest“ an. Was muss ich wissen? Hallo zusammen! Es geht um unser Angebot „Badefest“. Wegen Wind gibt es einen neuen Termin. Wir starten um 12 Uhr am Badesee. Wer möchte mit uns schwimmen lernen? Nicht vergessen: ein Handtuch! Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -369,11 +375,20 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Badefest“ an. Was muss ich wissen?",
+     "Hallo zusammen! Es geht um unser Angebot „Badefest“. Wegen Wind gibt es einen neuen Termin. Wir starten um 12 Uhr am Badesee. Wer möchte mit uns schwimmen lernen? Nicht vergessen: ein Handtuch!",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Bastelrunde",
-    "text": "Guten Tag! Hier die Informationen zum Thema Bastelrunde. Auf dem Programm: Sterne basteln. Treffpunkt: im Kinderhaus, um 19 Uhr. Bitte mitbringen: eine Schere. Grund für die Änderung: einer Feier.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Bastelrunde“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Bastelrunde. Auf dem Programm: Sterne basteln. Treffpunkt: im Kinderhaus, um 19 Uhr. Bitte mitbringen: eine Schere. Grund für die Änderung: einer Feier. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -435,7 +450,16 @@
       "ans": "Wegen einer Feier",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Bastelrunde“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Bastelrunde. Auf dem Programm: Sterne basteln. Treffpunkt: im Kinderhaus, um 19 Uhr. Bitte mitbringen: eine Schere. Grund für die Änderung: einer Feier.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -685,7 +709,7 @@
   "Hören": [
    {
     "title": "Kinoabend",
-    "text": "Guten Tag! Kinoabend: Wir treffen uns im Garten. Los geht es um 11 Uhr. Wir wollen einen Film sehen. Bitte bringt Folgendes mit: ein Kissen. Der alte Termin fällt aus wegen Kälte.",
+    "text": "Hier ist eine Durchsage. Kinoabend: Wir treffen uns im Garten. Los geht es um 11 Uhr. Wir wollen einen Film sehen. Bitte bringt Folgendes mit: ein Kissen. Der alte Termin fällt aus wegen Kälte.",
     "items": [
      {
       "type": "choice",
@@ -747,11 +771,17 @@
       "ans": "Wegen Kälte",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Kinoabend: Wir treffen uns im Garten. Los geht es um 11 Uhr. Wir wollen einen Film sehen. Bitte bringt Folgendes mit: ein Kissen. Der alte Termin fällt aus wegen Kälte."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Tanztreff",
-    "text": "Hallo zusammen! Es geht um unser Angebot „Tanztreff“. Wegen einer Hochzeit gibt es einen neuen Termin. Wir starten um 18 Uhr im Festsaal. Wer möchte mit uns Tango üben? Nicht vergessen: flache Schuhe!",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Tanztreff“ an. Was muss ich wissen? Hallo zusammen! Es geht um unser Angebot „Tanztreff“. Wegen einer Hochzeit gibt es einen neuen Termin. Wir starten um 18 Uhr im Festsaal. Wer möchte mit uns Tango üben? Nicht vergessen: flache Schuhe! Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -809,11 +839,20 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Tanztreff“ an. Was muss ich wissen?",
+     "Hallo zusammen! Es geht um unser Angebot „Tanztreff“. Wegen einer Hochzeit gibt es einen neuen Termin. Wir starten um 18 Uhr im Festsaal. Wer möchte mit uns Tango üben? Nicht vergessen: flache Schuhe!",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Nähkurs",
-    "text": "Guten Tag! Hier die Informationen zum Thema Nähkurs. Auf dem Programm: Taschen nähen. Treffpunkt: im Atelier, um 13 Uhr. Bitte mitbringen: roten Stoff. Grund für die Änderung: einer Reparatur.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Nähkurs“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Nähkurs. Auf dem Programm: Taschen nähen. Treffpunkt: im Atelier, um 13 Uhr. Bitte mitbringen: roten Stoff. Grund für die Änderung: einer Reparatur. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -875,7 +914,16 @@
       "ans": "Wegen einer Reparatur",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Nähkurs“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Nähkurs. Auf dem Programm: Taschen nähen. Treffpunkt: im Atelier, um 13 Uhr. Bitte mitbringen: roten Stoff. Grund für die Änderung: einer Reparatur.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -1125,7 +1173,7 @@
   "Hören": [
    {
     "title": "Picknick",
-    "text": "Guten Tag! Picknick: Wir treffen uns am Fluss. Los geht es um 17 Uhr. Wir wollen zusammen essen. Bitte bringt Folgendes mit: einen Teller. Der alte Termin fällt aus wegen Hochwasser.",
+    "text": "Hier ist eine Durchsage. Picknick: Wir treffen uns am Fluss. Los geht es um 17 Uhr. Wir wollen zusammen essen. Bitte bringt Folgendes mit: einen Teller. Der alte Termin fällt aus wegen Hochwasser.",
     "items": [
      {
       "type": "choice",
@@ -1187,11 +1235,17 @@
       "ans": "Wegen Hochwasser",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Picknick: Wir treffen uns am Fluss. Los geht es um 17 Uhr. Wir wollen zusammen essen. Bitte bringt Folgendes mit: einen Teller. Der alte Termin fällt aus wegen Hochwasser."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Fußballtraining",
-    "text": "Hallo zusammen! Es geht um unser Angebot „Fußballtraining“. Wegen Hitze gibt es einen neuen Termin. Wir starten um 12 Uhr am Sportplatz. Wer möchte mit uns Tore schießen? Nicht vergessen: ein Trikot!",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Fußballtraining“ an. Was muss ich wissen? Hallo zusammen! Es geht um unser Angebot „Fußballtraining“. Wegen Hitze gibt es einen neuen Termin. Wir starten um 12 Uhr am Sportplatz. Wer möchte mit uns Tore schießen? Nicht vergessen: ein Trikot! Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -1249,11 +1303,20 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Fußballtraining“ an. Was muss ich wissen?",
+     "Hallo zusammen! Es geht um unser Angebot „Fußballtraining“. Wegen Hitze gibt es einen neuen Termin. Wir starten um 12 Uhr am Sportplatz. Wer möchte mit uns Tore schießen? Nicht vergessen: ein Trikot!",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Brunch",
-    "text": "Guten Tag! Hier die Informationen zum Thema Brunch. Auf dem Programm: zusammen frühstücken. Treffpunkt: im Café Nord, um 19 Uhr. Bitte mitbringen: frisches Brot. Grund für die Änderung: einer Lieferung.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Brunch“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Brunch. Auf dem Programm: zusammen frühstücken. Treffpunkt: im Café Nord, um 19 Uhr. Bitte mitbringen: frisches Brot. Grund für die Änderung: einer Lieferung. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -1315,7 +1378,16 @@
       "ans": "Wegen einer Lieferung",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Brunch“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Brunch. Auf dem Programm: zusammen frühstücken. Treffpunkt: im Café Nord, um 19 Uhr. Bitte mitbringen: frisches Brot. Grund für die Änderung: einer Lieferung.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -1565,7 +1637,7 @@
   "Hören": [
    {
     "title": "Töpferkurs",
-    "text": "Guten Tag! Töpferkurs: Wir treffen uns in der Werkstatt. Los geht es um 11 Uhr. Wir wollen Tassen formen. Bitte bringt Folgendes mit: ein altes Hemd. Der alte Termin fällt aus wegen eines Umzugs.",
+    "text": "Hier ist eine Durchsage. Töpferkurs: Wir treffen uns in der Werkstatt. Los geht es um 11 Uhr. Wir wollen Tassen formen. Bitte bringt Folgendes mit: ein altes Hemd. Der alte Termin fällt aus wegen eines Umzugs.",
     "items": [
      {
       "type": "choice",
@@ -1627,11 +1699,17 @@
       "ans": "Wegen eines Umzugs",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Töpferkurs: Wir treffen uns in der Werkstatt. Los geht es um 11 Uhr. Wir wollen Tassen formen. Bitte bringt Folgendes mit: ein altes Hemd. Der alte Termin fällt aus wegen eines Umzugs."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Zeltlager",
-    "text": "Hallo zusammen! Es geht um unser Angebot „Zeltlager“. Wegen eines Gewitters gibt es einen neuen Termin. Wir starten um 18 Uhr am See. Wer möchte mit uns Zelte aufbauen? Nicht vergessen: einen Schlafsack!",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Zeltlager“ an. Was muss ich wissen? Hallo zusammen! Es geht um unser Angebot „Zeltlager“. Wegen eines Gewitters gibt es einen neuen Termin. Wir starten um 18 Uhr am See. Wer möchte mit uns Zelte aufbauen? Nicht vergessen: einen Schlafsack! Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -1689,11 +1767,20 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Zeltlager“ an. Was muss ich wissen?",
+     "Hallo zusammen! Es geht um unser Angebot „Zeltlager“. Wegen eines Gewitters gibt es einen neuen Termin. Wir starten um 18 Uhr am See. Wer möchte mit uns Zelte aufbauen? Nicht vergessen: einen Schlafsack!",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Hundeschule",
-    "text": "Guten Tag! Hier die Informationen zum Thema Hundeschule. Auf dem Programm: Hunde trainieren. Treffpunkt: auf der Wiese, um 13 Uhr. Bitte mitbringen: eine Leine. Grund für die Änderung: eines Turniers.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Hundeschule“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Hundeschule. Auf dem Programm: Hunde trainieren. Treffpunkt: auf der Wiese, um 13 Uhr. Bitte mitbringen: eine Leine. Grund für die Änderung: eines Turniers. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -1755,7 +1842,16 @@
       "ans": "Wegen eines Turniers",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Hundeschule“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Hundeschule. Auf dem Programm: Hunde trainieren. Treffpunkt: auf der Wiese, um 13 Uhr. Bitte mitbringen: eine Leine. Grund für die Änderung: eines Turniers.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -2147,11 +2243,17 @@
       "ans": "Wegen einer Sitzung",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo zusammen! Es geht um unser Angebot „Kleidertausch“. Wegen einer Sitzung gibt es einen neuen Termin. Wir starten um 12 Uhr im Gemeindehaus. Wer möchte mit uns Jacken tauschen? Nicht vergessen: einen Kleiderbügel! Wer früher da ist, kann beim Aufbau helfen."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Reparaturtreff",
-    "text": "Guten Tag! Hier die Informationen zum Thema Reparaturtreff. Auf dem Programm: Lampen reparieren. Treffpunkt: im Keller, um 19 Uhr. Bitte mitbringen: einen Schraubenzieher. Grund für die Änderung: eines Wasserschadens. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Reparaturtreff“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Reparaturtreff. Auf dem Programm: Lampen reparieren. Treffpunkt: im Keller, um 19 Uhr. Bitte mitbringen: einen Schraubenzieher. Grund für die Änderung: eines Wasserschadens. Falls ihr verhindert seid, informiert die Leitung per E-Mail. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -2213,11 +2315,20 @@
       "ans": "Wegen eines Wasserschadens",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Reparaturtreff“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Reparaturtreff. Auf dem Programm: Lampen reparieren. Treffpunkt: im Keller, um 19 Uhr. Bitte mitbringen: einen Schraubenzieher. Grund für die Änderung: eines Wasserschadens. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Malkreis",
-    "text": "Guten Tag! Malkreis: Wir treffen uns am Aussichtspunkt. Los geht es um 14 Uhr. Wir wollen die Stadt malen. Bitte bringt Folgendes mit: einen Pinsel. Der alte Termin fällt aus wegen der schlechten Sicht. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Malkreis“ an. Was muss ich wissen? Guten Tag! Malkreis: Wir treffen uns am Aussichtspunkt. Los geht es um 14 Uhr. Wir wollen die Stadt malen. Bitte bringt Folgendes mit: einen Pinsel. Der alte Termin fällt aus wegen der schlechten Sicht. Anders als im letzten Jahr kostet die Teilnahme nichts. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -2279,7 +2390,16 @@
       "ans": "Wegen der schlechten Sicht",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Malkreis“ an. Was muss ich wissen?",
+     "Guten Tag! Malkreis: Wir treffen uns am Aussichtspunkt. Los geht es um 14 Uhr. Wir wollen die Stadt malen. Bitte bringt Folgendes mit: einen Pinsel. Der alte Termin fällt aus wegen der schlechten Sicht. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Berufstag",
@@ -2345,7 +2465,13 @@
       "ans": "Wegen einer Messe",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo zusammen! Es geht um unser Angebot „Berufstag“. Wegen einer Messe gibt es einen neuen Termin. Wir starten um 9 Uhr in der Messehalle. Wer möchte mit uns Firmen kennenlernen? Nicht vergessen: einen Lebenslauf! Die Anmeldung ist erst gültig, wenn wir sie bestätigt haben."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -2675,7 +2801,7 @@
   "Hören": [
    {
     "title": "Frühlingsfest",
-    "text": "Guten Tag! Frühlingsfest: Wir treffen uns vor dem Rathaus. Los geht es um 8 Uhr. Wir wollen Blumen verkaufen. Bitte bringt Folgendes mit: eine Kasse. Der alte Termin fällt aus wegen eines Umzugs. Wer früher da ist, kann beim Aufbau helfen.",
+    "text": "Hier ist eine Durchsage. Frühlingsfest: Wir treffen uns vor dem Rathaus. Los geht es um 8 Uhr. Wir wollen Blumen verkaufen. Bitte bringt Folgendes mit: eine Kasse. Der alte Termin fällt aus wegen eines Umzugs. Wer früher da ist, kann beim Aufbau helfen.",
     "items": [
      {
       "type": "choice",
@@ -2737,11 +2863,17 @@
       "ans": "Wegen eines Umzugs",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Frühlingsfest: Wir treffen uns vor dem Rathaus. Los geht es um 8 Uhr. Wir wollen Blumen verkaufen. Bitte bringt Folgendes mit: eine Kasse. Der alte Termin fällt aus wegen eines Umzugs. Wer früher da ist, kann beim Aufbau helfen."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Backstube",
-    "text": "Hallo zusammen! Es geht um unser Angebot „Backstube“. Wegen eines defekten Ofens gibt es einen neuen Termin. Wir starten um 15 Uhr in der Bäckerei. Wer möchte mit uns Brötchen backen? Nicht vergessen: eine Dose! Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Backstube“ an. Was muss ich wissen? Hallo zusammen! Es geht um unser Angebot „Backstube“. Wegen eines defekten Ofens gibt es einen neuen Termin. Wir starten um 15 Uhr in der Bäckerei. Wer möchte mit uns Brötchen backen? Nicht vergessen: eine Dose! Falls ihr verhindert seid, informiert die Leitung per E-Mail. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -2803,11 +2935,20 @@
       "ans": "Wegen eines defekten Ofens",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Backstube“ an. Was muss ich wissen?",
+     "Hallo zusammen! Es geht um unser Angebot „Backstube“. Wegen eines defekten Ofens gibt es einen neuen Termin. Wir starten um 15 Uhr in der Bäckerei. Wer möchte mit uns Brötchen backen? Nicht vergessen: eine Dose! Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Sternennacht",
-    "text": "Guten Tag! Hier die Informationen zum Thema Sternennacht. Auf dem Programm: Planeten beobachten. Treffpunkt: am Wasserturm, um 10 Uhr. Bitte mitbringen: ein Fernglas. Grund für die Änderung: dichter Wolken. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Sternennacht“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Sternennacht. Auf dem Programm: Planeten beobachten. Treffpunkt: am Wasserturm, um 10 Uhr. Bitte mitbringen: ein Fernglas. Grund für die Änderung: dichter Wolken. Anders als im letzten Jahr kostet die Teilnahme nichts. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -2869,11 +3010,20 @@
       "ans": "Wegen dichter Wolken",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Sternennacht“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Sternennacht. Auf dem Programm: Planeten beobachten. Treffpunkt: am Wasserturm, um 10 Uhr. Bitte mitbringen: ein Fernglas. Grund für die Änderung: dichter Wolken. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Nachbarschaftstag",
-    "text": "Guten Tag! Nachbarschaftstag: Wir treffen uns auf dem Spielplatz. Los geht es um 17 Uhr. Wir wollen Bänke streichen. Bitte bringt Folgendes mit: Arbeitskleidung. Der alte Termin fällt aus wegen der Bauarbeiten. Die Anmeldung ist erst gültig, wenn wir sie bestätigt haben.",
+    "text": "Hier ist eine Durchsage. Nachbarschaftstag: Wir treffen uns auf dem Spielplatz. Los geht es um 17 Uhr. Wir wollen Bänke streichen. Bitte bringt Folgendes mit: Arbeitskleidung. Der alte Termin fällt aus wegen der Bauarbeiten. Die Anmeldung ist erst gültig, wenn wir sie bestätigt haben.",
     "items": [
      {
       "type": "choice",
@@ -2935,7 +3085,13 @@
       "ans": "Wegen der Bauarbeiten",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier ist eine Durchsage. Nachbarschaftstag: Wir treffen uns auf dem Spielplatz. Los geht es um 17 Uhr. Wir wollen Bänke streichen. Bitte bringt Folgendes mit: Arbeitskleidung. Der alte Termin fällt aus wegen der Bauarbeiten. Die Anmeldung ist erst gültig, wenn wir sie bestätigt haben."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -3247,11 +3403,17 @@
       "ans": "Wegen der Hitze",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo zusammen! Es geht um unser Angebot „Yoga“. Wegen der Hitze gibt es einen neuen Termin. Wir starten um 9 Uhr auf der Dachterrasse. Wer möchte mit uns Atemübungen machen? Nicht vergessen: eine Matte! Wer früher da ist, kann beim Aufbau helfen."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Skikurs",
-    "text": "Guten Tag! Hier die Informationen zum Thema Skikurs. Auf dem Programm: Kurven üben. Treffpunkt: am Lift, um 16 Uhr. Bitte mitbringen: eine Skibrille. Grund für die Änderung: des Schnees. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Skikurs“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Skikurs. Auf dem Programm: Kurven üben. Treffpunkt: am Lift, um 16 Uhr. Bitte mitbringen: eine Skibrille. Grund für die Änderung: des Schnees. Falls ihr verhindert seid, informiert die Leitung per E-Mail. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -3313,11 +3475,20 @@
       "ans": "Wegen des Schnees",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Skikurs“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Skikurs. Auf dem Programm: Kurven üben. Treffpunkt: am Lift, um 16 Uhr. Bitte mitbringen: eine Skibrille. Grund für die Änderung: des Schnees. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Besuchsdienst",
-    "text": "Guten Tag! Besuchsdienst: Wir treffen uns im Seniorenhaus. Los geht es um 11 Uhr. Wir wollen Geschichten vorlesen. Bitte bringt Folgendes mit: eine Zeitschrift. Der alte Termin fällt aus wegen eines Ausflugs. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Besuchsdienst“ an. Was muss ich wissen? Guten Tag! Besuchsdienst: Wir treffen uns im Seniorenhaus. Los geht es um 11 Uhr. Wir wollen Geschichten vorlesen. Bitte bringt Folgendes mit: eine Zeitschrift. Der alte Termin fällt aus wegen eines Ausflugs. Anders als im letzten Jahr kostet die Teilnahme nichts. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -3379,7 +3550,16 @@
       "ans": "Wegen eines Ausflugs",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Besuchsdienst“ an. Was muss ich wissen?",
+     "Guten Tag! Besuchsdienst: Wir treffen uns im Seniorenhaus. Los geht es um 11 Uhr. Wir wollen Geschichten vorlesen. Bitte bringt Folgendes mit: eine Zeitschrift. Der alte Termin fällt aus wegen eines Ausflugs. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -3691,11 +3871,17 @@
       "ans": "Wegen der Ausstellung",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo zusammen! Es geht um unser Angebot „Druckkurs“. Wegen der Ausstellung gibt es einen neuen Termin. Wir starten um 15 Uhr im Kunsthaus. Wer möchte mit uns Plakate drucken? Nicht vergessen: dickes Papier! Wer früher da ist, kann beim Aufbau helfen."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Sportbörse",
-    "text": "Guten Tag! Hier die Informationen zum Thema Sportbörse. Auf dem Programm: Skier tauschen. Treffpunkt: im Vereinsheim, um 10 Uhr. Bitte mitbringen: einen Ausweis. Grund für die Änderung: einer Versammlung. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Sportbörse“ an. Was muss ich wissen? Guten Tag! Hier die Informationen zum Thema Sportbörse. Auf dem Programm: Skier tauschen. Treffpunkt: im Vereinsheim, um 10 Uhr. Bitte mitbringen: einen Ausweis. Grund für die Änderung: einer Versammlung. Falls ihr verhindert seid, informiert die Leitung per E-Mail. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -3757,11 +3943,20 @@
       "ans": "Wegen einer Versammlung",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Sportbörse“ an. Was muss ich wissen?",
+     "Guten Tag! Hier die Informationen zum Thema Sportbörse. Auf dem Programm: Skier tauschen. Treffpunkt: im Vereinsheim, um 10 Uhr. Bitte mitbringen: einen Ausweis. Grund für die Änderung: einer Versammlung. Falls ihr verhindert seid, informiert die Leitung per E-Mail.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    },
    {
     "title": "Orchester",
-    "text": "Guten Tag! Orchester: Wir treffen uns im Probenraum. Los geht es um 17 Uhr. Wir wollen ein Stück einstudieren. Bitte bringt Folgendes mit: einen Notenständer. Der alte Termin fällt aus wegen einer Aufnahme. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+    "text": "Hallo! Ich rufe wegen der Veranstaltung „Orchester“ an. Was muss ich wissen? Guten Tag! Orchester: Wir treffen uns im Probenraum. Los geht es um 17 Uhr. Wir wollen ein Stück einstudieren. Bitte bringt Folgendes mit: einen Notenständer. Der alte Termin fällt aus wegen einer Aufnahme. Anders als im letzten Jahr kostet die Teilnahme nichts. Alles klar. Darf ich noch jemanden mitbringen? Ja, gern. Sag bitte vorher kurz Bescheid.",
     "items": [
      {
       "type": "choice",
@@ -3823,7 +4018,16 @@
       "ans": "Wegen einer Aufnahme",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hallo! Ich rufe wegen der Veranstaltung „Orchester“ an. Was muss ich wissen?",
+     "Guten Tag! Orchester: Wir treffen uns im Probenraum. Los geht es um 17 Uhr. Wir wollen ein Stück einstudieren. Bitte bringt Folgendes mit: einen Notenständer. Der alte Termin fällt aus wegen einer Aufnahme. Anders als im letzten Jahr kostet die Teilnahme nichts.",
+     "Alles klar. Darf ich noch jemanden mitbringen?",
+     "Ja, gern. Sag bitte vorher kurz Bescheid."
+    ],
+    "genre": "Telefonat",
+    "plays": 2,
+    "pause": 30
    }
   ]
  },
@@ -4312,7 +4516,7 @@
   "Hören": [
    {
     "title": "Musikschule",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Musikschule stand ein Problem: hohe Gebühren. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für Leihinstrumente. Das Ergebnis nach einem Jahr: mehr Anmeldungen. Ein offener Punkt bleibt: Reparaturkosten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Musikschule stand ein Problem: hohe Gebühren. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für Leihinstrumente. Das Ergebnis nach einem Jahr: mehr Anmeldungen. Ein offener Punkt bleibt: Reparaturkosten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand.",
     "items": [
      {
       "type": "choice",
@@ -4369,11 +4573,17 @@
       "ans": "Richtig",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Musikschule stand ein Problem: hohe Gebühren. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für Leihinstrumente. Das Ergebnis nach einem Jahr: mehr Anmeldungen. Ein offener Punkt bleibt: Reparaturkosten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Parkpflege",
-    "text": "Guten Tag! Beim Thema Parkpflege wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: trockene Beete. Die Entscheidung fiel schließlich auf folgende Lösung: gesammeltes Regenwasser. In der Bilanz fällt ein Vorteil auf: gesündere Pflanzen. Kritisch zu sehen ist dagegen dieser Aspekt: Platzbedarf der Tanks. Die Daten stammen aus folgender Quelle: Institut.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Parkpflege? Beim Thema Parkpflege wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: trockene Beete. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: gesammeltes Regenwasser. In der Bilanz fällt ein Vorteil auf: gesündere Pflanzen. Kritisch zu sehen ist dagegen dieser Aspekt: Platzbedarf der Tanks. Die Daten stammen aus folgender Quelle: Institut.",
     "items": [
      {
       "type": "choice",
@@ -4430,11 +4640,20 @@
       "ans": "Richtig",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Parkpflege?",
+     "Beim Thema Parkpflege wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: trockene Beete.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: gesammeltes Regenwasser. In der Bilanz fällt ein Vorteil auf: gesündere Pflanzen. Kritisch zu sehen ist dagegen dieser Aspekt: Platzbedarf der Tanks. Die Daten stammen aus folgender Quelle: Institut."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Hausgemeinschaft",
-    "text": "Guten Tag! Hausgemeinschaft – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Nächtlicher Lärm. Und der Lösungsansatz? Feste Ruhezeiten. Auf der positiven Seite steht heute: weniger Beschwerden. Sorgen bereitet nach wie vor ein Punkt: Konflikte am Wochenende. Wer hat das untersucht? Projektteam.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Hausgemeinschaft? Hausgemeinschaft – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Nächtlicher Lärm. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Feste Ruhezeiten. Auf der positiven Seite steht heute: weniger Beschwerden. Sorgen bereitet nach wie vor ein Punkt: Konflikte am Wochenende. Wer hat das untersucht? Projektteam.",
     "items": [
      {
       "type": "choice",
@@ -4496,11 +4715,20 @@
       "ans": "Projektteam",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Hausgemeinschaft?",
+     "Hausgemeinschaft – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Nächtlicher Lärm.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Feste Ruhezeiten. Auf der positiven Seite steht heute: weniger Beschwerden. Sorgen bereitet nach wie vor ein Punkt: Konflikte am Wochenende. Wer hat das untersucht? Projektteam."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Radweg",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Radweg stand ein Problem: gefährliche Kreuzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für gesonderte Ampeln. Das Ergebnis nach einem Jahr: sichere Übergänge. Ein offener Punkt bleibt: längere Rotphasen. Verantwortlich für die Auswertung ist folgende Stelle: Stadtrat.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Radweg stand ein Problem: gefährliche Kreuzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für gesonderte Ampeln. Das Ergebnis nach einem Jahr: sichere Übergänge. Ein offener Punkt bleibt: längere Rotphasen. Verantwortlich für die Auswertung ist folgende Stelle: Stadtrat.",
     "items": [
      {
       "type": "choice",
@@ -4562,11 +4790,17 @@
       "ans": "Stadtrat",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Radweg stand ein Problem: gefährliche Kreuzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für gesonderte Ampeln. Das Ergebnis nach einem Jahr: sichere Übergänge. Ein offener Punkt bleibt: längere Rotphasen. Verantwortlich für die Auswertung ist folgende Stelle: Stadtrat."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Lernzentrum",
-    "text": "Guten Tag! Beim Thema Lernzentrum wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Lesesäle. Die Entscheidung fiel schließlich auf folgende Lösung: längere Öffnungszeiten. In der Bilanz fällt ein Vorteil auf: ruhigere Arbeitsplätze. Kritisch zu sehen ist dagegen dieser Aspekt: teure Nachtschichten. Die Daten stammen aus folgender Quelle: Forschungsteam.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Lernzentrum? Beim Thema Lernzentrum wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Lesesäle. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: längere Öffnungszeiten. In der Bilanz fällt ein Vorteil auf: ruhigere Arbeitsplätze. Kritisch zu sehen ist dagegen dieser Aspekt: teure Nachtschichten. Die Daten stammen aus folgender Quelle: Forschungsteam.",
     "items": [
      {
       "type": "choice",
@@ -4628,11 +4862,20 @@
       "ans": "Forschungsteam",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Lernzentrum?",
+     "Beim Thema Lernzentrum wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Lesesäle.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: längere Öffnungszeiten. In der Bilanz fällt ein Vorteil auf: ruhigere Arbeitsplätze. Kritisch zu sehen ist dagegen dieser Aspekt: teure Nachtschichten. Die Daten stammen aus folgender Quelle: Forschungsteam."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Stadtmuseum",
-    "text": "Guten Tag! Stadtmuseum – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwer lesbare Texte. Und der Lösungsansatz? Kurze Audiobeiträge. Auf der positiven Seite steht heute: längere Besuche. Sorgen bereitet nach wie vor ein Punkt: fehlende Übersetzungen. Wer hat das untersucht? Beirat.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Stadtmuseum? Stadtmuseum – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwer lesbare Texte. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Kurze Audiobeiträge. Auf der positiven Seite steht heute: längere Besuche. Sorgen bereitet nach wie vor ein Punkt: fehlende Übersetzungen. Wer hat das untersucht? Beirat.",
     "items": [
      {
       "type": "choice",
@@ -4694,7 +4937,16 @@
       "ans": "Beirat",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Stadtmuseum?",
+     "Stadtmuseum – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwer lesbare Texte.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Kurze Audiobeiträge. Auf der positiven Seite steht heute: längere Besuche. Sorgen bereitet nach wie vor ein Punkt: fehlende Übersetzungen. Wer hat das untersucht? Beirat."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -5183,7 +5435,7 @@
   "Hören": [
    {
     "title": "Werkstatt",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Werkstatt stand ein Problem: verlorene Werkzeuge. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für eine Ausleihkarte. Das Ergebnis nach einem Jahr: weniger Verluste. Ein offener Punkt bleibt: zusätzliche Büroarbeit. Verantwortlich für die Auswertung ist folgende Stelle: Forschungsteam.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Werkstatt stand ein Problem: verlorene Werkzeuge. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für eine Ausleihkarte. Das Ergebnis nach einem Jahr: weniger Verluste. Ein offener Punkt bleibt: zusätzliche Büroarbeit. Verantwortlich für die Auswertung ist folgende Stelle: Forschungsteam.",
     "items": [
      {
       "type": "choice",
@@ -5240,11 +5492,17 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Werkstatt stand ein Problem: verlorene Werkzeuge. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für eine Ausleihkarte. Das Ergebnis nach einem Jahr: weniger Verluste. Ein offener Punkt bleibt: zusätzliche Büroarbeit. Verantwortlich für die Auswertung ist folgende Stelle: Forschungsteam."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Theater",
-    "text": "Guten Tag! Beim Thema Theater wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: leere Plätze. Die Entscheidung fiel schließlich auf folgende Lösung: günstige Restkarten. In der Bilanz fällt ein Vorteil auf: vollere Reihen. Kritisch zu sehen ist dagegen dieser Aspekt: weniger Vorverkäufe. Die Daten stammen aus folgender Quelle: Beirat.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Theater? Beim Thema Theater wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: leere Plätze. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: günstige Restkarten. In der Bilanz fällt ein Vorteil auf: vollere Reihen. Kritisch zu sehen ist dagegen dieser Aspekt: weniger Vorverkäufe. Die Daten stammen aus folgender Quelle: Beirat.",
     "items": [
      {
       "type": "choice",
@@ -5301,11 +5559,20 @@
       "ans": "Falsch",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Theater?",
+     "Beim Thema Theater wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: leere Plätze.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: günstige Restkarten. In der Bilanz fällt ein Vorteil auf: vollere Reihen. Kritisch zu sehen ist dagegen dieser Aspekt: weniger Vorverkäufe. Die Daten stammen aus folgender Quelle: Beirat."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Gartenverein",
-    "text": "Guten Tag! Gartenverein – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Ungenutzte Flächen. Und der Lösungsansatz? Geteilte Beete. Auf der positiven Seite steht heute: neue Kontakte. Sorgen bereitet nach wie vor ein Punkt: unklare Zuständigkeiten. Wer hat das untersucht? Verband.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Gartenverein? Gartenverein – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Ungenutzte Flächen. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Geteilte Beete. Auf der positiven Seite steht heute: neue Kontakte. Sorgen bereitet nach wie vor ein Punkt: unklare Zuständigkeiten. Wer hat das untersucht? Verband.",
     "items": [
      {
       "type": "choice",
@@ -5367,11 +5634,20 @@
       "ans": "Verband",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Gartenverein?",
+     "Gartenverein – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Ungenutzte Flächen.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Geteilte Beete. Auf der positiven Seite steht heute: neue Kontakte. Sorgen bereitet nach wie vor ein Punkt: unklare Zuständigkeiten. Wer hat das untersucht? Verband."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Wochenzeitung",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Wochenzeitung stand ein Problem: sinkende Auflage. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für einen lokalen Newsletter. Das Ergebnis nach einem Jahr: mehr Rückmeldungen. Ein offener Punkt bleibt: fehlende Werbeeinnahmen. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Wochenzeitung stand ein Problem: sinkende Auflage. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für einen lokalen Newsletter. Das Ergebnis nach einem Jahr: mehr Rückmeldungen. Ein offener Punkt bleibt: fehlende Werbeeinnahmen. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss.",
     "items": [
      {
       "type": "choice",
@@ -5433,11 +5709,17 @@
       "ans": "Ausschuss",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Wochenzeitung stand ein Problem: sinkende Auflage. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für einen lokalen Newsletter. Das Ergebnis nach einem Jahr: mehr Rückmeldungen. Ein offener Punkt bleibt: fehlende Werbeeinnahmen. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Fährbetrieb",
-    "text": "Guten Tag! Beim Thema Fährbetrieb wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lange Umwege. Die Entscheidung fiel schließlich auf folgende Lösung: eine direkte Verbindung. In der Bilanz fällt ein Vorteil auf: kürzere Reisezeiten. Kritisch zu sehen ist dagegen dieser Aspekt: Wetterabhängigkeit. Die Daten stammen aus folgender Quelle: Vorstand.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Fährbetrieb? Beim Thema Fährbetrieb wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lange Umwege. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: eine direkte Verbindung. In der Bilanz fällt ein Vorteil auf: kürzere Reisezeiten. Kritisch zu sehen ist dagegen dieser Aspekt: Wetterabhängigkeit. Die Daten stammen aus folgender Quelle: Vorstand.",
     "items": [
      {
       "type": "choice",
@@ -5499,11 +5781,20 @@
       "ans": "Vorstand",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Fährbetrieb?",
+     "Beim Thema Fährbetrieb wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lange Umwege.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: eine direkte Verbindung. In der Bilanz fällt ein Vorteil auf: kürzere Reisezeiten. Kritisch zu sehen ist dagegen dieser Aspekt: Wetterabhängigkeit. Die Daten stammen aus folgender Quelle: Vorstand."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Spielplatz",
-    "text": "Guten Tag! Spielplatz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Defekte Geräte. Und der Lösungsansatz? Monatliche Kontrollen. Auf der positiven Seite steht heute: schnellere Reparaturen. Sorgen bereitet nach wie vor ein Punkt: fehlende Ersatzteile. Wer hat das untersucht? Institut.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Spielplatz? Spielplatz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Defekte Geräte. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Monatliche Kontrollen. Auf der positiven Seite steht heute: schnellere Reparaturen. Sorgen bereitet nach wie vor ein Punkt: fehlende Ersatzteile. Wer hat das untersucht? Institut.",
     "items": [
      {
       "type": "choice",
@@ -5565,7 +5856,16 @@
       "ans": "Institut",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Spielplatz?",
+     "Spielplatz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Defekte Geräte.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Monatliche Kontrollen. Auf der positiven Seite steht heute: schnellere Reparaturen. Sorgen bereitet nach wie vor ein Punkt: fehlende Ersatzteile. Wer hat das untersucht? Institut."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -6246,7 +6546,7 @@
   "Hören": [
    {
     "title": "Kulturhaus",
-    "text": "Guten Tag! Beim Thema Kulturhaus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: fehlende Proberäume. Die Entscheidung fiel schließlich auf folgende Lösung: geteilte Studios. In der Bilanz fällt ein Vorteil auf: mehr Veranstaltungen. Kritisch zu sehen ist dagegen dieser Aspekt: Schallschutzkosten. Die Daten stammen aus folgender Quelle: Verband.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Kulturhaus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: fehlende Proberäume. Die Entscheidung fiel schließlich auf folgende Lösung: geteilte Studios. In der Bilanz fällt ein Vorteil auf: mehr Veranstaltungen. Kritisch zu sehen ist dagegen dieser Aspekt: Schallschutzkosten. Die Daten stammen aus folgender Quelle: Verband.",
     "items": [
      {
       "type": "choice",
@@ -6303,11 +6603,17 @@
       "ans": "Richtig",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Kulturhaus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: fehlende Proberäume. Die Entscheidung fiel schließlich auf folgende Lösung: geteilte Studios. In der Bilanz fällt ein Vorteil auf: mehr Veranstaltungen. Kritisch zu sehen ist dagegen dieser Aspekt: Schallschutzkosten. Die Daten stammen aus folgender Quelle: Verband."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Obstbau",
-    "text": "Guten Tag! Obstbau – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Später Frost. Und der Lösungsansatz? Robuste Sorten. Auf der positiven Seite steht heute: verlässlichere Ernten. Sorgen bereitet nach wie vor ein Punkt: geringe Bekanntheit. Wer hat das untersucht? Ausschuss.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Obstbau? Obstbau – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Später Frost. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Robuste Sorten. Auf der positiven Seite steht heute: verlässlichere Ernten. Sorgen bereitet nach wie vor ein Punkt: geringe Bekanntheit. Wer hat das untersucht? Ausschuss.",
     "items": [
      {
       "type": "choice",
@@ -6364,11 +6670,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Obstbau?",
+     "Obstbau – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Später Frost.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Robuste Sorten. Auf der positiven Seite steht heute: verlässlichere Ernten. Sorgen bereitet nach wie vor ein Punkt: geringe Bekanntheit. Wer hat das untersucht? Ausschuss."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Ausbildungsbetrieb",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Ausbildungsbetrieb stand ein Problem: unbesetzte Stellen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für Schnuppertage. Das Ergebnis nach einem Jahr: passendere Bewerbungen. Ein offener Punkt bleibt: knappe Betreuungskapazitäten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Ausbildungsbetrieb? Im Mittelpunkt der Debatte zum Thema Ausbildungsbetrieb stand ein Problem: unbesetzte Stellen. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für Schnuppertage. Das Ergebnis nach einem Jahr: passendere Bewerbungen. Ein offener Punkt bleibt: knappe Betreuungskapazitäten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand.",
     "items": [
      {
       "type": "choice",
@@ -6425,11 +6740,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Ausbildungsbetrieb?",
+     "Im Mittelpunkt der Debatte zum Thema Ausbildungsbetrieb stand ein Problem: unbesetzte Stellen. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für Schnuppertage. Das Ergebnis nach einem Jahr: passendere Bewerbungen. Ein offener Punkt bleibt: knappe Betreuungskapazitäten. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Bahnstation",
-    "text": "Guten Tag! Beim Thema Bahnstation wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schlechte Orientierung. Die Entscheidung fiel schließlich auf folgende Lösung: farbige Wegweiser. In der Bilanz fällt ein Vorteil auf: weniger verpasste Anschlüsse. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Barrierefreiheit. Die Daten stammen aus folgender Quelle: Institut.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Bahnstation wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schlechte Orientierung. Die Entscheidung fiel schließlich auf folgende Lösung: farbige Wegweiser. In der Bilanz fällt ein Vorteil auf: weniger verpasste Anschlüsse. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Barrierefreiheit. Die Daten stammen aus folgender Quelle: Institut.",
     "items": [
      {
       "type": "choice",
@@ -6486,7 +6810,13 @@
       "ans": "Falsch",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Bahnstation wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schlechte Orientierung. Die Entscheidung fiel schließlich auf folgende Lösung: farbige Wegweiser. In der Bilanz fällt ein Vorteil auf: weniger verpasste Anschlüsse. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Barrierefreiheit. Die Daten stammen aus folgender Quelle: Institut."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -7167,7 +7497,7 @@
   "Hören": [
    {
     "title": "Hochschullehre",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Hochschullehre stand ein Problem: ungleiche Lernvoraussetzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für freiwillige Brückenkurse. Das Ergebnis nach einem Jahr: sinkende Abbruchquoten. Ein offener Punkt bleibt: Selbstselektion. Verantwortlich für die Auswertung ist folgende Stelle: Verband.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Hochschullehre stand ein Problem: ungleiche Lernvoraussetzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für freiwillige Brückenkurse. Das Ergebnis nach einem Jahr: sinkende Abbruchquoten. Ein offener Punkt bleibt: Selbstselektion. Verantwortlich für die Auswertung ist folgende Stelle: Verband.",
     "items": [
      {
       "type": "choice",
@@ -7224,11 +7554,17 @@
       "ans": "Richtig",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Hochschullehre stand ein Problem: ungleiche Lernvoraussetzungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für freiwillige Brückenkurse. Das Ergebnis nach einem Jahr: sinkende Abbruchquoten. Ein offener Punkt bleibt: Selbstselektion. Verantwortlich für die Auswertung ist folgende Stelle: Verband."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Journalismus",
-    "text": "Guten Tag! Beim Thema Journalismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schwindendes Vertrauen. Die Entscheidung fiel schließlich auf folgende Lösung: öffentlich zugängliche Fehlerprotokolle. In der Bilanz fällt ein Vorteil auf: konstruktivere Leserbriefe. Kritisch zu sehen ist dagegen dieser Aspekt: rechtliche Unsicherheit. Die Daten stammen aus folgender Quelle: Ausschuss.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Journalismus? Beim Thema Journalismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schwindendes Vertrauen. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: öffentlich zugängliche Fehlerprotokolle. In der Bilanz fällt ein Vorteil auf: konstruktivere Leserbriefe. Kritisch zu sehen ist dagegen dieser Aspekt: rechtliche Unsicherheit. Die Daten stammen aus folgender Quelle: Ausschuss.",
     "items": [
      {
       "type": "choice",
@@ -7285,11 +7621,20 @@
       "ans": "Richtig",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Journalismus?",
+     "Beim Thema Journalismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: schwindendes Vertrauen.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: öffentlich zugängliche Fehlerprotokolle. In der Bilanz fällt ein Vorteil auf: konstruktivere Leserbriefe. Kritisch zu sehen ist dagegen dieser Aspekt: rechtliche Unsicherheit. Die Daten stammen aus folgender Quelle: Ausschuss."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Energienetz",
-    "text": "Guten Tag! Energienetz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwankende Einspeisung. Und der Lösungsansatz? Dezentrale Speicher. Auf der positiven Seite steht heute: stabilere Versorgung. Sorgen bereitet nach wie vor ein Punkt: Rohstoffbedarf. Wer hat das untersucht? Vorstand.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Energienetz? Energienetz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwankende Einspeisung. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Dezentrale Speicher. Auf der positiven Seite steht heute: stabilere Versorgung. Sorgen bereitet nach wie vor ein Punkt: Rohstoffbedarf. Wer hat das untersucht? Vorstand.",
     "items": [
      {
       "type": "choice",
@@ -7346,11 +7691,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Energienetz?",
+     "Energienetz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Schwankende Einspeisung.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Dezentrale Speicher. Auf der positiven Seite steht heute: stabilere Versorgung. Sorgen bereitet nach wie vor ein Punkt: Rohstoffbedarf. Wer hat das untersucht? Vorstand."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Mietpolitik",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Mietpolitik stand ein Problem: steigende Verdrängung. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für genossenschaftliche Modelle. Das Ergebnis nach einem Jahr: langfristigere Mietverhältnisse. Ein offener Punkt bleibt: hoher Kapitalbedarf. Verantwortlich für die Auswertung ist folgende Stelle: Institut.",
+    "text": "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Mietpolitik stand ein Problem: steigende Verdrängung. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für genossenschaftliche Modelle. Das Ergebnis nach einem Jahr: langfristigere Mietverhältnisse. Ein offener Punkt bleibt: hoher Kapitalbedarf. Verantwortlich für die Auswertung ist folgende Stelle: Institut.",
     "items": [
      {
       "type": "choice",
@@ -7407,7 +7761,13 @@
       "ans": "Falsch",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Im Mittelpunkt der Debatte zum Thema Mietpolitik stand ein Problem: steigende Verdrängung. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für genossenschaftliche Modelle. Das Ergebnis nach einem Jahr: langfristigere Mietverhältnisse. Ein offener Punkt bleibt: hoher Kapitalbedarf. Verantwortlich für die Auswertung ist folgende Stelle: Institut."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -7891,7 +8251,7 @@
   "Hören": [
    {
     "title": "Demokratie",
-    "text": "Guten Tag! Beim Thema Demokratie wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: geringe Wahlbeteiligung. Die Entscheidung fiel schließlich auf folgende Lösung: moderierte Bürgerforen. In der Bilanz fällt ein Vorteil auf: intensivere Debatten. Kritisch zu sehen ist dagegen dieser Aspekt: einseitige Beteiligung. Die Daten stammen aus folgender Quelle: Vorstand. Knapp zwei Drittel der Anwesenden hatten sich schon vor dem ersten Forum kommunal engagiert.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Demokratie wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: geringe Wahlbeteiligung. Die Entscheidung fiel schließlich auf folgende Lösung: moderierte Bürgerforen. In der Bilanz fällt ein Vorteil auf: intensivere Debatten. Kritisch zu sehen ist dagegen dieser Aspekt: einseitige Beteiligung. Die Daten stammen aus folgender Quelle: Vorstand. Knapp zwei Drittel der Anwesenden hatten sich schon vor dem ersten Forum kommunal engagiert.",
     "items": [
      {
       "type": "choice",
@@ -7953,11 +8313,17 @@
       "ans": "Bisher Aktive sind stark vertreten",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Demokratie wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: geringe Wahlbeteiligung. Die Entscheidung fiel schließlich auf folgende Lösung: moderierte Bürgerforen. In der Bilanz fällt ein Vorteil auf: intensivere Debatten. Kritisch zu sehen ist dagegen dieser Aspekt: einseitige Beteiligung. Die Daten stammen aus folgender Quelle: Vorstand. Knapp zwei Drittel der Anwesenden hatten sich schon vor dem ersten Forum kommunal engagiert."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Luftqualität",
-    "text": "Guten Tag! Luftqualität – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Feinstaubwerte. Und der Lösungsansatz? Verkehrsarme Zonen. Auf der positiven Seite steht heute: messbare Entlastung. Sorgen bereitet nach wie vor ein Punkt: Ausweichverkehr. Wer hat das untersucht? Institut. Die Messgeräte wurden im Winter installiert. Ob sich der Trend bei sommerlicher Hitze hält, ist noch unbekannt.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Luftqualität? Luftqualität – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Feinstaubwerte. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Verkehrsarme Zonen. Auf der positiven Seite steht heute: messbare Entlastung. Sorgen bereitet nach wie vor ein Punkt: Ausweichverkehr. Wer hat das untersucht? Institut. Die Messgeräte wurden im Winter installiert. Ob sich der Trend bei sommerlicher Hitze hält, ist noch unbekannt.",
     "items": [
      {
       "type": "choice",
@@ -8019,11 +8385,20 @@
       "ans": "Ein saisonaler Vergleich steht aus",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Luftqualität?",
+     "Luftqualität – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Feinstaubwerte.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Verkehrsarme Zonen. Auf der positiven Seite steht heute: messbare Entlastung. Sorgen bereitet nach wie vor ein Punkt: Ausweichverkehr. Wer hat das untersucht? Institut. Die Messgeräte wurden im Winter installiert. Ob sich der Trend bei sommerlicher Hitze hält, ist noch unbekannt."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Fachkräftemangel",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Fachkräftemangel stand ein Problem: lange Einarbeitungszeiten. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für strukturierte Tandems. Das Ergebnis nach einem Jahr: schnellere Selbstständigkeit. Ein offener Punkt bleibt: Mehrbelastung der Mentoren. Verantwortlich für die Auswertung ist folgende Stelle: Projektteam. Nach einem halben Jahr konnten die ersten Auszubildenden selbst neue Kollegen begleiten.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Fachkräftemangel? Im Mittelpunkt der Debatte zum Thema Fachkräftemangel stand ein Problem: lange Einarbeitungszeiten. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für strukturierte Tandems. Das Ergebnis nach einem Jahr: schnellere Selbstständigkeit. Ein offener Punkt bleibt: Mehrbelastung der Mentoren. Verantwortlich für die Auswertung ist folgende Stelle: Projektteam. Nach einem halben Jahr konnten die ersten Auszubildenden selbst neue Kollegen begleiten.",
     "items": [
      {
       "type": "choice",
@@ -8085,11 +8460,20 @@
       "ans": "Lernende übernehmen nun selbst Verantwortung",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Fachkräftemangel?",
+     "Im Mittelpunkt der Debatte zum Thema Fachkräftemangel stand ein Problem: lange Einarbeitungszeiten. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für strukturierte Tandems. Das Ergebnis nach einem Jahr: schnellere Selbstständigkeit. Ein offener Punkt bleibt: Mehrbelastung der Mentoren. Verantwortlich für die Auswertung ist folgende Stelle: Projektteam. Nach einem halben Jahr konnten die ersten Auszubildenden selbst neue Kollegen begleiten."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Produktdesign",
-    "text": "Guten Tag! Beim Thema Produktdesign wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: kurze Lebenszyklen. Die Entscheidung fiel schließlich auf folgende Lösung: modulare Komponenten. In der Bilanz fällt ein Vorteil auf: längere Nutzungsdauer. Kritisch zu sehen ist dagegen dieser Aspekt: höhere Anschaffungskosten. Die Daten stammen aus folgender Quelle: Stadtrat. Obwohl einzelne Teile teurer sind, fällt die Bilanz über zehn Jahre günstiger aus.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Produktdesign wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: kurze Lebenszyklen. Die Entscheidung fiel schließlich auf folgende Lösung: modulare Komponenten. In der Bilanz fällt ein Vorteil auf: längere Nutzungsdauer. Kritisch zu sehen ist dagegen dieser Aspekt: höhere Anschaffungskosten. Die Daten stammen aus folgender Quelle: Stadtrat. Obwohl einzelne Teile teurer sind, fällt die Bilanz über zehn Jahre günstiger aus.",
     "items": [
      {
       "type": "choice",
@@ -8151,11 +8535,17 @@
       "ans": "Die langfristige Rechnung fällt positiv aus",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Produktdesign wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: kurze Lebenszyklen. Die Entscheidung fiel schließlich auf folgende Lösung: modulare Komponenten. In der Bilanz fällt ein Vorteil auf: längere Nutzungsdauer. Kritisch zu sehen ist dagegen dieser Aspekt: höhere Anschaffungskosten. Die Daten stammen aus folgender Quelle: Stadtrat. Obwohl einzelne Teile teurer sind, fällt die Bilanz über zehn Jahre günstiger aus."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Datenschutz",
-    "text": "Guten Tag! Datenschutz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Unbemerkte Zugriffe. Und der Lösungsansatz? Transparente Protokolle. Auf der positiven Seite steht heute: raschere Aufklärung. Sorgen bereitet nach wie vor ein Punkt: zusätzliche Datensammlung. Wer hat das untersucht? Forschungsteam. Die Protokolle werden nach vier Wochen automatisch gelöscht, es sei denn, eine Untersuchung läuft.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Datenschutz? Datenschutz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Unbemerkte Zugriffe. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Transparente Protokolle. Auf der positiven Seite steht heute: raschere Aufklärung. Sorgen bereitet nach wie vor ein Punkt: zusätzliche Datensammlung. Wer hat das untersucht? Forschungsteam. Die Protokolle werden nach vier Wochen automatisch gelöscht, es sei denn, eine Untersuchung läuft.",
     "items": [
      {
       "type": "choice",
@@ -8217,11 +8607,20 @@
       "ans": "Bei Ermittlungen gilt eine Sonderregel",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Datenschutz?",
+     "Datenschutz – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Unbemerkte Zugriffe.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Transparente Protokolle. Auf der positiven Seite steht heute: raschere Aufklärung. Sorgen bereitet nach wie vor ein Punkt: zusätzliche Datensammlung. Wer hat das untersucht? Forschungsteam. Die Protokolle werden nach vier Wochen automatisch gelöscht, es sei denn, eine Untersuchung läuft."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Vereinbarkeit",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Vereinbarkeit stand ein Problem: unplanbare Schichtwechsel. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für verbindliche Dienstpläne. Das Ergebnis nach einem Jahr: weniger Ausfälle. Ein offener Punkt bleibt: geringer Tauschspielraum. Verantwortlich für die Auswertung ist folgende Stelle: Beirat. Erst nachdem Kolleginnen und Kollegen Schichten direkt tauschen konnten, stieg die Zustimmung.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Vereinbarkeit? Im Mittelpunkt der Debatte zum Thema Vereinbarkeit stand ein Problem: unplanbare Schichtwechsel. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für verbindliche Dienstpläne. Das Ergebnis nach einem Jahr: weniger Ausfälle. Ein offener Punkt bleibt: geringer Tauschspielraum. Verantwortlich für die Auswertung ist folgende Stelle: Beirat. Erst nachdem Kolleginnen und Kollegen Schichten direkt tauschen konnten, stieg die Zustimmung.",
     "items": [
      {
       "type": "choice",
@@ -8283,7 +8682,16 @@
       "ans": "Die Akzeptanz hing vom Tauschverfahren ab",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Vereinbarkeit?",
+     "Im Mittelpunkt der Debatte zum Thema Vereinbarkeit stand ein Problem: unplanbare Schichtwechsel. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für verbindliche Dienstpläne. Das Ergebnis nach einem Jahr: weniger Ausfälle. Ein offener Punkt bleibt: geringer Tauschspielraum. Verantwortlich für die Auswertung ist folgende Stelle: Beirat. Erst nachdem Kolleginnen und Kollegen Schichten direkt tauschen konnten, stieg die Zustimmung."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -8767,7 +9175,7 @@
   "Hören": [
    {
     "title": "Katastrophenschutz",
-    "text": "Guten Tag! Beim Thema Katastrophenschutz wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lückenhafte Warnketten. Die Entscheidung fiel schließlich auf folgende Lösung: mehrsprachige Durchsagen. In der Bilanz fällt ein Vorteil auf: raschere Reaktionen. Kritisch zu sehen ist dagegen dieser Aspekt: uneinheitliche Zuständigkeiten. Die Daten stammen aus folgender Quelle: Forschungsteam. Ein Test in der Nacht erreichte erheblich weniger Menschen als die Übung zur Mittagszeit.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Katastrophenschutz wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lückenhafte Warnketten. Die Entscheidung fiel schließlich auf folgende Lösung: mehrsprachige Durchsagen. In der Bilanz fällt ein Vorteil auf: raschere Reaktionen. Kritisch zu sehen ist dagegen dieser Aspekt: uneinheitliche Zuständigkeiten. Die Daten stammen aus folgender Quelle: Forschungsteam. Ein Test in der Nacht erreichte erheblich weniger Menschen als die Übung zur Mittagszeit.",
     "items": [
      {
       "type": "choice",
@@ -8829,11 +9237,17 @@
       "ans": "Die Uhrzeit beeinflusst die Reichweite",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Katastrophenschutz wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: lückenhafte Warnketten. Die Entscheidung fiel schließlich auf folgende Lösung: mehrsprachige Durchsagen. In der Bilanz fällt ein Vorteil auf: raschere Reaktionen. Kritisch zu sehen ist dagegen dieser Aspekt: uneinheitliche Zuständigkeiten. Die Daten stammen aus folgender Quelle: Forschungsteam. Ein Test in der Nacht erreichte erheblich weniger Menschen als die Übung zur Mittagszeit."
+    ],
+    "genre": "Durchsage",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Unternehmensgründung",
-    "text": "Guten Tag! Unternehmensgründung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Fehlende Sicherheiten. Und der Lösungsansatz? Öffentliche Bürgschaften. Auf der positiven Seite steht heute: erleichterter Kreditzugang. Sorgen bereitet nach wie vor ein Punkt: finanzielle Risiken. Wer hat das untersucht? Beirat. Die Bürgschaft deckt nur einen Teil der Kreditsumme ab. Die Bank muss den Rest selbst absichern.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Unternehmensgründung? Unternehmensgründung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Fehlende Sicherheiten. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Öffentliche Bürgschaften. Auf der positiven Seite steht heute: erleichterter Kreditzugang. Sorgen bereitet nach wie vor ein Punkt: finanzielle Risiken. Wer hat das untersucht? Beirat. Die Bürgschaft deckt nur einen Teil der Kreditsumme ab. Die Bank muss den Rest selbst absichern.",
     "items": [
      {
       "type": "choice",
@@ -8895,11 +9309,20 @@
       "ans": "Das Risiko wird aufgeteilt",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Unternehmensgründung?",
+     "Unternehmensgründung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Fehlende Sicherheiten.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Öffentliche Bürgschaften. Auf der positiven Seite steht heute: erleichterter Kreditzugang. Sorgen bereitet nach wie vor ein Punkt: finanzielle Risiken. Wer hat das untersucht? Beirat. Die Bürgschaft deckt nur einen Teil der Kreditsumme ab. Die Bank muss den Rest selbst absichern."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Verkehrsforschung",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Verkehrsforschung stand ein Problem: unvollständige Zählungen. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für mobile Messstationen. Das Ergebnis nach einem Jahr: präzisere Prognosen. Ein offener Punkt bleibt: saisonale Verzerrung. Verantwortlich für die Auswertung ist folgende Stelle: Verband. Wegen der Ferien fiel der Berufsverkehr während der Zählung ungewöhnlich gering aus.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Verkehrsforschung? Im Mittelpunkt der Debatte zum Thema Verkehrsforschung stand ein Problem: unvollständige Zählungen. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für mobile Messstationen. Das Ergebnis nach einem Jahr: präzisere Prognosen. Ein offener Punkt bleibt: saisonale Verzerrung. Verantwortlich für die Auswertung ist folgende Stelle: Verband. Wegen der Ferien fiel der Berufsverkehr während der Zählung ungewöhnlich gering aus.",
     "items": [
      {
       "type": "choice",
@@ -8961,11 +9384,20 @@
       "ans": "Der Messzeitraum ist wenig repräsentativ",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Verkehrsforschung?",
+     "Im Mittelpunkt der Debatte zum Thema Verkehrsforschung stand ein Problem: unvollständige Zählungen. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für mobile Messstationen. Das Ergebnis nach einem Jahr: präzisere Prognosen. Ein offener Punkt bleibt: saisonale Verzerrung. Verantwortlich für die Auswertung ist folgende Stelle: Verband. Wegen der Ferien fiel der Berufsverkehr während der Zählung ungewöhnlich gering aus."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Bildungspolitik",
-    "text": "Guten Tag! Beim Thema Bildungspolitik wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: ungleiche Ausstattung. Die Entscheidung fiel schließlich auf folgende Lösung: gemeinsame Gerätebestände. In der Bilanz fällt ein Vorteil auf: bessere Teilhabe. Kritisch zu sehen ist dagegen dieser Aspekt: verzögerte Auslieferung. Die Daten stammen aus folgender Quelle: Ausschuss. Schulen ohne eigene Geräte erhalten zuerst Zugang. Erst im zweiten Schritt dürfen alle anderen mitbestellen.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Bildungspolitik wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: ungleiche Ausstattung. Die Entscheidung fiel schließlich auf folgende Lösung: gemeinsame Gerätebestände. In der Bilanz fällt ein Vorteil auf: bessere Teilhabe. Kritisch zu sehen ist dagegen dieser Aspekt: verzögerte Auslieferung. Die Daten stammen aus folgender Quelle: Ausschuss. Schulen ohne eigene Geräte erhalten zuerst Zugang. Erst im zweiten Schritt dürfen alle anderen mitbestellen.",
     "items": [
      {
       "type": "choice",
@@ -9027,11 +9459,17 @@
       "ans": "Bedarf bestimmt die Reihenfolge",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Bildungspolitik wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: ungleiche Ausstattung. Die Entscheidung fiel schließlich auf folgende Lösung: gemeinsame Gerätebestände. In der Bilanz fällt ein Vorteil auf: bessere Teilhabe. Kritisch zu sehen ist dagegen dieser Aspekt: verzögerte Auslieferung. Die Daten stammen aus folgender Quelle: Ausschuss. Schulen ohne eigene Geräte erhalten zuerst Zugang. Erst im zweiten Schritt dürfen alle anderen mitbestellen."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Wissenstransfer",
-    "text": "Guten Tag! Wissenstransfer – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Verlorenes Erfahrungswissen. Und der Lösungsansatz? Dokumentierte Übergaben. Auf der positiven Seite steht heute: weniger Wiederholungsfehler. Sorgen bereitet nach wie vor ein Punkt: veraltete Anleitungen. Wer hat das untersucht? Vorstand. Die Anleitung half nur dort, wo eine Person ausdrücklich für die Aktualisierung zuständig war.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Wissenstransfer? Wissenstransfer – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Verlorenes Erfahrungswissen. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Dokumentierte Übergaben. Auf der positiven Seite steht heute: weniger Wiederholungsfehler. Sorgen bereitet nach wie vor ein Punkt: veraltete Anleitungen. Wer hat das untersucht? Vorstand. Die Anleitung half nur dort, wo eine Person ausdrücklich für die Aktualisierung zuständig war.",
     "items": [
      {
       "type": "choice",
@@ -9093,11 +9531,20 @@
       "ans": "Klare Zuständigkeit ist entscheidend",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Wissenstransfer?",
+     "Wissenstransfer – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Verlorenes Erfahrungswissen.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Dokumentierte Übergaben. Auf der positiven Seite steht heute: weniger Wiederholungsfehler. Sorgen bereitet nach wie vor ein Punkt: veraltete Anleitungen. Wer hat das untersucht? Vorstand. Die Anleitung half nur dort, wo eine Person ausdrücklich für die Aktualisierung zuständig war."
+    ],
+    "genre": "Interview",
+    "plays": 2,
+    "pause": 45
    },
    {
     "title": "Kulturtourismus",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Kulturtourismus stand ein Problem: überfüllte Altstädte. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für gestaffelte Besuchszeiten. Das Ergebnis nach einem Jahr: gleichmäßigere Verteilung. Ein offener Punkt bleibt: bürokratische Hürden. Verantwortlich für die Auswertung ist folgende Stelle: Institut. In den Seitenstraßen blieben die Besucherzahlen gleich, auf dem Hauptplatz verschwanden die Spitzen.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Kulturtourismus? Im Mittelpunkt der Debatte zum Thema Kulturtourismus stand ein Problem: überfüllte Altstädte. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für gestaffelte Besuchszeiten. Das Ergebnis nach einem Jahr: gleichmäßigere Verteilung. Ein offener Punkt bleibt: bürokratische Hürden. Verantwortlich für die Auswertung ist folgende Stelle: Institut. In den Seitenstraßen blieben die Besucherzahlen gleich, auf dem Hauptplatz verschwanden die Spitzen.",
     "items": [
      {
       "type": "choice",
@@ -9159,7 +9606,16 @@
       "ans": "Der Effekt ist räumlich begrenzt",
       "weight": 1
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Kulturtourismus?",
+     "Im Mittelpunkt der Debatte zum Thema Kulturtourismus stand ein Problem: überfüllte Altstädte. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für gestaffelte Besuchszeiten. Das Ergebnis nach einem Jahr: gleichmäßigere Verteilung. Ein offener Punkt bleibt: bürokratische Hürden. Verantwortlich für die Auswertung ist folgende Stelle: Institut. In den Seitenstraßen blieben die Besucherzahlen gleich, auf dem Hauptplatz verschwanden die Spitzen."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -9840,7 +10296,7 @@
   "Hören": [
    {
     "title": "Schichtbetrieb",
-    "text": "Guten Tag! Schichtbetrieb – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Fluktuation. Und der Lösungsansatz? Frei wählbare Zeitmodelle. Auf der positiven Seite steht heute: größere Zufriedenheit. Sorgen bereitet nach wie vor ein Punkt: aufwendige Abstimmung. Wer hat das untersucht? Verband. In einer Abteilung blieb der Krankenstand unverändert, obwohl dort besonders viele das Modell nutzten.",
+    "text": "Hier sind die Lokalnachrichten. Schichtbetrieb – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Fluktuation. Und der Lösungsansatz? Frei wählbare Zeitmodelle. Auf der positiven Seite steht heute: größere Zufriedenheit. Sorgen bereitet nach wie vor ein Punkt: aufwendige Abstimmung. Wer hat das untersucht? Verband. In einer Abteilung blieb der Krankenstand unverändert, obwohl dort besonders viele das Modell nutzten.",
     "items": [
      {
       "type": "choice",
@@ -9897,11 +10353,17 @@
       "ans": "Falsch",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Schichtbetrieb – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Hohe Fluktuation. Und der Lösungsansatz? Frei wählbare Zeitmodelle. Auf der positiven Seite steht heute: größere Zufriedenheit. Sorgen bereitet nach wie vor ein Punkt: aufwendige Abstimmung. Wer hat das untersucht? Verband. In einer Abteilung blieb der Krankenstand unverändert, obwohl dort besonders viele das Modell nutzten."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Fotografie",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Fotografie stand ein Problem: unklare Bildrechte. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für schriftliche Einwilligungen. Das Ergebnis nach einem Jahr: weniger Streitfälle. Ein offener Punkt bleibt: zusätzlicher Verwaltungsaufwand. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss. Für jede neue Nutzung muss die abgebildete Person erneut gefragt werden.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Fotografie? Im Mittelpunkt der Debatte zum Thema Fotografie stand ein Problem: unklare Bildrechte. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für schriftliche Einwilligungen. Das Ergebnis nach einem Jahr: weniger Streitfälle. Ein offener Punkt bleibt: zusätzlicher Verwaltungsaufwand. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss. Für jede neue Nutzung muss die abgebildete Person erneut gefragt werden.",
     "items": [
      {
       "type": "choice",
@@ -9958,11 +10420,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Fotografie?",
+     "Im Mittelpunkt der Debatte zum Thema Fotografie stand ein Problem: unklare Bildrechte. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für schriftliche Einwilligungen. Das Ergebnis nach einem Jahr: weniger Streitfälle. Ein offener Punkt bleibt: zusätzlicher Verwaltungsaufwand. Verantwortlich für die Auswertung ist folgende Stelle: Ausschuss. Für jede neue Nutzung muss die abgebildete Person erneut gefragt werden."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Küstenregion",
-    "text": "Guten Tag! Beim Thema Küstenregion wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: häufige Überschwemmungen. Die Entscheidung fiel schließlich auf folgende Lösung: natürliche Rückhalteflächen. In der Bilanz fällt ein Vorteil auf: niedrigere Pegelspitzen. Kritisch zu sehen ist dagegen dieser Aspekt: Nutzungskonflikte. Die Daten stammen aus folgender Quelle: Vorstand. Nach der ersten Saison lagen nur Messwerte bei normalem Wasserstand vor.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Küstenregion? Beim Thema Küstenregion wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: häufige Überschwemmungen. Und wie fällt die Bilanz aus? Die Entscheidung fiel schließlich auf folgende Lösung: natürliche Rückhalteflächen. In der Bilanz fällt ein Vorteil auf: niedrigere Pegelspitzen. Kritisch zu sehen ist dagegen dieser Aspekt: Nutzungskonflikte. Die Daten stammen aus folgender Quelle: Vorstand. Nach der ersten Saison lagen nur Messwerte bei normalem Wasserstand vor.",
     "items": [
      {
       "type": "choice",
@@ -10019,11 +10490,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Küstenregion?",
+     "Beim Thema Küstenregion wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: häufige Überschwemmungen.",
+     "Und wie fällt die Bilanz aus?",
+     "Die Entscheidung fiel schließlich auf folgende Lösung: natürliche Rückhalteflächen. In der Bilanz fällt ein Vorteil auf: niedrigere Pegelspitzen. Kritisch zu sehen ist dagegen dieser Aspekt: Nutzungskonflikte. Die Daten stammen aus folgender Quelle: Vorstand. Nach der ersten Saison lagen nur Messwerte bei normalem Wasserstand vor."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Regionalentwicklung",
-    "text": "Guten Tag! Regionalentwicklung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Abwanderung junger Menschen. Und der Lösungsansatz? Lokale Gründerzentren. Auf der positiven Seite steht heute: neue Arbeitsplätze. Sorgen bereitet nach wie vor ein Punkt: unsichere Anschlussfinanzierung. Wer hat das untersucht? Institut. Die Förderung endet im Herbst. Ob die Gemeinde das Projekt übernimmt, entscheidet der Rat erst im Dezember.",
+    "text": "Hier sind die Lokalnachrichten. Regionalentwicklung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Abwanderung junger Menschen. Und der Lösungsansatz? Lokale Gründerzentren. Auf der positiven Seite steht heute: neue Arbeitsplätze. Sorgen bereitet nach wie vor ein Punkt: unsichere Anschlussfinanzierung. Wer hat das untersucht? Institut. Die Förderung endet im Herbst. Ob die Gemeinde das Projekt übernimmt, entscheidet der Rat erst im Dezember.",
     "items": [
      {
       "type": "choice",
@@ -10080,7 +10560,13 @@
       "ans": "Richtig",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Regionalentwicklung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Abwanderung junger Menschen. Und der Lösungsansatz? Lokale Gründerzentren. Auf der positiven Seite steht heute: neue Arbeitsplätze. Sorgen bereitet nach wie vor ein Punkt: unsichere Anschlussfinanzierung. Wer hat das untersucht? Institut. Die Förderung endet im Herbst. Ob die Gemeinde das Projekt übernimmt, entscheidet der Rat erst im Dezember."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    }
   ]
  },
@@ -10761,7 +11247,7 @@
   "Hören": [
    {
     "title": "Bergtourismus",
-    "text": "Guten Tag! Beim Thema Bergtourismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: überlastete Wanderwege. Die Entscheidung fiel schließlich auf folgende Lösung: alternative Routen. In der Bilanz fällt ein Vorteil auf: weniger Schäden. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Beschilderung. Die Daten stammen aus folgender Quelle: Verband. Die Nebenwege wurden erst nach den Sommerferien ausgeschildert. Im Juli standen sie daher kaum zur Verfügung.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Bergtourismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: überlastete Wanderwege. Die Entscheidung fiel schließlich auf folgende Lösung: alternative Routen. In der Bilanz fällt ein Vorteil auf: weniger Schäden. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Beschilderung. Die Daten stammen aus folgender Quelle: Verband. Die Nebenwege wurden erst nach den Sommerferien ausgeschildert. Im Juli standen sie daher kaum zur Verfügung.",
     "items": [
      {
       "type": "choice",
@@ -10818,11 +11304,17 @@
       "ans": "Falsch",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Bergtourismus wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: überlastete Wanderwege. Die Entscheidung fiel schließlich auf folgende Lösung: alternative Routen. In der Bilanz fällt ein Vorteil auf: weniger Schäden. Kritisch zu sehen ist dagegen dieser Aspekt: fehlende Beschilderung. Die Daten stammen aus folgender Quelle: Verband. Die Nebenwege wurden erst nach den Sommerferien ausgeschildert. Im Juli standen sie daher kaum zur Verfügung."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Sprachförderung",
-    "text": "Guten Tag! Sprachförderung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Knappe Unterrichtszeit. Und der Lösungsansatz? Kurze Lerneinheiten. Auf der positiven Seite steht heute: regelmäßigere Teilnahme. Sorgen bereitet nach wie vor ein Punkt: mangelnde Vertiefung. Wer hat das untersucht? Ausschuss. Durch die kurzen Einheiten meldeten sich mehr Menschen an. An der Abschlussprüfung nahmen genauso viele teil wie zuvor.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Sprachförderung? Sprachförderung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Knappe Unterrichtszeit. Und wie fällt die Bilanz aus? Und der Lösungsansatz? Kurze Lerneinheiten. Auf der positiven Seite steht heute: regelmäßigere Teilnahme. Sorgen bereitet nach wie vor ein Punkt: mangelnde Vertiefung. Wer hat das untersucht? Ausschuss. Durch die kurzen Einheiten meldeten sich mehr Menschen an. An der Abschlussprüfung nahmen genauso viele teil wie zuvor.",
     "items": [
      {
       "type": "choice",
@@ -10879,11 +11371,20 @@
       "ans": "Richtig",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Sprachförderung?",
+     "Sprachförderung – hier die wichtigsten Punkte aus unserem Gespräch. Was war der Anlass? Knappe Unterrichtszeit.",
+     "Und wie fällt die Bilanz aus?",
+     "Und der Lösungsansatz? Kurze Lerneinheiten. Auf der positiven Seite steht heute: regelmäßigere Teilnahme. Sorgen bereitet nach wie vor ein Punkt: mangelnde Vertiefung. Wer hat das untersucht? Ausschuss. Durch die kurzen Einheiten meldeten sich mehr Menschen an. An der Abschlussprüfung nahmen genauso viele teil wie zuvor."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Ehrenamt",
-    "text": "Guten Tag! Im Mittelpunkt der Debatte zum Thema Ehrenamt stand ein Problem: unklare Aufgaben. Der Vorschlag war zunächst umstritten. Erst nach einer Befragung entschied man sich für schriftliche Absprachen. Das Ergebnis nach einem Jahr: weniger Missverständnisse. Ein offener Punkt bleibt: zeitaufwendige Planung. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand. Einige Aufgaben konnten entfallen, weil erstmals sichtbar wurde, dass zwei Teams dieselbe Arbeit erledigten.",
+    "text": "Willkommen im Studio. Was gibt es Neues zum Thema Ehrenamt? Im Mittelpunkt der Debatte zum Thema Ehrenamt stand ein Problem: unklare Aufgaben. Der Vorschlag war zunächst umstritten. Und wie fällt die Bilanz aus? Erst nach einer Befragung entschied man sich für schriftliche Absprachen. Das Ergebnis nach einem Jahr: weniger Missverständnisse. Ein offener Punkt bleibt: zeitaufwendige Planung. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand. Einige Aufgaben konnten entfallen, weil erstmals sichtbar wurde, dass zwei Teams dieselbe Arbeit erledigten.",
     "items": [
      {
       "type": "choice",
@@ -10940,11 +11441,20 @@
       "ans": "Falsch",
       "weight": 2.5
      }
-    ]
+    ],
+    "turns": [
+     "Willkommen im Studio. Was gibt es Neues zum Thema Ehrenamt?",
+     "Im Mittelpunkt der Debatte zum Thema Ehrenamt stand ein Problem: unklare Aufgaben. Der Vorschlag war zunächst umstritten.",
+     "Und wie fällt die Bilanz aus?",
+     "Erst nach einer Befragung entschied man sich für schriftliche Absprachen. Das Ergebnis nach einem Jahr: weniger Missverständnisse. Ein offener Punkt bleibt: zeitaufwendige Planung. Verantwortlich für die Auswertung ist folgende Stelle: Vorstand. Einige Aufgaben konnten entfallen, weil erstmals sichtbar wurde, dass zwei Teams dieselbe Arbeit erledigten."
+    ],
+    "genre": "Interview",
+    "plays": 1,
+    "pause": 45
    },
    {
     "title": "Stadtbibliothek",
-    "text": "Guten Tag! Beim Thema Stadtbibliothek wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Regale. Die Entscheidung fiel schließlich auf folgende Lösung: eine zweite Zweigstelle. In der Bilanz fällt ein Vorteil auf: mehr Platz. Kritisch zu sehen ist dagegen dieser Aspekt: steigende Mieten. Die Daten stammen aus folgender Quelle: Institut. Die Zweigstelle öffnet zunächst an drei Tagen. Eine Erweiterung hängt von der Auslastung ab.",
+    "text": "Hier sind die Lokalnachrichten. Beim Thema Stadtbibliothek wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Regale. Die Entscheidung fiel schließlich auf folgende Lösung: eine zweite Zweigstelle. In der Bilanz fällt ein Vorteil auf: mehr Platz. Kritisch zu sehen ist dagegen dieser Aspekt: steigende Mieten. Die Daten stammen aus folgender Quelle: Institut. Die Zweigstelle öffnet zunächst an drei Tagen. Eine Erweiterung hängt von der Auslastung ab.",
     "items": [
      {
       "type": "choice",
@@ -11001,7 +11511,13 @@
       "ans": "Falsch",
       "weight": 5
      }
-    ]
+    ],
+    "turns": [
+     "Hier sind die Lokalnachrichten. Beim Thema Stadtbibliothek wurde lange darüber gestritten, wie man reagieren sollte. Ausgangspunkt: volle Regale. Die Entscheidung fiel schließlich auf folgende Lösung: eine zweite Zweigstelle. In der Bilanz fällt ein Vorteil auf: mehr Platz. Kritisch zu sehen ist dagegen dieser Aspekt: steigende Mieten. Die Daten stammen aus folgender Quelle: Institut. Die Zweigstelle öffnet zunächst an drei Tagen. Eine Erweiterung hängt von der Auslastung ab."
+    ],
+    "genre": "Durchsage",
+    "plays": 1,
+    "pause": 45
    }
   ]
  }

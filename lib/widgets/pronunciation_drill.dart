@@ -1,3 +1,4 @@
+import '../services/exam_coach.dart';
 import 'package:http/http.dart' as http;
 import '../services/gemini_service.dart';
 import 'ai_report.dart';
@@ -69,6 +70,7 @@ class DrillAudio {
 class PronunciationDrill extends StatefulWidget {
   final AppState state;
   final String level, phrase;
+  final bool exam;
   final DrillAudio? audio;
   final http.Client Function()? clientFactory;
   const PronunciationDrill(
@@ -76,6 +78,7 @@ class PronunciationDrill extends StatefulWidget {
       required this.state,
       required this.level,
       required this.phrase,
+      this.exam = false,
       this.audio,
       this.clientFactory});
   static Future<void> open(
@@ -96,6 +99,8 @@ class _DrillState extends State<PronunciationDrill>
     with WidgetsBindingObserver {
   late final audio = widget.audio ?? DrillAudio();
   VoiceFeedback? result;
+  ExamAdvice? advice;
+  String? follow;
   http.Client? client;
   bool sending = false;
   bool get eligible =>
@@ -143,10 +148,12 @@ class _DrillState extends State<PronunciationDrill>
   void discard() {
     final id = ++epoch;
     final closing = closed;
+    follow = null;
     client?.close();
     client = null;
     sending = false;
     result = null;
+    advice = null;
     cap?.cancel();
     wav = null;
     sample = null;
@@ -213,6 +220,7 @@ class _DrillState extends State<PronunciationDrill>
         if (id != epoch) return;
         wav = null;
         result = null;
+        advice = null;
         final buffer = sample = VoiceSample();
         sub = stream.listen((chunk) {
           if (id != epoch) return;
@@ -241,6 +249,22 @@ class _DrillState extends State<PronunciationDrill>
       error = '';
     });
     try {
+      if (widget.exam) {
+        final response = await ExamAdvice.request(request,
+            key: widget.state.geminiApiKey,
+            model: widget.state.geminiModel,
+            task: follow ?? widget.phrase,
+            level: widget.level,
+            language: widget.state.nativeLanguage,
+            sound: wav!);
+        if (mounted &&
+            id == epoch &&
+            ModalRoute.of(context)?.isCurrent == true) {
+          advice = response;
+          unawaited(widget.state.countVoiceRequest());
+        }
+        return;
+      }
       final answer = await VoiceCoach.evaluate(request,
           model: widget.state.geminiModel,
           apiKey: widget.state.geminiApiKey,
@@ -287,12 +311,12 @@ class _DrillState extends State<PronunciationDrill>
   @override
   Widget build(BuildContext context) => AlertDialog(
           scrollable: true,
-          title: Text(trUi('تدريب النطق')),
+          title: Text(widget.exam ? 'Sprechen · 12 s' : trUi('تدريب النطق')),
           content: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(widget.phrase,
+                Text(follow ?? widget.phrase,
                     textDirection: TextDirection.ltr,
                     style: Theme.of(context).textTheme.titleMedium),
                 Text(trUi(
@@ -305,7 +329,7 @@ class _DrillState extends State<PronunciationDrill>
                         : () => run((id) async {
                               await audio.quiet();
                               if (id == epoch) {
-                                await audio.reference(widget.phrase);
+                                await audio.reference(follow ?? widget.phrase);
                               }
                             })),
                 FilledButton.icon(
@@ -328,7 +352,7 @@ class _DrillState extends State<PronunciationDrill>
                                 await audio.quiet();
                                 if (id == epoch) await audio.play(wav!);
                               })),
-                if (wav != null && result == null) ...[
+                if (wav != null && result == null && advice == null) ...[
                   Text(trUi(eligible
                       ? 'عند طلب التقييم يُرسل هذا التسجيل والجملة إلى Gemini فقط. النتيجة تقديرية'
                       : 'التقييم الصوتي يحتاج Gemini ومفتاحًا متاحًا. يمكنك المقارنة بالسماع')),
@@ -338,6 +362,19 @@ class _DrillState extends State<PronunciationDrill>
                         onPressed: sending || working ? null : evaluate,
                         child: Text(trUi('أرسل التسجيل إلى Gemini للتقييم'))),
                   if (sending) const LinearProgressIndicator()
+                ],
+                if (advice != null) ...[
+                  const Text(
+                      'Aufgabe · Sprache · Redefluss · Aussprache (0–5)'),
+                  Text(advice!.display(true)),
+                  AiReportButton(text: advice!.display(true), onHide: discard),
+                  TextButton(
+                      onPressed: () => setState(() {
+                            follow = advice!.follow;
+                            advice = null;
+                            wav = null;
+                          }),
+                      child: Text(trUi('أجب عن سؤال المتابعة')))
                 ],
                 if (result != null) ...[
                   Text(trUi(result!.difficult.isEmpty

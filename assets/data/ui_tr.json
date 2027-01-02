@@ -1628,5 +1628,18 @@
   "الأخطاء فقط": "Yalnızca hatalar",
   "إجابتك: {0}": "Yanıtınız: {0}",
   "الدليل من النص": "Metinden kanıt",
-  "الدرجة الموزونة: {0} / {1}": "Ağırlıklı puan: {0} / {1}"
+  "الدرجة الموزونة: {0} / {1}": "Ağırlıklı puan: {0} / {1}",
+  "توجد محاولة أخرى أو تالفة. بدء محاولة جديدة يمسحها.": "Başka veya bozuk bir deneme var. Yenisi onu siler.",
+  "استكمال المحاولة المحفوظة؟": "Kayıtlı denemeye devam edilsin mi?",
+  "مسح وبدء جديد": "Sil ve yeniden başla",
+  "استكمال": "Devam et",
+  "امتحان بوقت وحفظ تلقائي": "Otomatik kayıtlı süreli sınav",
+  "انتهى الوقت. المحاولة غير مكتملة.": "Süre doldu. Deneme eksik.",
+  "المؤقت مستمر بعد الخروج.": "Çıktıktan sonra süre devam eder.",
+  "سجل الامتحانات وخطة المراجعة": "Sınav geçmişi ve tekrar planı",
+  "التقييم الاختياري يحتاج مفتاح Gemini": "İsteğe bağlı değerlendirme Gemini anahtarı gerektirir",
+  "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Yazma değerlendirmesi için görevi ve yanıtımı Gemini’ye gönder",
+  "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Değerlendirme başarısız. Yanıtınız bu denemede kaldı.",
+  "أجب عن سؤال المتابعة": "Takip sorusunu yanıtla",
+  "قصص وتدريبات إضافية": "Ek hikâyeler ve alıştırmalar"
 }

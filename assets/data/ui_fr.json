@@ -1628,5 +1628,18 @@
   "الأخطاء فقط": "Erreurs uniquement",
   "إجابتك: {0}": "Votre réponse : {0}",
   "الدليل من النص": "Justification dans le texte",
-  "الدرجة الموزونة: {0} / {1}": "Score pondéré : {0} / {1}"
+  "الدرجة الموزونة: {0} / {1}": "Score pondéré : {0} / {1}",
+  "توجد محاولة أخرى أو تالفة. بدء محاولة جديدة يمسحها.": "Une autre tentative ou une tentative endommagée sera effacée.",
+  "استكمال المحاولة المحفوظة؟": "Reprendre la tentative ?",
+  "مسح وبدء جديد": "Effacer et recommencer",
+  "استكمال": "Reprendre",
+  "امتحان بوقت وحفظ تلقائي": "Épreuve chronométrée avec sauvegarde automatique",
+  "انتهى الوقت. المحاولة غير مكتملة.": "Temps écoulé. Tentative incomplète.",
+  "المؤقت مستمر بعد الخروج.": "Le chronomètre continue après la sortie.",
+  "سجل الامتحانات وخطة المراجعة": "Historique et plan de révision",
+  "التقييم الاختياري يحتاج مفتاح Gemini": "Évaluation facultative avec clé Gemini",
+  "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Envoyer la consigne et ma réponse à Gemini pour évaluation",
+  "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Échec de l’évaluation. Votre réponse reste dans cette tentative.",
+  "أجب عن سؤال المتابعة": "Répondre à la question suivante",
+  "قصص وتدريبات إضافية": "Récits et exercices supplémentaires"
 }

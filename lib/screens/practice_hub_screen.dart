@@ -1,3 +1,4 @@
+import 'plus_course.dart';
 import 'package:flutter/material.dart';
 import '../state/app_state.dart';
 import '../theme/dm_theme.dart';
@@ -559,6 +560,7 @@ class _PracticeHubScreenState extends State<PracticeHubScreen> {
         keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
         padding: const EdgeInsets.fromLTRB(14, 10, 14, 24),
         children: [
+          ListTile(leading:const Icon(Icons.auto_stories),title:Text(trUi('قصص وتدريبات إضافية')),subtitle:const Text('A1 – C2'),onTap:()=>Navigator.push(context, MaterialPageRoute(builder:(_)=>const PlusCourse()))),
           // Compact Search Bar
           TextField(
             controller: _searchCtrl,

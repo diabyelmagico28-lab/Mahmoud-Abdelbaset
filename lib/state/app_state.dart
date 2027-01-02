@@ -1,3 +1,4 @@
+import '../services/exam_session.dart';
 import '../models/exam_rules.dart';
 import '../services/study_tools.dart';
 import '../services/teacher_memory.dart';
@@ -399,7 +400,7 @@ class AppState extends ChangeNotifier {
     ttsVoiceLocale = prefs.getString(_kTtsVoiceLocale);
     useGeminiTts = prefs.getBool(_kUseGeminiTts) ?? false;
     geminiTtsVoice = prefs.getString(_kGeminiTtsVoice) ?? 'Kore';
-    useEdgeTts = prefs.getBool(_kUseEdgeTts) ?? false;
+    useEdgeTts = EdgeTtsService.available && (prefs.getBool(_kUseEdgeTts) ?? false);
     edgeGermanVoice = prefs.getString(_kEdgeDeVoice) ?? 'de-DE-KatjaNeural';
     edgeArabicVoice = prefs.getString(_kEdgeArVoice) ?? AppStrings.defaultEdgeVoiceForNative(nativeLanguage);
     notifRemindersEnabled = prefs.getBool(_kNotifReminders) ?? true;
@@ -1468,6 +1469,11 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> resetProgress() async {
+    final journalPrefs=await SharedPreferences.getInstance();
+    if(journalPrefs.containsKey(ExamJournal.draft)) await ExamJournal.save(null);
+    for(final k in journalPrefs.getKeys().where((k)=>k==ExamJournal.key||k.startsWith(ExamJournal.plan))){
+      if(!await journalPrefs.remove(k)) throw StateError('Exam reset failed');
+    }
     xp = 0;
     streak = 1;
     streakFreezes = 2;
@@ -1836,10 +1842,10 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> setUseEdgeTts(bool enabled) async {
-    useEdgeTts = enabled;
+    useEdgeTts = enabled && EdgeTtsService.available;
     _syncTtsConfig();
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(_kUseEdgeTts, enabled);
+    await prefs.setBool(_kUseEdgeTts, useEdgeTts);
     notifyListeners();
   }
 
@@ -2176,9 +2182,12 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> setExamTargetDate(DateTime dt) async {
-    examTargetDateIso = dt.toIso8601String();
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_kExamTargetDate, examTargetDateIso!);
+    final value = dt.toIso8601String();
+    if (!await prefs.setString(_kExamTargetDate, value)) {
+      throw StateError('Date not saved');
+    }
+    examTargetDateIso = value;
     notifyListeners();
   }
 

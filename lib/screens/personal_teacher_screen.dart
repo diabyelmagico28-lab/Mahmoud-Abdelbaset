@@ -1,3 +1,4 @@
+import 'exam_progress.dart';
 import 'package:flutter/material.dart';
 import '../widgets/teacher_coach.dart';
 import '../models/curriculum_models.dart';
@@ -650,6 +651,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
       appBar: AppBar(
         title: Text(trUi('المدرس الشخصي'), style: TextStyle(fontWeight: FontWeight.bold)),
         actions: [
+          ExamProgressButton(widget.appState,_selectedLevel),
           IconButton(
             tooltip: trUi('شات كتابي مع المدرس'),
             icon: const Icon(Icons.chat_bubble_outline_rounded),

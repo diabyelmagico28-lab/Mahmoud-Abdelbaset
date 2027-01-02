@@ -1,3 +1,8 @@
+import 'dart:async';
+import '../widgets/pronunciation_drill.dart';
+import '../widgets/writing_review.dart';
+import '../services/exam_session.dart';
+import 'exam_progress.dart';
 import '../widgets/reading_material.dart';
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -25,7 +30,9 @@ class _Picker extends State<PaperPicker> {
   late String level = widget.level;
   @override
   Widget build(BuildContext context) => Scaffold(
-      appBar: AppBar(title: Text(trUi('نماذج كاملة'))),
+      appBar: AppBar(
+          title: Text(trUi('نماذج كاملة')),
+          actions: [ExamProgressButton(widget.state, level)]),
       body: SafeArea(
           child: FutureBuilder<Map<String, dynamic>>(
               future: bank,
@@ -72,9 +79,69 @@ class _Picker extends State<PaperPicker> {
                                 ])))
                 ]);
               })));
+  bool opening = false;
+  Future<void> start(ExamPaper p) async {
+    if (opening) return;
+    opening = true;
+    try {
+      final raw = await ExamJournal.read();
+      ExamSession? old;
+      if (raw != null) {
+        try {
+          old = ExamSession.restore(p, raw);
+          if (!old.timed) old = null;
+        } catch (_) {
+          old = null;
+        }
+        if (!mounted) return;
+        final action = await showDialog<int>(
+            context: context,
+            builder: (ctx) => AlertDialog(
+                    content: Text(old == null
+                        ? trUi(
+                            'توجد محاولة أخرى أو تالفة. بدء محاولة جديدة يمسحها.')
+                        : trUi('استكمال المحاولة المحفوظة؟')),
+                    actions: [
+                      TextButton(
+                          onPressed: () => Navigator.pop(ctx),
+                          child: Text(trUi('إلغاء'))),
+                      TextButton(
+                          onPressed: () => Navigator.pop(ctx, 0),
+                          child: Text(trUi('مسح وبدء جديد'))),
+                      if (old != null)
+                        TextButton(
+                            onPressed: () => Navigator.pop(ctx, 1),
+                            child: Text(trUi('استكمال')))
+                    ]));
+        if (action == null) return;
+        if (action == 0) old = null;
+      }
+      if (!mounted) return;
+      final run =
+          old ?? ExamSession(p, true, DateTime.now().millisecondsSinceEpoch);
+      await ExamJournal.save(run.encode());
+      if (mounted)
+        await Navigator.push(
+            context,
+            MaterialPageRoute(
+                builder: (_) => PaperScreen(p, widget.state, session: run)));
+    } catch (_) {
+      if (mounted)
+        ScaffoldMessenger.of(context).showSnackBar(
+            SnackBar(content: Text(trUi('تعذر الحفظ، حاول مجددًا'))));
+    } finally {
+      opening = false;
+      if (mounted) setState(() {});
+    }
+  }
+
   Widget _entry(ExamPaper p) => ListTile(
       contentPadding: EdgeInsets.zero,
       title: Text('${p.number} · ${p.topic}', textDirection: TextDirection.ltr),
+      leading: IconButton(
+          tooltip: trUi('امتحان بوقت وحفظ تلقائي'),
+          icon: const Icon(Icons.timer_outlined),
+          onPressed: () => start(p)),
       trailing: Icon(widget.state.completedMockExamIds.contains(p.id)
           ? Icons.check_circle
           : Icons.play_circle_outline),
@@ -88,22 +155,196 @@ class _Picker extends State<PaperPicker> {
 class PaperScreen extends StatefulWidget {
   final ExamPaper paper;
   final AppState state;
-  const PaperScreen(this.paper, this.state, {super.key});
+  final String? drill;
+  final ExamSession? session;
+  const PaperScreen(this.paper, this.state,
+      {super.key, this.session, this.drill});
   @override
   State<PaperScreen> createState() => _PaperScreenState();
 }
 
-class _PaperScreenState extends State<PaperScreen> {
+class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
   ExamPaper get p => widget.paper;
-  int step = 0;
-  final answers = <String, String>{};
-  final heard = <String>{}, spoken = <int>{};
-  final manual = <String, num>{};
+  int get now => DateTime.now().millisecondsSinceEpoch;
+  late final session = widget.session ?? ExamSession(p, false, now);
+  int get step => session.step;
+  bool get timed => session.timed;
+  Map<String, String> get answers => session.answers;
+  Set<String> get heard => session.heard;
+  Set<int> get spoken => session.spoken;
+  Map<String, num> get manual => session.manual;
+  Timer? clock, pause;
+  bool active = true, busy = false, expired = false;
+  int op = 0, remaining = 0;
+  String? storage;
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    remaining = session.seconds(now);
+    if (timed) {
+      clock = Timer.periodic(const Duration(seconds: 1), (_) => tick());
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) {
+          tick();
+          auto();
+        }
+      });
+    }
+  }
+
+  void interrupt() {
+    op++;
+    busy = false;
+    pause?.cancel();
+    TtsService().stop();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    active = state == AppLifecycleState.resumed;
+    if (!active) {
+      interrupt();
+      persist();
+    } else if (timed) {
+      tick();
+      auto();
+    }
+  }
+
+  bool get live =>
+      mounted && active && !expired && !done && step < p.blocks.length;
+  Future<bool> persist() async {
+    if (!timed || done || saving || expired) return true;
+    try {
+      await ExamJournal.save(session.encode());
+      if (mounted && storage != null) setState(() => storage = null);
+      return true;
+    } catch (_) {
+      if (mounted) setState(() => storage = trUi('تعذر الحفظ، حاول مجددًا'));
+      return false;
+    }
+  }
+
+  void change(VoidCallback fn) {
+    if (!active || expired || saving || done) return;
+    if (timed && step < p.blocks.length && session.seconds(now) == 0) {
+      tick();
+      return;
+    }
+    setState(fn);
+    persist();
+  }
+
+  void tick() {
+    if (!live) return;
+    final left = session.seconds(now);
+    if (left != remaining) setState(() => remaining = left);
+    if (left > 0) return;
+    if (p.blocks[step].split(' + ').every(ready)) {
+      next();
+      return;
+    }
+    interrupt();
+    clock?.cancel();
+    session.elapsed[p.blocks[step]] = session.duration ~/ 1000;
+    setState(() => expired = true);
+    finishExpired();
+  }
+
+  Future<void> finishExpired() async {
+    if (saving || done) return;
+    setState(() {
+      saving = true;
+      error = null;
+    });
+    try {
+      await ExamJournal.append(session.report({...marks, 'Sprechen': null}));
+      await ExamJournal.save(null);
+      if (mounted) setState(() => done = true);
+    } catch (_) {
+      if (mounted) setState(() => error = trUi('تعذر الحفظ، حاول مجددًا'));
+    } finally {
+      if (mounted) setState(() => saving = false);
+    }
+  }
+
+  void next() {
+    if (!live) return;
+    interrupt();
+    setState(() {
+      session.advance(now);
+      remaining = session.seconds(now);
+    });
+    persist();
+    auto();
+  }
+
+  void auto() {
+    if (!timed || !live || busy || p.blocks[step] != 'Hören') return;
+    for (final g in p.groups('Hören')) {
+      if (session.canPlay(g)) {
+        play(g);
+        return;
+      }
+    }
+  }
+
+  Future<void> play(Map g, {bool slow = false}) async {
+    if (!live || busy || !session.canPlay(g) || timed && slow) return;
+    if (timed && session.seconds(now) == 0) {
+      tick();
+      return;
+    }
+    final token = ++op;
+    setState(() => busy = true);
+    final svc = TtsService();
+    try {
+      for (final (i, line) in (g['turns'] as List).indexed) {
+        final epoch = svc.currentEpoch + 1;
+        await svc
+            .speak(line,
+                speaker: i % 2,
+                slow: slow,
+                forceDeviceVoice: true,
+                requirePlayback: true,
+                awaitCompletion: true)
+            .timeout(const Duration(minutes: 3));
+        if (!live || token != op) return;
+        if (epoch != svc.currentEpoch) throw StateError('interrupted');
+      }
+      final String title = g['title'];
+      change(() {
+        heard.add(title);
+        session.plays.update(title, (v) => v + 1, ifAbsent: () => 1);
+      });
+      if (!live || token != op) return;
+      if (timed) {
+        pause = Timer(Duration(seconds: g['pause']), () {
+          if (live && token == op) {
+            setState(() => busy = false);
+            auto();
+          }
+        });
+      } else {
+        setState(() => busy = false);
+      }
+    } catch (_) {
+      if (!mounted || op != token) return;
+      interrupt();
+      setState(() {});
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(trUi('تعذر تشغيل الصوت'))));
+    }
+  }
+
   bool saving = false, done = false;
   String? error;
   @override
   void dispose() {
-    TtsService().stop();
+    WidgetsBinding.instance.removeObserver(this);
+    clock?.cancel();
+    interrupt();
     super.dispose();
   }
 
@@ -131,10 +372,12 @@ class _PaperScreenState extends State<PaperScreen> {
       error = null;
     });
     try {
+      await ExamJournal.append(session.report(marks));
       if (result == Verdict.passed &&
           !await widget.state.recordSimulation(p.rules, p.number, marks)) {
         throw StateError('save');
       }
+      if (timed) await ExamJournal.save(null);
       if (mounted) setState(() => done = true);
     } catch (_) {
       if (mounted) setState(() => error = trUi('تعذر الحفظ، حاول مجددًا'));
@@ -160,10 +403,23 @@ class _PaperScreenState extends State<PaperScreen> {
                     : Icons.radio_button_unchecked),
                 selected: answers[q] == o,
                 title: Text(o),
-                onTap: () => setState(() => answers[q] = o))
+                onTap: () => change(() => answers[q] = o))
         ]));
   }
 
+  Widget oral(String t) => OutlinedButton.icon(
+      onPressed: () async {
+        interrupt();
+        await showDialog<void>(
+            context: context,
+            builder: (_) => PronunciationDrill(
+                state: widget.state,
+                level: p.rules.level,
+                phrase: t,
+                exam: true));
+      },
+      icon: const Icon(Icons.mic),
+      label: Text(t));
   Iterable<Widget> content(String skill) sync* {
     yield Text(skill, style: Theme.of(context).textTheme.titleLarge);
     if (skill == 'Lesen') {
@@ -178,15 +434,17 @@ class _PaperScreenState extends State<PaperScreen> {
     if (skill == 'Schreiben') {
       for (final task in p.tasks(skill)) {
         yield Text(task);
+        yield Text('${wordCount(answers[task] ?? "")} Wörter');
         yield Padding(
             padding: const EdgeInsets.symmetric(vertical: 12),
             child: TextFormField(
                 key: ValueKey(task),
                 initialValue: answers[task],
+                maxLength: 12000,
                 minLines: 4,
                 maxLines: 12,
                 decoration: const InputDecoration(border: OutlineInputBorder()),
-                onChanged: (s) => setState(() => answers[task] = s)));
+                onChanged: (s) => change(() => answers[task] = s)));
       }
     } else if (skill == 'Sprechen' || skill == 'Vorbereitung') {
       final tasks = p.tasks('Sprechen');
@@ -195,12 +453,13 @@ class _PaperScreenState extends State<PaperScreen> {
           yield ListTile(title: Text(tasks[i]));
           continue;
         }
+        if (!timed) yield oral(tasks[i]);
         yield CheckboxListTile(
             contentPadding: EdgeInsets.zero,
             title: Text(tasks[i]),
             subtitle: Text(trUi('أديت المهمة شفهيًا')),
             value: spoken.contains(i),
-            onChanged: (v) => setState(() {
+            onChanged: (v) => change(() {
                   if (v == true) {
                     spoken.add(i);
                   } else {
@@ -221,32 +480,27 @@ class _PaperScreenState extends State<PaperScreen> {
                     children: [
                       Text(title,
                           style: Theme.of(context).textTheme.titleMedium),
-                      if (skill == 'Hören')
+                      if (skill == 'Hören') ...[
+                        Text(
+                            "${g['genre']} · ${session.plays[title] ?? 0} / ${timed ? g['plays'] : '∞'}"),
                         OutlinedButton.icon(
                             icon: Icon(heard.contains(title)
                                 ? Icons.replay
                                 : Icons.headphones),
                             label: Text(title),
-                            onPressed: () async {
-                              try {
-                                final service = TtsService();
-                                final epoch = service.currentEpoch + 1;
-                                await service.speak(g['text'],
-                                    awaitCompletion: true,
-                                    requirePlayback: true);
-                                if (mounted && epoch == service.currentEpoch) {
-                                  setState(() => heard.add(title));
-                                }
-                              } catch (_) {
-                                if (mounted) {
-                                  ScaffoldMessenger.of(context).showSnackBar(
-                                      SnackBar(
-                                          content:
-                                              Text(trUi('تعذر تشغيل الصوت'))));
-                                }
-                              }
-                            })
-                      else if (skill == 'Lesen')
+                            onPressed: busy || !session.canPlay(g)
+                                ? null
+                                : () => timed ? auto() : play(g)),
+                        if (!timed) ...[
+                          TextButton(
+                              onPressed:
+                                  busy ? null : () => play(g, slow: true),
+                              child: const Text('Langsam')),
+                          ExpansionTile(
+                              title: const Text('Transkript'),
+                              children: [Text(g['text'])])
+                        ]
+                      ] else if (skill == 'Lesen')
                         ReadingMaterial(g)
                       else if (g['text'] != '')
                         SelectableText(g['text']),
@@ -270,11 +524,39 @@ class _PaperScreenState extends State<PaperScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final drill = widget.drill;
+    if (drill != null)
+      return Scaffold(
+          appBar: AppBar(title: Text(p.rules.name)),
+          body: ListView(padding: const EdgeInsets.all(16), children: [
+            ...content(drill),
+            if (drill == 'Schreiben')
+              for (final t in p.tasks(drill))
+                if ((answers[t] ?? '').trim().isNotEmpty)
+                  WritingReview(widget.state, p.rules.level, t, answers[t]!,
+                      key: ValueKey(answers[t])),
+            if (p.objective.contains(drill) && ready(drill))
+              for (final q in p.items(drill))
+                ListTile(
+                    title: Text(q['q']),
+                    subtitle: Text("${answers[q['q']]} → ${q['ans']}"))
+          ]));
     final currentStep = step;
     final review = step == p.blocks.length;
     final block = review ? '' : p.blocks[step];
     final skills = block.split(' + ');
     final result = p.rules.evaluate(marks);
+    if (expired)
+      return PopScope(
+          canPop: done,
+          child: Scaffold(
+              appBar: AppBar(),
+              body: Center(
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                Text(trUi('انتهى الوقت. المحاولة غير مكتملة.')),
+                if (error != null)
+                  TextButton(onPressed: finishExpired, child: Text(error!))
+              ]))));
     return PopScope(
         canPop: done,
         onPopInvokedWithResult: (popped, _) async {
@@ -282,8 +564,9 @@ class _PaperScreenState extends State<PaperScreen> {
           final leave = await showDialog<bool>(
               context: context,
               builder: (ctx) => AlertDialog(
-                      content:
-                          Text(trUi('الخروج يمسح إجابات المحاولة الحالية.')),
+                      content: Text(timed
+                          ? trUi('المؤقت مستمر بعد الخروج.')
+                          : trUi('الخروج يمسح إجابات المحاولة الحالية.')),
                       actions: [
                         TextButton(
                             onPressed: () => Navigator.pop(ctx, false),
@@ -292,15 +575,22 @@ class _PaperScreenState extends State<PaperScreen> {
                             onPressed: () => Navigator.pop(ctx, true),
                             child: Text(trUi('خروج')))
                       ]));
-          if (leave == true && context.mounted) Navigator.pop(context);
+          if (leave == true && await persist() && context.mounted && !saving)
+            Navigator.pop(context);
         },
         child: Scaffold(
-            appBar: AppBar(title: Text('${p.rules.name} · ${p.number}')),
+            appBar: AppBar(actions: [
+              if (timed && !review)
+                Text(
+                    "${remaining ~/ 60}:${(remaining % 60).toString().padLeft(2, '0')}  ")
+            ], title: Text('${p.rules.name} · ${p.number}')),
             body: SafeArea(
                 child: ListView(
                     key: ValueKey(step),
                     padding: const EdgeInsets.all(14),
                     children: [
+                  if (storage != null)
+                    TextButton(onPressed: persist, child: Text(storage!)),
                   LinearProgressIndicator(value: step / p.blocks.length),
                   const SizedBox(height: 12),
                   if (!review) ...[
@@ -318,8 +608,7 @@ class _PaperScreenState extends State<PaperScreen> {
                                     !skills.every(ready)) {
                                   return;
                                 }
-                                TtsService().stop();
-                                setState(() => step++);
+                                next();
                               }
                             : null,
                         child: Text(trUi('القسم التالي'))),
@@ -349,11 +638,26 @@ class _PaperScreenState extends State<PaperScreen> {
                             value: manual[k]?.toDouble() ?? 0,
                             onChangeEnd: saving
                                 ? null
-                                : (v) => setState(() => manual[k] = v),
+                                : (v) => change(() => manual[k] = v),
                             onChanged: saving
                                 ? null
-                                : (v) => setState(() => manual[k] = v))
+                                : (v) => change(() => manual[k] = v))
                     ],
+                    for (final t in p.tasks('Schreiben'))
+                      WritingReview(
+                          widget.state, p.rules.level, t, answers[t]!),
+                    for (final t in p.tasks('Sprechen')) oral(t),
+                    if (done)
+                      for (final k in p.objective.where((k) => k != 'Lesen'))
+                        for (final g in p.groups(k))
+                          ExpansionTile(title: Text(g['title']), children: [
+                            SelectableText(g['text']),
+                            for (final q in g['items'])
+                              ListTile(
+                                  title: Text(q['q']),
+                                  subtitle:
+                                      Text("${answers[q['q']]} → ${q['ans']}"))
+                          ]),
                     Text(p.rules.thresholds, textDirection: TextDirection.ltr),
                     if (error != null) Text(error!),
                     if (!done)

@@ -546,7 +546,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Expanded(
                     child: InkWell(
                       borderRadius: BorderRadius.circular(12),
-                      onTap: () => widget.appState.setUseEdgeTts(!widget.appState.useEdgeTts),
+                      onTap: !EdgeTtsService.available ? null : () => widget.appState.setUseEdgeTts(!widget.appState.useEdgeTts),
                       child: Padding(
                         padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 6),
                         child: Row(
@@ -1057,9 +1057,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   SwitchListTile(
                     contentPadding: EdgeInsets.zero,
                     title: Text(trUi('🎙️ صوت Microsoft Edge السحابي (اختياري / تجريبي)'), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                    subtitle: Text(trUi('معطّل افتراضياً — الصوت الافتراضي هو صوت الجهاز الأوفلاين. فعّله فقط إذا أردت تجربة صوت سحابي.'), style: const TextStyle(fontSize: 12)),
+                    subtitle: Text(!EdgeTtsService.available ? trUi('صوت الجهاز') : trUi('معطّل افتراضياً — الصوت الافتراضي هو صوت الجهاز الأوفلاين. فعّله فقط إذا أردت تجربة صوت سحابي.'), style: const TextStyle(fontSize: 12)),
                     value: widget.appState.useEdgeTts,
-                    onChanged: (v) => widget.appState.setUseEdgeTts(v),
+                    onChanged: !EdgeTtsService.available ? null : (v) => widget.appState.setUseEdgeTts(v),
                   ),
                   if (widget.appState.useEdgeTts) ...[
                     Row(

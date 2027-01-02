@@ -39,6 +39,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/exams/papers4.json
+    - assets/exams/plus.json
     - assets/data/
     - assets/data/en/
     - assets/data/tr/

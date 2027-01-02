@@ -478,6 +478,7 @@ class TtsService {
     bool forceNeural = false,
     bool forceDeviceVoice = false,
     bool requirePlayback = false,
+    int? speaker,
     bool awaitCompletion = false,
     double? playbackRate,
   }) async {
@@ -530,7 +531,10 @@ class TtsService {
       if (myEpoch != _speakEpoch) return;
       await ensureIosSpeakerRoute();
       await _tts.setLanguage('de-DE');
-      if (selectedVoiceName != null && selectedVoiceLocale != null) {
+      if (speaker != null && availableGermanVoices.isNotEmpty) {
+        final voice=availableGermanVoices[speaker % availableGermanVoices.length];
+        await _tts.setVoice({'name':voice['name']!, 'locale':voice['locale']!});
+      } else if (selectedVoiceName != null && selectedVoiceLocale != null) {
         await _tts.setVoice({'name': selectedVoiceName!, 'locale': selectedVoiceLocale!});
       }
       final deviceRate = slow
