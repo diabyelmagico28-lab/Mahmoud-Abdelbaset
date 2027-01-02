@@ -535,8 +535,8 @@
   "تحدي الأدوات السريع (Blitz)": "Quick Article Blitz",
   "تحدي الأدوات السريع (Der / Die / Das Blitz)": "Quick Article Blitz (Der / Die / Das Blitz)",
   "تحدي الأفعال السريع": "Quick Verb Blitz",
-  "تحدي الأفعال السريع (420 فعل)": "Quick Verb Blitz (420 verbs)",
-  "تحدي الـ 420 فعل • 10 دقايق": "420 Verb Challenge • 10 mins",
+  "تحدي الأفعال السريع (1000 فعل)": "Quick Verb Blitz (1000 verbs)",
+  "تحدي الـ 1000 فعل • 10 دقايق": "1000 Verb Challenge • 10 mins",
   "تحدي الـ 60 ثانية: Der / Die / Das": "60-Second Challenge: Der / Die / Das",
   "تحدي اليوم الفريد (24 ساعة)": "Daily Unique Challenge (24 hours)",
   "تحدي سرعة + Combo 🔥": "Speed Challenge + Combo 🔥",
@@ -1447,7 +1447,7 @@
   "القواعد Pro": "Grammar Pro",
   "الأخطاء الشائعة": "Common Mistakes",
   "مركز الأفعال الشامل": "All-in-One Verbs Hub",
-  "تحدي 420 فعل + مُصرّف + حروف الجر": "420-Verb Blitz + Conjugator + Prep",
+  "تحدي 1000 فعل + مُصرّف + حروف الجر": "1000-Verb Blitz + Conjugator + Prep",
   "تحدي الأفعال": "Verb Blitz",
   "ساحة الألعاب السريعة": "Speed Games Arcade",
   "60ث + توصيل + الأدوات 🏆 {0}": "60s + Match + Articles 🏆 {0}",
@@ -1642,5 +1642,8 @@
   "قصص وتدريبات إضافية": "Extra stories and exercises",
   "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Source, speaker and license details recorded for each audio lesson.",
   "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "German tales read by volunteers. Check the source page for recording details.",
-  "تعذر فتح رابط المصدر": "Could not open the source link"
+  "تعذر فتح رابط المصدر": "Could not open the source link",
+  "{0} قصة A1–C2": "{0} stories A1–C2",
+  "A1–C2 • مكالمة ألمانية حقيقية 📞": "A1–C2 • Real German call 📞",
+  "القصص التفاعلية ({0} قصة)": "Interactive stories ({0})"
 }

@@ -1,5 +1,5 @@
 name: deutschmeister
-description: "DeutschMeister Ultimate — Comprehensive A1–B2 German learning app (AR/EN/TR/FR → DE) with 48 units, 32 stories, 60 picture scenes, 5,000-question bank, Open Native Audio Shadowing Studio, independent practice exams, and AI voice tutor."
+description: "DeutschMeister Ultimate — Comprehensive A1–C2 German learning app (AR/EN/TR/FR → DE) with 72 units, 80 stories, 60 picture scenes, 10,000-question bank, Open Native Audio Shadowing Studio, independent practice exams, and AI voice tutor."
 publish_to: 'none'
 version: 7.6.0+54
 
@@ -40,6 +40,7 @@ flutter:
   assets:
     - assets/exams/papers4.json
     - assets/exams/plus.json
+    - assets/course/
     - assets/data/
     - assets/data/en/
     - assets/data/tr/

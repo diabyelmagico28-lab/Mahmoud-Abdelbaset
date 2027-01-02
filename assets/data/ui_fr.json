@@ -535,8 +535,8 @@
   "تحدي الأدوات السريع (Blitz)": "Défi Blitz (Articles)",
   "تحدي الأدوات السريع (Der / Die / Das Blitz)": "Défi Blitz (Der / Die / Das)",
   "تحدي الأفعال السريع": "Défi Verbes rapide",
-  "تحدي الأفعال السريع (420 فعل)": "Défi Verbes rapide (420 verbes)",
-  "تحدي الـ 420 فعل • 10 دقايق": "Défi 420 verbes • 10 minutes",
+  "تحدي الأفعال السريع (1000 فعل)": "Défi Verbes rapide (1000 verbes)",
+  "تحدي الـ 1000 فعل • 10 دقايق": "Défi 1000 verbes • 10 minutes",
   "تحدي الـ 60 ثانية: Der / Die / Das": "Défi 60 secondes : Der / Die / Das",
   "تحدي اليوم الفريد (24 ساعة)": "Défi quotidien unique (24h)",
   "تحدي سرعة + Combo 🔥": "Défi vitesse + Combo 🔥",
@@ -1447,7 +1447,7 @@
   "القواعد Pro": "Grammaire Pro",
   "الأخطاء الشائعة": "Erreurs courantes",
   "مركز الأفعال الشامل": "Pôle Verbes complet",
-  "تحدي 420 فعل + مُصرّف + حروف الجر": "Blitz 420 verbes + Conjugueur + Prép.",
+  "تحدي 1000 فعل + مُصرّف + حروف الجر": "Blitz 1000 verbes + Conjugueur + Prép.",
   "تحدي الأفعال": "Blitz verbes",
   "ساحة الألعاب السريعة": "Arcade des jeux rapides",
   "60ث + توصيل + الأدوات 🏆 {0}": "60s + Paires + Articles 🏆 {0}",
@@ -1642,5 +1642,8 @@
   "قصص وتدريبات إضافية": "Récits et exercices supplémentaires",
   "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Source, voix et licence indiquées pour chaque leçon audio.",
   "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "Contes allemands lus par des bénévoles. Consultez la source de chaque enregistrement.",
-  "تعذر فتح رابط المصدر": "Impossible d’ouvrir le lien source"
+  "تعذر فتح رابط المصدر": "Impossible d’ouvrir le lien source",
+  "{0} قصة A1–C2": "{0} histoires A1–C2",
+  "A1–C2 • مكالمة ألمانية حقيقية 📞": "A1–C2 • Appel en allemand réel 📞",
+  "القصص التفاعلية ({0} قصة)": "Histoires interactives ({0})"
 }

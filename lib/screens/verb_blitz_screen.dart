@@ -1,3 +1,4 @@
+import '../services/course_extension.dart';
 import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
@@ -42,14 +43,21 @@ class _VerbBlitzScreenState extends State<VerbBlitzScreen> {
     super.dispose();
   }
 
+  bool _failed = false;
+
   Future<void> _loadData() async {
-    final raw = await CurriculumRepository.loadLocalizedDataAsset('verb_blitz_400.json', lang: AppStrings.currentLang);
-    final decoded = (jsonDecode(raw) as List<dynamic>).cast<Map<String, dynamic>>();
-    if (!mounted) return;
-    setState(() {
-      _all = decoded;
-      _rebuildQueue();
-    });
+    if (_failed) setState(() => _failed = false);
+    try {
+      final raw = await CurriculumRepository.loadLocalizedDataAsset('verb_blitz_400.json', lang: AppStrings.currentLang);
+      final decoded = (jsonDecode(raw) as List<dynamic>).cast<Map<String, dynamic>>().toList()..addAll(await CourseExtension.verbs());
+      if (!mounted) return;
+      setState(() {
+        _all = decoded;
+        _rebuildQueue();
+      });
+    } catch (_) {
+      if (mounted) setState(() => _failed = true);
+    }
   }
 
   void _rebuildQueue() {
@@ -103,6 +111,16 @@ class _VerbBlitzScreenState extends State<VerbBlitzScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_failed) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(child: FilledButton.icon(
+          icon: const Icon(Icons.refresh),
+          label: const Text('Verben nicht verfügbar. Erneut versuchen'),
+          onPressed: _loadData,
+        )),
+      );
+    }
     final cs = Theme.of(context).colorScheme;
     final item = _queue.isNotEmpty ? _queue[_idx] : null;
     final ans = item?['ans']?.toString() ?? '';
@@ -112,9 +130,9 @@ class _VerbBlitzScreenState extends State<VerbBlitzScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(trUi('تحدي الأفعال السريع (420 فعل)')),
+        title: Text(trUi('تحدي الأفعال السريع (1000 فعل)')),
         actions: [
-          Padding(
+          if (item != null && item['infAr'] != item['level']) Padding(
             padding: const EdgeInsets.symmetric(horizontal: 8),
             child: TextButton.icon(
               onPressed: () => setState(() => _showTranslation = !_showTranslation),
@@ -134,7 +152,7 @@ class _VerbBlitzScreenState extends State<VerbBlitzScreen> {
                   scrollDirection: Axis.horizontal,
                   child: Row(
                     children: [
-                      for (final lvl in ['ALL', 'A1', 'A2', 'B1', 'B2'])
+                      for (final lvl in ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
                         Padding(
                           padding: const EdgeInsetsDirectional.only(end: 6),
                           child: ChoiceChip(
@@ -239,7 +257,7 @@ class _VerbBlitzScreenState extends State<VerbBlitzScreen> {
                               style: const TextStyle(fontSize: 21, fontWeight: FontWeight.bold, height: 1.5),
                             ),
                           ),
-                          if (_showTranslation) ...[
+                          if (_showTranslation && item['infAr'] != item['level']) ...[
                             const Divider(height: 24),
                             Container(
                               padding: const EdgeInsets.all(10),

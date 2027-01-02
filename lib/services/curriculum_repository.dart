@@ -1,3 +1,4 @@
+import 'course_extension.dart';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -48,12 +49,12 @@ class CurriculumRepository {
   static Future<String> loadLocalizedDataAsset(String fileName, {String lang = 'ar'}) async {
     if (lang != 'ar') {
       try {
-        return await rootBundle.loadString('assets/data/$lang/$fileName');
+        return await rootBundle.loadString('assets/data/$lang/$fileName', cache: false);
       } catch (_) {
         // Fallback cleanly to default Arabic asset
       }
     }
-    return rootBundle.loadString('assets/data/$fileName');
+    return rootBundle.loadString('assets/data/$fileName', cache: false);
   }
 
   Future<List<CefrLevel>> loadAllLevels({String lang = 'ar'}) async {
@@ -66,7 +67,8 @@ class CurriculumRepository {
       'curriculum_b2.json',
     ];
     final rawList = await Future.wait(files.map((f) => loadLocalizedDataAsset(f, lang: lang)));
-    final levels = await Future.wait(rawList.map((raw) => compute(_parseCefrLevel, raw)));
+    final levels = (await Future.wait(rawList.map((raw) => compute(_parseCefrLevel, raw)))).toList();
+    levels.addAll(await CourseExtension.curriculum(lang));
     _cachedLevels[lang] = levels;
     return levels;
   }
@@ -76,6 +78,7 @@ class CurriculumRepository {
     if (hit != null) return hit;
     final raw = await loadLocalizedDataAsset('stories.json', lang: lang);
     final parsed = await compute(_parseStories, raw);
+    parsed.addAll(await CourseExtension.stories());
     _cachedStories[lang] = parsed;
     return parsed;
   }
@@ -85,6 +88,7 @@ class CurriculumRepository {
     if (hit != null) return hit;
     final raw = await loadLocalizedDataAsset('extra_academic.json', lang: lang);
     final parsed = await compute(_parseExtraAcademic, raw);
+    await CourseExtension.addWriting(parsed,lang);
     _cachedExtra[lang] = parsed;
     return parsed;
   }
@@ -94,6 +98,7 @@ class CurriculumRepository {
     if (hit != null) return hit;
     final raw = await loadLocalizedDataAsset('question_bank.json', lang: lang);
     final parsed = await compute(_parseQuestionBank, raw);
+    parsed.addAll(await CourseExtension.questions());
     _cachedBank[lang] = parsed;
     return parsed;
   }

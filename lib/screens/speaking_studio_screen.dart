@@ -182,9 +182,9 @@ class _SpeakingStudioScreenState extends State<SpeakingStudioScreen> {
             ),
           ),
           const SizedBox(height: 10),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: ['A1', 'A2', 'B1', 'B2'].map((lvl) => Padding(
+          Wrap(
+            alignment: WrapAlignment.center,
+            children: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((lvl) => Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 4),
                   child: ChoiceChip(
                     label: Text(lvl),

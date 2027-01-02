@@ -1,0 +1,618 @@
+{
+ "sim4:A:C1:1": {
+  "topic": "Die offene Werkstatt",
+  "Lesen": [
+   {
+    "title": "Die offene Werkstatt · Essay",
+    "genre": "Kommentar",
+    "text": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln.",
+    "turns": [
+     "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+    ],
+    "plays": 2,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Was blieb nahezu konstant?",
+      "opts": [
+       "Die Aufenthaltsdauer",
+       "Die Zahl aller Besuche",
+       "Die Zahl unterschiedlicher Gäste"
+      ],
+      "ans": "Die Zahl unterschiedlicher Gäste",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+     },
+     {
+      "q": "Wie kam die zusätzliche Abendzeit zustande?",
+      "opts": [
+       "Durch die Verlegung vorhandener Stunden",
+       "Durch eine neue Vollzeitstelle",
+       "Durch kürzere Donnerstage"
+      ],
+      "ans": "Durch die Verlegung vorhandener Stunden",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+     },
+     {
+      "q": "Warum profitierten Auszubildende kaum?",
+      "opts": [
+       "Die Rückfahrt war zu früh nötig.",
+       "Die Beiträge wurden erhöht.",
+       "Sie durften die Geräte nicht nutzen."
+      ],
+      "ans": "Die Rückfahrt war zu früh nötig.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+     },
+     {
+      "q": "Welche Aussage wäre voreilig?",
+      "opts": [
+       "Die Verkehrsanbindung spielt eine Rolle.",
+       "Die Werkstatt hat erheblich mehr Menschen gewonnen.",
+       "Stammgäste kommen häufiger."
+      ],
+      "ans": "Die Werkstatt hat erheblich mehr Menschen gewonnen.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Argumentation",
+      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+     },
+     {
+      "q": "Was soll der endgültigen Regelung vorausgehen?",
+      "opts": [
+       "Ein Gespräch über den Fahrplan",
+       "Der Verkauf alter Geräte",
+       "Eine Abstimmung über die Beiträge"
+      ],
+      "ans": "Ein Gespräch über den Fahrplan",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Schlussfolgerung",
+      "evidence": "Ein Verein wollte wissen, ob sich längere Öffnungszeiten seiner Werkstatt lohnen. Er verlängerte den Donnerstag bis 22 Uhr und strich dafür den schwach besuchten Montagvormittag. Im ersten Quartal stieg die Zahl der Besuche um ein Viertel, die Zahl der verschiedenen Personen dagegen kaum. Vor allem Stammgäste blieben länger und kehrten öfter zurück. Ausgerechnet die Auszubildenden, denen die Neuerung zugutekommen sollte, erreichte der Verein selten. Ihr letzter Bus fuhr bereits um 20 Uhr. Der Vorstand will deshalb vor einer dauerhaften Entscheidung mit dem Verkehrsbetrieb verhandeln."
+     }
+    ]
+   }
+  ],
+  "Hören": [
+   {
+    "title": "Die offene Werkstatt · Interview",
+    "genre": "Interview",
+    "text": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren.",
+    "turns": [
+     "Hat sich die Werkzeugausleihe für den Bezirk gelohnt?",
+     "Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück.",
+     "Lag das an den neuen Gebühren?",
+     "Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+    ],
+    "plays": 2,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Welcher Posten wurde unterschätzt?",
+      "opts": [
+       "Die Instandsetzung",
+       "Die Miete",
+       "Das Porto"
+      ],
+      "ans": "Die Instandsetzung",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+     },
+     {
+      "q": "Welche Maßnahme wurde nur erwogen?",
+      "opts": [
+       "Eine Erinnerung",
+       "Eine flexiblere Rückgabe",
+       "Eine Gebühr"
+      ],
+      "ans": "Eine Gebühr",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+     },
+     {
+      "q": "Was verbesserte sich bereits vor den Erinnerungen?",
+      "opts": [
+       "Die Qualität der Werkzeuge",
+       "Die Einnahmen",
+       "Die Pünktlichkeit"
+      ],
+      "ans": "Die Pünktlichkeit",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Hat sich die Werkzeugausleihe für den Bezirk gelohnt? Finanziell noch nicht. Unsere Reparaturkosten sind höher als erwartet. Allerdings geben die meisten Leute das Werkzeug inzwischen pünktlich zurück. Lag das an den neuen Gebühren? Gebühren waren nur im Gespräch. Wir haben stattdessen die Rückgabe auch außerhalb der Bürozeiten ermöglicht. Die automatische Erinnerung kam erst zwei Monate später, als die Verspätungen schon deutlich zurückgegangen waren."
+     }
+    ]
+   }
+  ],
+  "Schreiben": [
+   "Bewerten Sie in 180 bis 220 Wörtern den Versuch der Werkstatt. Trennen Sie Reichweite und Nutzungsintensität und entwerfen Sie eine messbare Alternative.",
+   "Schreiben Sie dem Verkehrsbetrieb eine formelle Anfrage. Begründen Sie die gewünschte Änderung und schlagen Sie eine befristete Lösung vor."
+  ],
+  "Sprechen": [
+   "Präsentieren Sie zwei Kriterien für den Erfolg eines öffentlichen Angebots und wägen Sie diese ab.",
+   "Verhandeln Sie über einen Abendbus. Reagieren Sie auf den Einwand, die Nachfrage sei zu gering."
+  ]
+ },
+ "sim4:A:C1:2": {
+  "topic": "Ein Semester ohne Noten",
+  "Lesen": [
+   {
+    "title": "Ein Semester ohne Noten · Essay",
+    "genre": "Kommentar",
+    "text": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen.",
+    "turns": [
+     "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+    ],
+    "plays": 2,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Welche Leistung wurde erstmals benotet?",
+      "opts": [
+       "Die dritte Seminararbeit",
+       "Die zweite Überarbeitung",
+       "Die erste Hausarbeit"
+      ],
+      "ans": "Die dritte Seminararbeit",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+     },
+     {
+      "q": "Was erlaubt der Jahresvergleich unmittelbar festzustellen?",
+      "opts": [
+       "Die Abschlussnoten stiegen deutlich.",
+       "Weniger Personen brachen ab.",
+       "Der Arbeitsaufwand halbierte sich."
+      ],
+      "ans": "Weniger Personen brachen ab.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+     },
+     {
+      "q": "Was erschwert die Zuordnung der Wirkung?",
+      "opts": [
+       "Auch die Gruppengröße änderte sich.",
+       "Es gab keinerlei Abschlussnoten.",
+       "Der Kurs wurde abgeschafft."
+      ],
+      "ans": "Auch die Gruppengröße änderte sich.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+     },
+     {
+      "q": "Woran knüpften viele die Überarbeitung?",
+      "opts": [
+       "An einen festen Gesprächstermin",
+       "An eine schlechtere Note",
+       "An eine zusätzliche Prüfung"
+      ],
+      "ans": "An einen festen Gesprächstermin",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Argumentation",
+      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+     },
+     {
+      "q": "Was soll künftig konstant bleiben?",
+      "opts": [
+       "Die Gruppengröße",
+       "Die Gesprächsdauer",
+       "Die Zahl der Kommentare"
+      ],
+      "ans": "Die Gruppengröße",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Schlussfolgerung",
+      "evidence": "An einem Institut erhielten Studierende für die ersten beiden Seminararbeiten ausschließlich Kommentare. Erst die dritte Arbeit wurde benotet. Der Vergleich mit dem Vorjahr zeigte weniger Abbrüche, aber keine nennenswerte Veränderung der Abschlussnoten. Zugleich war die Zahl der Teilnehmenden pro Seminar gesunken, weil ein zusätzlicher Kurs eingerichtet worden war. Die Fachschaft begrüßte die ausführlichen Rückmeldungen. Lehrkräfte wiesen hingegen darauf hin, dass viele Studierende die Texte erst überarbeiteten, wenn ein persönlicher Besprechungstermin feststand. Künftig soll untersucht werden, ob kurze Gespräche bei gleichbleibender Gruppengröße denselben Effekt erzielen."
+     }
+    ]
+   }
+  ],
+  "Hören": [
+   {
+    "title": "Ein Semester ohne Noten · Interview",
+    "genre": "Interview",
+    "text": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche.",
+    "turns": [
+     "Warum haben Sie die Sprechstunde auf den Morgen gelegt?",
+     "Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung.",
+     "Bleibt es bei der Anmeldung per Liste?",
+     "Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+    ],
+    "plays": 2,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Was verhinderte den gewünschten Abendtermin?",
+      "opts": [
+       "Der Stundenplan der Studierenden",
+       "Raummangel",
+       "Eine fehlende Anmeldeliste"
+      ],
+      "ans": "Raummangel",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+     },
+     {
+      "q": "Wofür bleibt die Anmeldung erforderlich?",
+      "opts": [
+       "Für die Vorlesung",
+       "Für jede Frage",
+       "Für ausführliche Gespräche"
+      ],
+      "ans": "Für ausführliche Gespräche",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+     },
+     {
+      "q": "Wann beginnt die Ausnahme für kurze Fragen?",
+      "opts": [
+       "In der zweiten Semesterwoche",
+       "Im zweiten Semester",
+       "Sofort"
+      ],
+      "ans": "In der zweiten Semesterwoche",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Warum haben Sie die Sprechstunde auf den Morgen gelegt? Die Studierenden hatten sich einen späten Termin gewünscht. Abends war aber kein ruhiger Raum frei. Deshalb probieren wir es nun vor der ersten Vorlesung. Bleibt es bei der Anmeldung per Liste? Nur für längere Beratungen. Kurze Fragen können Sie ohne Anmeldung stellen. Das gilt allerdings erst ab der zweiten Semesterwoche."
+     }
+    ]
+   }
+  ],
+  "Schreiben": [
+   "Erörtern Sie in 180 bis 220 Wörtern Chancen und Grenzen einer unbenoteten Lernphase. Beziehen Sie den Jahresvergleich kritisch ein.",
+   "Bitten Sie die Seminarleitung um einen Gesprächstermin und erläutern Sie, welche zwei Aspekte Ihres Entwurfs Sie besprechen möchten."
+  ],
+  "Sprechen": [
+   "Stellen Sie ein Rückmeldeverfahren vor und erläutern Sie den Aufwand für die Lehrkräfte.",
+   "Ein Kommilitone fordert ausschließlich Ziffernnoten. Entwickeln Sie im Gespräch einen Kompromiss."
+  ]
+ },
+ "sim4:A:C2:1": {
+  "topic": "Die Lücke im Stadtplan",
+  "Lesen": [
+   {
+    "title": "Die Lücke im Stadtplan · Essay",
+    "genre": "Kommentar",
+    "text": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen.",
+    "turns": [
+     "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+    ],
+    "plays": 1,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Welche Unterscheidung trifft das Amt?",
+      "opts": [
+       "Eigentum und Mietdauer",
+       "Tatsächliche Nutzung und gesicherter Anspruch",
+       "Vergangenheit und Bauplanung"
+      ],
+      "ans": "Tatsächliche Nutzung und gesicherter Anspruch",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+     },
+     {
+      "q": "Was beabsichtigte das Amt mit der Auslassung?",
+      "opts": [
+       "Eine neue Route festzulegen",
+       "Keine rechtliche Sicherheit vorzutäuschen",
+       "Eine Sperre anzuordnen"
+      ],
+      "ans": "Keine rechtliche Sicherheit vorzutäuschen",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+     },
+     {
+      "q": "Wie nutzt der Eigentümer die Leerstelle?",
+      "opts": [
+       "Er deutet sie als eindeutigen Ausschluss.",
+       "Er bittet um Nachvermessung.",
+       "Er erklärt sie zum Zeichen der Duldung."
+      ],
+      "ans": "Er deutet sie als eindeutigen Ausschluss.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+     },
+     {
+      "q": "Wofür steht der Vorschlag der Zeichnerin?",
+      "opts": [
+       "Für die Markierung eines Ersatzwegs",
+       "Für ein endgültiges Verbot",
+       "Für die Darstellung eines ungeklärten Status"
+      ],
+      "ans": "Für die Darstellung eines ungeklärten Status",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Argumentation",
+      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+     },
+     {
+      "q": "Worin liegt die Ironie des Schlusssatzes?",
+      "opts": [
+       "Die Zeichnerin hat sich im Maßstab geirrt.",
+       "Der Anspruch auf Eindeutigkeit erzeugt einen Fehlschluss.",
+       "Das Amt hält Zweifel für unvermeidbar."
+      ],
+      "ans": "Der Anspruch auf Eindeutigkeit erzeugt einen Fehlschluss.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Schlussfolgerung",
+      "evidence": "Auf dem neuen Plan des Viertels fehlt ein Weg, den seine Bewohner seit Jahrzehnten benutzen. Das Vermessungsamt bestreitet seine Existenz keineswegs. Es habe lediglich darauf verzichtet, eine Duldung als verbrieftes Recht erscheinen zu lassen. Nun führt gerade die amtliche Zurückhaltung zu einer Gewissheit, für die das Amt nicht einstehen wollte. Der Eigentümer hat den Plan am Eingang ausgehängt, zum Beleg dafür, dass es hier nichts zu betreten gebe. Eine gestrichelte Linie, schlug die Zeichnerin vor, könne die Ungewissheit sichtbar machen. Man beschied ihr, ein Plan sei schließlich dazu da, Zweifel auszuräumen."
+     }
+    ]
+   }
+  ],
+  "Hören": [
+   {
+    "title": "Die Lücke im Stadtplan · Interview",
+    "genre": "Interview",
+    "text": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände.",
+    "turns": [
+     "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt?",
+     "Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen.",
+     "Dann fehlt er künftig ganz?",
+     "Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+    ],
+    "plays": 1,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Wie beurteilt die Gesprächspartnerin den Namen?",
+      "opts": [
+       "Nachweislich erfunden",
+       "Durch mehrere Quellen bestätigt",
+       "Unzureichend belegt, aber nicht widerlegt"
+      ],
+      "ans": "Unzureichend belegt, aber nicht widerlegt",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+     },
+     {
+      "q": "Welche Entscheidung ist gefallen?",
+      "opts": [
+       "Er erscheint als gesicherter Registereintrag.",
+       "Er bleibt im Kommentar erhalten.",
+       "Er wird kommentarlos getilgt."
+      ],
+      "ans": "Er bleibt im Kommentar erhalten.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+     },
+     {
+      "q": "Worüber gibt die Abschrift am ehesten Aufschluss?",
+      "opts": [
+       "Über die genaue Geländeform",
+       "Über den heutigen Sprachgebrauch",
+       "Über die Vorstellungen ihres Verfassers"
+      ],
+      "ans": "Über die Vorstellungen ihres Verfassers",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Sie haben den alten Flurnamen aus dem Verzeichnis gestrichen. Ist er denn widerlegt? Widerlegt wäre zu viel gesagt. Wir haben ihn nur in einer einzigen Abschrift gefunden, und deren Verfasser kannte die Gegend allenfalls vom Hörensagen. Dann fehlt er künftig ganz? Im Register ja. Im Kommentar steht er samt der Geschichte seiner zweifelhaften Herkunft. Dort sagt er uns über die Erwartungen des Abschreibers mehr als über das Gelände."
+     }
+    ]
+   }
+  ],
+  "Schreiben": [
+   "Verfassen Sie einen Essay von 250 bis 300 Wörtern über die Wirkung kartografischer Auslassungen. Unterscheiden Sie Absicht, Darstellung und Rezeption. Entkräften Sie eine Gegenposition.",
+   "Formulieren Sie einen knappen, neutralen Begleittext zur Karte. Vermeiden Sie jede Aussage, die einen ungeklärten Anspruch vorwegnimmt."
+  ],
+  "Sprechen": [
+   "Deuten Sie den letzten Satz des Textes aus zwei Perspektiven. Belegen Sie beide Lesarten.",
+   "Verteidigen Sie die gestrichelte Linie gegen den Vorwurf, sie erzeuge zusätzliche Unklarheit."
+  ]
+ },
+ "sim4:A:C2:2": {
+  "topic": "Die Kunst der Kürzung",
+  "Lesen": [
+   {
+    "title": "Die Kunst der Kürzung · Essay",
+    "genre": "Kommentar",
+    "text": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim.",
+    "turns": [
+     "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+    ],
+    "plays": 1,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Welche Grenze setzte die Redaktion?",
+      "opts": [
+       "Streichen war erlaubt, Umformulieren nicht.",
+       "Die Autorin durfte nur ergänzen.",
+       "Nur die Reihenfolge durfte sich ändern."
+      ],
+      "ans": "Streichen war erlaubt, Umformulieren nicht.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+     },
+     {
+      "q": "Welches Bild entsteht durch die Auswahl?",
+      "opts": [
+       "Das einer kompromisslosen Polemikerin",
+       "Das einer stets abwägenden Kritikerin",
+       "Das einer unbeteiligten Herausgeberin"
+      ],
+      "ans": "Das einer stets abwägenden Kritikerin",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+     },
+     {
+      "q": "Worauf beruht das Lob des Herausgebers?",
+      "opts": [
+       "Er kennt ausschließlich das Vorwort.",
+       "Er nimmt den bearbeiteten Bestand für repräsentativ.",
+       "Er hat alle Streichungen verglichen."
+      ],
+      "ans": "Er nimmt den bearbeiteten Bestand für repräsentativ.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+     },
+     {
+      "q": "Was gibt die Autorin mit der zweiten Sendung preis?",
+      "opts": [
+       "Die Identität der rezensierten Personen",
+       "Die Auflagenhöhe",
+       "Die Grundlage des geschönten Eindrucks"
+      ],
+      "ans": "Die Grundlage des geschönten Eindrucks",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Argumentation",
+      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+     },
+     {
+      "q": "Welche Funktion könnte das Material als Vorwort erfüllen?",
+      "opts": [
+       "Es könnte den Zweifel an der eigenen Selbstdarstellung vorführen.",
+       "Es würde die frühe Zurückhaltung zweifelsfrei bestätigen.",
+       "Es ersetzte die Rezensionen vollständig."
+      ],
+      "ans": "Es könnte den Zweifel an der eigenen Selbstdarstellung vorführen.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Schlussfolgerung",
+      "evidence": "Für die Neuausgabe durfte die Autorin ihre frühen Rezensionen kürzen, nicht aber umschreiben. Sie entfernte sämtliche Sätze, in denen sie sich der eigenen Sache allzu sicher gewesen war. Übrig blieb eine Kritikerin von bemerkenswerter Behutsamkeit. Der Herausgeber gratulierte zur erstaunlichen Beständigkeit ihres Urteilsvermögens und bat um ein Vorwort über die Tugend des Zweifels. Sie schickte ihm stattdessen die gestrichenen Stellen, chronologisch geordnet. Ob er sie als Widerruf oder als das erbetene Vorwort drucken solle, stellte sie ihm anheim."
+     }
+    ]
+   }
+  ],
+  "Hören": [
+   {
+    "title": "Die Kunst der Kürzung · Interview",
+    "genre": "Interview",
+    "text": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht.",
+    "turns": [
+     "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten?",
+     "Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte.",
+     "Also ein zweiter Band?",
+     "Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+    ],
+    "plays": 1,
+    "pause": 45,
+    "items": [
+     {
+      "q": "Wovon hängt der Vollständigkeitsanspruch ab?",
+      "opts": [
+       "Vom ausdrücklichen Willen des Absenders",
+       "Von der Systematik des Archivs",
+       "Von der Zahl der Abbildungen"
+      ],
+      "ans": "Von der Systematik des Archivs",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Detail",
+      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+     },
+     {
+      "q": "Was räumt die befragte Person indirekt ein?",
+      "opts": [
+       "Die Ordnung entspricht nicht zwingend der Sicht des Verfassers.",
+       "Das Archiv ist unzugänglich.",
+       "Die Karten sind verloren gegangen."
+      ],
+      "ans": "Die Ordnung entspricht nicht zwingend der Sicht des Verfassers.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Intention",
+      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+     },
+     {
+      "q": "Was spricht gegen die Aufnahme der Karten?",
+      "opts": [
+       "Der Platz für nötige Kommentare fehlt.",
+       "Der Absender hat es untersagt.",
+       "Die Karten selbst sind zu groß."
+      ],
+      "ans": "Der Platz für nötige Kommentare fehlt.",
+      "type": "mcq",
+      "part": 1,
+      "weight": 1,
+      "skill": "Kontext",
+      "evidence": "Ihr Band nennt sich vollständige Korrespondenz. Fehlen nicht die Postkarten? Vollständig ist er, wenn man der Gliederung des Nachlasses folgt. Die Postkarten lagen bei den Bildern. Mir ist inzwischen klar, dass der Absender unsere Ordnung kaum vorausgesehen haben dürfte. Also ein zweiter Band? Eher ein anderer Titel. Für die Karten haben wir zwar Platz, für die Erläuterungen, ohne die sie missverständlich blieben, jedoch nicht."
+     }
+    ]
+   }
+  ],
+  "Schreiben": [
+   "Schreiben Sie eine Rezension von 250 bis 300 Wörtern. Prüfen Sie, wann eine Kürzung zur inhaltlichen Veränderung wird. Diskutieren Sie die doppelte Funktion der gestrichenen Stellen.",
+   "Entwerfen Sie einen Editionsvermerk, der das Verfahren offenlegt, ohne der Leserschaft eine Deutung vorzuschreiben."
+  ],
+  "Sprechen": [
+   "Erläutern Sie die Wirkung der chronologischen Anordnung und skizzieren Sie eine Alternative.",
+   "Ein Verlag hält eine Offenlegung der Eingriffe für unnötig. Reagieren Sie differenziert und formulieren Sie einen Gegenvorschlag."
+  ]
+ }
+}

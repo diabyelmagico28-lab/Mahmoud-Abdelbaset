@@ -205,7 +205,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
-              children: ['ALL', 'SAVED', 'A1', 'A2', 'B1', 'B2'].map((l) => ChoiceChip(
+              children: ['ALL', 'SAVED', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l) => ChoiceChip(
                     label: Text(
                       l == 'ALL'
                           ? trUi('كل المستويات')
@@ -295,7 +295,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
     }
 
     final q = _sessionQs[_idx];
-    final isGermanImmersion = q.level == 'B1' || q.level == 'B2';
+    final isGermanImmersion = q.level.startsWith('B') || q.level.startsWith('C');
     final isListeningQ = q.category == 'hoeren' && (q.word ?? '').isNotEmpty;
     final visiblePrompt = isListeningQ
         ? q.question.replaceFirst(q.word!, '').trim()

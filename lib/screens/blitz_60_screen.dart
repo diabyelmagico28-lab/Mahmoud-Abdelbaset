@@ -1,3 +1,4 @@
+import '../services/course_extension.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
@@ -39,11 +40,18 @@ class _Blitz60ScreenState extends State<Blitz60Screen> {
     super.dispose();
   }
 
+  bool _failed = false;
+
   Future<void> _loadPool() async {
-    final raw = await CurriculumRepository.loadLocalizedDataAsset('verb_blitz_400.json', lang: AppStrings.currentLang);
-    final list = (jsonDecode(raw) as List<dynamic>).cast<Map<String, dynamic>>();
-    list.shuffle(Random());
-    if (mounted) setState(() => _pool = list);
+    if (_failed) setState(() => _failed = false);
+    try {
+      final raw = await CurriculumRepository.loadLocalizedDataAsset('verb_blitz_400.json', lang: AppStrings.currentLang);
+      final list = (jsonDecode(raw) as List<dynamic>).cast<Map<String, dynamic>>().toList()..addAll(await CourseExtension.verbs());
+      list.shuffle(Random());
+      if (mounted) setState(() => _pool = list);
+    } catch (_) {
+      if (mounted) setState(() => _failed = true);
+    }
   }
 
   void _start() {
@@ -92,6 +100,16 @@ class _Blitz60ScreenState extends State<Blitz60Screen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_failed) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(child: FilledButton.icon(
+          icon: const Icon(Icons.refresh),
+          label: const Text('Verben nicht verfügbar. Erneut versuchen'),
+          onPressed: _loadPool,
+        )),
+      );
+    }
     final cs = Theme.of(context).colorScheme;
     final item = _pool.isNotEmpty ? _pool[_idx % _pool.length] : null;
     final mult = _combo >= 6 ? 3 : (_combo >= 3 ? 2 : 1);

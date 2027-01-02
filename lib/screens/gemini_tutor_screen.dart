@@ -534,7 +534,7 @@ class _GeminiTutorScreenState extends State<GeminiTutorScreen> {
                     tooltip: trUi('تبديل المستوى السريع'),
                     initialValue: _effectiveLevel,
                     onSelected: (lvl) => widget.appState.setActiveLevel(lvl),
-                    itemBuilder: (_) => ['A1', 'A2', 'B1', 'B2']
+                    itemBuilder: (_) => ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
                         .map((l) => PopupMenuItem(value: l, child: Text(trUiFmt('مستوى {0}', [l]))))
                         .toList(),
                     child: _floatingPill(

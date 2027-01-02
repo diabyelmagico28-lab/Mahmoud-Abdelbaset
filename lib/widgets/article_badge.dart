@@ -23,6 +23,8 @@ class ArticleColors {
         return const Color(0xFF2563EB);
       case 'B1':
         return const Color(0xFF7C3AED);
+      case 'C1': return const Color(0xFF036B70);
+      case 'C2': return const Color(0xFF673AB7);
       case 'B2':
         return const Color(0xFFD97706);
       default:

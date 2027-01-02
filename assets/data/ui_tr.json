@@ -535,8 +535,8 @@
   "تحدي الأدوات السريع (Blitz)": "Hızlı Artikel Yarışması (Blitz)",
   "تحدي الأدوات السريع (Der / Die / Das Blitz)": "Hızlı Artikel Yarışması (Der / Die / Das Blitz)",
   "تحدي الأفعال السريع": "Hızlı Fiil Yarışması",
-  "تحدي الأفعال السريع (420 فعل)": "Hızlı Fiil Yarışması (420 fiil)",
-  "تحدي الـ 420 فعل • 10 دقايق": "420 Fiil Yarışması • 10 dakika",
+  "تحدي الأفعال السريع (1000 فعل)": "Hızlı Fiil Yarışması (1000 fiil)",
+  "تحدي الـ 1000 فعل • 10 دقايق": "1000 Fiil Yarışması • 10 dakika",
   "تحدي الـ 60 ثانية: Der / Die / Das": "60 Saniye Yarışması: Der / Die / Das",
   "تحدي اليوم الفريد (24 ساعة)": "Günlük Özel Yarışma (24 saat)",
   "تحدي سرعة + Combo 🔥": "Hız yarışı + Combo 🔥",
@@ -1447,7 +1447,7 @@
   "القواعد Pro": "Dilbilgisi Pro",
   "الأخطاء الشائعة": "Yaygın Hatalar",
   "مركز الأفعال الشامل": "Kapsamlı Fiil Merkezi",
-  "تحدي 420 فعل + مُصرّف + حروف الجر": "420 Fiil + Çekimleyici + Edatlar",
+  "تحدي 1000 فعل + مُصرّف + حروف الجر": "1000 Fiil + Çekimleyici + Edatlar",
   "تحدي الأفعال": "Fiil Yarışı",
   "ساحة الألعاب السريعة": "Hızlı Oyunlar Alanı",
   "60ث + توصيل + الأدوات 🏆 {0}": "60sn + Eşleştirme + Artikel 🏆 {0}",
@@ -1642,5 +1642,8 @@
   "قصص وتدريبات إضافية": "Ek hikâyeler ve alıştırmalar",
   "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Her sesli ders için kayıtlı kaynak, konuşmacı ve lisans bilgileri.",
   "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "Gönüllülerden Almanca masallar. Her kaydın ayrıntıları kaynak sayfasında.",
-  "تعذر فتح رابط المصدر": "Kaynak bağlantısı açılamadı"
+  "تعذر فتح رابط المصدر": "Kaynak bağlantısı açılamadı",
+  "{0} قصة A1–C2": "{0} hikaye A1–C2",
+  "A1–C2 • مكالمة ألمانية حقيقية 📞": "A1–C2 • Gerçek Almanca görüşme 📞",
+  "القصص التفاعلية ({0} قصة)": "Etkileşimli hikâyeler ({0})"
 }

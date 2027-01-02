@@ -1157,6 +1157,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           {'k': 'A2', 't': trUi('مستوى A2')},
                           {'k': 'B1', 't': trUi('مستوى B1')},
                           {'k': 'B2', 't': trUi('مستوى B2')},
+                          {'k': 'C1', 't': 'C1'}, {'k': 'C2', 't': 'C2'},
                           {'k': 'verbs', 't': trUi('الأفعال وحروف الجر')},
                         ])
                           ActionChip(

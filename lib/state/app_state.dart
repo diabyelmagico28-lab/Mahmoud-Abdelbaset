@@ -1,3 +1,4 @@
+import '../services/course_extension.dart';
 import '../services/plus_progress.dart';
 import '../services/exam_session.dart';
 import '../models/exam_rules.dart';
@@ -319,6 +320,7 @@ class AppState extends ChangeNotifier {
   String? placementUnlockedLevel;
   bool devUnlockAll = false;
   Map<String, dynamic> teacherSavedProgress = {};
+  List<VocabItem> contextCards = [];
   List<VocabItem> customSrsVocab = [];
 
   String? pendingGeminiContext;
@@ -596,22 +598,53 @@ class AppState extends ChangeNotifier {
 
   bool get isRtl => AppStrings.isRtl(nativeLanguage);
 
+  bool curriculumLoadFailed = false;
+  int _loadId = 0;
+
+  Future<void> retryCurriculum() async {
+    await _loadCurriculumData(nativeLanguage);
+    notifyListeners();
+  }
+
   Future<void> _loadCurriculumData(String lang) async {
+    final id = ++_loadId;
+    final epoch = _langEpoch;
     final repo = CurriculumRepository();
     repo.clearCacheForLanguage(lang);
-    await Future.wait([
-      repo.loadAllLevels(lang: lang).then((v) => levels = v).catchError((e) { debugPrint('loadAllLevels error: $e'); return <CefrLevel>[]; }),
-      repo.loadStories(lang: lang).then((v) => stories = v).catchError((e) { debugPrint('loadStories error: $e'); return <InteractiveStory>[]; }),
-      repo.loadExtraAcademic(lang: lang).then<ExtraAcademicData?>((v) => extraData = v).catchError((e) { debugPrint('loadExtraAcademic error: $e'); return null; }),
-      repo.loadQuestionBank(lang: lang).then((v) => questionBank = v).catchError((e) { debugPrint('loadQuestionBank error: $e'); return <QuestionBankItem>[]; }),
-      repo.loadMockExams(lang: lang).then((v) => mockExams = v).catchError((e) { debugPrint('loadMockExams error: $e'); return <MockExam>[]; }),
-      repo.loadPictureScenes(lang: lang).then((v) => pictureScenes = v).catchError((e) { debugPrint('loadPictureScenes error: $e'); return <PictureScene>[]; }),
-    ]);
     try {
-      final rawFaq = await CurriculumRepository.loadLocalizedDataAsset('offline_faq.json', lang: lang);
-      offlineFaqs = (jsonDecode(rawFaq) as List).map((e) => Map<String, String>.from(e as Map)).toList();
-    } catch (_) {}
-    _invalidateDerivedCaches();
+      final data = await (
+        CourseExtension.contexts(lang),
+        repo.loadAllLevels(lang: lang),
+        repo.loadStories(lang: lang),
+        repo.loadExtraAcademic(lang: lang),
+        repo.loadQuestionBank(lang: lang),
+        repo.loadMockExams(lang: lang),
+        repo.loadPictureScenes(lang: lang),
+        CurriculumRepository.loadLocalizedDataAsset('offline_faq.json', lang: lang),
+      ).wait;
+      if (epoch != _langEpoch || id != _loadId) return;
+      final faq = (jsonDecode(data.$8) as List)
+          .map((e) => Map<String, String>.from(e as Map)).toList();
+      if (data.$1.length < 1941 || data.$2.length != 6 ||
+          data.$3.length < 80 || data.$5.length < 10000 ||
+          data.$6.isEmpty || data.$7.isEmpty || faq.isEmpty) {
+        throw const FormatException('Incomplete curriculum');
+      }
+      contextCards = data.$1;
+      levels = data.$2;
+      stories = data.$3;
+      extraData = data.$4;
+      questionBank = data.$5;
+      mockExams = data.$6;
+      pictureScenes = data.$7;
+      offlineFaqs = faq;
+      curriculumLoadFailed = false;
+      _invalidateDerivedCaches();
+    } catch (error) {
+      if (epoch != _langEpoch || id != _loadId) return;
+      curriculumLoadFailed = true;
+      debugPrint('Curriculum unavailable ($lang): ${error.runtimeType}');
+    }
   }
 
   Future<void> setNativeLanguage(String code) async {
@@ -625,12 +658,14 @@ class AppState extends ChangeNotifier {
     edgeArabicVoice = newEdgeVoice;
     learningGoalAr = newGoal;
     final prefs = await SharedPreferences.getInstance();
+    if (epoch != _langEpoch) return;
     await prefs.setString(_kNativeLang, code);
     await prefs.setString(_kEdgeArVoice, edgeArabicVoice);
     if (learningGoalAr.isNotEmpty) {
       await prefs.setString(_kLearningGoal, learningGoalAr);
     }
     _syncTtsConfig();
+    if (epoch != _langEpoch) return;
     await _loadCurriculumData(code);
     if (epoch != _langEpoch) return;
     await NotificationService().rescheduleAll(
@@ -959,7 +994,7 @@ class AppState extends ChangeNotifier {
 
   bool practiced(String id)=>completedMockExamIds.contains(id)||completedMockExamIds.contains('quick:$id');
 
-  Iterable<String> _simIds(String level)=>ExamRules.all.where((r)=>r.level==level).expand((r)=>[r.id(1),r.id(2)]);
+  Iterable<String> _simIds(String level)=>ExamRules.available.where((r)=>r.level==level).expand((r)=>[r.id(1),r.id(2)]);
 
   Future<bool> recordSimulation(ExamRules rules,int number,Map<String,num?> marks) async {
     if(rules.evaluate(marks)!=Verdict.passed)return false;
@@ -1270,7 +1305,7 @@ class AppState extends ChangeNotifier {
         if (count != null && (count is! int || count < 0)) return false;
       }
       final placement = data['placementUnlockedLevel'];
-      if (placement != null && !const ['A1','A2','B1','B2'].contains(placement)) {
+      if (placement != null && !CourseExtension.levels.contains(placement)) {
         return false;
       }
       final target = data['examTargetDateIso'];
@@ -1301,7 +1336,7 @@ class AppState extends ChangeNotifier {
       final nextBlitz60 = data['blitz60HighScore'] is int ? data['blitz60HighScore'] as int : blitz60HighScore;
       final nextActiveLevel = (data['activeLevel'] as String?) ?? activeLevel;
       if (nextDailyGoal <= 0 || nextXp < 0 || nextStreak < 0 ||
-          !const ['A1','A2','B1','B2'].contains(nextActiveLevel)) {
+          !CourseExtension.levels.contains(nextActiveLevel)) {
         return false;
       }
       final nextCompletedUnits = ((data['completedUnits'] as List<dynamic>?) ?? []).map((e) => e.toString()).toSet();
@@ -1443,6 +1478,7 @@ class AppState extends ChangeNotifier {
       weeklyReviewsDone = nextWeeklyReviews;
       weeklyXpEarned = nextWeeklyXp;
       weeklyClaimedIds = nextWeeklyClaimed;
+      ++_langEpoch;
       nativeLanguage = nextLang;
       edgeArabicVoice = nextEdgeArVoice;
       learningGoalAr = nextGoal;
@@ -1674,7 +1710,7 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> applyPlacementResult(String levelCode) async {
-    const order = ['A1', 'A2', 'B1', 'B2'];
+    const order = CourseExtension.levels;
     final safeLvl = order.contains(levelCode) ? levelCode : 'A1';
     placementCompleted = true;
     placementUnlockedLevel = safeLvl;
@@ -1694,14 +1730,14 @@ class AppState extends ChangeNotifier {
     if (devUnlockAll) return true;
     if (levelCode == 'A1') return true;
     if (placementUnlockedLevel != null) {
-      const order = ['A1', 'A2', 'B1', 'B2'];
+      const order = CourseExtension.levels;
       final targetIdx = order.indexOf(levelCode);
       final placedIdx = order.indexOf(placementUnlockedLevel!);
       if (targetIdx != -1 && placedIdx != -1 && targetIdx <= placedIdx) return true;
     }
-    const prevMap = {'A2': 'A1', 'B1': 'A2', 'B2': 'B1'};
+    const prevMap = CourseExtension.previous;
     final prev = prevMap[levelCode];
-    if (prev == null) return true;
+    if (prev == null) return false;
     // Preserve earned access from pre-4.1 backups without issuing a simulation result.
     if (hasPassedLevelExam(prev) || mockExams.any((e)=>e.level==prev && completedMockExamIds.contains(e.id))) return true;
     final prevLvl = levels.cast<CefrLevel?>().firstWhere((l) => l?.level == prev, orElse: () => null);

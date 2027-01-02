@@ -1,6 +1,4 @@
-import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../services/exam_session.dart';
 import '../state/app_state.dart';
@@ -36,9 +34,7 @@ class _ProgressState extends State<_Progress> {
   late Future<SharedPreferences> data = SharedPreferences.getInstance();
   Future<void> practice(String skill, int n) async {
     try {
-      final v = await rootBundle.load('assets/exams/papers4.json');
-      final bank = jsonDecode(
-          utf8.decode(v.buffer.asUint8List(v.offsetInBytes, v.lengthInBytes)));
+      final bank = await loadPaperBank();
       final p = ExamPaper(ExamRules.get(model, level), n, bank);
       final s = ExamSession(p, false, DateTime.now().millisecondsSinceEpoch);
       if (mounted) {
@@ -92,7 +88,7 @@ class _ProgressState extends State<_Progress> {
                       .inDays;
               return ListView(padding: const EdgeInsets.all(16), children: [
                 Wrap(children: [
-                  for (final m in ['A', 'B'])
+                  for (final m in ['A', if (!level.startsWith('C')) 'B'])
                     ChoiceChip(
                         label: Text('Modell $m'),
                         selected: model == m,

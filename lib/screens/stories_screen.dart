@@ -30,14 +30,14 @@ class _StoriesListScreenState extends State<StoriesListScreen> {
     final filtered = widget.appState.stories.where((s) => _filter == 'ALL' || s.level == _filter).toList();
 
     return Scaffold(
-      appBar: AppBar(title: Text(trUiFmt('القصص التفاعلية ({0} قصة × 30 سؤال)', [widget.appState.stories.length]))),
+      appBar: AppBar(title: Text(trUiFmt('القصص التفاعلية ({0} قصة)', [widget.appState.stories.length]))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
             child: Row(
-              children: ['ALL', 'A1', 'A2', 'B1', 'B2'].map((lvl) => Padding(
+              children: ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((lvl) => Padding(
                     padding: const EdgeInsetsDirectional.only(end: 8),
                     child: ChoiceChip(
                       label: Text(lvl == 'ALL' ? trUi('كل المستويات') : lvl),
@@ -176,7 +176,7 @@ class _StoryReaderScreenState extends State<StoryReaderScreen> {
       return;
     }
     var unseen = all.where((q) => !widget.appState.seenStoryQuestionIds.contains(q.id)).toList();
-    if (unseen.length < 6) {
+    if (unseen.length < (all.length<6?all.length:6)) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) widget.appState.resetStorySeenQuestions(widget.story.id);
       });
@@ -283,7 +283,7 @@ class _StoryReaderScreenState extends State<StoryReaderScreen> {
   @override
   Widget build(BuildContext context) {
     final s = widget.story;
-    final isDe = s.level == 'B1' || s.level == 'B2';
+    final isDe = s.level.startsWith('B') || s.level.startsWith('C');
 
     return DefaultTabController(
       length: 3,

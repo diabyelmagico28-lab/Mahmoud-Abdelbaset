@@ -1,8 +1,14 @@
 class CallPractice {
-  static const levels = ['A1', 'A2', 'B1', 'B2'];
+  static const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   static double rate(String level, {bool slow = false}) {
-    final normal =
-        switch (level) { 'A1' => 0.82, 'A2' => 0.9, 'B1' => 0.96, _ => 1.0 };
+    final normal = switch (level) {
+      'A1' => 0.82,
+      'A2' => 0.9,
+      'B1' => 0.96,
+      'C1' => 1.04,
+      'C2' => 1.08,
+      _ => 1.0
+    };
     return slow ? normal - 0.12 : normal;
   }
 
@@ -14,6 +20,10 @@ class CallPractice {
       'B1' => 'Bitte um eine Begründung oder eine Alternative.',
       'B2' =>
         'Fordere eine begründete Lösung für einen realistischen Zielkonflikt.',
+      'C1' =>
+        'Fordere eine differenzierte Abwägung und frage nach der Belastbarkeit eines Belegs.',
+      'C2' =>
+        'Greife eine implizite Annahme auf und bitte um eine präzisere, stilistisch angemessene Entgegnung.',
       _ => 'Verwende klare Alltagssprache.'
     };
     return stage +
@@ -56,6 +66,12 @@ String levelExercise(String level, int turns) {
     'B2' => short
         ? 'Ich würde eine Rückerstattung vorziehen.'
         : 'Könnten wir uns auf Freitag einigen?',
+    'C1' => short
+        ? 'Die Daten legen eine vorsichtige Deutung nahe.'
+        : 'Inwiefern wäre ein Vergleich vertretbar?',
+    'C2' => short
+        ? 'Der Einwand greift meines Erachtens zu kurz.'
+        : 'Wie ließe sich der Widerspruch auflösen?',
     _ => 'Ich möchte einen Termin.',
   };
 }

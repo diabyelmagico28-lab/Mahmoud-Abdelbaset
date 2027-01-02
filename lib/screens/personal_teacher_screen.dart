@@ -1,3 +1,4 @@
+import '../services/course_extension.dart';
 import 'exam_progress.dart';
 import 'package:flutter/material.dart';
 import '../widgets/teacher_coach.dart';
@@ -56,7 +57,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
     super.initState();
     final saved = widget.appState.teacherSavedProgress;
     final savedLvl = saved['level']?.toString();
-    if (savedLvl != null && ['A1','A2','B1','B2'].contains(savedLvl) && widget.appState.isTeacherLevelUnlocked(savedLvl)) {
+    if (savedLvl != null && CourseExtension.levels.contains(savedLvl) && widget.appState.isTeacherLevelUnlocked(savedLvl)) {
       _selectedLevel = savedLvl;
       final savedIndex=saved['unitIdx'];
       _selectedUnitIdx = (savedIndex is int ? savedIndex:0).clamp(0, (widget.appState.unlockedUnitCountForLevel(savedLvl)-1).clamp(0,999));
@@ -137,7 +138,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
       widget.appState.setActiveLevel(lvl);
       return;
     }
-    const prevMap = {'A2': 'A1', 'B1': 'A2', 'B2': 'B1'};
+    const prevMap = CourseExtension.previous;
     final prev = prevMap[lvl] ?? 'A1';
     showDialog(
       context: context,
@@ -616,7 +617,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
       };
     } else {
       return {
-        'title': trUi('تحدي الـ 420 فعل • 10 دقايق'),
+        'title': trUi('تحدي الـ 1000 فعل • 10 دقايق'),
         'sub': trUi('ثبّت أهم الأفعال الألمانية بدون ترجمة'),
         'icon': Icons.bolt_rounded,
         'open': (BuildContext ctx) => Navigator.push(ctx, MaterialPageRoute(builder: (_) => VerbBlitzScreen(appState: widget.appState))),
@@ -688,7 +689,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
         children: [
           // Level Strip (A1 open, A2/B1/B2 locked until passing previous DeutschMeister exam!)
           Row(
-            children: ['A1', 'A2', 'B1', 'B2'].map((lvl) {
+            children: CourseExtension.levels.map((lvl) {
               final unlocked = widget.appState.isTeacherLevelUnlocked(lvl);
               final selected = _selectedLevel == lvl;
               return Expanded(
@@ -704,7 +705,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(color: selected ? emerald : (unlocked ? emerald.withOpacity(0.4) : Colors.grey.shade400)),
                       ),
-                      child: Row(
+                      child: FittedBox(fit:BoxFit.scaleDown,child: Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Text(
@@ -721,7 +722,7 @@ class _PersonalTeacherScreenState extends State<PersonalTeacherScreen> {
                             color: selected ? Colors.white70 : (unlocked ? emerald : Colors.grey),
                           ),
                         ],
-                      ),
+                      )),
                     ),
                   ),
                 ),

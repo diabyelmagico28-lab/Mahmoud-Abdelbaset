@@ -14,6 +14,24 @@ import '../services/tts_service.dart';
 import '../state/app_state.dart';
 import '../widgets/exam_disclaimer.dart';
 
+Future<Map<String, dynamic>> loadPaperBank() async {
+  final result = <String, dynamic>{};
+  for (final path in [
+    'assets/exams/papers4.json',
+    'assets/course/papers.json'
+  ]) {
+    final s = await rootBundle.load(path);
+    final next = jsonDecode(
+            utf8.decode(s.buffer.asUint8List(s.offsetInBytes, s.lengthInBytes)))
+        as Map<String, dynamic>;
+    if (next.keys.any(result.containsKey)) {
+      throw const FormatException('Duplicate paper');
+    }
+    result.addAll(next);
+  }
+  return result;
+}
+
 class PaperPicker extends StatefulWidget {
   final AppState state;
   final String level;
@@ -23,10 +41,7 @@ class PaperPicker extends StatefulWidget {
 }
 
 class _Picker extends State<PaperPicker> {
-  late final bank = rootBundle.load('assets/exams/papers4.json').then((s) =>
-      jsonDecode(utf8
-              .decode(s.buffer.asUint8List(s.offsetInBytes, s.lengthInBytes)))
-          as Map<String, dynamic>);
+  late final bank = loadPaperBank();
   late String level = widget.level;
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -46,7 +61,7 @@ class _Picker extends State<PaperPicker> {
                 return ListView(padding: const EdgeInsets.all(14), children: [
                   const ExamDisclaimer(),
                   Wrap(spacing: 8, alignment: WrapAlignment.center, children: [
-                    for (final l in ['A1', 'A2', 'B1', 'B2'])
+                    for (final l in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
                       ChoiceChip(
                           label: Text(l),
                           selected: level == l,
@@ -54,7 +69,8 @@ class _Picker extends State<PaperPicker> {
                   ]),
                   Text(trUi(
                       'الكتابة والتحدث بتقييم يدوي. أكمل كل المهام قبل تسجيل النتيجة.')),
-                  for (final r in ExamRules.all.where((r) => r.level == level))
+                  for (final r
+                      in ExamRules.available.where((r) => r.level == level))
                     Card(
                         child: Padding(
                             padding: const EdgeInsets.all(12),

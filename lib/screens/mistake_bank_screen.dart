@@ -150,7 +150,7 @@ class _InterleavingMixScreenState extends State<InterleavingMixScreen> {
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 6),
             child: Row(
-              children: ['A1', 'A2', 'B1', 'B2', 'ALL'].map((lvl) {
+              children: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'ALL'].map((lvl) {
                 return Padding(
                   padding: const EdgeInsetsDirectional.only(end: 6),
                   child: ChoiceChip(

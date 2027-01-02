@@ -286,7 +286,7 @@ class _DeutschMeisterAppState extends State<DeutschMeisterApp> {
                     border: Border.all(color: const Color(0xFF34D399).withValues(alpha: 0.4)),
                   ),
                   child: const Text(
-                    'CEFR A1 – B2',
+                    'CEFR A1 – C2',
                     style: TextStyle(color: Color(0xFF6EE7B7), fontSize: 12, fontWeight: FontWeight.bold),
                   ),
                 ),

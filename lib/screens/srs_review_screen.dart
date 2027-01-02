@@ -40,6 +40,9 @@ class _SrsReviewScreenState extends State<SrsReviewScreen> {
         unlocked.addAll(lvl.units[i].vocabulary);
       }
     }
+    if(_filterLevel=='Kontext'){
+      unlocked.addAll(widget.appState.contextCards.where((v)=>widget.appState.isTeacherLevelUnlocked(v.level)));
+    }
     if (_filterLevel == 'ALL') {
       unlocked.addAll(widget.appState.customSrsVocab);
     }
@@ -81,7 +84,7 @@ class _SrsReviewScreenState extends State<SrsReviewScreen> {
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
             child: Row(
-              children: ['ALL', 'SAVED', 'A1', 'A2', 'B1', 'B2'].map((lvl) {
+              children: ['ALL', 'SAVED', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'Kontext'].map((lvl) {
                 return Padding(
                   padding: const EdgeInsetsDirectional.only(end: 8),
                   child: ChoiceChip(
@@ -213,14 +216,14 @@ class _SrsReviewScreenState extends State<SrsReviewScreen> {
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   if (card.article.isNotEmpty) ...[ArticleBadge(article: card.article, fontSize: 18), const SizedBox(height: 10)],
-                                  GermanText(card.word, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800), textAlign: TextAlign.center),
+                                  GermanText(card.unitId=='context'&&!_showBack?card.exampleDe.replaceFirst(card.word,'___'):card.word, style: TextStyle(fontSize: card.unitId=='context'?19:30, fontWeight: FontWeight.w800), textAlign: TextAlign.center),
                                   if (card.pronunciationHint.isNotEmpty) ...[
                                     const SizedBox(height: 4),
                                     Text(card.pronunciationHint, style: TextStyle(color: DmTheme.mutedText(context))),
                                   ],
                                   if (_showBack) ...[
                                     const Divider(height: 28),
-                                    Text(card.arabic, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800), textAlign: TextAlign.center),
+                                    if(card.unitId!='context')Text(card.arabic, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800), textAlign: TextAlign.center),
                                     if (card.plural.isNotEmpty) ...[
                                       const SizedBox(height: 4),
                                       Text(trUiFmt('الجمع: {0}', [card.plural]), style: TextStyle(color: DmTheme.mutedText(context), fontSize: 13.5)),
@@ -230,7 +233,7 @@ class _SrsReviewScreenState extends State<SrsReviewScreen> {
                                     const SizedBox(height: 4),
                                     Text(card.exampleAr, textAlign: TextAlign.center, style: TextStyle(fontSize: 13.5, color: DmTheme.mutedText(context))),
                                     const SizedBox(height: 14),
-                                    FilledButton.tonalIcon(
+                                    if(card.unitId!='context')FilledButton.tonalIcon(
                                       onPressed: () {
                                         GeminiTutorScreen.openContextual(
                                           context,

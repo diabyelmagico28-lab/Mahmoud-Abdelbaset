@@ -7,9 +7,11 @@ class ExamRules {
     for (final m in ['A', 'B'])
       for (final l in ['A1', 'A2', 'B1', 'B2']) ExamRules._(m, l)
   ]);
+  static final available = List<ExamRules>.unmodifiable(
+      [...all, const ExamRules._('A', 'C1'), const ExamRules._('A', 'C2')]);
   static ExamRules get(String m, String l) =>
-      all.firstWhere((ExamRules r) => r.model == m && r.level == l);
-  bool get advanced => level.startsWith('B');
+      available.firstWhere((ExamRules r) => r.model == m && r.level == l);
+  bool get advanced => level.startsWith('B') || level.startsWith('C');
   bool get modules => model == 'A' && advanced;
   bool get gaps => model == 'B' && advanced;
   String get name => 'Modell $model · $level';
@@ -19,6 +21,13 @@ class ExamRules {
   }
 
   Map<String, int> get minutes => switch ((model, level)) {
+        ('A', 'C1') || ('A', 'C2') => {
+            'Lesen': 15,
+            'Hören': 10,
+            'Schreiben': level == 'C1' ? 35 : 45,
+            'Vorbereitung': 5,
+            'Sprechen': 10
+          },
         ('A', 'A1') => {
             'Hören': 20,
             'Lesen': 25,

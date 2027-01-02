@@ -252,7 +252,7 @@ class _PracticeHubScreenState extends State<PracticeHubScreen> {
       _HubTool(
         cat: 'LISTEN',
         title: trUi('محاكي المكالمات'),
-        subtitle: trUi('A1–B2 • مكالمة ألمانية حقيقية 📞'),
+        subtitle: trUi('A1–C2 • مكالمة ألمانية حقيقية 📞'),
         icon: Icons.call_rounded,
         color: Colors.green.shade700,
         onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => PhoneCallSimScreen(appState: appState))),
@@ -308,7 +308,7 @@ class _PracticeHubScreenState extends State<PracticeHubScreen> {
       _HubTool(
         cat: 'GRAMMAR',
         title: trUi('مركز الأفعال الشامل'),
-        subtitle: trUi('تحدي 420 فعل + مُصرّف + حروف الجر'),
+        subtitle: trUi('تحدي 1000 فعل + مُصرّف + حروف الجر'),
         searchKeywords: 'verb blitz conjugator prepositions أفعال مصرف حروف جر',
         icon: Icons.table_chart_rounded,
         color: Colors.deepPurple,
@@ -529,7 +529,7 @@ class _PracticeHubScreenState extends State<PracticeHubScreen> {
       (
         cat: 'READ',
         title: trUi('القصص التفاعلية'),
-        subtitle: trUiFmt('{0} قصة A1–B2', [appState.stories.length]),
+        subtitle: trUiFmt('{0} قصة A1–C2', [appState.stories.length]),
         image: 'assets/images/stories_banner.jpg',
         badge: trUiFmt('📖 {0}/{1}', [appState.completedStories.length, appState.stories.length]),
         onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => StoriesListScreen(appState: appState, onJumpToGemini: onJumpToGemini))),

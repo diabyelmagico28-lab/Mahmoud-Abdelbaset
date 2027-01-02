@@ -460,7 +460,7 @@ class _UnitDetailScreenState extends State<UnitDetailScreen> with SingleTickerPr
 
   Widget _buildVocabTab(BuildContext context) {
     final unit = widget.unit;
-    final isGermanImmersion = unit.level == 'B1' || unit.level == 'B2';
+    final isGermanImmersion = unit.level.startsWith('B') || unit.level.startsWith('C');
     final hasPassage = unit.vocabPassageDe.isNotEmpty;
     final headerCount = hasPassage ? 3 : 2;
 
@@ -480,12 +480,12 @@ class _UnitDetailScreenState extends State<UnitDetailScreen> with SingleTickerPr
             ),
             child: Column(
               children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                Wrap(spacing: 10, runSpacing: 6,
+                   alignment: WrapAlignment.spaceEvenly,
                   children: [
-                    Row(children: [const ArticleBadge(article: 'der'), const SizedBox(width: 4), Text(trUi('مذكر'))]),
-                    Row(children: [const ArticleBadge(article: 'die'), const SizedBox(width: 4), Text(trUi('مؤنث'))]),
-                    Row(children: [const ArticleBadge(article: 'das'), const SizedBox(width: 4), Text(trUi('محايد'))]),
+                    Row(mainAxisSize: MainAxisSize.min, children: [const ArticleBadge(article: 'der'), const SizedBox(width: 4), Text(trUi('مذكر'))]),
+                    Row(mainAxisSize: MainAxisSize.min, children: [const ArticleBadge(article: 'die'), const SizedBox(width: 4), Text(trUi('مؤنث'))]),
+                    Row(mainAxisSize: MainAxisSize.min, children: [const ArticleBadge(article: 'das'), const SizedBox(width: 4), Text(trUi('محايد'))]),
                   ],
                 ),
                 if (isGermanImmersion) ...[
@@ -921,7 +921,7 @@ class _UnitDetailScreenState extends State<UnitDetailScreen> with SingleTickerPr
                     style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: DmTheme.mutedText(context)),
                   ),
                 ),
-                FilterChip(
+                if (dialogues.expand((d) => d.lines).any((line) => line.ar.isNotEmpty)) FilterChip(
                   avatar: Icon(_hideDialogueTranslation ? Icons.visibility_rounded : Icons.visibility_off_rounded, size: 16),
                   label: Text(_hideDialogueTranslation ? trUi('إظهار الترجمة') : trUi('إخفاء الترجمة'), style: const TextStyle(fontSize: 12)),
                   selected: _hideDialogueTranslation,
@@ -1077,7 +1077,7 @@ class _UnitDetailScreenState extends State<UnitDetailScreen> with SingleTickerPr
                             ],
                           ),
                           GermanText(line.de, style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w600, height: 1.45)),
-                          if (!_hideDialogueTranslation) ...[
+                          if (!_hideDialogueTranslation && line.ar.isNotEmpty) ...[
                             const SizedBox(height: 4),
                             Text(line.ar, style: TextStyle(fontSize: 13, color: DmTheme.mutedText(context), height: 1.4)),
                           ],

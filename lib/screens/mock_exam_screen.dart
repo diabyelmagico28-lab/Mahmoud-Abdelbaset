@@ -429,6 +429,7 @@ class _MockExamScreenState extends State<MockExamScreen> {
   }
 
   Widget _buildUnlockedContent(BuildContext context) {
+    if(_selectedLevel.startsWith('C'))return PaperPicker(widget.appState,_selectedLevel);
     final exam = _currentExam;
     final totalForLevel = widget.appState.mockExams.where((e) => e.level == _selectedLevel).length;
     final doneForLevel = widget.appState.mockExams

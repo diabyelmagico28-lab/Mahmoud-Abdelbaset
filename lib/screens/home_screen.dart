@@ -1,3 +1,4 @@
+import '../services/course_extension.dart';
 import '../services/study_tools.dart';
 import 'mistake_bank_screen.dart';
 import '../services/ad_service.dart';
@@ -38,12 +39,25 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (appState.curriculumLoadFailed) {
+      final message = switch (appState.nativeLanguage) {
+        'en' => 'Course unavailable. Retry',
+        'fr' => 'Cours indisponible. Réessayer',
+        'tr' => 'Ders yüklenemedi. Tekrar dene',
+        _ => 'تعذّر تحميل المنهج. أعد المحاولة',
+      };
+      return Scaffold(body: Center(child: FilledButton.icon(
+        onPressed: appState.retryCurriculum,
+        icon: const Icon(Icons.refresh),
+        label: Text(message),
+      )));
+    }
     final isDark = DmTheme.isDark(context);
     final effectiveLevel = appState.isTeacherLevelUnlocked(appState.activeLevel) ? appState.activeLevel : 'A1';
     final currentLevelObj = appState.levels
         .cast<CefrLevel?>()
         .firstWhere((l) => l?.level == effectiveLevel, orElse: () => null);
-    final lvlExamsCount = appState.mockExams.where((e) => e.level == effectiveLevel).length;
+    final lvlExamsCount = effectiveLevel.startsWith('C')?2:appState.mockExams.where((e) => e.level == effectiveLevel).length;
     final goalPct = (appState.todayMinutes / appState.dailyGoalMinutes).clamp(0.0, 1.0);
 
     return Scaffold(
@@ -637,7 +651,7 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(height: 16),
 
           // Architectural CEFR Level Selector
-          Row(
+          Wrap(runSpacing:8,
             children: appState.levels.map((lvl) {
               final unlocked = appState.isTeacherLevelUnlocked(lvl.level);
               final selected = lvl.level == appState.activeLevel;
@@ -647,7 +661,7 @@ class HomeScreen extends StatelessWidget {
                   ? (isDark ? baseColor : (Color.lerp(baseColor, Colors.black, 0.28) ?? baseColor))
                   : baseColor;
               final pct = (appState.levelProgress(lvl.level) * 100).round();
-              return Expanded(
+              return SizedBox(width: (MediaQuery.sizeOf(context).width-52)/3,
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 4),
                   child: Semantics(
@@ -661,7 +675,7 @@ class HomeScreen extends StatelessWidget {
                         if (unlocked) {
                           appState.setActiveLevel(lvl.level);
                         } else {
-                          const prevMap = {'A2': 'A1', 'B1': 'A2', 'B2': 'B1'};
+                          const prevMap = CourseExtension.previous;
                           final prev = prevMap[lvl.level] ?? 'A1';
                           showAutoSnack(
                             context,

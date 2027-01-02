@@ -207,9 +207,9 @@ class _AudioCommuteScreenState extends State<AudioCommuteScreen> {
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: ['A1', 'A2', 'B1', 'B2'].map((l) => Padding(
+          Wrap(
+            alignment: WrapAlignment.center,
+            children: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((l) => Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 4),
                   child: ChoiceChip(
                     label: Text(l),

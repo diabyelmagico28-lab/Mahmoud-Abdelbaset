@@ -26,7 +26,7 @@ class _Calculator extends State<ExamCalculator> {
                       isExpanded: true,
                       value: rules,
                       items: [
-                        for (final r in ExamRules.all)
+                        for (final r in ExamRules.available)
                           DropdownMenuItem(value: r, child: Text(r.name))
                       ],
                       onChanged: (r) {

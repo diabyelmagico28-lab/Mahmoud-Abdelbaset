@@ -195,7 +195,7 @@ STRENGE REGELN (IMMER EINHALTEN):
       final personaNote = persona == 'german_friend'
           ? '\nStyle: Speak like a friendly native German peer — modern, natural, concise, no long intros.'
           : (persona == 'dm_examiner'
-              ? '\nStyle: Strict, precise CEFR A1–B2 German exam coach — evaluate carefully and point out subtle grammar/article errors.'
+              ? '\nStyle: Strict, precise CEFR A1–C2 German exam coach — evaluate carefully and point out subtle grammar/article errors.'
               : '\nStyle: Clear, direct personal tutor — explain in natural $nativeName and get straight to the answer.');
       final ctx = (lessonContext != null && lessonContext.isNotEmpty)
           ? '\n📍 Exact context of where the learner opened the tutor from:\n$lessonContext\nContext rules (very important):\n- Start your answer by briefly referencing the exact unit, grammar rule, dialogue, word, or exercise the learner came from so they immediately see you are following their exact lesson.\n- Base your explanation and examples on the unit level, vocabulary, and grammar rules provided above.'
@@ -235,7 +235,7 @@ Create 3 interactive German exercises (multiple choice, der/die/das article, or 
     final personaNote = persona == 'german_friend'
         ? '\nأسلوبك: صديق ألماني طبيعي، تتكلم بأسلوب حديث ومباشر بدون مقدمات طويلة.'
         : (persona == 'dm_examiner'
-            ? '\nأسلوبك: مدرب تحضير دقيق لامتحانات CEFR (A1–B2)، تقيّم بدقة وتنبّه لأدق أخطاء القواعد والأدوات.'
+            ? '\nأسلوبك: مدرب تحضير دقيق لامتحانات CEFR (A1–C2)، تقيّم بدقة وتنبّه لأدق أخطاء القواعد والأدوات.'
             : '\nأسلوبك: مدرس مصري واضح ومباشر، تشرح بالعربية المصرية السلسة وتدخل في الإجابة فوراً بدون مقدمات أو تشجيع مبالغ فيه.');
     final ctx = (lessonContext != null && lessonContext.isNotEmpty)
         ? '\n📍 السياق الدقيق للمكان الذي فتح منه الطالب المساعد الآن:\n$lessonContext\nتعليمات السياق (مهمة جداً):\n- ابدأ ردك بالإشارة الواضحة والمختصرة للوحدة أو القاعدة أو المحادثة أو السؤال الذي فتح منه الطالب ليشعر فوراً أنك تتابع معه نفس النقطة.\n- التزم في أمثلتك وشرحك بمستوى الوحدة ومفرداتها وقواعدها الموجودة في السياق أعلاه.'

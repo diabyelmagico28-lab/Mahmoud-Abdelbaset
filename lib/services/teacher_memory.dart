@@ -186,7 +186,7 @@ class TeacherMemory {
       pronunciationWords[i].toLowerCase(): 'sound_$i'
   };
   static bool _sound(String key) => key.contains(':sound_');
-  static const levels = ['A1', 'A2', 'B1', 'B2'];
+  static const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   final _days = <String, Map<String, (int, int)>>{};
   static String day(DateTime d) => d.toIso8601String().substring(0, 10);
   TeacherMemory();

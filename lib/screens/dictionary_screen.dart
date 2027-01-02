@@ -28,7 +28,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
   @override
   Widget build(BuildContext context) {
     final q = _query.trim().toLowerCase();
-    final items = widget.appState.allVocab.where((v) {
+    final items = widget.appState.allVocab.followedBy(widget.appState.contextCards).where((v) {
       if (_filter == 'der' || _filter == 'die' || _filter == 'das') {
         if (v.article != _filter) return false;
       } else if (_filter != 'ALL') {
@@ -70,7 +70,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
             child: Row(
-              children: ['ALL', 'A1', 'A2', 'B1', 'B2', 'der', 'die', 'das'].map((f) {
+              children: ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'der', 'die', 'das'].map((f) {
                 return Padding(
                   padding: const EdgeInsetsDirectional.only(end: 6),
                   child: ChoiceChip(
@@ -110,7 +110,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                               ? ArticleBadge(article: v.article)
                               : Chip(label: Text(v.level, style: const TextStyle(fontSize: 11))),
                           title: GermanText(v.word, style: const TextStyle(fontWeight: FontWeight.bold)),
-                          subtitle: Text('${v.arabic}  (${v.level})'),
+                          subtitle: Text(v.unitId=='context'?'${v.exampleDe}\n${v.exampleAr}  (${v.level})':'${v.arabic}  (${v.level})'),
                           trailing: IconButton(
                             tooltip: trUi('استماع'),
                             icon: const Icon(Icons.volume_up_rounded),

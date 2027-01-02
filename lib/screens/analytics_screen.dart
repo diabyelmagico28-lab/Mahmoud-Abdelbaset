@@ -82,7 +82,7 @@ class AnalyticsScreen extends StatelessWidget {
                 children: [
                   Text(trUi('جاهزية مستويات CEFR'), style: TextStyle(fontSize: 16.5, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
-                  ...['A1', 'A2', 'B1', 'B2'].map((lvl) {
+                  ...['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((lvl) {
                     final pct = appState.levelProgress(lvl);
                     return Padding(
                       padding: const EdgeInsets.only(bottom: 10),

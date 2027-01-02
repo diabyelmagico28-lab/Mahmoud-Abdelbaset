@@ -46,7 +46,7 @@ void main() {
       prompts.add(CallPractice.instruction(level, 1));
       expect(CallPractice.instruction(level, 5), contains('zusammen'));
     }
-    expect(prompts.length, 4);
+    expect(prompts.length, 6);
     expect(CallPractice.rate('unknown'), 1.0);
   });
   testWidgets('Save at call level even if learner is studying another level',
