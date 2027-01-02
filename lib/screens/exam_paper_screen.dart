@@ -551,7 +551,7 @@ class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
     final result = p.rules.evaluate(marks);
     if (expired) {
       return PopScope(
-          canPop: done,
+          canPop: done || (!saving && error != null),
           child: Scaffold(
               appBar: AppBar(),
               body: Center(

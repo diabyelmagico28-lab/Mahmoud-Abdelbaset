@@ -1,3 +1,5 @@
+import '../services/plus_progress.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
@@ -14,9 +16,30 @@ class PlusCourse extends StatefulWidget {
 
 class _PlusCourseState extends State<PlusCourse> {
   String level = 'A1';
-  late final bank = rootBundle.load('assets/exams/plus.json').then((v) =>
-      jsonDecode(utf8.decode(
-          v.buffer.asUint8List(v.offsetInBytes, v.lengthInBytes))) as Map);
+  late final bank = load();
+  late final SharedPreferences prefs;
+  Future<Map> load() async {
+    prefs = await SharedPreferences.getInstance();
+    final v = await rootBundle.load('assets/exams/plus.json');
+    return jsonDecode(
+            utf8.decode(v.buffer.asUint8List(v.offsetInBytes, v.lengthInBytes)))
+        as Map;
+  }
+
+  Widget? progress(String kind, int start) {
+    try {
+      final scores = [
+        for (int mode = 0; mode < (kind == 'words' ? 3 : 1); mode++)
+          PlusProgress.best(prefs, PlusProgress.id(level, kind, start, mode))
+      ];
+      if (scores.every((s) => s == null)) return null;
+      return Text(
+          'Beste Ergebnisse · ${scores.map((s) => s == null ? "–" : "$s %").join(" / ")}');
+    } catch (_) {
+      return Text(trUi('تعذر تحميل النماذج'));
+    }
+  }
+
   @override
   Widget build(BuildContext context) => Scaffold(
       appBar: AppBar(title: Text(trUi('قصص وتدريبات إضافية'))),
@@ -71,28 +94,35 @@ class _PlusCourseState extends State<PlusCourse> {
                                     : k == 'tests'
                                         ? '$level · ${i + 1}'
                                         : '${i + 1} – ${min<int>(m[k].length, i + 10)} · ${m[k][i][0]}'),
-                                onTap: () => Navigator.push(
-                                    context,
-                                    MaterialPageRoute(
-                                        builder: (_) => _SetPage(
-                                            title,
-                                            k,
-                                            (m[k] as List)
-                                                .skip(i)
-                                                .take(k == 'stories' ||
-                                                        k == 'tests'
-                                                    ? 1
-                                                    : 10)
-                                                .toList()))))
+                                subtitle: progress(k, i),
+                                onTap: () async {
+                                  await Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                          builder: (_) => _SetPage(
+                                              level,
+                                              i,
+                                              title,
+                                              k,
+                                              (m[k] as List)
+                                                  .skip(i)
+                                                  .take(k == 'stories' ||
+                                                          k == 'tests'
+                                                      ? 1
+                                                      : 10)
+                                                  .toList())));
+                                  if (mounted) setState(() {});
+                                })
                         ])
                 ]));
           }));
 }
 
 class _SetPage extends StatefulWidget {
-  final String title, kind;
+  final String title, kind, level;
+  final int start;
   final List rows;
-  const _SetPage(this.title, this.kind, this.rows);
+  const _SetPage(this.level, this.start, this.title, this.kind, this.rows);
   @override
   State<_SetPage> createState() => _SetState();
 }
@@ -103,6 +133,56 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
   final seed = Random().nextInt(1000000);
   int mode = 0;
   String writing = '';
+  bool heard = false,
+      playing = false,
+      saving = false,
+      saved = false,
+      spoken = false;
+  int operation = 0;
+  String? error;
+  final essay = TextEditingController();
+  bool get testMode => widget.kind == 'tests';
+  Future<void> finish() async {
+    if (saving || saved) return;
+    final row = widget.rows.first;
+    final story = widget.kind == 'stories';
+    final answers = <String>[
+      if (testMode) ...[
+        row[2],
+        row[6]
+      ] else if (story) ...[
+        row[3],
+        if (row.length == 12) row[8]
+      ] else
+        for (final item in widget.rows) item[widget.kind == 'words' ? 0 : 1]
+    ];
+    if (testMode && (!heard || !spoken) ||
+        ((testMode || story && row.length == 12) && writing.trim().isEmpty) ||
+        answers.indexed.any((e) =>
+            !responses.containsKey(e.$1) ||
+            !story && !testMode && !checked.contains(e.$1))) {
+      setState(() => error = 'Bitte alle Aufgaben bearbeiten und prüfen.');
+      return;
+    }
+    final correct =
+        answers.indexed.where((e) => responses[e.$1] == e.$2).length;
+    setState(() {
+      saving = true;
+      error = null;
+    });
+    try {
+      await PlusProgress.record(
+          PlusProgress.id(widget.level, widget.kind, widget.start, mode),
+          correct,
+          answers.length);
+      if (mounted) setState(() => saved = true);
+    } catch (_) {
+      if (mounted) setState(() => error = trUi('تعذر الحفظ، حاول مجددًا'));
+    } finally {
+      if (mounted) setState(() => saving = false);
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -111,11 +191,16 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state != AppLifecycleState.resumed) TtsService().stop();
+    if (state != AppLifecycleState.resumed) {
+      operation++;
+      TtsService().stop();
+      if (playing) setState(() => playing = false);
+    }
   }
 
   @override
   void dispose() {
+    essay.dispose();
     for (final c in fields.values) {
       c.dispose();
     }
@@ -127,19 +212,35 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
   Widget listen(String text) => OutlinedButton.icon(
       icon: const Icon(Icons.headphones),
       label: const Text('Hören'),
-      onPressed: () async {
-        try {
-          await TtsService().speak(text,
-              forceDeviceVoice: true,
-              requirePlayback: true,
-              awaitCompletion: true);
-        } catch (_) {
-          if (mounted) {
-            ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: Text(trUi('تعذر تشغيل الصوت'))));
-          }
-        }
-      });
+      onPressed: playing
+          ? null
+          : () async {
+              final token = ++operation;
+              final service = TtsService();
+              final epoch = service.currentEpoch + 1;
+              setState(() => playing = true);
+              try {
+                await service
+                    .speak(text,
+                        forceDeviceVoice: true,
+                        requirePlayback: true,
+                        awaitCompletion: true)
+                    .timeout(const Duration(minutes: 3));
+                if (!mounted || token != operation) return;
+                if (epoch != service.currentEpoch)
+                  throw StateError('Interrupted');
+                if (testMode) setState(() => heard = true);
+              } catch (_) {
+                if (mounted && token == operation) {
+                  if (epoch == service.currentEpoch) service.stop();
+                  ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(content: Text(trUi('تعذر تشغيل الصوت'))));
+                }
+              } finally {
+                if (mounted && token == operation)
+                  setState(() => playing = false);
+              }
+            });
   Widget choice(int i, String question, String answer, String other) =>
       Column(children: [
         Text(question),
@@ -149,7 +250,9 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
               leading: Icon(responses[i] == option
                   ? Icons.radio_button_checked
                   : Icons.radio_button_unchecked),
-              onTap: () => setState(() => responses[i] = option)),
+              onTap: responses.containsKey(i)
+                  ? null
+                  : () => setState(() => responses[i] = option)),
         if (responses[i] != null)
           Text(responses[i] == answer ? '✓' : '✗ · $answer')
       ]);
@@ -180,7 +283,7 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
                   enableSuggestions: false,
                   onChanged: (v) {
                     responses[i] = v.trim();
-                    if (checked.remove(i)) setState(() {});
+                    if (checked.remove(i)) setState(() => saved = false);
                   }),
               TextButton(
                   onPressed: () => setState(() => checked.add(i)),
@@ -212,6 +315,7 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
                   if (responses.containsKey(1)) ...[
                     Text(r[10]),
                     TextField(
+                        controller: essay,
                         minLines: 3,
                         maxLines: 10,
                         onChanged: (v) => setState(() => writing = v)),
@@ -226,18 +330,25 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
                 Text(r[0]),
                 choice(0, r[1], r[2], r[3]),
                 listen(r[4]),
-                choice(1, r[5], r[6], r[7]),
+                if (heard) choice(1, r[5], r[6], r[7]),
                 if (responses.containsKey(1)) Text(r[4]),
                 if (responses.length == 2)
                   Text(
                       'Lesen + Hören · ${(responses[0] == r[2] ? 1 : 0) + (responses[1] == r[6] ? 1 : 0)} / 2'),
                 Text('Schreiben · ${r[8]}'),
                 TextField(
+                    controller: essay,
                     minLines: 3,
                     maxLines: 10,
                     onChanged: (s) => setState(() => writing = s)),
                 Text('${wordCount(writing)} Wörter'),
                 Text('Sprechen · ${r[9]}'),
+                CheckboxListTile(
+                    title: Text(trUi('أديت المهمة شفهيًا')),
+                    value: spoken,
+                    onChanged: saved || saving
+                        ? null
+                        : (v) => setState(() => spoken = v == true)),
                 const Text(
                     'Selbstkontrolle · Aufgabe erfüllt? Verständlich? Passender Wortschatz?')
               ] else ...[
@@ -251,20 +362,33 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
                       ChoiceChip(
                           label: Text(m),
                           selected: mode == i,
-                          onSelected: (_) {
-                            TtsService().stop();
-                            setState(() {
-                              mode = i;
-                              responses.clear();
-                              checked.clear();
-                              for (final c in fields.values) {
-                                c.clear();
-                              }
-                            });
-                          })
+                          onSelected: saving
+                              ? null
+                              : (_) {
+                                  if (i == mode) return;
+                                  operation++;
+                                  playing = false;
+                                  saved = false;
+                                  error = null;
+                                  TtsService().stop();
+                                  setState(() {
+                                    mode = i;
+                                    responses.clear();
+                                    checked.clear();
+                                    for (final c in fields.values) {
+                                      c.clear();
+                                    }
+                                  });
+                                })
                   ]),
                 for (final (i, row) in widget.rows.indexed) input(i, row)
-              ]
+              ],
+              if (error != null) Text(error!),
+              FilledButton(
+                  onPressed: saving || saved ? null : finish,
+                  child: Text(saved ? 'Gespeichert ✓' : 'Ergebnis speichern')),
+              const Text(
+                  'Nur die beste Punktzahl der automatisch geprüften Aufgaben wird gespeichert.')
             ])));
   }
 }

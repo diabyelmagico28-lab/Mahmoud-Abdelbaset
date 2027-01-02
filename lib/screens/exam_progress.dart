@@ -80,7 +80,9 @@ class _ProgressState extends State<_Progress> {
               if (skills.isEmpty) {
                 skills.addAll(ExamRules.get(model, level).maxima.keys);
               }
-              final days = prefs.getInt(key) ?? 7;
+              final selectedDays = prefs.getInt(key);
+              final days =
+                  const [7, 14, 30].contains(selectedDays) ? selectedDays! : 7;
               final target =
                   DateTime.tryParse(widget.state.examTargetDateIso ?? '');
               final left = target == null
@@ -164,7 +166,7 @@ class _ProgressState extends State<_Progress> {
                               title: Text(
                                   '${e.key} · ${e.value ?? "–"} % ${delta(e, i + 1 < rows.length ? rows[i + 1] : null)}'),
                               subtitle: Text(
-                                  'Fehler · ${((r["mistakes"][e.key] ?? []) as List).map((n) => n + 1).join(", ")}'),
+                                  '${r["skipped"]?[e.key] == null ? "" : "Offen · ${r["skipped"][e.key]}  "}Fehler · ${((r["mistakes"][e.key] ?? []) as List).map((n) => n + 1).join(", ")}'),
                               onTap: () => practice(e.key, r['number']))
                       ])
               ]);

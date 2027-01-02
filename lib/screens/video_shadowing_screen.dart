@@ -1482,10 +1482,15 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
 
   // ==================== SHEETS & HELPERS ====================
   Future<void> _openExternalUrl(String url) async {
-    if (url.trim().isEmpty) return;
     try {
-      await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
-    } catch (_) {}
+      final uri = attributionUri(url);
+      if (uri != null && await launchUrl(uri, mode: LaunchMode.externalApplication)) return;
+    } catch (_) {
+      // Show the same visible failure as for a missing browser.
+    }
+    if (mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(trUi('تعذر فتح رابط المصدر'))));
+    }
   }
 
   String _fmt(Duration d) {
@@ -1623,7 +1628,8 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
   }
 
   void _showAttributionSheet({ShadowingSession? focusSession}) {
-    final activeCue = (_cues.isNotEmpty && _activeIdx < _cues.length) ? _cues[_activeIdx] : null;
+    final activeCue = (focusSession != null && focusSession.id == _activeSession?.id &&
+        _activeIdx >= 0 && _activeIdx < _cues.length) ? _cues[_activeIdx] : null;
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
@@ -1659,7 +1665,7 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  trUi('جميع التسجيلات الصوتية أصلية من متحدثين ألمان حقيقيين وبترخيص مفتوح يسمح بالاستخدام التجاري (بدون تعديل التسجيلات الأصلية).'),
+                  trUi('هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.'),
                   style: const TextStyle(color: Colors.white70, fontSize: 12.5, height: 1.45),
                 ),
                 if (focusSession != null) ...[
@@ -1683,7 +1689,7 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
                           style: const TextStyle(color: Colors.white70, fontSize: 12.5),
                         ),
                         Text(
-                          '${trUi('الرخصة')}: ${focusSession.license}',
+                          '${trUi('الرخصة')}: ${activeCue?.license ?? focusSession.license}',
                           style: const TextStyle(color: Colors.white70, fontSize: 12.5),
                         ),
                         const SizedBox(height: 8),
@@ -1699,6 +1705,12 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
                               icon: const Icon(Icons.open_in_new_rounded, size: 15, color: _accentTeal),
                               label: Text(trUi('صفحة المصدر'), style: const TextStyle(color: _accentTeal, fontSize: 12)),
                             ),
+                            if (focusSession.isClipPack && activeCue?.speakerUrl != null)
+                              TextButton.icon(
+                                onPressed: () => _openExternalUrl(activeCue!.speakerUrl!),
+                                icon: const Icon(Icons.person_outline, size: 15, color: _accentTeal),
+                                label: Text(trUi('المتحدث / المصدر'), style: const TextStyle(color: _accentTeal, fontSize: 12)),
+                              ),
                             TextButton.icon(
                               onPressed: () => _openExternalUrl(focusSession.licenseUrl),
                               icon: const Icon(Icons.gavel_rounded, size: 15, color: _accentAmber),
@@ -1731,7 +1743,7 @@ class _VideoShadowingScreenState extends State<VideoShadowingScreen> {
                   color: _accentAmber,
                   icon: Icons.menu_book_rounded,
                   title: 'LibriVox & Internet Archive (Public Domain)',
-                  desc: trUi('حكايات الأخوين جريم الكلاسيكية بصوت متطوعين ألمان — ملك عام بالكامل.'),
+                  desc: trUi('حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.'),
                   url: 'https://archive.org/details/kinder_und_hausmaerchen_2003_librivox',
                 ),
                 const Divider(color: Colors.white12, height: 24),
@@ -3602,4 +3614,14 @@ class _LessonDownloadsState extends State<_LessonDownloads> {
       ],
     ));
   }
+}
+
+Uri? attributionUri(String value) {
+  final uri = Uri.tryParse(value);
+  if (uri == null || uri.scheme != 'https' || uri.userInfo.isNotEmpty ||
+      uri.port != 443 || !const {'tatoeba.org', 'commonvoice.mozilla.org', 'archive.org',
+        'creativecommons.org', 'librivox.org'}.contains(uri.host)) {
+    return null;
+  }
+  return uri;
 }

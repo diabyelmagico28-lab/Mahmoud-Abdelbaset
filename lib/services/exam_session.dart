@@ -172,11 +172,17 @@ class ExamSession {
                 ? null
                 : (marks[k]! * 100 / paper.rules.maxima[k]!).floor()
         },
+        'skipped': {
+          for (final k in paper.objective)
+            k: paper.items(k).where((q) => !answers.containsKey(q['q'])).length
+        },
         'mistakes': {
           for (final k in paper.objective)
             k: [
               for (final pair in paper.items(k).indexed)
-                if (answers[pair.$2['q']] != pair.$2['ans']) pair.$1
+                if (answers.containsKey(pair.$2['q']) &&
+                    answers[pair.$2['q']] != pair.$2['ans'])
+                  pair.$1
             ]
         }
       };

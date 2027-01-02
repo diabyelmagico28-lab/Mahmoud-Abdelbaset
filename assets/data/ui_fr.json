@@ -1291,7 +1291,6 @@
   "اشرحلي إزاي أنطق الجملة دي صح، وقسّم الكلمات الصعبة لمقاطع صوتية ووضّح مخارج الحروف:\nالجملة: \"{0}\"{1}": "Expliquez en français simple comment prononcer correctement cette phrase, découpez les mots difficiles en syllabes et précisez l'articulation :\nPhrase : « {0} »{1}",
   "ملف محلي": "Fichier local",
   "المصادر الصوتية والتراخيص المفتوحة": "Sources audio et licences libres",
-  "جميع التسجيلات الصوتية أصلية من متحدثين ألمان حقيقيين وبترخيص مفتوح يسمح بالاستخدام التجاري (بدون تعديل التسجيلات الأصلية).": "Tous les enregistrements sont des voix originales de locuteurs allemands réels sous licences libres autorisant un usage commercial (sans modification des originaux).",
   "الدرس الحالي": "Leçon actuelle",
   "المتحدث / المصدر": "Locuteur / Source",
   "الرخصة": "Licence",
@@ -1299,7 +1298,6 @@
   "نص الرخصة": "Texte de la licence",
   "جمل يومية ألمانية مسجّلة بصوت ناطقين أصليين (MisterTrouser وYeti) — تم اختيار رخصة CC BY 4.0 فقط واستبعاد أي ترخيص غير تجاري.": "Phrases allemandes du quotidien enregistrées par des locuteurs natifs (MisterTrouser et Yeti) — filtrées strictement en CC BY 4.0 sans licence non commerciale.",
   "تسجيلات مفتوحة ملك عام من متطوعين ناطقين بالألمانية لتدريب الأذن على لهجات وسرعات طبيعية.": "Enregistrements libres dans le domaine public réalisés par des bénévoles germanophones pour entraîner votre oreille aux accents naturels.",
-  "حكايات الأخوين جريم الكلاسيكية بصوت متطوعين ألمان — ملك عام بالكامل.": "Contes classiques des frères Grimm lus par des bénévoles allemands — entièrement dans le domaine public.",
   "الكاش الصوتي المحفوظ: {0}": "Cache audio utilisé : {0}",
   "✅ تم مسح الكاش الصوتي المؤقت.": "✅ Cache audio temporaire effacé.",
   "فتح الرابط": "Ouvrir le lien",
@@ -1641,5 +1639,8 @@
   "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Envoyer la consigne et ma réponse à Gemini pour évaluation",
   "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Échec de l’évaluation. Votre réponse reste dans cette tentative.",
   "أجب عن سؤال المتابعة": "Répondre à la question suivante",
-  "قصص وتدريبات إضافية": "Récits et exercices supplémentaires"
+  "قصص وتدريبات إضافية": "Récits et exercices supplémentaires",
+  "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Source, voix et licence indiquées pour chaque leçon audio.",
+  "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "Contes allemands lus par des bénévoles. Consultez la source de chaque enregistrement.",
+  "تعذر فتح رابط المصدر": "Impossible d’ouvrir le lien source"
 }

@@ -1,3 +1,4 @@
+import '../services/plus_progress.dart';
 import '../services/exam_session.dart';
 import '../models/exam_rules.dart';
 import '../services/study_tools.dart';
@@ -1471,7 +1472,7 @@ class AppState extends ChangeNotifier {
   Future<void> resetProgress() async {
     final journalPrefs=await SharedPreferences.getInstance();
     if(journalPrefs.containsKey(ExamJournal.draft)) await ExamJournal.save(null);
-    for(final k in journalPrefs.getKeys().where((k)=>k==ExamJournal.key||k.startsWith(ExamJournal.plan))){
+    for(final k in journalPrefs.getKeys().where((k)=>k==ExamJournal.key||k.startsWith(ExamJournal.plan)||k.startsWith(PlusProgress.prefix))){
       if(!await journalPrefs.remove(k)) throw StateError('Exam reset failed');
     }
     xp = 0;

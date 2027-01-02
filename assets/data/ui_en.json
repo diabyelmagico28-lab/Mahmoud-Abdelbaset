@@ -1291,7 +1291,6 @@
   "اشرحلي إزاي أنطق الجملة دي صح، وقسّم الكلمات الصعبة لمقاطع صوتية ووضّح مخارج الحروف:\nالجملة: \"{0}\"{1}": "Explain in simple English how to pronounce this sentence correctly, split hard words into syllables, and clarify sound articulation:\nSentence: \"{0}\"{1}",
   "ملف محلي": "Local file",
   "المصادر الصوتية والتراخيص المفتوحة": "Audio Sources & Open Licenses",
-  "جميع التسجيلات الصوتية أصلية من متحدثين ألمان حقيقيين وبترخيص مفتوح يسمح بالاستخدام التجاري (بدون تعديل التسجيلات الأصلية).": "All recordings are original voices from real German speakers under open licenses permitting commercial use (original recordings unmodified).",
   "الدرس الحالي": "Current lesson",
   "المتحدث / المصدر": "Speaker / Source",
   "الرخصة": "License",
@@ -1299,7 +1298,6 @@
   "نص الرخصة": "License text",
   "جمل يومية ألمانية مسجّلة بصوت ناطقين أصليين (MisterTrouser وYeti) — تم اختيار رخصة CC BY 4.0 فقط واستبعاد أي ترخيص غير تجاري.": "Everyday German sentences recorded by native speakers (MisterTrouser & Yeti) — strictly filtered to CC BY 4.0 with no non-commercial licenses.",
   "تسجيلات مفتوحة ملك عام من متطوعين ناطقين بالألمانية لتدريب الأذن على لهجات وسرعات طبيعية.": "Public-domain open recordings from German-speaking volunteers to train your ear on natural accents and speeds.",
-  "حكايات الأخوين جريم الكلاسيكية بصوت متطوعين ألمان — ملك عام بالكامل.": "Classic Brothers Grimm fairy tales read by German volunteers — fully in the public domain.",
   "الكاش الصوتي المحفوظ: {0}": "Cached audio size: {0}",
   "✅ تم مسح الكاش الصوتي المؤقت.": "✅ Temporary audio cache cleared.",
   "فتح الرابط": "Open link",
@@ -1641,5 +1639,8 @@
   "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Send the task and my answer to Gemini for writing feedback",
   "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Assessment failed. Your answer remains in this attempt.",
   "أجب عن سؤال المتابعة": "Answer the follow-up",
-  "قصص وتدريبات إضافية": "Extra stories and exercises"
+  "قصص وتدريبات إضافية": "Extra stories and exercises",
+  "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Source, speaker and license details recorded for each audio lesson.",
+  "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "German tales read by volunteers. Check the source page for recording details.",
+  "تعذر فتح رابط المصدر": "Could not open the source link"
 }

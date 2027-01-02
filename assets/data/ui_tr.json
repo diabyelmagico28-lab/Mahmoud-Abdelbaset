@@ -1291,7 +1291,6 @@
   "اشرحلي إزاي أنطق الجملة دي صح، وقسّم الكلمات الصعبة لمقاطع صوتية ووضّح مخارج الحروف:\nالجملة: \"{0}\"{1}": "Bu cümleyi nasıl doğru telaffuz edeceğimi basit Türkçeyle açıkla, zor kelimeleri hecelere ayır ve seslerin çıkışını göster:\nCümle: \"{0}\"{1}",
   "ملف محلي": "Yerel dosya",
   "المصادر الصوتية والتراخيص المفتوحة": "Ses Kaynakları ve Açık Lisanslar",
-  "جميع التسجيلات الصوتية أصلية من متحدثين ألمان حقيقيين وبترخيص مفتوح يسمح بالاستخدام التجاري (بدون تعديل التسجيلات الأصلية).": "Tüm kayıtlar ticari kullanıma izin veren açık lisanslı gerçek Alman konuşmacıların orijinal sesleridir (kayıtlar değiştirilmemiştir).",
   "الدرس الحالي": "Mevcut ders",
   "المتحدث / المصدر": "Konuşmacı / Kaynak",
   "الرخصة": "Lisans",
@@ -1299,7 +1298,6 @@
   "نص الرخصة": "Lisans metni",
   "جمل يومية ألمانية مسجّلة بصوت ناطقين أصليين (MisterTrouser وYeti) — تم اختيار رخصة CC BY 4.0 فقط واستبعاد أي ترخيص غير تجاري.": "Ana dili Almanca olan konuşmacıların (MisterTrouser ve Yeti) kaydettiği günlük cümleler — yalnızca CC BY 4.0 lisanslı, ticari olmayanlar hariç.",
   "تسجيلات مفتوحة ملك عام من متطوعين ناطقين بالألمانية لتدريب الأذن على لهجات وسرعات طبيعية.": "Doğal aksan ve hızlara kulağını alıştırmak için Almanca konuşan gönüllülerden kamu malı açık kayıtlar.",
-  "حكايات الأخوين جريم الكلاسيكية بصوت متطوعين ألمان — ملك عام بالكامل.": "Alman gönüllülerin seslendirdiği klasik Grimm Kardeşler masalları — tamamen kamu malı.",
   "الكاش الصوتي المحفوظ: {0}": "Önbelleğe alınan ses: {0}",
   "✅ تم مسح الكاش الصوتي المؤقت.": "✅ Geçici ses önbelleği temizlendi.",
   "فتح الرابط": "Bağlantıyı aç",
@@ -1641,5 +1639,8 @@
   "أرسل المهمة وإجابتي إلى Gemini لتقدير الكتابة": "Yazma değerlendirmesi için görevi ve yanıtımı Gemini’ye gönder",
   "تعذر التقييم. إجابتك محفوظة في المحاولة.": "Değerlendirme başarısız. Yanıtınız bu denemede kaldı.",
   "أجب عن سؤال المتابعة": "Takip sorusunu yanıtla",
-  "قصص وتدريبات إضافية": "Ek hikâyeler ve alıştırmalar"
+  "قصص وتدريبات إضافية": "Ek hikâyeler ve alıştırmalar",
+  "هنا بيانات المصدر والمتحدث والترخيص المسجّلة لكل درس صوتي.": "Her sesli ders için kayıtlı kaynak, konuşmacı ve lisans bilgileri.",
+  "حكايات ألمانية بصوت متطوعين. راجع بيانات كل تسجيل في صفحة المصدر.": "Gönüllülerden Almanca masallar. Her kaydın ayrıntıları kaynak sayfasında.",
+  "تعذر فتح رابط المصدر": "Kaynak bağlantısı açılamadı"
 }
