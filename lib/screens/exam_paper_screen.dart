@@ -120,15 +120,17 @@ class _Picker extends State<PaperPicker> {
       final run =
           old ?? ExamSession(p, true, DateTime.now().millisecondsSinceEpoch);
       await ExamJournal.save(run.encode());
-      if (mounted)
+      if (mounted) {
         await Navigator.push(
             context,
             MaterialPageRoute(
                 builder: (_) => PaperScreen(p, widget.state, session: run)));
+      }
     } catch (_) {
-      if (mounted)
+      if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(content: Text(trUi('تعذر الحفظ، حاول مجددًا'))));
+      }
     } finally {
       opening = false;
       if (mounted) setState(() {});
@@ -525,7 +527,7 @@ class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) {
     final drill = widget.drill;
-    if (drill != null)
+    if (drill != null) {
       return Scaffold(
           appBar: AppBar(title: Text(p.rules.name)),
           body: ListView(padding: const EdgeInsets.all(16), children: [
@@ -541,12 +543,13 @@ class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
                     title: Text(q['q']),
                     subtitle: Text("${answers[q['q']]} → ${q['ans']}"))
           ]));
+    }
     final currentStep = step;
     final review = step == p.blocks.length;
     final block = review ? '' : p.blocks[step];
     final skills = block.split(' + ');
     final result = p.rules.evaluate(marks);
-    if (expired)
+    if (expired) {
       return PopScope(
           canPop: done,
           child: Scaffold(
@@ -557,6 +560,7 @@ class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
                 if (error != null)
                   TextButton(onPressed: finishExpired, child: Text(error!))
               ]))));
+    }
     return PopScope(
         canPop: done,
         onPopInvokedWithResult: (popped, _) async {
@@ -575,8 +579,9 @@ class _PaperScreenState extends State<PaperScreen> with WidgetsBindingObserver {
                             onPressed: () => Navigator.pop(ctx, true),
                             child: Text(trUi('خروج')))
                       ]));
-          if (leave == true && await persist() && context.mounted && !saving)
+          if (leave == true && await persist() && context.mounted && !saving) {
             Navigator.pop(context);
+          }
         },
         child: Scaffold(
             appBar: AppBar(actions: [

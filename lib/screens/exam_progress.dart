@@ -41,21 +41,23 @@ class _ProgressState extends State<_Progress> {
           utf8.decode(v.buffer.asUint8List(v.offsetInBytes, v.lengthInBytes)));
       final p = ExamPaper(ExamRules.get(model, level), n, bank);
       final s = ExamSession(p, false, DateTime.now().millisecondsSinceEpoch);
-      if (mounted)
+      if (mounted) {
         await Navigator.push(
             context,
             MaterialPageRoute(
                 builder: (_) =>
                     PaperScreen(p, widget.state, session: s, drill: skill)));
+      }
     } catch (_) {
       failure();
     }
   }
 
   void failure() {
-    if (mounted)
+    if (mounted) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(trUi('تعذر تحميل النماذج'))));
+    }
   }
 
   @override
@@ -66,16 +68,18 @@ class _ProgressState extends State<_Progress> {
           future: data,
           builder: (context, snap) {
             if (snap.hasError) return Text(trUi('تعذر تحميل النماذج'));
-            if (!snap.hasData)
+            if (!snap.hasData) {
               return const Center(child: CircularProgressIndicator());
+            }
             final prefs = snap.data!;
             try {
               final rows = ExamJournal.history(prefs)
                   .where((r) => r['level'] == level && r['model'] == model)
                   .toList();
               final skills = ExamJournal.priorities(rows, level);
-              if (skills.isEmpty)
+              if (skills.isEmpty) {
                 skills.addAll(ExamRules.get(model, level).maxima.keys);
+              }
               final days = prefs.getInt(key) ?? 7;
               final target =
                   DateTime.tryParse(widget.state.examTargetDateIso ?? '');
@@ -123,8 +127,9 @@ class _ProgressState extends State<_Progress> {
                         selected: days == d,
                         onSelected: (_) async {
                           try {
-                            if (!await prefs.setInt(key, d))
+                            if (!await prefs.setInt(key, d)) {
                               throw StateError('plan');
+                            }
                             if (mounted) setState(() {});
                           } catch (_) {
                             failure();

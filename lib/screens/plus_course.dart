@@ -23,10 +23,12 @@ class _PlusCourseState extends State<PlusCourse> {
       body: FutureBuilder<Map>(
           future: bank,
           builder: (context, s) {
-            if (s.hasError)
+            if (s.hasError) {
               return Center(child: Text(trUi('تعذر تحميل النماذج')));
-            if (!s.hasData)
+            }
+            if (!s.hasData) {
               return const Center(child: CircularProgressIndicator());
+            }
             final m = s.data![level];
             return Directionality(
                 textDirection: TextDirection.ltr,
@@ -132,9 +134,10 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
               requirePlayback: true,
               awaitCompletion: true);
         } catch (_) {
-          if (mounted)
+          if (mounted) {
             ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(content: Text(trUi('تعذر تشغيل الصوت'))));
+          }
         }
       });
   Widget choice(int i, String question, String answer, String other) =>
@@ -200,7 +203,25 @@ class _SetState extends State<_SetPage> with WidgetsBindingObserver {
                 Text(r[0], style: Theme.of(context).textTheme.titleLarge),
                 Text(r[1]),
                 listen(r[1]),
-                choice(0, r[2], r[3], r[4])
+                choice(0, r[2], r[3], r[4]),
+                if (r.length == 12 && responses.containsKey(0)) ...[
+                  const Divider(),
+                  Text(r[5], style: Theme.of(context).textTheme.titleLarge),
+                  Text(r[6]),
+                  choice(1, r[7], r[8], r[9]),
+                  if (responses.containsKey(1)) ...[
+                    Text(r[10]),
+                    TextField(
+                        minLines: 3,
+                        maxLines: 10,
+                        onChanged: (v) => setState(() => writing = v)),
+                    Text('${wordCount(writing)} Wörter'),
+                    if (writing.trim().isNotEmpty)
+                      ExpansionTile(
+                          title: const Text('Beispielantwort'),
+                          children: [SelectableText(r[11]), listen(r[11])])
+                  ]
+                ]
               ] else if (widget.kind == 'tests') ...[
                 Text(r[0]),
                 choice(0, r[1], r[2], r[3]),

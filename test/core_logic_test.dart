@@ -13,6 +13,23 @@ import 'package:deutschmeister/services/tts_service.dart';
 import 'package:deutschmeister/state/app_state.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  tearDown(() => AppStrings.loadUiTranslations('ar'));
+  test('Explicit interval language wins over loaded UI', () async {
+    await AppStrings.loadUiTranslations('en');
+    expect(SrsEngine.previewIntervalLabel(null, 1), '10 min');
+    expect(SrsEngine.previewIntervalLabel(null, 1, lang: 'ar'), '10 د');
+    expect(SrsEngine.previewIntervalLabel(null, 4, lang: 'ar'), 'غداً');
+    expect(SrsEngine.previewIntervalLabel(null, 1, lang: 'tr'), '10 dk');
+    expect(SrsEngine.previewIntervalLabel(null, 4, lang: 'fr'), 'Demain');
+  });
+  test('Latest language selection owns the translation map', () async {
+    final first = AppStrings.loadUiTranslations('en');
+    await AppStrings.loadUiTranslations('ar');
+    await first;
+    expect(AppStrings.currentLang, 'ar');
+    expect(trUi('الكل'), 'الكل');
+  });
   group('SrsEngine (SM-2 Spaced Repetition)', () {
     test('Again (quality 1) resets repetitions and schedules 10 minutes', () {
       final res = SrsEngine.review(null, 'v1', 1);

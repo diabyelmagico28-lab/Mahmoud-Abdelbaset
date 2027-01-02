@@ -17,16 +17,20 @@ class ExamAdvice {
     if (d is! Map ||
         d['confident'] != true ||
         d['relevant'] != true ||
-        oral && d['audible'] != true) throw const FormatException();
+        oral && d['audible'] != true) {
+      throw const FormatException();
+    }
     final s = d['scores'];
     if (s is! List ||
         s.length != 4 ||
-        s.any((x) => x is! int || x < 0 || x > 5))
+        s.any((x) => x is! int || x < 0 || x > 5)) {
       throw const FormatException();
+    }
     String field(String k, int n) {
       final v = d[k];
-      if (v is! String || v.trim().isEmpty || v.length > n || v.contains('://'))
+      if (v is! String || v.trim().isEmpty || v.length > n || v.contains('://')) {
         throw const FormatException();
+      }
       return v.trim();
     }
 
@@ -53,7 +57,9 @@ class ExamAdvice {
                 answer != null)
             : (answer == null ||
                 answer.trim().isEmpty ||
-                answer.length > 12000))) throw const FormatException();
+                answer.length > 12000))) {
+      throw const FormatException();
+    }
     final rubric = oral
         ? 'task relevance, vocabulary and grammar, fluency, intelligibility and pronunciation based only on actual acoustic evidence. As a conversation partner suggest an alternative and ask a natural follow-up in German. Reject silence, unclear recordings and multiple speakers.'
         : 'task completion, coherence, vocabulary, grammar. Identify errors and give a corrected version followed by an improved version in German.';
@@ -99,8 +105,9 @@ class ExamAdvice {
               }
             }))
         .timeout(const Duration(seconds: 35));
-    if (response.statusCode != 200 || response.bodyBytes.length > 131072)
+    if (response.statusCode != 200 || response.bodyBytes.length > 131072) {
       throw StateError('Assessment unavailable');
+    }
     final data = jsonDecode(utf8.decode(response.bodyBytes));
     final c = data['candidates'][0];
     if (c['finishReason'] != 'STOP') throw const FormatException();

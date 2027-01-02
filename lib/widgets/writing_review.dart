@@ -75,8 +75,9 @@ class _WritingReviewState extends State<WritingReview>
   @override
   Widget build(BuildContext context) {
     if (!GeminiService.canUseAudio(
-        widget.state.aiProviderMode, widget.state.geminiApiKey))
+        widget.state.aiProviderMode, widget.state.geminiApiKey)) {
       return Text(trUi('التقييم الاختياري يحتاج مفتاح Gemini'));
+    }
     return Column(children: [
       const Text('Aufgabe · Aufbau · Wortschatz · Grammatik (0–5)'),
       if (result != null) ...[

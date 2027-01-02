@@ -159,6 +159,23 @@ void main() {
     await t.tap(find.text('Die Fußnote'));
     await t.pumpAndSettle();
     expect(find.text('Welcher Befund ist gemeint?'), findsOneWidget);
+    final correct = find.text('Die im Umfang erkennbare Wertung');
+    await t.ensureVisible(correct);
+    await t.pumpAndSettle();
+    await t.tap(correct);
+    await t.pumpAndSettle();
+    await t.scrollUntilVisible(find.text('Perspektivierung'), 150);
+    final second = find.text('Der Revolte hingegen widmet er nur eine Zeile.');
+    await t.scrollUntilVisible(second, 150);
+    await t.pumpAndSettle();
+    await t.tap(second);
+    await t.pumpAndSettle();
+    await t.scrollUntilVisible(find.byType(TextField), 150,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.text('Beispielantwort'), findsNothing);
+    await t.enterText(find.byType(TextField), 'Meine Antwort');
+    await t.pump();
+    expect(find.text('Beispielantwort'), findsOneWidget);
     await t.pageBack();
     await t.pumpAndSettle();
     await t.tap(find.text('Kurzgeschichten · 8'));

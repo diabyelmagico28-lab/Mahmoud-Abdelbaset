@@ -80,8 +80,9 @@ class ExamSession {
     if (raw.length > 180000) throw const FormatException();
     final d = jsonDecode(raw);
     final s = ExamSession(p, d['timed'], d['start']);
-    if (d['id'] != p.id || d['rev'] != s.revision)
+    if (d['id'] != p.id || d['rev'] != s.revision) {
       throw const FormatException();
+    }
     s.step = d['step'];
     s.entered = d['entered'];
     s.last = d['last'];
@@ -91,7 +92,9 @@ class ExamSession {
         s.started < 0 ||
         s.last < s.entered ||
         s.entered < s.started ||
-        s.deadline != s.entered + s.duration) throw const FormatException();
+        s.deadline != s.entered + s.duration) {
+      throw const FormatException();
+    }
     final legal = {
       for (final k in p.objective)
         for (final q in p.items(k)) q['q']: q['opts']
@@ -99,8 +102,9 @@ class ExamSession {
     for (final e in Map<String, String>.from(d['answers']).entries) {
       if (p.tasks('Schreiben').contains(e.key)
           ? e.value.length > 12000
-          : legal[e.key]?.contains(e.value) != true)
+          : legal[e.key]?.contains(e.value) != true) {
         throw const FormatException();
+      }
       s.answers[e.key] = e.value;
     }
     s.plays.addAll(Map<String, int>.from(d['plays']));
@@ -110,38 +114,46 @@ class ExamSession {
             !audio.containsKey(e.key) ||
             e.value < 1 ||
             (s.timed && e.value > audio[e.key])) ||
-        s.heard.any((t) => !s.plays.containsKey(t)))
+        s.heard.any((t) => !s.plays.containsKey(t))) {
       throw const FormatException();
+    }
     s.spoken.addAll(List<int>.from(d['spoken']));
-    if (s.spoken.any((v) => v < 0 || v >= p.tasks('Sprechen').length))
+    if (s.spoken.any((v) => v < 0 || v >= p.tasks('Sprechen').length)) {
       throw const FormatException();
+    }
     s.manual.addAll(Map<String, num>.from(d['manual']));
     if (s.manual.entries.any((e) =>
         !['Schreiben', 'Sprechen'].contains(e.key) ||
         e.value < 0 ||
-        e.value > p.rules.maxima[e.key]!)) throw const FormatException();
+        e.value > p.rules.maxima[e.key]!)) {
+      throw const FormatException();
+    }
     s.elapsed.addAll(Map<String, int>.from(d['elapsed']));
     if (s.elapsed.entries.any(
-        (e) => !p.blocks.contains(e.key) || e.value < 0 || e.value > 604800))
+        (e) => !p.blocks.contains(e.key) || e.value < 0 || e.value > 604800)) {
       throw const FormatException();
+    }
     for (final block in p.blocks.take(s.step)) {
       if (!s.elapsed.containsKey(block)) throw const FormatException();
       for (final skill in block.split(' + ')) {
         if (skill == 'Vorbereitung') continue;
         if (skill == 'Schreiben') {
-          if (p.tasks(skill).any((t) => (s.answers[t] ?? '').trim().isEmpty))
+          if (p.tasks(skill).any((t) => (s.answers[t] ?? '').trim().isEmpty)) {
             throw const FormatException();
+          }
         } else if (skill == 'Sprechen') {
-          if (s.spoken.length != p.tasks(skill).length)
+          if (s.spoken.length != p.tasks(skill).length) {
             throw const FormatException();
+          }
         } else if (p.mark(skill, s.answers) == null ||
             skill == 'Hören' && !s.heard.containsAll(audio.keys)) {
           throw const FormatException();
         }
       }
     }
-    if (s.step < p.blocks.length && s.manual.isNotEmpty)
+    if (s.step < p.blocks.length && s.manual.isNotEmpty) {
       throw const FormatException();
+    }
     return s;
   }
 
@@ -178,17 +190,20 @@ class ExamJournal {
   static Future<void> save(String? raw) {
     final op = (_queue ?? Future<void>.value()).then((_) async {
       final prefs = await SharedPreferences.getInstance();
-      if (raw != null && !await prefs.setBool(draft, true))
+      if (raw != null && !await prefs.setBool(draft, true)) {
         throw StateError("Draft marker");
+      }
       if (raw == null) {
         await KeyVault.store.delete(key: draft);
       } else {
         await KeyVault.store.write(key: draft, value: raw);
       }
-      if (await KeyVault.store.read(key: draft) != raw)
+      if (await KeyVault.store.read(key: draft) != raw) {
         throw StateError('Draft write failed');
-      if (raw == null && !await prefs.remove(draft))
+      }
+      if (raw == null && !await prefs.remove(draft)) {
         throw StateError('Draft reset');
+      }
     });
     late final Future<void> pending;
     pending = op.catchError((Object _) {
@@ -215,8 +230,9 @@ class ExamJournal {
     final old = history(prefs);
     final data =
         jsonEncode([row, ...old.where((e) => e['id'] != row['id']).take(99)]);
-    if (!await prefs.setString(key, data))
+    if (!await prefs.setString(key, data)) {
       throw StateError('History not saved');
+    }
   }
 
   static List<String> priorities(List<Map<String, dynamic>> rows, String level,

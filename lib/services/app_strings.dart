@@ -15,18 +15,19 @@ class AppStrings {
   static String currentLang = 'ar';
   static Map<String, String> _uiMap = {};
 
+  static int _loadEpoch = 0;
   static Future<void> loadUiTranslations(String lang) async {
+    final epoch = ++_loadEpoch;
+    _uiMap = {};
     currentLang = supportedCodes.contains(lang) ? lang : 'ar';
-    if (currentLang == 'ar') {
-      _uiMap = {};
-      return;
-    }
+    if (currentLang == 'ar') return;
     try {
       final raw = await rootBundle.loadString('assets/data/ui_$currentLang.json');
+      if (epoch != _loadEpoch) return;
       final decoded = jsonDecode(raw) as Map<String, dynamic>;
       _uiMap = decoded.map((k, v) => MapEntry(k, v.toString()));
     } catch (_) {
-      _uiMap = {};
+      if (epoch == _loadEpoch) _uiMap = {};
     }
   }
 

@@ -59,7 +59,7 @@ class SrsEngine {
         case 'fr':
           return '10 min';
         default:
-          return trUi('10 د');
+          return '10 د';
       }
     }
     if (next.intervalDays == 1) {
@@ -71,7 +71,7 @@ class SrsEngine {
         case 'fr':
           return 'Demain';
         default:
-          return trUi('غداً');
+          return 'غداً';
       }
     }
     if (next.intervalDays < 30) {
@@ -83,7 +83,7 @@ class SrsEngine {
         case 'fr':
           return '${next.intervalDays} j';
         default:
-          return trUiFmt('{0} أيام', [next.intervalDays]);
+          return '${next.intervalDays} أيام';
       }
     }
     final months = (next.intervalDays / 30).round();
@@ -95,7 +95,7 @@ class SrsEngine {
       case 'fr':
         return '$months mois';
       default:
-        return trUiFmt('{0} شهر', [months]);
+        return '$months شهر';
     }
   }
 }

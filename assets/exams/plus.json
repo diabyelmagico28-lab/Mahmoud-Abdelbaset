@@ -10810,56 +10810,112 @@
     "Im Archiv fehlte ausgerechnet jener Jahrgang, in dem die Genossenschaft ihren Kurs geändert haben sollte. Die Historikerin verzichtete auf eine Datierung und stellte zwei konkurrierende Deutungen nebeneinander. Ihr Verleger strich daraufhin das Wort Wendepunkt aus dem Titel.",
     "Worin zeigt sich wissenschaftliche Vorsicht?",
     "Im Offenhalten der zeitlichen Zuordnung",
-    "In der Zurückweisung sämtlicher Quellen"
+    "In der Zurückweisung sämtlicher Quellen",
+    "Quellenkritik",
+    "Die Wendung „soll … geändert haben“ markiert eine fremde Behauptung über Vergangenes. Der Sprecher lässt ihren Wahrheitsgehalt offen.",
+    "Wie gibt man eine unbestätigte Angabe wieder?",
+    "Der Rat soll getagt haben.",
+    "Der Rat hat nachweislich getagt.",
+    "Formuliere einen knappen Katalogeintrag. Trenne Befund und Vermutung.",
+    "Der Jahrgang fehlt. In dieses Jahr soll die Neuausrichtung fallen, doch eine Datierung lässt sich bislang nicht belegen."
    ],
    [
     "Unter Vorbehalt",
     "Der Ausschuss begrüßte den Modellversuch, sofern dessen Kosten gedeckelt blieben. Die Presse meldete bereits den Durchbruch. Als die Kalkulation eintraf, musste der Vorsitzende erklären, weshalb ein befürwortetes Vorhaben dennoch scheitern konnte.",
     "Was unterschlug die Schlagzeile?",
     "Die Bedingung der Zustimmung",
-    "Eine Ablehnung aus Prinzip"
+    "Eine Ablehnung aus Prinzip",
+    "Bedingungen",
+    "„Sofern“ schränkt die Geltung des Hauptsatzes ein. Das Verb steht im eingeleiteten Nebensatz am Ende.",
+    "Welche Ergänzung ist korrekt? Wir stimmen zu, sofern …",
+    "die Kosten gedeckelt bleiben.",
+    "bleiben die Kosten gedeckelt.",
+    "Berichtige die Schlagzeile und erläutere mündlich die finanzielle Grenze.",
+    "Ausschuss befürwortet Versuch unter Kostenvorbehalt. Die endgültige Entscheidung hängt von der Kalkulation ab."
    ],
    [
     "Die neue Kennzahl",
     "Je rascher die Beratungsstelle Fälle abschloss, desto höher fiel ihr Zuschuss aus. Bald wurden komplizierte Anfragen weitergereicht. Der Träger ließ schließlich prüfen, wie vielen Menschen dauerhaft geholfen worden war.",
     "Welche Fehlsteuerung trat ein?",
     "Schnelligkeit verdrängte Nachhaltigkeit",
-    "Die Finanzierung blieb ohne Einfluss"
+    "Die Finanzierung blieb ohne Einfluss",
+    "Proportionale Zusammenhänge",
+    "Im je-Satz steht das finite Verb am Ende. Im desto-Satz folgt es auf die Vergleichsgruppe.",
+    "Ergänze „Je länger die Beratung dauert, …“",
+    "desto höher sind die Kosten.",
+    "desto die Kosten höher sind.",
+    "Entwirf ein alternatives Förderkriterium und verteidige es gegen einen Einwand.",
+    "Je stabiler die erreichten Verbesserungen sind, desto höher sollte der Zuschuss ausfallen. Schwierige Ausgangslagen wären gesondert zu berücksichtigen."
    ],
    [
     "Die Leihgabe",
     "Die Sammlerin überließ dem Museum ihre Briefe mit der Auflage, die Antworten ebenfalls auszustellen. Da diese verschollen waren, blieben die gegenüberliegenden Vitrinen leer. Gerade darüber diskutierten die Besucher am längsten.",
     "Was veranschaulicht die Leere?",
     "Die fehlende Gegenstimme",
-    "Eine abgeschlossene Rekonstruktion"
+    "Eine abgeschlossene Rekonstruktion",
+    "Nominalisierung",
+    "Ein Verb lässt sich durch ein Substantiv ersetzen. Aus „die Antworten fehlen“ wird „das Fehlen der Antworten“. Der Genitiv kennzeichnet hier das logische Subjekt.",
+    "Welche Form entspricht „die Briefe verschwanden“?",
+    "Das Verschwinden der Briefe",
+    "Das Verschwinden in den Briefen",
+    "Schreibe einen Wandtext mit einer Nominalisierung. Erkläre danach die Wirkung der leeren Vitrine in Alltagssprache.",
+    "Das Fehlen der Antworten macht die Einseitigkeit der Überlieferung sichtbar. Wir kennen nur eine Seite des Gesprächs."
    ],
    [
     "Die Anhörung",
     "Die Einladung zur Anhörung war öffentlich, der Saal jedoch nur über eine Treppe erreichbar. Eine Teilnehmerin beantragte die Vertagung. Das Protokoll vermerkte erstmals den Unterschied zwischen formaler Offenheit und tatsächlichem Zugang.",
     "Was beanstandete die Teilnehmerin?",
     "Eine praktische Barriere",
-    "Den Wortlaut der Einladung"
+    "Den Wortlaut der Einladung",
+    "Einräumung",
+    "Mit „obwohl“ räumt man einen Umstand ein, der eine andere Folge erwarten ließe. „Weil“ bezeichnet dagegen einen Grund.",
+    "Was wahrt den Widerspruch zwischen Einladung und Ausschluss?",
+    "Obwohl alle eingeladen waren, fehlte ein barrierefreier Zugang.",
+    "Weil alle eingeladen waren, fehlte ein barrierefreier Zugang.",
+    "Beantrage eine Verlegung und nenne eine umsetzbare Alternative.",
+    "Obwohl die Sitzung öffentlich ist, bleibt der Zugang eingeschränkt. Ich beantrage daher den Wechsel in den Saal im Erdgeschoss."
    ],
    [
     "Die geliehene Ruhe",
     "Nach der Verkehrsberuhigung sank der Lärm im Zentrum beträchtlich. Am Stadtrand dagegen mussten zwei Schulen während des Unterrichts die Fenster schließen. Der Stadtrat erweiterte daraufhin das Messgebiet.",
     "Welche Schlussfolgerung liegt nahe?",
     "Ein Teil der Belastung wurde verlagert",
-    "Das Verkehrsaufkommen verschwand vollständig"
+    "Das Verkehrsaufkommen verschwand vollständig",
+    "Vorsichtige Schlussfolgerung",
+    "„Dürfte“ kennzeichnet hier eine begründete Vermutung. „Muss“ kann einen deutlich stärkeren Schluss ausdrücken.",
+    "Welche Formulierung ist vorsichtiger?",
+    "Der Verkehr dürfte sich verlagert haben.",
+    "Der Verkehr hat sich zweifelsfrei verlagert.",
+    "Formuliere eine Hypothese und beschreibe eine Messung, die sie widerlegen könnte.",
+    "Ein Teil des Verkehrs dürfte ausgewichen sein. Bliebe die Zahl der Fahrzeuge am Rand unverändert, müssten wir nach einer anderen Ursache suchen."
    ],
    [
     "Die Probezeit",
     "Die Redakteurin führte anonyme Erstlektüren ein. Zwar änderte sich die Auswahl kaum, doch die Begründungen bezogen sich nun häufiger auf Aufbau und Stil. Darin sah sie bereits einen Erfolg.",
     "Welches Kriterium legt sie an?",
     "Qualität der Entscheidungsgründe",
-    "Anzahl neuer Autoren"
+    "Anzahl neuer Autoren",
+    "Gegengewichtung",
+    "„Zwar … doch“ erkennt einen Punkt an und setzt ihm einen zweiten entgegen. Beide Teilsätze können die Wortstellung eines Hauptsatzes behalten.",
+    "Welche Fortsetzung passt? Zwar blieb die Auswahl ähnlich, …",
+    "doch die Begründungen wurden präziser.",
+    "weil die Begründungen präziser.",
+    "Verfasse eine kurze Bilanz und antworte auf die Kritik, der Versuch sei wirkungslos geblieben.",
+    "Zwar änderte sich die Auswahl kaum, doch die Jury begründete ihre Urteile genauer. Auch die Nachvollziehbarkeit ist ein Erfolgskriterium."
    ],
    [
     "Ein offener Schluss",
     "Der Gutachter bescheinigte dem Verfahren eine hohe Trefferquote unter Laborbedingungen. Den Einsatz im Alltag empfahl er ausdrücklich erst nach weiteren Versuchen. Im Prospekt erschien allein der erste Satz.",
     "Was verändert der Auszug?",
     "Die wahrgenommene Reichweite des Befunds",
-    "Den gemessenen Wert"
+    "Den gemessenen Wert",
+    "Indirekte Rede",
+    "Für eine wiedergegebene Aussage verwendet man häufig den Konjunktiv I. In „er habe geprüft“ bezeichnet das Perfekt die Vorzeitigkeit.",
+    "Welche Form signalisiert ausdrücklich indirekte Rede?",
+    "Der Gutachter erklärt, er habe das Verfahren geprüft.",
+    "Der Gutachter prüft das Verfahren.",
+    "Gib die Empfehlung indirekt wieder und entwirf eine sachliche Prospektzeile.",
+    "Der Gutachter betont, ein Alltagstest stehe noch aus. Gute Laborwerte liegen vor, die Erprobung im Alltag folgt."
    ]
   ],
   "words": [
@@ -11812,56 +11868,112 @@
     "Der Chronist widmete der Revolte eine Fußnote, der Sitzordnung des Rates hingegen drei Seiten. Als seine Enkelin die Aufzeichnungen edierte, beließ sie es bei diesem Missverhältnis. Eine Korrektur, schrieb sie, hätte den aufschlussreichsten Befund des Bandes getilgt.",
     "Welcher Befund ist gemeint?",
     "Die im Umfang erkennbare Wertung",
-    "Die genaue Zahl der Aufständischen"
+    "Die genaue Zahl der Aufständischen",
+    "Perspektivierung",
+    "„Hingegen“ kontrastiert zwei thematische Größen. „Folglich“ würde eine Schlussfolgerung nahelegen. Die Wahl verändert die Lesart des ganzen Satzes.",
+    "Welcher Anschluss markiert einen Kontrast?",
+    "Der Revolte hingegen widmet er nur eine Zeile.",
+    "Der Revolte widmet er folglich nur eine Zeile.",
+    "Verfasse eine editorische Notiz, die den Umfang als historischen Befund deutet. Begründe anschließend eine Gegenposition.",
+    "Die Kürze dokumentiert die Prioritäten des Chronisten. Eine kommentierte Neuedition könnte das Missverhältnis sichtbar machen, ohne es stillschweigend zu beheben."
    ],
    [
     "Auf Widerruf",
     "Man gewährte dem Dichter völlige Freiheit, vorausgesetzt, er mache von ihr keinen Gebrauch, der die Stifter befremde. Er bedankte sich mit einer leeren Seite. Die Jury lobte deren vornehme Zurückhaltung.",
     "Worin liegt die doppelte Ironie?",
     "Der Protest wird als Anpassung gefeiert",
-    "Die Jury erkennt und rügt den Protest"
+    "Die Jury erkennt und rügt den Protest",
+    "Ironie und Höflichkeit",
+    "Ein Lob kann als Kritik lesbar sein, wenn die gelobte Eigenschaft im Kontext gerade das Problem darstellt. Die Ironie liegt in der Spannung zwischen Wortlaut und Situation.",
+    "Welche Äußerung könnte die Einschränkung ironisch bloßlegen?",
+    "Wie großzügig, mir sogar das Schweigen freizustellen!",
+    "Die Bedingungen sind im Vertrag eindeutig genannt.",
+    "Übertrage die Pointe in einen nüchternen Vertragskommentar und diskutiere den Wirkungsverlust.",
+    "Die zugesagte Freiheit steht unter einem Vorbehalt, dessen Auslegung den Stiftern überlassen bleibt. Der sachliche Ton legt den Widerspruch offen, verliert aber den Spott."
    ],
    [
     "Die Abschrift",
     "Jede Abschrift glättete eine weitere Unebenheit des Berichts. Als endlich ein makelloser Text vorlag, ließ sich kaum noch sagen, an welcher Stelle der Zeuge gezögert hatte. Gerade dieses Zögern hätte die Richterin interessiert.",
     "Was ging durch die Bearbeitung verloren?",
     "Ein Hinweis auf den Grad der Gewissheit",
-    "Der geschilderte Ort"
+    "Der geschilderte Ort",
+    "Irreale Vergangenheit",
+    "Im Konjunktiv II der Vergangenheit erhält das Hilfsverb die Form „hätte“ oder „wäre“. Damit kann ein Text eine versäumte Möglichkeit neben das tatsächliche Geschehen stellen.",
+    "Wie beschreibt man eine verpasste Gelegenheit?",
+    "Hätte man das Zögern vermerkt, wäre es heute erkennbar.",
+    "Sobald man das Zögern vermerkt, wird es erkennbar.",
+    "Verteidige eine wortgetreue Abschrift und räume einen praktischen Nachteil ein.",
+    "Hätte die Abschrift auch Pausen festgehalten, wäre die Unsicherheit greifbar geblieben. Allerdings wäre der Text schwerer zu lesen."
    ],
    [
     "Das Denkmal",
     "Die Inschrift gedachte all jener, deren Namen niemand kannte. Als im Keller ein Verzeichnis auftauchte, geriet die Kommission in Verlegenheit. Mit jedem entzifferten Namen, hieß es, werde das Denkmal ungenauer.",
     "Welches Paradox prägt die Szene?",
     "Wissenszuwachs untergräbt den Wortlaut des Gedenkens",
-    "Die Liste macht jede Erinnerung unmöglich"
+    "Die Liste macht jede Erinnerung unmöglich",
+    "Bezug und Reichweite",
+    "„All jene, deren …“ grenzt die Bezugsgruppe durch einen Relativsatz ein. Ändert sich die Bedingung, verändert sich auch der Kreis der Gemeinten.",
+    "Worauf verweist „deren“ im Text?",
+    "Auf die gewürdigten Menschen",
+    "Auf die Kommission",
+    "Schlage eine Inschrift vor, die auch nach der Entzifferung weiterer Namen Bestand hat. Begründe deine Wortwahl.",
+    "Wir gedenken der Menschen, deren Schicksal uns hier zusammenführt. Die Formulierung bindet die Erinnerung an eine gemeinsame Geschichte statt an fehlendes Wissen."
    ],
    [
     "Die Vertretung",
     "Der Sprecher hatte den Auftrag, den Dissens der Gruppe unverkürzt wiederzugeben. Nachdem er sämtliche Einwände verlesen hatte, dankte man ihm für die Geschlossenheit seines Vortrags. Er bat, wenigstens diesen Dank nicht ins Protokoll aufzunehmen.",
     "Was verwechselt das Publikum offenbar?",
     "Formale Einheit mit inhaltlicher Einigkeit",
-    "Kürze mit Vollständigkeit"
+    "Kürze mit Vollständigkeit",
+    "Mehrdeutige Zuschreibung",
+    "Geschlossenheit kann einen stimmigen Aufbau oder politische Einigkeit bezeichnen. Erst ein Zusatz wie „im Aufbau“ legt die beabsichtigte Lesart fest.",
+    "Welche Präzisierung vermeidet eine politische Deutung?",
+    "Die Darstellung war in sich schlüssig.",
+    "Die Gruppe stand geschlossen dahinter.",
+    "Protokolliere den Dank so, dass das Abstimmungsergebnis offenbleibt. Erkläre die Mehrdeutigkeit mündlich.",
+    "Die Anwesenden würdigten die klare Gliederung des Berichts. Über die einzelnen Einwände wurde noch nicht abgestimmt."
    ],
    [
     "Die Ausnahme",
     "Die Satzung gestattete Abweichungen, sofern sie hinreichend begründet seien. Weil bald jede Entscheidung einer Begründung bedurfte, schlug die Vorsitzende vor, zur Abwechslung einmal die Regel selbst zu rechtfertigen.",
     "Wohin verlagert sich die Begründungslast?",
     "Auf die Geltung der Norm",
-    "Auf die Person der Vorsitzenden"
+    "Auf die Person der Vorsitzenden",
+    "Geltungsanspruch",
+    "„Sofern“ benennt eine Voraussetzung. „Selbst wenn“ lässt die folgende Aussage auch unter einer unerwarteten Bedingung gelten.",
+    "Welche Verbindung signalisiert, dass der Einwand die Folgerung nicht entkräftet?",
+    "Selbst wenn die Regel alt ist, bleibt sie begründungspflichtig.",
+    "Sofern die Regel alt ist, bleibt sie begründungspflichtig.",
+    "Entwirf ein Gegenargument und bewerte, unter welchen Umständen eine Ausnahme die Regel aushöhlt.",
+    "Eine Ausnahme kann die Regel präzisieren. Wird sie jedoch zum Normalfall, ist zu prüfen, ob die Regel ihren Zweck noch erfüllt."
    ],
    [
     "Der Übersetzer",
     "Dem Übersetzer wurde vorgehalten, er habe die Mehrdeutigkeit des Originals nicht aufgelöst. Er räumte ein, lange nach einer Formulierung gesucht zu haben, die beide Lesarten zuließ. Man strich das Wort nachlässig aus dem Gutachten.",
     "Warum wird das Urteil abgeschwächt?",
     "Die Unbestimmtheit erweist sich als beabsichtigt",
-    "Eine Lesart wurde endgültig widerlegt"
+    "Eine Lesart wurde endgültig widerlegt",
+    "Absicht und Wirkung",
+    "„Etwas in Kauf nehmen“ bedeutet, eine Nebenfolge zu akzeptieren. „Auf etwas abzielen“ stellt dieselbe Wirkung als Zweck dar.",
+    "Welche Formulierung unterstellt Absicht?",
+    "Er zielte auf Mehrdeutigkeit ab.",
+    "Er nahm die Mehrdeutigkeit in Kauf.",
+    "Formuliere zwei Urteile über die Übersetzung, die sich nur in der zugeschriebenen Absicht unterscheiden.",
+    "Die Übersetzung nimmt Unschärfe in Kauf. Die Übersetzung sucht bewusst die Schwebe zwischen zwei Deutungen."
    ],
    [
     "Die letzte Fassung",
     "Der Biograf verwarf das Schlusskapitel, weil es dem Leben eine Folgerichtigkeit verlieh, die er in den Briefen vergeblich gesucht hatte. Im Druck endete das Buch mit dem Entwurf eines Reiseplans, den sein Verfasser nie verwirklichte.",
     "Was leistet dieser Schluss?",
     "Er wahrt die Offenheit früherer Möglichkeiten",
-    "Er erklärt den Lebensweg für unvermeidlich"
+    "Er erklärt den Lebensweg für unvermeidlich",
+    "Rückblickende Ordnung",
+    "„Als hätte …“ führt einen irrealen Vergleich ein. Die Form lässt eine scheinbare Folgerichtigkeit erkennen und distanziert sich zugleich von ihr.",
+    "Wo wird der Eindruck ausdrücklich relativiert?",
+    "Es wirkte, als hätte alles auf die Reise hingeführt.",
+    "Alles führte zwangsläufig auf die Reise hin.",
+    "Schreibe zwei letzte Sätze einer Biografie. Lass eine Möglichkeit offen und erläutere den Effekt des Tempuswechsels.",
+    "Auf dem Schreibtisch lag eine Karte. Wohin die Reise führen sollte, lässt sich heute nur vermuten."
    ]
   ],
   "words": [

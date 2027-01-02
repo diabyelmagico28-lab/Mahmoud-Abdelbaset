@@ -83,7 +83,11 @@ def contract():
         for prompt,answer in e['verbs']:
             assert prompt not in prompts and answer.isalpha()
             prompts.add(prompt)
-        for t,s,q,a,b in e['stories']:
+        for t,s,q,a,b,*lesson in e['stories']:
+            if l.startswith('C'):
+                assert len(lesson)==7 and all(lesson) and lesson[3]!=lesson[4]
+            else:
+                assert not lesson
             assert t not in stories and a!=b and q.endswith('?')
             stories.add(t)
         for row in e['tests']:
