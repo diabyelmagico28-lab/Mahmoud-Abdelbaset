@@ -11,6 +11,7 @@ import '../widgets/app_snack.dart';
 import '../widgets/article_badge.dart';
 import '../widgets/shareable_cards.dart';
 import 'analytics_screen.dart';
+import 'community_screen.dart';
 import 'welcome_refresh_screen.dart';
 import 'global_search_screen.dart';
 import 'mock_exam_screen.dart';
@@ -138,6 +139,16 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
             ),
+          IconButton(
+            tooltip: 'Community',
+            icon: const Icon(Icons.groups_rounded),
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => CommunityScreen(appState: appState),
+              ),
+            ),
+          ),
           IconButton(
             tooltip: appState.tr('home_search_tip'),
             icon: const Icon(Icons.search_rounded),
